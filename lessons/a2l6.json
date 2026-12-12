@@ -3,137 +3,219 @@
     "id": "A1-L2-6",
     "title": "La classe di Carla",
     "level": "A1",
+    "unit": 2,
+    "session": 6,
+    "unit_title": {
+      "it": "La classe di Carla",
+      "en": "Carla's class",
+      "ru": "Класс Карлы",
+      "es": "La clase de Carla"
+    },
     "objectives": {
       "it": [
         "Ripasso: i numeri da 10 a 100",
-        "Ripasso: verbi avere ed essere",
-        "Ripasso e ampliamento: avere + sensazioni fisiche ed emotive",
-        "Attività comunicativa: Come ti chiami? — formale e informale",
-        "Attività comunicativa: Quante domande! — Qual è il tuo/Suo...?",
+        "Ripasso: essere e avere",
+        "Lessico: avere voglia di, avere paura di, avere mal di",
+        "Attività comunicativa: Chi sono? Quanti anni hanno?",
+        "Attività comunicativa: Quante domande! Qual è il tuo / il Suo...?",
         "Fonetica: lettera Z"
       ],
       "en": [
         "Review: numbers from 10 to 100",
-        "Review: avere and essere",
-        "Review and expansion: avere + physical and emotional sensations",
-        "Communicative activity: What is your name? - formal and informal",
-        "Communicative activity: So many questions! - What is your...?",
-        "Phonetics: letter Z"
+        "Review: essere and avere",
+        "Vocabulary: avere voglia di, avere paura di, avere mal di",
+        "Speaking activity: \"Chi sono? Quanti anni hanno?\"",
+        "Speaking activity: \"Quante domande!\" Qual è il tuo / il Suo...?",
+        "Pronunciation: the letter Z"
       ],
       "ru": [
         "Повторение: числа от 10 до 100",
-        "Повторение: avere и essere",
-        "Повторение и расширение: avere + физические и эмоциональные ощущения",
-        "Коммуникативное задание: Come ti chiami? - формально и неформально",
-        "Коммуникативное задание: Quante domande! - Qual è il tuo/Suo...?",
-        "Фонетика: буква Z"
+        "Повторение: essere и avere",
+        "Лексика: avere voglia di, avere paura di, avere mal di",
+        "Коммуникативное задание: «Chi sono? Quanti anni hanno?»",
+        "Коммуникативное задание: «Quante domande!» Qual è il tuo / il Suo...?",
+        "Произношение: буква Z"
       ],
       "es": [
-        "Repaso: números del 10 al 100",
-        "Reseña: avere y essere",
-        "Repaso y ampliación: avere + sensaciones físicas y emocionales",
-        "Actividad comunicativa: ¿Cómo te llamas? - formal e informal",
-        "Actividad comunicativa: ¡Tantas preguntas! - ¿Cuál es tu...?",
-        "Fonética: letra Z"
+        "Repaso: los números del 10 al 100",
+        "Repaso: essere y avere",
+        "Vocabulario: avere voglia di, avere paura di, avere mal di",
+        "Actividad comunicativa: «Chi sono? Quanti anni hanno?»",
+        "Actividad comunicativa: «Quante domande!» Qual è il tuo / il Suo...?",
+        "Pronunciación: la letra Z"
       ]
+    },
+    "order": 12,
+    "source": {
+      "deck": null,
+      "note": "No slide deck for this session; written from the earlier published lesson."
     }
   },
   "language_rules": [
     {
+      "id": "A1-L2-6-R01",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "avere voglia di + infinitive",
-        "ru": "avere voglia di + инфинитив",
-        "es": "avere voglia di + infinitivo"
+        "en": "avere voglia di: to feel like",
+        "ru": "avere voglia di: хотеться",
+        "es": "avere voglia di: tener ganas de"
       },
       "description": {
-        "en": "'Avere voglia di' means 'to feel like doing something'. It is followed by an infinitive. The negative form 'non avere voglia di' means 'not to feel like'.",
-        "ru": "«Avere voglia di» означает «хотеть что-то делать; быть в настроении». После него следует инфинитив. Отрицательная форма «non avere voglia di» означает «не хотеть; не быть в настроении».",
-        "es": "'Avere voglia di' significa 'tener ganas de hacer algo'. Va seguido de un infinitivo. La forma negativa 'non avere voglia di' significa 'no tener ganas'."
+        "en": "Avere voglia di means \"to feel like\" or \"to fancy\". After di you can put a noun (un caffè) or a verb in the infinitive (dormire). In the negative, non goes before avere: Non ho voglia di studiare.",
+        "ru": "Avere voglia di значит «хотеться», «быть не прочь». После di ставится существительное (un caffè) или глагол в инфинитиве (dormire). В отрицании non стоит перед avere: Non ho voglia di studiare.",
+        "es": "Avere voglia di significa «tener ganas de» o «apetecer». Después de di va un sustantivo (un caffè) o un verbo en infinitivo (dormire). En la negación, non va delante de avere: Non ho voglia di studiare."
+      },
+      "table": {
+        "headers": [
+          "",
+          "avere voglia di + nome",
+          "avere voglia di + infinito"
+        ],
+        "rows": [
+          [
+            "io",
+            "Ho voglia di un tè.",
+            "Ho voglia di dormire."
+          ],
+          [
+            "tu",
+            "Hai voglia di un gelato?",
+            "Hai voglia di ballare?"
+          ],
+          [
+            "lui / lei",
+            "Ha voglia di una pizza.",
+            "Non ha voglia di studiare."
+          ]
+        ]
       },
       "examples": [
         {
-          "it": "Ho voglia di andare al mare.",
-          "en": "I feel like going to the sea.",
-          "ru": "Мне хочется пойти на море.",
-          "es": "Tengo ganas de ir al mar."
+          "it": "Ho voglia di un caffè.",
+          "en": "I feel like a coffee.",
+          "ru": "Мне хочется кофе.",
+          "es": "Me apetece un café."
         },
         {
-          "it": "Hai voglia di ripassare?",
-          "en": "Do you feel like reviewing?",
-          "ru": "Тебе хочется повторить материал?",
-          "es": "¿Tienes ganas de revisar?"
+          "it": "Hai voglia di un gelato?",
+          "en": "Do you fancy an ice cream?",
+          "ru": "Хочешь мороженого?",
+          "es": "¿Te apetece un helado?",
+          "context": "informal"
         },
         {
-          "it": "Non ha voglia di studiare.",
-          "en": "He/she doesn't feel like studying.",
-          "ru": "Ему/ей не хочется учиться.",
-          "es": "No tiene ganas de estudiar."
+          "it": "Non ho voglia di studiare.",
+          "en": "I don't feel like studying.",
+          "ru": "Мне не хочется заниматься.",
+          "es": "No tengo ganas de estudiar."
         },
         {
-          "it": "Non ho voglia di niente.",
-          "en": "I don't feel like anything.",
-          "ru": "Мне ничего не хочется.",
-          "es": "No tengo ganas de nada."
+          "it": "Carla ha voglia di dormire.",
+          "en": "Carla feels like sleeping.",
+          "ru": "Карле хочется спать.",
+          "es": "Carla tiene ganas de dormir."
+        },
+        {
+          "it": "Avete voglia di una pizza?",
+          "en": "Do you all fancy a pizza?",
+          "ru": "Хотите пиццу?",
+          "es": "¿Os apetece una pizza?"
         }
       ]
     },
     {
+      "id": "A1-L2-6-R02",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "avere paura di + noun/infinitive",
-        "ru": "avere paura di + существительное/инфинитив",
-        "es": "avere paura di + sustantivo/infinitivo"
+        "en": "avere paura di: to be afraid of",
+        "ru": "avere paura di: бояться",
+        "es": "avere paura di: tener miedo de"
       },
       "description": {
-        "en": "'Avere paura di' means 'to be afraid of'. It is followed by a noun (with di + article contracting as needed) or an infinitive.",
-        "ru": "«Avere paura di» означает «бояться чего-то/кого-то». После него следует существительное (с предлогом di + артикль в слитной форме) или инфинитив.",
-        "es": "'Avere paura di' significa 'tener miedo'. Va seguido de un sustantivo (con di + artículo contrayéndose según sea necesario) o un infinitivo."
+        "en": "Avere paura means \"to be afraid\". To say what scares you, add di + a verb in the infinitive: Ho paura di volare. Alone, Ho paura! simply means \"I'm scared!\".",
+        "ru": "Avere paura значит «бояться». Чтобы сказать, чего именно вы боитесь, добавьте di + глагол в инфинитиве: Ho paura di volare. Просто Ho paura! — «Мне страшно!».",
+        "es": "Avere paura significa «tener miedo». Para decir de qué, añade di + un verbo en infinitivo: Ho paura di volare. Solo Ho paura! significa «¡Tengo miedo!»."
       },
       "examples": [
         {
-          "it": "Ho paura di parlare in italiano.",
-          "en": "I am afraid of speaking Italian.",
-          "ru": "Я боюсь говорить по-итальянски.",
-          "es": "Tengo miedo de hablar italiano."
+          "it": "Ho paura!",
+          "en": "I'm scared!",
+          "ru": "Мне страшно!",
+          "es": "¡Tengo miedo!"
         },
         {
-          "it": "Ha paura della moglie.",
-          "en": "He is afraid of his wife.",
-          "ru": "Он боится своей жены.",
-          "es": "Tiene miedo de su esposa."
+          "it": "Hai paura di volare?",
+          "en": "Are you afraid of flying?",
+          "ru": "Ты боишься летать?",
+          "es": "¿Tienes miedo de volar?",
+          "context": "informal"
         },
         {
-          "it": "Hai paura del professore?",
-          "en": "Are you afraid of the teacher?",
-          "ru": "Ты боишься преподавателя?",
-          "es": "¿Tienes miedo del profesor?"
+          "it": "Ho paura di sbagliare.",
+          "en": "I'm afraid of making mistakes.",
+          "ru": "Я боюсь ошибиться.",
+          "es": "Tengo miedo de equivocarme."
+        },
+        {
+          "it": "Marco non ha paura di parlare italiano.",
+          "en": "Marco isn't afraid of speaking Italian.",
+          "ru": "Марко не боится говорить по-итальянски.",
+          "es": "Marco no tiene miedo de hablar italiano."
         }
       ]
     },
     {
+      "id": "A1-L2-6-R03",
       "category": {
-        "en": "Grammar",
-        "ru": "Грамматика",
-        "es": "Gramática"
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
       },
       "rule": {
-        "en": "avere mal di + body part",
-        "ru": "avere mal di + часть тела",
-        "es": "avere mal di + parte del cuerpo"
+        "en": "avere mal di + body part: aches and pains",
+        "ru": "avere mal di + часть тела: боль",
+        "es": "avere mal di + parte del cuerpo: dolores"
       },
       "description": {
-        "en": "'Avere mal di' is used to express a specific pain or ache. Followed directly by the body part (no article needed for common expressions).",
-        "ru": "«Avere mal di» используется для выражения конкретной боли. После него следует название части тела (в устойчивых выражениях артикль не нужен).",
-        "es": "'Avere mal di' se utiliza para expresar un dolor o malestar específico. Seguido directamente de la parte del cuerpo (no se necesita artículo para expresiones comunes)."
+        "en": "To say where it hurts, use avere mal di + the body part, with no article: ho mal di testa (I have a headache). The question is Che cos'hai? (informal) or Che cos'ha? (formal).",
+        "ru": "Чтобы сказать, что болит, используйте avere mal di + часть тела, без артикля: ho mal di testa (у меня болит голова). Вопрос: Che cos'hai? (неформально) или Che cos'ha? (вежливо).",
+        "es": "Para decir dónde te duele, usa avere mal di + la parte del cuerpo, sin artículo: ho mal di testa (me duele la cabeza). La pregunta es Che cos'hai? (informal) o Che cos'ha? (formal)."
+      },
+      "table": {
+        "headers": [
+          "avere mal di...",
+          "esempio"
+        ],
+        "rows": [
+          [
+            "testa",
+            "Ho mal di testa."
+          ],
+          [
+            "gola",
+            "Hai mal di gola?"
+          ],
+          [
+            "pancia / stomaco",
+            "Ha mal di pancia."
+          ],
+          [
+            "denti",
+            "Abbiamo mal di denti."
+          ],
+          [
+            "schiena",
+            "Hanno mal di schiena."
+          ]
+        ]
       },
       "examples": [
         {
@@ -143,605 +225,910 @@
           "es": "Me duele la cabeza."
         },
         {
-          "it": "Ha mal di stomaco.",
-          "en": "He/she has a stomachache.",
-          "ru": "У него/неё болит живот.",
-          "es": "Tiene dolor de estómago."
-        },
-        {
           "it": "Hai mal di gola?",
           "en": "Do you have a sore throat?",
           "ru": "У тебя болит горло?",
-          "es": "¿Tiene dolor de garganta?"
+          "es": "¿Te duele la garganta?"
+        },
+        {
+          "it": "Il bambino ha mal di pancia.",
+          "en": "The child has a tummy ache.",
+          "ru": "У ребёнка болит живот.",
+          "es": "Al niño le duele la tripa."
+        },
+        {
+          "it": "Che cos'ha, signora? – Ho mal di denti.",
+          "en": "What's wrong, madam? – I have toothache.",
+          "ru": "Что с вами, синьора? – У меня болит зуб.",
+          "es": "¿Qué le pasa, señora? – Me duelen las muelas.",
+          "context": "formal"
+        },
+        {
+          "it": "Ho mal di schiena e non ho voglia di ballare.",
+          "en": "My back hurts and I don't feel like dancing.",
+          "ru": "У меня болит спина, и мне не хочется танцевать.",
+          "es": "Me duele la espalda y no tengo ganas de bailar."
         }
       ]
     },
     {
+      "id": "A1-L2-6-R04",
       "category": {
-        "en": "Pragmatics",
-        "ru": "Прагматика",
-        "es": "Pragmática"
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
       },
       "rule": {
-        "en": "Qual è il tuo/Suo...? — asking for personal details",
-        "ru": "Qual è il tuo/Suo...? — запрос личных данных",
-        "es": "Qual è il tuo/Suo...? — pidiendo datos personales"
+        "en": "Qual è il tuo...? / Qual è il Suo...?",
+        "ru": "Qual è il tuo...? / Qual è il Suo...?",
+        "es": "Qual è il tuo...? / Qual è il Suo...?"
       },
       "description": {
-        "en": "'Qual è' means 'what is' for identity-type questions. Used with possessives to ask for name, surname, or phone number. 'Tuo/tua' is informal; 'Suo/Sua' (capitalised) is formal.",
-        "ru": "«Qual è» означает «что такое / какой» в вопросах об идентификации. Используется с притяжательными местоимениями для запроса имени, фамилии или номера телефона. «Tuo/tua» — неформально; «Suo/Sua» (с заглавной буквы) — официально.",
-        "es": "'Qual è' significa 'lo que es' para preguntas de tipo identidad. Se usa con posesivos para pedir nombre, apellido o número de teléfono. 'Tuo/tua' es informal; 'Suo/Sua' (en mayúscula) es formal."
+        "en": "Qual è...? (\"What is...?\") asks for a piece of information: a name, a surname, a number. It is written without an apostrophe: qual è, never qual'è. Use il tuo with tu and il Suo with Lei; the answer is Il mio... è...",
+        "ru": "Qual è...? («Какой...?») — вопрос о конкретных данных: имени, фамилии, номере. Пишется без апострофа: qual è, а не qual'è. С tu используйте il tuo, с Lei — il Suo; ответ: Il mio... è...",
+        "es": "Qual è...? («¿Cuál es...?») pregunta por un dato: un nombre, un apellido, un número. Se escribe sin apóstrofo: qual è, nunca qual'è. Con tu se usa il tuo y con Lei, il Suo; la respuesta es Il mio... è..."
+      },
+      "table": {
+        "headers": [
+          "",
+          "informale (tu)",
+          "formale (Lei)",
+          "risposta"
+        ],
+        "rows": [
+          [
+            "nome",
+            "Qual è il tuo nome?",
+            "Qual è il Suo nome?",
+            "Il mio nome è..."
+          ],
+          [
+            "cognome",
+            "Qual è il tuo cognome?",
+            "Qual è il Suo cognome?",
+            "Il mio cognome è..."
+          ],
+          [
+            "cellulare",
+            "Qual è il tuo numero?",
+            "Qual è il Suo numero?",
+            "Il mio numero è..."
+          ]
+        ]
       },
       "examples": [
         {
-          "context": "informal",
           "it": "Qual è il tuo nome?",
-          "en": "What is your first name?",
+          "en": "What's your first name?",
           "ru": "Как тебя зовут?",
-          "es": "¿Cuál es tu nombre?"
+          "es": "¿Cuál es tu nombre?",
+          "context": "informal"
         },
         {
-          "context": "informal",
-          "it": "Qual è il tuo cognome?",
-          "en": "What is your surname?",
-          "ru": "Какая твоя фамилия?",
-          "es": "¿Cuál es tu apellido?"
-        },
-        {
-          "context": "informal",
-          "it": "Qual è il tuo numero di cellulare?",
-          "en": "What is your mobile number?",
-          "ru": "Какой у тебя номер мобильного?",
-          "es": "¿Cuál es tu número de móvil?"
-        },
-        {
-          "context": "formal",
-          "it": "Qual è il Suo nome?",
-          "en": "What is your first name? (formal)",
-          "ru": "Как вас зовут? (официально)",
-          "es": "¿Cuál es tu nombre? (formal)"
-        },
-        {
-          "context": "formal",
           "it": "Qual è il Suo cognome?",
-          "en": "What is your surname? (formal)",
-          "ru": "Какая ваша фамилия? (официально)",
-          "es": "¿Cuál es tu apellido? (formal)"
+          "en": "What's your surname?",
+          "ru": "Какая у вас фамилия?",
+          "es": "¿Cuál es su apellido?",
+          "context": "formal"
         },
         {
-          "context": "formal",
-          "it": "Qual è il Suo numero di cellulare?",
-          "en": "What is your mobile number? (formal)",
-          "ru": "Какой у вас номер мобильного? (официально)",
-          "es": "¿Cuál es tu número de móvil? (formal)"
+          "it": "Qual è il tuo numero di cellulare?",
+          "en": "What's your mobile number?",
+          "ru": "Какой у тебя номер мобильного?",
+          "es": "¿Cuál es tu número de móvil?",
+          "context": "informal"
+        },
+        {
+          "it": "Il mio numero è tre, tre, cinque, venti, quarantotto, sedici.",
+          "en": "My number is three, three, five, twenty, forty-eight, sixteen.",
+          "ru": "Мой номер: три, три, пять, двадцать, сорок восемь, шестнадцать.",
+          "es": "Mi número es tres, tres, cinco, veinte, cuarenta y ocho, dieciséis."
         }
       ]
     },
     {
+      "id": "A1-L2-6-R05",
       "category": {
-        "en": "Phonetics",
-        "ru": "Фонетика",
-        "es": "Fonética"
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
       },
       "rule": {
-        "en": "Lettera Z — [dz] vs [ts]",
-        "ru": "Буква Z — [dz] и [ts]",
-        "es": "Letra Z — [dz] vs [ts]"
+        "en": "Talking about other people: Chi è? Chi sono?",
+        "ru": "Говорим о других: Chi è? Chi sono?",
+        "es": "Hablar de otras personas: Chi è? Chi sono?"
       },
       "description": {
-        "en": "The letter Z in Italian can represent two sounds: [dz] (voiced) and [ts] (unvoiced). The sound depends on the word and spelling pattern.",
-        "ru": "Буква Z в итальянском языке может обозначать два звука: [dz] (звонкий) и [ts] (глухой). Звук зависит от слова и модели написания.",
-        "es": "La letra Z en italiano puede representar dos sonidos: [dz] (sonoro) y [ts] (sordo). El sonido depende de la palabra y del patrón ortográfico."
-      }
+        "en": "To present one person, use the third person singular: si chiama, è, ha. For two or more people use the plural: si chiamano, sono, hanno. Remember: nationality and origin go with essere (è tedesca, di Berlino), age goes with avere (ha 59 anni).",
+        "ru": "Чтобы рассказать об одном человеке, используйте третье лицо единственного числа: si chiama, è, ha. О двух и более людях — множественное число: si chiamano, sono, hanno. Помните: национальность и происхождение — с essere (è tedesca, di Berlino), возраст — с avere (ha 59 anni).",
+        "es": "Para presentar a una persona, usa la tercera persona del singular: si chiama, è, ha. Para dos o más personas, el plural: si chiamano, sono, hanno. Recuerda: nacionalidad y origen van con essere (è tedesca, di Berlino); la edad, con avere (ha 59 anni)."
+      },
+      "table": {
+        "headers": [
+          "",
+          "una persona",
+          "due o più persone"
+        ],
+        "rows": [
+          [
+            "nome",
+            "Si chiama Marco.",
+            "Si chiamano Ana e Diego."
+          ],
+          [
+            "nazionalità",
+            "È italiano.",
+            "Sono spagnoli."
+          ],
+          [
+            "città",
+            "È di Roma.",
+            "Sono di Madrid."
+          ],
+          [
+            "età",
+            "Ha trentadue anni.",
+            "Hanno vent'anni."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Chi è? – Si chiama Susanne, è tedesca, di Berlino. Ha cinquantanove anni.",
+          "en": "Who is she? – Her name is Susanne, she's German, from Berlin. She's fifty-nine.",
+          "ru": "Кто это? – Её зовут Сюзанна, она немка, из Берлина. Ей пятьдесят девять лет.",
+          "es": "¿Quién es? – Se llama Susanne, es alemana, de Berlín. Tiene cincuenta y nueve años."
+        },
+        {
+          "it": "Lui si chiama Marco, è italiano, di Roma, e ha trentadue anni.",
+          "en": "His name is Marco, he's Italian, from Rome, and he's thirty-two.",
+          "ru": "Его зовут Марко, он итальянец, из Рима, ему тридцать два года.",
+          "es": "Se llama Marco, es italiano, de Roma, y tiene treinta y dos años."
+        },
+        {
+          "it": "Chi sono? – Si chiamano Ana e Diego. Sono spagnoli e hanno vent'anni.",
+          "en": "Who are they? – They're Ana and Diego. They're Spanish and they're twenty.",
+          "ru": "Кто они? – Их зовут Ана и Диего. Они испанцы, им двадцать лет.",
+          "es": "¿Quiénes son? – Se llaman Ana y Diego. Son españoles y tienen veinte años."
+        },
+        {
+          "it": "Quanti anni hanno? – Lei ha diciotto anni, lui ne ha venticinque.",
+          "en": "How old are they? – She's eighteen, he's twenty-five.",
+          "ru": "Сколько им лет? – Ей восемнадцать, ему двадцать пять.",
+          "es": "¿Cuántos años tienen? – Ella tiene dieciocho y él, veinticinco."
+        }
+      ]
+    },
+    {
+      "id": "A1-L2-6-R06",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "Saying your age: vent'anni, ventun anni",
+        "ru": "Как назвать возраст: vent'anni, ventun anni",
+        "es": "Decir la edad: vent'anni, ventun anni"
+      },
+      "description": {
+        "en": "Before anni, a number that ends in -uno drops its final o: ventun anni, trentun anni. Numbers ending in a vowel often drop it with an apostrophe in speech and writing: vent'anni, trent'anni, ventott'anni. Both forms with the full vowel are understood, but the short forms sound more natural.",
+        "ru": "Перед anni числа на -uno теряют конечное o: ventun anni, trentun anni. Числа, оканчивающиеся на гласную, часто теряют её с апострофом: vent'anni, trent'anni, ventott'anni. Полные формы тоже понятны, но короткие звучат естественнее.",
+        "es": "Delante de anni, los números terminados en -uno pierden la o final: ventun anni, trentun anni. Los que terminan en vocal suelen perderla con apóstrofo: vent'anni, trent'anni, ventott'anni. Las formas completas se entienden, pero las cortas suenan más naturales."
+      },
+      "examples": [
+        {
+          "it": "Ho vent'anni.",
+          "en": "I'm twenty.",
+          "ru": "Мне двадцать лет.",
+          "es": "Tengo veinte años."
+        },
+        {
+          "it": "Ho ventun anni.",
+          "en": "I'm twenty-one.",
+          "ru": "Мне двадцать один год.",
+          "es": "Tengo veintiún años."
+        },
+        {
+          "it": "Mario ha ventott'anni.",
+          "en": "Mario is twenty-eight.",
+          "ru": "Марио двадцать восемь лет.",
+          "es": "Mario tiene veintiocho años."
+        },
+        {
+          "it": "Quanti anni hai? – Ne ho trentuno.",
+          "en": "How old are you? – Thirty-one.",
+          "ru": "Сколько тебе лет? – Тридцать один.",
+          "es": "¿Cuántos años tienes? – Treinta y uno.",
+          "context": "informal"
+        }
+      ]
+    },
+    {
+      "id": "A1-L2-6-R07",
+      "category": {
+        "en": "Pronunciation",
+        "ru": "Произношение",
+        "es": "Pronunciación"
+      },
+      "rule": {
+        "en": "The letter Z: two sounds",
+        "ru": "Буква Z: два звука",
+        "es": "La letra Z: dos sonidos"
+      },
+      "description": {
+        "en": "Italian Z has two sounds, and neither is the Spanish \"z\" or the English \"z\". It can sound like \"ts\" (voiceless, as in pizza, grazie) or like \"dz\" (voiced, as in zero, zaino). The endings -zione, -anza, -enza and -ezza are always \"ts\": stazione, lezione, vacanza. Many words beginning with z sound \"dz\": zero, zona, zanzara.",
+        "ru": "У итальянской Z два звука: глухой «ц» (pizza, grazie) и звонкий «дз» (zero, zaino). Окончания -zione, -anza, -enza и -ezza всегда читаются с «ц»: stazione, lezione, vacanza. Многие слова, начинающиеся на z, читаются с «дз»: zero, zona, zanzara.",
+        "es": "La Z italiana tiene dos sonidos y ninguno es la «z» del español: suena «ts» (sorda, como en pizza, grazie) o «ds» (sonora, como en zero, zaino). Las terminaciones -zione, -anza, -enza y -ezza siempre suenan «ts»: stazione, lezione, vacanza. Muchas palabras que empiezan por z suenan «ds»: zero, zona, zanzara."
+      },
+      "table": {
+        "headers": [
+          "z sorda [ts]",
+          "z sonora [dz]"
+        ],
+        "rows": [
+          [
+            "pizza",
+            "zero"
+          ],
+          [
+            "grazie",
+            "zaino"
+          ],
+          [
+            "stazione",
+            "zona"
+          ],
+          [
+            "ragazzo",
+            "azzurro"
+          ],
+          [
+            "prezzo",
+            "mezzo"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "pizza, grazie, stazione, lezione",
+          "en": "pizza, thank you, station, lesson",
+          "ru": "пицца, спасибо, вокзал, урок",
+          "es": "pizza, gracias, estación, clase"
+        },
+        {
+          "it": "zero, zaino, zona, zanzara",
+          "en": "zero, backpack, area, mosquito",
+          "ru": "ноль, рюкзак, зона, комар",
+          "es": "cero, mochila, zona, mosquito"
+        },
+        {
+          "it": "Il ragazzo ha lo zaino azzurro.",
+          "en": "The boy has a light-blue backpack.",
+          "ru": "У мальчика голубой рюкзак.",
+          "es": "El chico tiene la mochila azul celeste."
+        },
+        {
+          "it": "Grazie per la pizza!",
+          "en": "Thanks for the pizza!",
+          "ru": "Спасибо за пиццу!",
+          "es": "¡Gracias por la pizza!"
+        }
+      ]
     }
   ],
   "flashcards": [
     {
-      "term": "avere voglia di",
-      "en": "to feel like (doing something)",
-      "ru": "хотеть (что-то делать); быть в настроении",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "tener ganas (de hacer algo)"
-    },
-    {
-      "term": "ho voglia di...",
-      "en": "I feel like...",
-      "ru": "мне хочется...",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "Me siento como..."
-    },
-    {
-      "term": "non ho voglia di...",
-      "en": "I don't feel like...",
-      "ru": "мне не хочется...",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "No tengo ganas..."
-    },
-    {
-      "term": "avere paura di",
-      "en": "to be afraid of",
-      "ru": "бояться чего-то/кого-то",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "tener miedo de"
-    },
-    {
-      "term": "avere mal di testa",
-      "en": "to have a headache",
-      "ru": "иметь головную боль",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "tener dolor de cabeza"
-    },
-    {
-      "term": "mal di testa",
-      "en": "headache",
-      "ru": "головная боль",
-      "type": {
-        "en": "noun phrase",
-        "ru": "именное словосочетание",
-        "es": "frase sustantiva"
-      },
-      "es": "dolor de cabeza"
-    },
-    {
-      "term": "mal di stomaco",
-      "en": "stomachache",
-      "ru": "боль в животе",
-      "type": {
-        "en": "noun phrase",
-        "ru": "именное словосочетание",
-        "es": "frase sustantiva"
-      },
-      "es": "Dolor de estómago"
-    },
-    {
-      "term": "mal di gola",
-      "en": "sore throat",
-      "ru": "боль в горле",
-      "type": {
-        "en": "noun phrase",
-        "ru": "именное словосочетание",
-        "es": "frase sustantiva"
-      },
-      "es": "dolor de garganta"
-    },
-    {
+      "id": "w_moglie",
       "term": "la moglie",
       "en": "wife",
       "ru": "жена",
+      "es": "esposa, mujer",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "esposa"
+      "lemma": "moglie",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "mogli",
+      "category": "family",
+      "example": {
+        "it": "Mia moglie è di Firenze.",
+        "en": "My wife is from Florence.",
+        "ru": "Моя жена из Флоренции.",
+        "es": "Mi esposa es de Florencia."
+      }
     },
     {
-      "term": "mezzogiorno",
-      "en": "noon; midday (h12)",
-      "ru": "полдень (12:00)",
+      "id": "w_mezzogiorno",
+      "term": "il mezzogiorno",
+      "en": "noon, midday",
+      "ru": "полдень",
+      "es": "mediodía",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "mediodía; mediodía (h12)"
+      "lemma": "mezzogiorno",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Pranziamo a mezzogiorno.",
+        "en": "We have lunch at noon.",
+        "ru": "Мы обедаем в полдень.",
+        "es": "Almorzamos al mediodía."
+      }
     },
     {
-      "term": "mezzanotte",
-      "en": "midnight (h24)",
-      "ru": "полночь (00:00)",
+      "id": "w_mezzanotte",
+      "term": "la mezzanotte",
+      "en": "midnight",
+      "ru": "полночь",
+      "es": "medianoche",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "medianoche (h24)"
+      "lemma": "mezzanotte",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Torno a casa a mezzanotte.",
+        "en": "I get home at midnight.",
+        "ru": "Я возвращаюсь домой в полночь.",
+        "es": "Vuelvo a casa a medianoche."
+      }
     },
     {
-      "term": "Qual è il tuo nome?",
-      "en": "What is your first name? (informal)",
-      "ru": "Как тебя зовут? (неформально)",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "¿Cuál es tu nombre? (informal)"
-    },
-    {
-      "term": "Qual è il tuo cognome?",
-      "en": "What is your surname? (informal)",
-      "ru": "Какая твоя фамилия? (неформально)",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "¿Cuál es tu apellido? (informal)"
-    },
-    {
-      "term": "Qual è il tuo numero di cellulare?",
-      "en": "What is your mobile number? (informal)",
-      "ru": "Какой у тебя номер мобильного? (неформально)",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "¿Cuál es tu número de móvil? (informal)"
-    },
-    {
-      "term": "Qual è il Suo nome?",
-      "en": "What is your first name? (formal)",
-      "ru": "Как вас зовут? (официально)",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "¿Cuál es tu nombre? (formal)"
-    },
-    {
-      "term": "Qual è il Suo cognome?",
-      "en": "What is your surname? (formal)",
-      "ru": "Какая ваша фамилия? (официально)",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "¿Cuál es tu apellido? (formal)"
-    },
-    {
-      "term": "Qual è il Suo numero di cellulare?",
-      "en": "What is your mobile number? (formal)",
-      "ru": "Какой у вас номер мобильного? (официально)",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "¿Cuál es tu número de móvil? (formal)"
-    },
-    {
-      "term": "capire",
-      "en": "to understand",
-      "ru": "понимать",
-      "type": {
-        "en": "verb",
-        "ru": "глагол",
-        "es": "verbo"
-      },
-      "es": "entender"
-    },
-    {
-      "term": "capisco",
-      "en": "I understand",
-      "ru": "я понимаю",
-      "type": {
-        "en": "verb form",
-        "ru": "форма глагола",
-        "es": "forma verbal"
-      },
-      "es": "Entiendo"
-    },
-    {
-      "term": "Non capisco.",
-      "en": "I don't understand.",
-      "ru": "Я не понимаю.",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "No entiendo."
-    },
-    {
-      "term": "Sono contento/a di capire l'italiano.",
-      "en": "I am happy to understand Italian.",
-      "ru": "Я рад(а), что понимаю итальянский.",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "Estoy feliz de entender italiano."
-    },
-    {
-      "term": "della",
-      "en": "of the (di + la, feminine)",
-      "ru": "из / о (di + la, женский род)",
-      "type": {
-        "en": "preposition",
-        "ru": "предлог",
-        "es": "preposición"
-      },
-      "es": "del (di + la, femenino)"
-    },
-    {
-      "term": "del",
-      "en": "of the (di + il, masculine)",
-      "ru": "из / о (di + il, мужской род)",
-      "type": {
-        "en": "preposition",
-        "ru": "предлог",
-        "es": "preposición"
-      },
-      "es": "del (di + il, masculino)"
-    },
-    {
-      "term": "avere mal di stomaco",
-      "en": "to have a stomachache",
-      "ru": "болит живот",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "tener dolor de estomago"
-    },
-    {
-      "term": "avere mal di gola",
-      "en": "to have a sore throat",
-      "ru": "болит горло",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "tener dolor de garganta"
-    },
-    {
-      "term": "la lettera Z",
-      "en": "the letter Z",
-      "ru": "буква Z",
-      "type": {
-        "en": "phonetics",
-        "ru": "фонетика",
-        "es": "fonética"
-      },
-      "es": "la letra z"
-    },
-    {
-      "term": "la pizza",
-      "en": "pizza",
-      "ru": "пицца",
-      "type": {
-        "en": "food",
-        "ru": "еда",
-        "es": "alimento"
-      },
-      "es": "pizza"
-    },
-    {
-      "term": "la stazione",
-      "en": "station",
-      "ru": "станция, вокзал",
+      "id": "w_mal_di_testa",
+      "term": "il mal di testa",
+      "en": "headache",
+      "ru": "головная боль",
+      "es": "dolor de cabeza",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "estación"
+      "lemma": "mal di testa",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "mal di testa",
+      "category": "body_appearance",
+      "example": {
+        "it": "Ho mal di testa, vado a letto.",
+        "en": "I have a headache, I'm going to bed.",
+        "ru": "У меня болит голова, я иду спать.",
+        "es": "Me duele la cabeza, me voy a la cama."
+      },
+      "note": "invariable; common in avere mal di testa"
     },
     {
+      "id": "w_prezzo",
       "term": "il prezzo",
       "en": "price",
       "ru": "цена",
+      "es": "precio",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "precio"
+      "lemma": "prezzo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "prezzi",
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Qual è il prezzo di questa borsa?",
+        "en": "What's the price of this bag?",
+        "ru": "Какая цена у этой сумки?",
+        "es": "¿Cuál es el precio de este bolso?"
+      }
     },
     {
-      "term": "il ragazzo",
-      "en": "boy / boyfriend",
-      "ru": "мальчик / парень",
+      "id": "w_ho_voglia_di",
+      "term": "ho voglia di...",
+      "en": "I feel like...",
+      "ru": "мне хочется...",
+      "es": "tengo ganas de...",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "ho voglia di...",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "emotions",
+      "example": {
+        "it": "Ho voglia di una pizza.",
+        "en": "I feel like a pizza.",
+        "ru": "Мне хочется пиццы.",
+        "es": "Tengo ganas de una pizza."
+      }
+    },
+    {
+      "id": "w_avere_paura_di",
+      "term": "avere paura di",
+      "en": "to be afraid of",
+      "ru": "бояться",
+      "es": "tener miedo de",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "avere paura di",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "emotions",
+      "example": {
+        "it": "Ho paura dei cani grandi.",
+        "en": "I'm afraid of big dogs.",
+        "ru": "Я боюсь больших собак.",
+        "es": "Tengo miedo de los perros grandes."
+      }
+    },
+    {
+      "id": "w_mal_di_stomaco",
+      "term": "il mal di stomaco",
+      "en": "stomachache",
+      "ru": "боль в животе",
+      "es": "dolor de estómago",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "chico / novio"
+      "lemma": "mal di stomaco",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "mal di stomaco",
+      "category": "body_appearance",
+      "example": {
+        "it": "Il mal di stomaco passa con un tè caldo.",
+        "en": "The stomachache goes away with hot tea.",
+        "ru": "Боль в животе проходит от горячего чая.",
+        "es": "El dolor de estómago se pasa con un té caliente."
+      }
     },
     {
-      "term": "la ragazza",
-      "en": "girl / girlfriend",
-      "ru": "девушка / возлюбленная",
+      "id": "w_mal_di_gola",
+      "term": "il mal di gola",
+      "en": "sore throat",
+      "ru": "боль в горле",
+      "es": "dolor de garganta",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "chica / novia"
+      "lemma": "mal di gola",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "mal di gola",
+      "category": "body_appearance",
+      "example": {
+        "it": "Con il mal di gola bevo tè con miele.",
+        "en": "With a sore throat I drink tea with honey.",
+        "ru": "При боли в горле я пью чай с мёдом.",
+        "es": "Con dolor de garganta tomo té con miel."
+      }
     },
     {
+      "id": "w_qual_e_il_tuo_nome",
+      "term": "Qual è il tuo nome?",
+      "en": "What's your name? (informal)",
+      "ru": "Как тебя зовут?",
+      "es": "¿Cuál es tu nombre?",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "Qual è il tuo nome?",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Ciao! Qual è il tuo nome?",
+        "en": "Hi! What's your name?",
+        "ru": "Привет! Как тебя зовут?",
+        "es": "¡Hola! ¿Cuál es tu nombre?"
+      }
+    },
+    {
+      "id": "w_qual_e_il_tuo_cognome",
+      "term": "Qual è il tuo cognome?",
+      "en": "What's your surname? (informal)",
+      "ru": "Какая у тебя фамилия?",
+      "es": "¿Cuál es tu apellido?",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "Qual è il tuo cognome?",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Qual è il tuo cognome, Paolo?",
+        "en": "What's your surname, Paolo?",
+        "ru": "Какая у тебя фамилия, Паоло?",
+        "es": "¿Cuál es tu apellido, Paolo?"
+      }
+    },
+    {
+      "id": "w_qual_e_il_tuo_numero_di_cellulare",
+      "term": "Qual è il tuo numero di cellulare?",
+      "en": "What's your mobile number? (informal)",
+      "ru": "Какой у тебя номер мобильного?",
+      "es": "¿Cuál es tu número de móvil?",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "Qual è il tuo numero di cellulare?",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Qual è il tuo numero di cellulare? Ti scrivo domani.",
+        "en": "What's your mobile number? I'll text you tomorrow.",
+        "ru": "Какой у тебя номер мобильного? Я напишу тебе завтра.",
+        "es": "¿Cuál es tu número de móvil? Te escribo mañana."
+      }
+    },
+    {
+      "id": "w_qual_e_il_suo_nome",
+      "term": "Qual è il Suo nome?",
+      "en": "What's your name? (formal)",
+      "ru": "Как вас зовут?",
+      "es": "¿Cuál es su nombre?",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "Qual è il Suo nome?",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Buongiorno, qual è il Suo nome?",
+        "en": "Good morning, what's your name?",
+        "ru": "Добрый день, как вас зовут?",
+        "es": "Buenos días, ¿cuál es su nombre?"
+      }
+    },
+    {
+      "id": "w_qual_e_il_suo_cognome",
+      "term": "Qual è il Suo cognome?",
+      "en": "What's your surname? (formal)",
+      "ru": "Какая у вас фамилия?",
+      "es": "¿Cuál es su apellido?",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "Qual è il Suo cognome?",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Scusi, qual è il Suo cognome?",
+        "en": "Excuse me, what's your surname?",
+        "ru": "Извините, какая у вас фамилия?",
+        "es": "Disculpe, ¿cuál es su apellido?"
+      }
+    },
+    {
+      "id": "w_qual_e_il_suo_numero_di_cellulare",
+      "term": "Qual è il Suo numero di cellulare?",
+      "en": "What's your mobile number? (formal)",
+      "ru": "Какой у вас номер мобильного?",
+      "es": "¿Cuál es su número de móvil?",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "Qual è il Suo numero di cellulare?",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Dottore, qual è il Suo numero di cellulare?",
+        "en": "Doctor, what's your mobile number?",
+        "ru": "Доктор, какой у вас номер мобильного?",
+        "es": "Doctor, ¿cuál es su número de móvil?"
+      }
+    },
+    {
+      "id": "w_capisco",
+      "term": "capisco",
+      "en": "I understand",
+      "ru": "я понимаю",
+      "es": "entiendo",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "capisco",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Sì, capisco, grazie.",
+        "en": "Yes, I understand, thanks.",
+        "ru": "Да, понимаю, спасибо.",
+        "es": "Sí, entiendo, gracias."
+      }
+    },
+    {
+      "id": "w_non_capisco",
+      "term": "Non capisco.",
+      "en": "I don't understand.",
+      "ru": "Я не понимаю.",
+      "es": "No entiendo.",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "Non capisco.",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Scusi, non capisco. Può ripetere?",
+        "en": "Sorry, I don't understand. Can you repeat?",
+        "ru": "Извините, я не понимаю. Можете повторить?",
+        "es": "Perdone, no entiendo. ¿Puede repetir?"
+      }
+    },
+    {
+      "id": "w_sono_contento_a_di_capire_litaliano",
+      "term": "Sono contento di capire l'italiano.",
+      "en": "I'm happy to understand Italian.",
+      "ru": "Я рад, что понимаю итальянский.",
+      "es": "Estoy contento de entender italiano.",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "Sono contento di capire l'italiano.",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "emotions",
+      "example": {
+        "it": "Dopo un mese sono contento di capire l'italiano.",
+        "en": "After a month I'm happy to understand Italian.",
+        "ru": "Через месяц я рад, что понимаю итальянский.",
+        "es": "Después de un mes estoy contento de entender italiano."
+      },
+      "note": "feminine: Sono contenta di capire l'italiano."
+    },
+    {
+      "id": "w_avere_mal_di_stomaco",
+      "term": "avere mal di stomaco",
+      "en": "to have a stomachache",
+      "ru": "(у кого-то) болит живот",
+      "es": "tener dolor de estómago",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "avere mal di stomaco",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "body_appearance",
+      "example": {
+        "it": "Oggi Luca ha mal di stomaco.",
+        "en": "Today Luca has a stomachache.",
+        "ru": "Сегодня у Луки болит живот.",
+        "es": "Hoy Luca tiene dolor de estómago."
+      }
+    },
+    {
+      "id": "w_avere_mal_di_gola",
+      "term": "avere mal di gola",
+      "en": "to have a sore throat",
+      "ru": "(у кого-то) болит горло",
+      "es": "tener dolor de garganta",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "avere mal di gola",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "body_appearance",
+      "example": {
+        "it": "Ho mal di gola e non posso cantare.",
+        "en": "I have a sore throat and can't sing.",
+        "ru": "У меня болит горло, и я не могу петь.",
+        "es": "Tengo dolor de garganta y no puedo cantar."
+      }
+    },
+    {
+      "id": "w_qual_e_il_tuo_numero",
       "term": "Qual è il tuo numero?",
-      "en": "What is your number?",
+      "en": "What's your number?",
       "ru": "Какой у тебя номер?",
+      "es": "¿Cuál es tu número?",
       "type": {
         "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
+        "ru": "выражение",
+        "es": "expresión"
       },
-      "es": "¿Cuál es tu número?"
+      "lemma": "Qual è il tuo numero?",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Qual è il tuo numero? Ti chiamo stasera.",
+        "en": "What's your number? I'll call you tonight.",
+        "ru": "Какой у тебя номер? Я позвоню тебе вечером.",
+        "es": "¿Cuál es tu número? Te llamo esta noche."
+      }
     },
     {
+      "id": "w_qual_e_il_suo_indirizzo",
       "term": "Qual è il Suo indirizzo?",
-      "en": "What is your address? (formal)",
-      "ru": "Какой у вас адрес? (формально)",
+      "en": "What's your address? (formal)",
+      "ru": "Какой у вас адрес?",
+      "es": "¿Cuál es su dirección?",
       "type": {
         "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
+        "ru": "выражение",
+        "es": "expresión"
       },
-      "es": "¿Cuál es su dirección? (formal)"
-    },
-    {
-      "term": "formale",
-      "en": "formal",
-      "ru": "формальный",
-      "type": {
-        "en": "adjective",
-        "ru": "прилагательное",
-        "es": "adjetivo"
-      },
-      "es": "formal"
-    },
-    {
-      "term": "informale",
-      "en": "informal",
-      "ru": "неформальный",
-      "type": {
-        "en": "adjective",
-        "ru": "прилагательное",
-        "es": "adjetivo"
-      },
-      "es": "informal"
+      "lemma": "Qual è il Suo indirizzo?",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Signora, qual è il Suo indirizzo?",
+        "en": "Madam, what's your address?",
+        "ru": "Синьора, какой у вас адрес?",
+        "es": "Señora, ¿cuál es su dirección?"
+      }
     }
   ],
   "classroom_instructions": [
     {
       "it": "Rispondete alle domande.",
       "en": "Answer the questions.",
-      "ru": "Отвечайте на вопросы.",
-      "es": "Responde a las preguntas."
+      "ru": "Ответьте на вопросы.",
+      "es": "Responded a las preguntas."
     },
     {
       "it": "Leggete i numeri che mancano.",
-      "en": "Read the missing numbers.",
-      "ru": "Прочитайте пропущенные числа.",
-      "es": "Lee los números que faltan."
+      "en": "Read out the missing numbers.",
+      "ru": "Прочитайте недостающие числа.",
+      "es": "Leed los números que faltan."
     },
     {
-      "it": "Chi sono? Quanti anni hanno?",
-      "en": "Who are they? How old are they?",
-      "ru": "Кто они? Сколько им лет?",
-      "es": "¿Quiénes son? ¿Cuántos años tienen?"
+      "it": "Guardate le foto: chi sono? Quanti anni hanno?",
+      "en": "Look at the photos: who are they? How old are they?",
+      "ru": "Посмотрите на фото: кто это? Сколько им лет?",
+      "es": "Mirad las fotos: ¿quiénes son? ¿Cuántos años tienen?"
     },
     {
       "it": "Trova la tua metà!",
       "en": "Find your other half!",
-      "ru": "Найдите свою пару!",
+      "ru": "Найди свою пару!",
       "es": "¡Encuentra tu otra mitad!"
     },
     {
       "it": "Leggete le parole.",
       "en": "Read the words.",
       "ru": "Прочитайте слова.",
-      "es": "Lee las palabras."
+      "es": "Leed las palabras."
+    },
+    {
+      "it": "Ascoltate e ripetete.",
+      "en": "Listen and repeat.",
+      "ru": "Послушайте и повторите.",
+      "es": "Escuchad y repetid."
     }
   ],
   "dialogues": [
     {
-      "id": "D-A1L2-6-01",
-      "title": "Quanti anni hanno? — descrizione di terza persona",
-      "register": "neutral",
-      "context": {
-        "en": "Practising third-person descriptions: name, nationality, city of origin, age — based on lesson exercise",
-        "ru": "Отработка описания третьего лица: имя, национальность, город происхождения, возраст — на основе упражнения урока",
-        "es": "Practicar descripciones en tercera persona: nombre, nacionalidad, ciudad de origen, edad (basado en el ejercicio de la lección)"
-      },
-      "turns": [
-        {
-          "speaker": "A",
-          "it": "Chi è questa persona?",
-          "en": "Who is this person?",
-          "ru": "Кто этот человек?",
-          "es": "¿Quién es esta persona?"
-        },
-        {
-          "speaker": "B",
-          "it": "Si chiama Susanne. È tedesca, di Berlino. Ha 59 anni.",
-          "en": "Her name is Susanne. She is German, from Berlin. She is 59 years old.",
-          "ru": "Её зовут Сюзанне. Она немка, из Берлина. Ей 59 лет.",
-          "es": "Su nombre es Susana. Ella es alemana, de Berlín. Ella tiene 59 años."
-        },
-        {
-          "speaker": "A",
-          "it": "E questo ragazzo, come si chiama?",
-          "en": "And this boy, what is his name?",
-          "ru": "А этот парень, как его зовут?",
-          "es": "Y este chico, ¿cómo se llama?"
-        },
-        {
-          "speaker": "B",
-          "it": "Si chiama Marco. È italiano, di Roma. Ha 32 anni.",
-          "en": "His name is Marco. He is Italian, from Rome. He is 32 years old.",
-          "ru": "Его зовут Марко. Он итальянец, из Рима. Ему 32 года.",
-          "es": "Su nombre es Marco. Es italiano, de Roma. Tiene 32 años."
-        }
-      ],
-      "practice_prompts": [
-        {
-          "cue": {
-            "en": "Describe a third person: name, nationality, city, age",
-            "ru": "Опишите третье лицо: имя, национальность, город, возраст",
-            "es": "Describe a una tercera persona: nombre, nacionalidad, ciudad, edad."
-          },
-          "expected_it": "Si chiama [nome]. È [nazionalità], di [città]. Ha [numero] anni."
-        },
-        {
-          "cue": {
-            "en": "Ask who someone is",
-            "ru": "Спросите, кто этот человек",
-            "es": "Preguntar quién es alguien"
-          },
-          "expected_it": "Chi è questa persona? / Chi è questo ragazzo?"
-        }
-      ]
-    },
-    {
       "id": "D-A1L2-6-02",
-      "title": "Qual è il tuo...? — informale",
+      "title": "Qual è il tuo...?",
       "register": "informal",
       "context": {
-        "en": "Two students exchange personal details using the Qual è il tuo...? pattern",
-        "ru": "Два студента обмениваются личными данными по модели Qual è il tuo...?",
-        "es": "Dos estudiantes intercambian datos personales mediante el Qual è il tuo...? patrón"
+        "en": "Two students meet in the corridor of a language school and exchange personal details.",
+        "ru": "Двое студентов встречаются в коридоре языковой школы и обмениваются личными данными.",
+        "es": "Dos estudiantes se encuentran en el pasillo de una escuela de idiomas e intercambian datos personales."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Paolo",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Laura",
+          "gender": "female"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Come ti chiami?",
-          "en": "What is your name?",
-          "ru": "Как тебя зовут?",
-          "es": "¿Cómo te llamas?"
+          "it": "Ciao! Come ti chiami?",
+          "en": "Hi! What's your name?",
+          "ru": "Привет! Как тебя зовут?",
+          "es": "¡Hola! ¿Cómo te llamas?"
         },
         {
           "speaker": "B",
           "it": "Mi chiamo Laura.",
-          "en": "My name is Laura.",
+          "en": "My name's Laura.",
           "ru": "Меня зовут Лаура.",
-          "es": "Mi nombre es Laura."
+          "es": "Me llamo Laura."
         },
         {
           "speaker": "A",
           "it": "Qual è il tuo cognome?",
-          "en": "What is your surname?",
-          "ru": "Какая твоя фамилия?",
+          "en": "What's your surname?",
+          "ru": "Какая у тебя фамилия?",
           "es": "¿Cuál es tu apellido?"
         },
         {
@@ -753,250 +1140,437 @@
         },
         {
           "speaker": "A",
-          "it": "Sono Paolo Ricci. Di dove sei?",
-          "en": "I am Paolo Ricci. Where are you from?",
-          "ru": "Я Паоло Риччи. Откуда ты?",
-          "es": "Soy Paolo Ricci. ¿De dónde eres?"
+          "it": "Sono Paolo Ricci. Di dove sei, Laura?",
+          "en": "I'm Paolo Ricci. Where are you from, Laura?",
+          "ru": "Я Паоло Риччи. Откуда ты, Лаура?",
+          "es": "Soy Paolo Ricci. ¿De dónde eres, Laura?"
         },
         {
           "speaker": "B",
-          "it": "Sono di Torino. Quanti anni hai?",
-          "en": "I am from Turin. How old are you?",
-          "ru": "Я из Турина. Сколько тебе лет?",
-          "es": "Soy de Turín. ¿Cuántos años tiene?"
+          "it": "Sono di Torino. E tu?",
+          "en": "I'm from Turin. And you?",
+          "ru": "Я из Турина. А ты?",
+          "es": "Soy de Turín. ¿Y tú?"
         },
         {
           "speaker": "A",
-          "it": "Ho vent'anni. Qual è il tuo numero di cellulare?",
-          "en": "I am twenty. What is your mobile number?",
-          "ru": "Мне двадцать. Какой у тебя номер мобильного?",
-          "es": "Tengo veinte ¿Cuál es tu número de móvil?"
+          "it": "Io sono di Bari. Quanti anni hai?",
+          "en": "I'm from Bari. How old are you?",
+          "ru": "Я из Бари. Сколько тебе лет?",
+          "es": "Yo soy de Bari. ¿Cuántos años tienes?"
         },
         {
           "speaker": "B",
-          "it": "Il mio numero è 320 456 7890.",
-          "en": "My number is 320 456 7890.",
-          "ru": "Мой номер 320 456 7890.",
-          "es": "Mi número es 320 456 7890."
+          "it": "Ho vent'anni. E tu?",
+          "en": "I'm twenty. And you?",
+          "ru": "Мне двадцать. А тебе?",
+          "es": "Tengo veinte años. ¿Y tú?"
+        },
+        {
+          "speaker": "A",
+          "it": "Ne ho ventitré. Qual è il tuo numero di cellulare?",
+          "en": "I'm twenty-three. What's your mobile number?",
+          "ru": "Двадцать три. Какой у тебя номер мобильного?",
+          "es": "Tengo veintitrés. ¿Cuál es tu número de móvil?"
+        },
+        {
+          "speaker": "B",
+          "it": "Tre, due, zero... quarantacinque, sessantasette, ottantanove.",
+          "en": "Three, two, zero... forty-five, sixty-seven, eighty-nine.",
+          "ru": "Три, два, ноль... сорок пять, шестьдесят семь, восемьдесят девять.",
+          "es": "Tres, dos, cero... cuarenta y cinco, sesenta y siete, ochenta y nueve."
+        },
+        {
+          "speaker": "A",
+          "it": "Grazie! Hai voglia di un caffè? Hai tempo adesso?",
+          "en": "Thanks! Do you fancy a coffee? Have you got time now?",
+          "ru": "Спасибо! Хочешь кофе? У тебя сейчас есть время?",
+          "es": "¡Gracias! ¿Te apetece un café? ¿Tienes tiempo ahora?"
+        },
+        {
+          "speaker": "B",
+          "it": "Adesso no, scusa. Ho lezione e ho fretta!",
+          "en": "Not now, sorry. I've got a class and I'm in a hurry!",
+          "ru": "Сейчас нет, извини. У меня урок, я спешу!",
+          "es": "Ahora no, perdona. ¡Tengo clase y tengo prisa!"
+        },
+        {
+          "speaker": "A",
+          "it": "Va bene, a domani allora!",
+          "en": "OK, see you tomorrow then!",
+          "ru": "Ладно, тогда до завтра!",
+          "es": "¡Vale, hasta mañana entonces!"
+        },
+        {
+          "speaker": "B",
+          "it": "Ciao, Paolo, a domani!",
+          "en": "Bye, Paolo, see you tomorrow!",
+          "ru": "Пока, Паоло, до завтра!",
+          "es": "¡Adiós, Paolo, hasta mañana!"
         }
       ],
       "practice_prompts": [
         {
           "cue": {
-            "en": "Ask for someone's surname using 'Qual è'",
-            "ru": "Спросите чью-то фамилию с помощью «Qual è»",
-            "es": "Preguntar el apellido de alguien usando 'Qual è'"
+            "en": "Ask for someone's surname with Qual è",
+            "ru": "Спросите фамилию с помощью Qual è",
+            "es": "Pregunta el apellido con Qual è"
           },
-          "expected_it": "Qual è il tuo cognome?"
+          "expected_it": "Qual è il tuo cognome?",
+          "accepted_it": [
+            "Qual è il tuo cognome?",
+            "E il tuo cognome?",
+            "Come ti chiami di cognome?"
+          ]
         },
         {
           "cue": {
-            "en": "Ask for someone's mobile number using 'Qual è'",
-            "ru": "Спросите номер мобильного с помощью «Qual è»",
-            "es": "Solicitar el número de móvil de alguien mediante 'Qualè'"
+            "en": "Ask for their mobile number with Qual è",
+            "ru": "Спросите номер мобильного с помощью Qual è",
+            "es": "Pregunta su número de móvil con Qual è"
           },
-          "expected_it": "Qual è il tuo numero di cellulare?"
+          "expected_it": "Qual è il tuo numero di cellulare?",
+          "accepted_it": [
+            "Qual è il tuo numero di cellulare?",
+            "Qual è il tuo numero?",
+            "Che numero di cellulare hai?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask if they fancy a coffee",
+            "ru": "Спросите, хочет ли собеседник кофе",
+            "es": "Pregunta si le apetece un café"
+          },
+          "expected_it": "Hai voglia di un caffè?",
+          "accepted_it": [
+            "Hai voglia di un caffè?",
+            "Hai voglia di prendere un caffè?",
+            "Tu hai voglia di un caffè?"
+          ]
         }
       ]
     },
     {
       "id": "D-A1L2-6-03",
-      "title": "Qual è il Suo...? — formale",
+      "title": "Qual è il Suo...?",
       "register": "formal",
       "context": {
-        "en": "Formal exchange asking for personal details with Lei — from the lesson's formal/informal comparison table",
-        "ru": "Официальный обмен личными данными с использованием Lei — из сравнительной таблицы официального и неформального регистров урока",
-        "es": "Intercambio formal solicitando detalles personales con Lei: de la tabla de comparación formal/informal de la lección"
+        "en": "A patient registers at the front desk of a medical centre. The receptionist uses Lei.",
+        "ru": "Пациентка регистрируется на стойке медицинского центра. Администратор обращается к ней на Lei.",
+        "es": "Una paciente se registra en la recepción de un centro médico. El recepcionista la trata de usted."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Roberto",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Giovanna Marini",
+          "gender": "female"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Buongiorno. Come si chiama?",
-          "en": "Good morning. What is your name?",
-          "ru": "Доброе утро. Как вас зовут?",
-          "es": "Buen día. ¿Cómo te llamas?"
+          "it": "Buongiorno, signora. Come si chiama?",
+          "en": "Good morning, madam. What's your name?",
+          "ru": "Добрый день, синьора. Как вас зовут?",
+          "es": "Buenos días, señora. ¿Cómo se llama?"
         },
         {
           "speaker": "B",
-          "it": "Mi chiamo Giovanna Marini.",
-          "en": "My name is Giovanna Marini.",
-          "ru": "Меня зовут Джованна Марини.",
-          "es": "Mi nombre es Giovanna Marini."
+          "it": "Buongiorno. Mi chiamo Giovanna.",
+          "en": "Good morning. My name's Giovanna.",
+          "ru": "Добрый день. Меня зовут Джованна.",
+          "es": "Buenos días. Me llamo Giovanna."
         },
         {
           "speaker": "A",
-          "it": "Di dov'è?",
-          "en": "Where are you from?",
-          "ru": "Откуда вы?",
-          "es": "¿De dónde eres?"
+          "it": "E qual è il Suo cognome?",
+          "en": "And what's your surname?",
+          "ru": "А какая у вас фамилия?",
+          "es": "¿Y cuál es su apellido?"
         },
         {
           "speaker": "B",
-          "it": "Sono di Napoli.",
-          "en": "I am from Naples.",
-          "ru": "Я из Неаполя.",
-          "es": "Soy de Nápoles."
+          "it": "Marini: emme, a, erre, i, enne, i.",
+          "en": "Marini: M, A, R, I, N, I.",
+          "ru": "Марини: эм, а, эр, и, эн, и.",
+          "es": "Marini: eme, a, erre, i, ene, i."
         },
         {
           "speaker": "A",
-          "it": "Quanti anni ha?",
-          "en": "How old are you?",
-          "ru": "Сколько вам лет?",
-          "es": "¿Cuántos años tiene?"
+          "it": "Grazie. Quanti anni ha, signora Marini?",
+          "en": "Thank you. How old are you, Mrs Marini?",
+          "ru": "Спасибо. Сколько вам лет, синьора Марини?",
+          "es": "Gracias. ¿Cuántos años tiene, señora Marini?"
         },
         {
           "speaker": "B",
-          "it": "Ho quarantacinque anni. E Lei?",
-          "en": "I am forty-five. And you?",
-          "ru": "Мне сорок пять. А вам?",
-          "es": "Tengo cuarenta y cinco años. ¿Y tú?"
+          "it": "Ho quarantacinque anni.",
+          "en": "I'm forty-five.",
+          "ru": "Мне сорок пять лет.",
+          "es": "Tengo cuarenta y cinco años."
         },
         {
           "speaker": "A",
           "it": "Qual è il Suo numero di cellulare?",
-          "en": "What is your mobile number?",
+          "en": "What's your mobile number?",
           "ru": "Какой у вас номер мобильного?",
-          "es": "¿Cuál es tu número de móvil?"
+          "es": "¿Cuál es su número de móvil?"
         },
         {
           "speaker": "B",
-          "it": "Il mio numero è 347 812 3456.",
-          "en": "My number is 347 812 3456.",
-          "ru": "Мой номер 347 812 3456.",
-          "es": "Mi número es 347 812 3456."
+          "it": "Tre, quattro, sette... ottantuno, ventitré, quarantasei.",
+          "en": "Three, four, seven... eighty-one, twenty-three, forty-six.",
+          "ru": "Три, четыре, семь... восемьдесят один, двадцать три, сорок шесть.",
+          "es": "Tres, cuatro, siete... ochenta y uno, veintitrés, cuarenta y seis."
+        },
+        {
+          "speaker": "A",
+          "it": "Perfetto. E che cos'ha, signora?",
+          "en": "Perfect. And what's wrong, madam?",
+          "ru": "Хорошо. А что вас беспокоит, синьора?",
+          "es": "Perfecto. ¿Y qué le pasa, señora?"
+        },
+        {
+          "speaker": "B",
+          "it": "Ho mal di testa e mal di gola. E ho freddo.",
+          "en": "I have a headache and a sore throat. And I'm cold.",
+          "ru": "У меня болит голова и горло. И мне холодно.",
+          "es": "Me duele la cabeza y la garganta. Y tengo frío."
+        },
+        {
+          "speaker": "A",
+          "it": "Ha anche la febbre?",
+          "en": "Do you have a temperature too?",
+          "ru": "У вас ещё и температура?",
+          "es": "¿Tiene también fiebre?"
+        },
+        {
+          "speaker": "B",
+          "it": "Forse sì. Sono molto stanca.",
+          "en": "Maybe. I'm very tired.",
+          "ru": "Возможно. Я очень устала.",
+          "es": "Puede ser. Estoy muy cansada."
+        },
+        {
+          "speaker": "A",
+          "it": "Va bene. Il dottore è libero tra dieci minuti.",
+          "en": "All right. The doctor will be free in ten minutes.",
+          "ru": "Хорошо. Доктор освободится через десять минут.",
+          "es": "De acuerdo. El médico estará libre dentro de diez minutos."
+        },
+        {
+          "speaker": "B",
+          "it": "Grazie mille.",
+          "en": "Thank you very much.",
+          "ru": "Большое спасибо.",
+          "es": "Muchas gracias."
+        },
+        {
+          "speaker": "A",
+          "it": "Prego, signora.",
+          "en": "You're welcome, madam.",
+          "ru": "Пожалуйста, синьора.",
+          "es": "De nada, señora."
         }
       ],
       "practice_prompts": [
         {
           "cue": {
-            "en": "Ask for someone's name formally",
-            "ru": "Официально спросите имя",
-            "es": "Preguntar formalmente el nombre de alguien"
+            "en": "Ask a patient's surname politely",
+            "ru": "Вежливо спросите фамилию пациента",
+            "es": "Pregunta el apellido a un paciente con cortesía"
           },
-          "expected_it": "Come si chiama?"
+          "expected_it": "Qual è il Suo cognome?",
+          "accepted_it": [
+            "Qual è il Suo cognome?",
+            "E qual è il Suo cognome?",
+            "Come si chiama di cognome?"
+          ]
         },
         {
           "cue": {
-            "en": "Ask where someone is from formally",
-            "ru": "Официально спросите, откуда человек",
-            "es": "Preguntar formalmente de dónde es alguien"
+            "en": "Ask what's wrong, using Lei",
+            "ru": "Спросите на Lei, что случилось",
+            "es": "Pregunta qué le pasa, tratando de usted"
           },
-          "expected_it": "Di dov'è?"
+          "expected_it": "Che cos'ha?",
+          "accepted_it": [
+            "Che cos'ha?",
+            "Che cosa ha?",
+            "Cos'ha?"
+          ]
         },
         {
           "cue": {
-            "en": "Ask for a mobile number formally using 'Qual è'",
-            "ru": "Официально спросите номер мобильного с помощью «Qual è»",
-            "es": "Solicitar formalmente un número de móvil mediante 'Qualè'"
+            "en": "Say you have a headache and a sore throat",
+            "ru": "Скажите, что у вас болит голова и горло",
+            "es": "Di que te duele la cabeza y la garganta"
           },
-          "expected_it": "Qual è il Suo numero di cellulare?"
+          "expected_it": "Ho mal di testa e mal di gola.",
+          "accepted_it": [
+            "Ho mal di testa e mal di gola.",
+            "Ho mal di testa e ho mal di gola.",
+            "Ho mal di gola e mal di testa."
+          ]
         }
       ]
     },
     {
       "id": "D-A1L2-6-04",
-      "title": "Hai voglia di ripassare? — avere expressions in context",
+      "title": "Perché?",
       "register": "informal",
       "context": {
-        "en": "Short Q&A practising avere + sensations in context, based on the lesson's comprehension exercise",
-        "ru": "Короткие вопросы и ответы с отработкой avere + ощущения в контексте — на основе упражнения на понимание из урока",
-        "es": "Preguntas y respuestas breves practicando avere + sensaciones en contexto, basadas en el ejercicio de comprensión de la lección"
+        "en": "Two friends play a picture game: one describes a situation, the other guesses why, using avere expressions.",
+        "ru": "Двое друзей играют в игру с картинками: один описывает ситуацию, другой угадывает причину с выражениями с avere.",
+        "es": "Dos amigos juegan con unas fotos: uno describe una situación y el otro adivina el porqué con expresiones con avere."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Elena",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Davide",
+          "gender": "male"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "È mezzogiorno e i tuoi compagni mangiano una pizza. Perché?",
-          "en": "It's noon and your classmates are eating pizza. Why?",
-          "ru": "Сейчас полдень, и твои одноклассники едят пиццу. Почему?",
-          "es": "Es mediodía y tus compañeros están comiendo pizza. ¿Por qué?"
+          "it": "Davide, guarda la foto. È mezzogiorno e Marco ha una pizza. Perché?",
+          "en": "Davide, look at the photo. It's midday and Marco has a pizza. Why?",
+          "ru": "Давиде, посмотри на фото. Полдень, и у Марко пицца. Почему?",
+          "es": "Davide, mira la foto. Es mediodía y Marco tiene una pizza. ¿Por qué?"
         },
         {
           "speaker": "B",
-          "it": "Perché hanno fame!",
-          "en": "Because they are hungry!",
-          "ru": "Потому что они хотят есть!",
-          "es": "¡Porque tienen hambre!"
+          "it": "Perché ha fame!",
+          "en": "Because he's hungry!",
+          "ru": "Потому что он голоден!",
+          "es": "¡Porque tiene hambre!"
         },
         {
           "speaker": "A",
-          "it": "È mezzanotte e tu non guardi la televisione. Perché?",
-          "en": "It's midnight and you are not watching TV. Why?",
-          "ru": "Сейчас полночь, а ты не смотришь телевизор. Почему?",
-          "es": "Es medianoche y no estás viendo la televisión. ¿Por qué?"
+          "it": "Bravo! E qui? È mezzanotte e Sofia è a letto.",
+          "en": "Well done! And here? It's midnight and Sofia is in bed.",
+          "ru": "Молодец! А здесь? Полночь, и София в постели.",
+          "es": "¡Muy bien! ¿Y aquí? Es medianoche y Sofia está en la cama."
         },
         {
           "speaker": "B",
-          "it": "Perché ho sonno!",
-          "en": "Because I am sleepy!",
-          "ru": "Потому что я хочу спать!",
-          "es": "¡Porque tengo sueño!"
+          "it": "Perché ha sonno!",
+          "en": "Because she's sleepy!",
+          "ru": "Потому что она хочет спать!",
+          "es": "¡Porque tiene sueño!"
         },
         {
           "speaker": "A",
-          "it": "Oggi non studi. Perché?",
-          "en": "Today you are not studying. Why?",
-          "ru": "Сегодня ты не учишься. Почему?",
-          "es": "Hoy no estás estudiando. ¿Por qué?"
+          "it": "E qui? Gianni non ha voglia di studiare. Perché?",
+          "en": "And here? Gianni doesn't feel like studying. Why?",
+          "ru": "А здесь? Джанни не хочется заниматься. Почему?",
+          "es": "¿Y aquí? Gianni no tiene ganas de estudiar. ¿Por qué?"
         },
         {
           "speaker": "B",
-          "it": "Perché non ho voglia... e ho anche mal di testa.",
-          "en": "Because I don't feel like it... and I also have a headache.",
-          "ru": "Потому что не хочется... и ещё у меня болит голова.",
-          "es": "Porque no tengo ganas... y también me duele la cabeza."
+          "it": "Perché ha mal di testa! O forse ha sonno anche lui.",
+          "en": "Because he has a headache! Or maybe he's sleepy too.",
+          "ru": "Потому что у него болит голова! А может, он тоже хочет спать.",
+          "es": "¡Porque le duele la cabeza! O quizá también tiene sueño."
+        },
+        {
+          "speaker": "A",
+          "it": "Giusto! E tu? Hai voglia di studiare adesso?",
+          "en": "Right! And you? Do you feel like studying now?",
+          "ru": "Верно! А ты? Тебе сейчас хочется заниматься?",
+          "es": "¡Correcto! ¿Y tú? ¿Tienes ganas de estudiar ahora?"
+        },
+        {
+          "speaker": "B",
+          "it": "No, non ho voglia di studiare. Ho voglia di un gelato!",
+          "en": "No, I don't feel like studying. I feel like an ice cream!",
+          "ru": "Нет, заниматься не хочется. Хочется мороженого!",
+          "es": "No, no tengo ganas de estudiar. ¡Me apetece un helado!"
+        },
+        {
+          "speaker": "A",
+          "it": "Anch'io! Ma ho paura di ingrassare...",
+          "en": "Me too! But I'm afraid of putting on weight...",
+          "ru": "Мне тоже! Но я боюсь поправиться...",
+          "es": "¡Yo también! Pero tengo miedo de engordar..."
+        },
+        {
+          "speaker": "B",
+          "it": "Ma dai! Un gelato piccolo!",
+          "en": "Oh, come on! A small ice cream!",
+          "ru": "Да ладно! Маленькое мороженое!",
+          "es": "¡Venga ya! ¡Un helado pequeño!"
+        },
+        {
+          "speaker": "A",
+          "it": "Va bene, andiamo!",
+          "en": "OK, let's go!",
+          "ru": "Ладно, пошли!",
+          "es": "¡Vale, vamos!"
         }
       ],
       "practice_prompts": [
         {
           "cue": {
-            "en": "Say why you are eating — you are hungry",
-            "ru": "Скажите, почему вы едите — вы голодны",
-            "es": "Di por qué estás comiendo: tienes hambre."
+            "en": "Explain that Marco has a pizza because he's hungry",
+            "ru": "Объясните, что у Марко пицца, потому что он голоден",
+            "es": "Explica que Marco tiene una pizza porque tiene hambre"
           },
-          "expected_it": "Perché ho fame."
+          "expected_it": "Perché ha fame.",
+          "accepted_it": [
+            "Perché ha fame.",
+            "Perché ha fame!",
+            "Perché Marco ha fame."
+          ]
         },
         {
           "cue": {
             "en": "Say you don't feel like studying",
-            "ru": "Скажите, что вам не хочется учиться",
+            "ru": "Скажите, что вам не хочется заниматься",
             "es": "Di que no tienes ganas de estudiar"
           },
-          "expected_it": "Non ho voglia di studiare."
+          "expected_it": "Non ho voglia di studiare.",
+          "accepted_it": [
+            "Non ho voglia di studiare.",
+            "No, non ho voglia di studiare.",
+            "Io non ho voglia di studiare."
+          ]
         },
         {
           "cue": {
-            "en": "Say you have a headache",
-            "ru": "Скажите, что у вас болит голова",
-            "es": "Di que tienes dolor de cabeza"
+            "en": "Say you feel like an ice cream",
+            "ru": "Скажите, что вам хочется мороженого",
+            "es": "Di que te apetece un helado"
           },
-          "expected_it": "Ho mal di testa."
+          "expected_it": "Ho voglia di un gelato.",
+          "accepted_it": [
+            "Ho voglia di un gelato.",
+            "Ho voglia di un gelato!",
+            "Io ho voglia di un gelato."
+          ]
         }
       ]
     }
   ],
   "verb_tables": [
     {
-      "infinitive": "essere",
-      "translation": {
-        "en": "to be",
-        "ru": "быть",
-        "es": "ser"
-      },
-      "forms": {
-        "io": "sono",
-        "tu": "sei",
-        "lui/lei/Lei": "è",
-        "noi": "siamo",
-        "voi": "siete",
-        "loro": "sono"
-      }
-    },
-    {
       "infinitive": "avere",
       "translation": {
         "en": "to have",
         "ru": "иметь",
-        "es": "tener"
+        "es": "tener, haber"
       },
       "forms": {
         "io": "ho",
@@ -1005,23 +1579,878 @@
         "noi": "abbiamo",
         "voi": "avete",
         "loro": "hanno"
-      }
+      },
+      "reflexive": false,
+      "irregular": true,
+      "note": "Also the auxiliary verb of the passato prossimo for most transitive verbs."
     },
     {
-      "infinitive": "stare",
+      "infinitive": "essere",
       "translation": {
-        "en": "to stay / to be (health)",
-        "ru": "находиться / чувствовать себя",
-        "es": "quedarse / estar (salud)"
+        "en": "to be",
+        "ru": "быть",
+        "es": "ser, estar"
       },
       "forms": {
-        "io": "sto",
-        "tu": "stai",
-        "lui/lei/Lei": "sta",
-        "noi": "stiamo",
-        "voi": "state",
-        "loro": "stanno"
-      }
+        "io": "sono",
+        "tu": "sei",
+        "lui/lei/Lei": "è",
+        "noi": "siamo",
+        "voi": "siete",
+        "loro": "sono"
+      },
+      "reflexive": false,
+      "irregular": true
+    },
+    {
+      "infinitive": "chiamarsi",
+      "translation": {
+        "en": "to be called, to be named",
+        "ru": "называться, зваться",
+        "es": "llamarse"
+      },
+      "forms": {
+        "io": "mi chiamo",
+        "tu": "ti chiami",
+        "lui/lei/Lei": "si chiama",
+        "noi": "ci chiamiamo",
+        "voi": "vi chiamate",
+        "loro": "si chiamano"
+      },
+      "reflexive": true,
+      "irregular": false
     }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L2-6-P01",
+      "it": "Ho voglia di un caffè.",
+      "en": "I feel like a coffee.",
+      "ru": "Мне хочется кофе.",
+      "es": "Me apetece un café.",
+      "function": {
+        "en": "saying what you feel like having",
+        "ru": "сказать, чего хочется",
+        "es": "decir qué te apetece"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-6-P02",
+      "it": "Hai voglia di un gelato?",
+      "en": "Do you fancy an ice cream?",
+      "ru": "Хочешь мороженого?",
+      "es": "¿Te apetece un helado?",
+      "function": {
+        "en": "offering or suggesting something",
+        "ru": "предложить что-то",
+        "es": "ofrecer o proponer algo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-6-P03",
+      "it": "Non ho voglia di studiare.",
+      "en": "I don't feel like studying.",
+      "ru": "Мне не хочется заниматься.",
+      "es": "No tengo ganas de estudiar.",
+      "function": {
+        "en": "saying you don't feel like doing something",
+        "ru": "сказать, что не хочется что-то делать",
+        "es": "decir que no tienes ganas de hacer algo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-6-P04",
+      "it": "Hai paura di volare?",
+      "en": "Are you afraid of flying?",
+      "ru": "Ты боишься летать?",
+      "es": "¿Tienes miedo de volar?",
+      "function": {
+        "en": "asking about fears",
+        "ru": "спросить о страхах",
+        "es": "preguntar por miedos"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-6-P05",
+      "it": "Ho paura di sbagliare.",
+      "en": "I'm afraid of making mistakes.",
+      "ru": "Я боюсь ошибиться.",
+      "es": "Tengo miedo de equivocarme.",
+      "function": {
+        "en": "saying what you are afraid of",
+        "ru": "сказать, чего боишься",
+        "es": "decir de qué tienes miedo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-6-P06",
+      "it": "Ho mal di testa.",
+      "en": "I have a headache.",
+      "ru": "У меня болит голова.",
+      "es": "Me duele la cabeza.",
+      "function": {
+        "en": "saying where it hurts",
+        "ru": "сказать, что болит",
+        "es": "decir dónde te duele"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-6-P07",
+      "it": "Che cos'ha?",
+      "en": "What's wrong?",
+      "ru": "Что с вами?",
+      "es": "¿Qué le pasa?",
+      "function": {
+        "en": "asking what is wrong (formal)",
+        "ru": "вежливо спросить, что случилось",
+        "es": "preguntar qué le pasa a alguien (formal)"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L2-6-P08",
+      "it": "Qual è il tuo nome?",
+      "en": "What's your first name?",
+      "ru": "Как тебя зовут?",
+      "es": "¿Cuál es tu nombre?",
+      "function": {
+        "en": "asking for a first name",
+        "ru": "спросить имя",
+        "es": "preguntar el nombre"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-6-P09",
+      "it": "Qual è il Suo cognome?",
+      "en": "What's your surname?",
+      "ru": "Какая у вас фамилия?",
+      "es": "¿Cuál es su apellido?",
+      "function": {
+        "en": "asking for a surname politely",
+        "ru": "вежливо спросить фамилию",
+        "es": "preguntar el apellido con cortesía"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L2-6-P10",
+      "it": "Qual è il Suo numero di cellulare?",
+      "en": "What's your mobile number?",
+      "ru": "Какой у вас номер мобильного?",
+      "es": "¿Cuál es su número de móvil?",
+      "function": {
+        "en": "asking for a phone number politely",
+        "ru": "вежливо спросить номер телефона",
+        "es": "pedir el número de teléfono con cortesía"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L2-6-P11",
+      "it": "Il mio cognome è Ferrari.",
+      "en": "My surname is Ferrari.",
+      "ru": "Моя фамилия Феррари.",
+      "es": "Mi apellido es Ferrari.",
+      "function": {
+        "en": "giving your surname",
+        "ru": "назвать фамилию",
+        "es": "decir tu apellido"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-6-P12",
+      "it": "Chi è? – Si chiama...",
+      "en": "Who is it? – His/Her name is...",
+      "ru": "Кто это? – Его/её зовут...",
+      "es": "¿Quién es? – Se llama...",
+      "function": {
+        "en": "asking and saying who someone is",
+        "ru": "спросить и сказать, кто это",
+        "es": "preguntar y decir quién es alguien"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-6-P13",
+      "it": "Quanti anni hanno?",
+      "en": "How old are they?",
+      "ru": "Сколько им лет?",
+      "es": "¿Cuántos años tienen?",
+      "function": {
+        "en": "asking the age of other people",
+        "ru": "спросить возраст других людей",
+        "es": "preguntar la edad de otras personas"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-6-P14",
+      "it": "Ho vent'anni.",
+      "en": "I'm twenty.",
+      "ru": "Мне двадцать лет.",
+      "es": "Tengo veinte años.",
+      "function": {
+        "en": "saying your age",
+        "ru": "назвать свой возраст",
+        "es": "decir tu edad"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-6-P15",
+      "it": "Hai tempo adesso?",
+      "en": "Have you got time now?",
+      "ru": "У тебя сейчас есть время?",
+      "es": "¿Tienes tiempo ahora?",
+      "function": {
+        "en": "asking if someone is free",
+        "ru": "спросить, свободен ли собеседник",
+        "es": "preguntar si alguien está libre"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-6-P16",
+      "it": "Sì, volentieri!",
+      "en": "Yes, gladly!",
+      "ru": "Да, с удовольствием!",
+      "es": "¡Sí, con mucho gusto!",
+      "function": {
+        "en": "accepting an offer",
+        "ru": "принять предложение",
+        "es": "aceptar una propuesta"
+      },
+      "register": "neutral"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L2-6-01",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con il verbo avere.",
+        "en": "Complete with the verb avere.",
+        "ru": "Дополните глаголом avere.",
+        "es": "Completad con el verbo avere."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Marco ___ (avere) voglia di un gelato.",
+          "answer_it": "ha",
+          "accepted_it": [
+            "ha"
+          ]
+        },
+        {
+          "prompt_it": "Io non ___ (avere) paura di parlare italiano.",
+          "answer_it": "ho",
+          "accepted_it": [
+            "ho"
+          ]
+        },
+        {
+          "prompt_it": "Tu ___ (avere) mal di testa?",
+          "answer_it": "hai",
+          "accepted_it": [
+            "hai"
+          ]
+        },
+        {
+          "prompt_it": "Noi ___ (avere) voglia di dormire.",
+          "answer_it": "abbiamo",
+          "accepted_it": [
+            "abbiamo"
+          ]
+        },
+        {
+          "prompt_it": "Voi ___ (avere) paura di volare?",
+          "answer_it": "avete",
+          "accepted_it": [
+            "avete"
+          ]
+        },
+        {
+          "prompt_it": "Anna e Bruno ___ (avere) mal di gola.",
+          "answer_it": "hanno",
+          "accepted_it": [
+            "hanno"
+          ]
+        },
+        {
+          "prompt_it": "Signor Rossi, Lei ___ (avere) mal di stomaco?",
+          "answer_it": "ha",
+          "accepted_it": [
+            "ha"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L2-6-02",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Scegliete la forma corretta.",
+        "en": "Choose the correct form.",
+        "ru": "Выберите правильный вариант.",
+        "es": "Elegid la forma correcta."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "___ il tuo nome?",
+          "options": [
+            "Qual è",
+            "Qual'è",
+            "Quale è"
+          ],
+          "answer_it": "Qual è"
+        },
+        {
+          "prompt_it": "Signora, qual è il ___ numero di cellulare?",
+          "options": [
+            "tuo",
+            "Suo"
+          ],
+          "answer_it": "Suo"
+        },
+        {
+          "prompt_it": "Ciao Luca, qual è il ___ cognome?",
+          "options": [
+            "tuo",
+            "Suo"
+          ],
+          "answer_it": "tuo"
+        },
+        {
+          "prompt_it": "Ho voglia ___ un caffè.",
+          "options": [
+            "di",
+            "a",
+            "in"
+          ],
+          "answer_it": "di"
+        },
+        {
+          "prompt_it": "Hai paura ___ volare?",
+          "options": [
+            "di",
+            "a",
+            "in"
+          ],
+          "answer_it": "di"
+        },
+        {
+          "prompt_it": "Ho mal ___ testa.",
+          "options": [
+            "di",
+            "a",
+            "in"
+          ],
+          "answer_it": "di"
+        },
+        {
+          "prompt_it": "Signor Bassi, che cos'___?",
+          "options": [
+            "hai",
+            "ha"
+          ],
+          "answer_it": "ha"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L2-6-03",
+      "type": "match",
+      "instruction": {
+        "it": "Abbinate domande e risposte.",
+        "en": "Match the questions and answers.",
+        "ru": "Соотнесите вопросы и ответы.",
+        "es": "Relacionad preguntas y respuestas."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "left": "Qual è il tuo nome?",
+          "right": "Il mio nome è Sara."
+        },
+        {
+          "left": "Qual è il Suo cognome?",
+          "right": "Il mio cognome è Galli."
+        },
+        {
+          "left": "Quanti anni hai?",
+          "right": "Ho diciannove anni."
+        },
+        {
+          "left": "Di dove sei?",
+          "right": "Sono di Genova."
+        },
+        {
+          "left": "Che cos'hai?",
+          "right": "Ho mal di testa."
+        },
+        {
+          "left": "Hai voglia di un gelato?",
+          "right": "Sì, volentieri!"
+        },
+        {
+          "left": "Hai paura di volare?",
+          "right": "No, non ho paura."
+        }
+      ]
+    },
+    {
+      "id": "E-A1L2-6-04",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Chi sono? Quanti anni hanno? Scrivete il numero in lettere.",
+        "en": "Who are they? How old are they? Write the number in words.",
+        "ru": "Кто это? Сколько им лет? Напишите число словами.",
+        "es": "¿Quiénes son? ¿Cuántos años tienen? Escribid el número en letras."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "prompt_it": "Susanne è tedesca e ha ___ (59) anni.",
+          "answer_it": "cinquantanove",
+          "accepted_it": [
+            "cinquantanove"
+          ]
+        },
+        {
+          "prompt_it": "Marco è italiano e ha ___ (32) anni.",
+          "answer_it": "trentadue",
+          "accepted_it": [
+            "trentadue"
+          ]
+        },
+        {
+          "prompt_it": "Yoko è giapponese e ha ___ (64) anni.",
+          "answer_it": "sessantaquattro",
+          "accepted_it": [
+            "sessantaquattro"
+          ]
+        },
+        {
+          "prompt_it": "Il signor Brown è inglese e ha ___ (77) anni.",
+          "answer_it": "settantasette",
+          "accepted_it": [
+            "settantasette"
+          ]
+        },
+        {
+          "prompt_it": "Ana e Diego sono spagnoli e hanno ___ (45) anni.",
+          "answer_it": "quarantacinque",
+          "accepted_it": [
+            "quarantacinque"
+          ]
+        },
+        {
+          "prompt_it": "La signora Petrova è russa e ha ___ (91) anni.",
+          "answer_it": "novantuno",
+          "accepted_it": [
+            "novantuno"
+          ]
+        },
+        {
+          "prompt_it": "Pierre è francese e ha ___ (18) anni.",
+          "answer_it": "diciotto",
+          "accepted_it": [
+            "diciotto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L2-6-05",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traducete in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведите на итальянский.",
+        "es": "Traducid al italiano."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt": {
+            "en": "I feel like a coffee.",
+            "ru": "Мне хочется кофе.",
+            "es": "Me apetece un café."
+          },
+          "answer_it": "Ho voglia di un caffè.",
+          "accepted_it": [
+            "Ho voglia di un caffè.",
+            "Io ho voglia di un caffè."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Are you afraid of flying? (informal)",
+            "ru": "Ты боишься летать?",
+            "es": "¿Tienes miedo de volar?"
+          },
+          "answer_it": "Hai paura di volare?",
+          "accepted_it": [
+            "Hai paura di volare?",
+            "Tu hai paura di volare?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I have a headache.",
+            "ru": "У меня болит голова.",
+            "es": "Me duele la cabeza."
+          },
+          "answer_it": "Ho mal di testa.",
+          "accepted_it": [
+            "Ho mal di testa.",
+            "Io ho mal di testa."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What's your surname? (formal)",
+            "ru": "Какая у вас фамилия?",
+            "es": "¿Cuál es su apellido?"
+          },
+          "answer_it": "Qual è il Suo cognome?",
+          "accepted_it": [
+            "Qual è il Suo cognome?",
+            "Come si chiama di cognome?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "His name is Marco, he's Italian and he's thirty-two.",
+            "ru": "Его зовут Марко, он итальянец, ему тридцать два года.",
+            "es": "Se llama Marco, es italiano y tiene treinta y dos años."
+          },
+          "answer_it": "Si chiama Marco, è italiano e ha trentadue anni.",
+          "accepted_it": [
+            "Si chiama Marco, è italiano e ha trentadue anni.",
+            "Lui si chiama Marco, è italiano e ha trentadue anni."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Their names are Anna and Bruno and they're twenty.",
+            "ru": "Их зовут Анна и Бруно, им двадцать лет.",
+            "es": "Se llaman Anna y Bruno y tienen veinte años."
+          },
+          "answer_it": "Si chiamano Anna e Bruno e hanno vent'anni.",
+          "accepted_it": [
+            "Si chiamano Anna e Bruno e hanno vent'anni.",
+            "Si chiamano Anna e Bruno e hanno venti anni.",
+            "Loro si chiamano Anna e Bruno e hanno vent'anni."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I don't feel like studying.",
+            "ru": "Мне не хочется заниматься.",
+            "es": "No tengo ganas de estudiar."
+          },
+          "answer_it": "Non ho voglia di studiare.",
+          "accepted_it": [
+            "Non ho voglia di studiare.",
+            "Io non ho voglia di studiare."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L2-6-06",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Lettera Z: scegliete la parola giusta.",
+        "en": "The letter Z: choose the right word.",
+        "ru": "Буква Z: выберите нужное слово.",
+        "es": "La letra Z: elegid la palabra correcta."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "prompt_it": "Quale parola ha la z sonora [dz], come zero?",
+          "options": [
+            "zaino",
+            "stazione",
+            "grazie"
+          ],
+          "answer_it": "zaino"
+        },
+        {
+          "prompt_it": "Quale parola ha la z sorda [ts], come pizza?",
+          "options": [
+            "zona",
+            "lezione",
+            "zero"
+          ],
+          "answer_it": "lezione"
+        },
+        {
+          "prompt_it": "Quale parola ha la z sonora [dz], come zero?",
+          "options": [
+            "azzurro",
+            "ragazzo",
+            "prezzo"
+          ],
+          "answer_it": "azzurro"
+        },
+        {
+          "prompt_it": "Quale parola ha la z sorda [ts], come pizza?",
+          "options": [
+            "mezzo",
+            "zanzara",
+            "grazie"
+          ],
+          "answer_it": "grazie"
+        },
+        {
+          "prompt_it": "Quale parola ha la z sorda [ts], come pizza?",
+          "options": [
+            "stazione",
+            "zaino",
+            "zona"
+          ],
+          "answer_it": "stazione"
+        },
+        {
+          "prompt_it": "Quale parola ha la z sonora [dz], come zero?",
+          "options": [
+            "zona",
+            "vacanza",
+            "pazienza"
+          ],
+          "answer_it": "zona"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L2-6-07",
+      "type": "reorder",
+      "instruction": {
+        "it": "Mettete in ordine le parole.",
+        "en": "Put the words in order.",
+        "ru": "Расставьте слова по порядку.",
+        "es": "Ordenad las palabras."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "words": [
+            "il",
+            "Qual",
+            "cognome",
+            "è",
+            "tuo"
+          ],
+          "answer_it": "Qual è il tuo cognome?"
+        },
+        {
+          "words": [
+            "voglia",
+            "studiare",
+            "Non",
+            "di",
+            "ho"
+          ],
+          "answer_it": "Non ho voglia di studiare."
+        },
+        {
+          "words": [
+            "paura",
+            "volare",
+            "Hai",
+            "di"
+          ],
+          "answer_it": "Hai paura di volare?"
+        },
+        {
+          "words": [
+            "di",
+            "Ho",
+            "gola",
+            "mal"
+          ],
+          "answer_it": "Ho mal di gola."
+        },
+        {
+          "words": [
+            "ha",
+            "Marco",
+            "chiama",
+            "trent'anni",
+            "e",
+            "Si"
+          ],
+          "answer_it": "Si chiama Marco e ha trent'anni."
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L2-6-01",
+      "title": {
+        "it": "Al centro medico",
+        "en": "At the medical centre",
+        "ru": "В медицинском центре",
+        "es": "En el centro médico"
+      },
+      "register": "formal",
+      "setting": {
+        "en": "The reception desk of a small medical centre in Milan. You don't feel well and need to register before seeing the doctor.",
+        "ru": "Стойка регистрации небольшого медицинского центра в Милане. Вы плохо себя чувствуете, и перед приёмом нужно зарегистрироваться.",
+        "es": "La recepción de un pequeño centro médico en Milán. No te encuentras bien y tienes que registrarte antes de ver al médico."
+      },
+      "ai_role": {
+        "name": "Roberto",
+        "gender": "male",
+        "description": {
+          "en": "A kind receptionist who uses Lei, asks for your details and what's wrong, and speaks slowly.",
+          "ru": "Доброжелательный администратор, который обращается на Lei, спрашивает ваши данные и что вас беспокоит и говорит медленно.",
+          "es": "Un recepcionista amable que trata de usted, pide tus datos y qué te pasa, y habla despacio."
+        }
+      },
+      "learner_role": {
+        "en": "A patient who feels unwell.",
+        "ru": "Пациент, который плохо себя чувствует.",
+        "es": "Un paciente que no se encuentra bien."
+      },
+      "goals": [
+        {
+          "en": "Give your name, surname, age and mobile number",
+          "ru": "Назвать имя, фамилию, возраст и номер мобильного",
+          "es": "Dar tu nombre, apellido, edad y número de móvil"
+        },
+        {
+          "en": "Say what hurts with avere mal di",
+          "ru": "Сказать, что болит, с avere mal di",
+          "es": "Decir qué te duele con avere mal di"
+        },
+        {
+          "en": "Describe one more sensation (cold, hot, tired...)",
+          "ru": "Назвать ещё одно ощущение (холодно, жарко, устал...)",
+          "es": "Describir otra sensación (frío, calor, cansancio...)"
+        }
+      ],
+      "target_vocabulary": [
+        "nome",
+        "cognome",
+        "numero di cellulare",
+        "mal di testa",
+        "mal di gola",
+        "febbre",
+        "stanco"
+      ],
+      "target_structures": [
+        "Qual è il Suo...?",
+        "Il mio... è...",
+        "Ho mal di...",
+        "Ho freddo / Ho caldo",
+        "Sono stanco/stanca."
+      ],
+      "opening_it": "Buongiorno! Come si chiama, per favore?",
+      "hints_it": [
+        "Mi chiamo...",
+        "Il mio cognome è...",
+        "Ho ... anni.",
+        "Il mio numero è...",
+        "Ho mal di testa.",
+        "Ho freddo."
+      ]
+    },
+    {
+      "id": "S-A1L2-6-02",
+      "title": {
+        "it": "Hai voglia di...?",
+        "en": "Do you fancy...?",
+        "ru": "Хочешь...?",
+        "es": "¿Te apetece...?"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A free afternoon. A friend calls you and suggests a few things to do together.",
+        "ru": "Свободный день. Вам звонит подруга и предлагает, чем заняться вместе.",
+        "es": "Una tarde libre. Una amiga te llama y te propone varios planes."
+      },
+      "ai_role": {
+        "name": "Chiara",
+        "gender": "female",
+        "description": {
+          "en": "A lively friend who keeps suggesting things (an ice cream, a pizza, a film, a dance class) and asks how you feel.",
+          "ru": "Энергичная подруга, которая всё время что-то предлагает (мороженое, пиццу, кино, танцы) и спрашивает о самочувствии.",
+          "es": "Una amiga muy activa que no para de proponer cosas (un helado, una pizza, una película, una clase de baile) y te pregunta cómo estás."
+        }
+      },
+      "learner_role": {
+        "en": "Her friend, who accepts some ideas and refuses others with a reason.",
+        "ru": "Её друг, который принимает одни идеи и отказывается от других, объясняя почему.",
+        "es": "Su amigo, que acepta algunas ideas y rechaza otras con un motivo."
+      },
+      "goals": [
+        {
+          "en": "Accept at least one suggestion",
+          "ru": "Принять хотя бы одно предложение",
+          "es": "Aceptar al menos una propuesta"
+        },
+        {
+          "en": "Refuse one suggestion and give a reason (mal di..., paura di..., non ho tempo)",
+          "ru": "Отказаться от одного предложения и объяснить причину (mal di..., paura di..., non ho tempo)",
+          "es": "Rechazar una propuesta y dar un motivo (mal di..., paura di..., non ho tempo)"
+        },
+        {
+          "en": "Say what you feel like with ho voglia di",
+          "ru": "Сказать, чего вам хочется, с ho voglia di",
+          "es": "Decir qué te apetece con ho voglia di"
+        }
+      ],
+      "target_vocabulary": [
+        "voglia",
+        "paura",
+        "mal di testa",
+        "tempo",
+        "gelato",
+        "pizza"
+      ],
+      "target_structures": [
+        "Hai voglia di...?",
+        "Sì, volentieri!",
+        "No, non ho voglia di...",
+        "Ho paura di...",
+        "Ho mal di...",
+        "Non ho tempo."
+      ],
+      "opening_it": "Ciao! Ho voglia di un gelato. Hai voglia di un gelato anche tu?",
+      "hints_it": [
+        "Sì, volentieri!",
+        "No, grazie, non ho fame.",
+        "Ho voglia di una pizza.",
+        "Ho mal di testa.",
+        "Non ho tempo, scusa."
+      ]
+    }
+  ],
+  "review_vocabulary": [
+    "w_stazione",
+    "w_pizza",
+    "w_ragazzo",
+    "w_ragazza",
+    "w_formale",
+    "w_informale",
+    "w_capire",
+    "w_avere_mal_di_testa",
+    "w_avere_voglia_di_expr",
+    "w_non_ho_voglia_di"
   ]
 }

@@ -1,0 +1,1905 @@
+{
+  "lesson_info": {
+    "id": "A1-L9-7",
+    "title": "Al ristorante",
+    "level": "A1",
+    "unit": 9,
+    "session": 7,
+    "unit_title": {
+      "it": "Al ristorante",
+      "en": "At the restaurant",
+      "ru": "В ресторане",
+      "es": "En el restaurante"
+    },
+    "objectives": {
+      "it": [
+        "Ripasso: E a te? A me no!",
+        "Comprensione scritta: Al ristorante",
+        "Grammatica: espressioni di spazio",
+        "Attività comunicativa: A tavola"
+      ],
+      "en": [
+        "Review: \"E a te? A me no!\"",
+        "Reading: \"Al ristorante\"",
+        "Grammar: expressions of place",
+        "Speaking activity: \"A tavola\" (At the table)"
+      ],
+      "ru": [
+        "Повторение: «E a te? A me no!»",
+        "Чтение: «Al ristorante»",
+        "Грамматика: выражения места",
+        "Коммуникативное задание: «A tavola» (За столом)"
+      ],
+      "es": [
+        "Repaso: «E a te? A me no!»",
+        "Comprensión lectora: «Al ristorante»",
+        "Gramática: expresiones de lugar",
+        "Actividad comunicativa: «A tavola» (A la mesa)"
+      ]
+    }
+  },
+  "language_rules": [
+    {
+      "id": "A1-L9-7-R01",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Review: agreeing with piacere or with subject pronouns",
+        "ru": "Повторение: согласие с piacere и с личными местоимениями",
+        "es": "Repaso: estar de acuerdo con piacere o con pronombres sujeto"
+      },
+      "description": {
+        "en": "With piacere answer with a + stressed pronoun: Anche a me / A me, invece, no; Neanche a me / A me, invece, sì. With ordinary verbs such as amare or mangiare, the person is the subject, so use subject pronouns: Anch'io / Io, invece, no; Neanch'io / Io, invece, sì. In formal speech ask Le piace...? and return the question with E a Lei?",
+        "ru": "С piacere отвечают a + ударное местоимение: Anche a me / A me, invece, no; Neanche a me / A me, invece, sì. С обычными глаголами, например amare или mangiare, человек — подлежащее, поэтому нужны личные местоимения: Anch'io / Io, invece, no; Neanch'io / Io, invece, sì. Официально спрашивают Le piace...? и возвращают вопрос: E a Lei?",
+        "es": "Con piacere se responde con a + pronombre tónico: Anche a me / A me, invece, no; Neanche a me / A me, invece, sì. Con verbos normales como amare o mangiare la persona es el sujeto, así que se usan los pronombres sujeto: Anch'io / Io, invece, no; Neanch'io / Io, invece, sì. En registro formal se pregunta Le piace...? y se devuelve la pregunta con E a Lei?"
+      },
+      "table": {
+        "headers": [
+          "frase",
+          "sono d'accordo",
+          "non sono d'accordo"
+        ],
+        "rows": [
+          [
+            "Mi piace il pesce.",
+            "Anche a me.",
+            "A me, invece, no."
+          ],
+          [
+            "Non mi piace il pesce.",
+            "Neanche a me.",
+            "A me, invece, sì."
+          ],
+          [
+            "Amo il pesce.",
+            "Anch'io.",
+            "Io, invece, no."
+          ],
+          [
+            "Non amo il pesce.",
+            "Neanch'io.",
+            "Io, invece, sì."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "– Le piace la carne? – Sì, mi piace molto. E a Lei?",
+          "en": "– Do you like meat? – Yes, I like it a lot. And you?",
+          "ru": "– Вам нравится мясо? – Да, очень. А вам?",
+          "es": "– ¿Le gusta la carne? – Sí, me gusta mucho. ¿Y a usted?",
+          "context": "formal"
+        },
+        {
+          "it": "– Non mi piacciono gli spinaci. – Neanche a me.",
+          "en": "– I don't like spinach. – Neither do I.",
+          "ru": "– Я не люблю шпинат. – Я тоже.",
+          "es": "– No me gustan las espinacas. – A mí tampoco.",
+          "context": "informal"
+        },
+        {
+          "it": "– Ami la cucina piccante? – Sì, e tu? – Io, invece, no.",
+          "en": "– Do you love spicy food? – Yes, and you? – I don't, actually.",
+          "ru": "– Ты любишь острую кухню? – Да, а ты? – А я нет.",
+          "es": "– ¿Te encanta la comida picante? – Sí, ¿y tú? – Yo, en cambio, no.",
+          "context": "informal"
+        },
+        {
+          "it": "– Non mangio la carne. – Neanch'io.",
+          "en": "– I don't eat meat. – Neither do I.",
+          "ru": "– Я не ем мясо. – Я тоже.",
+          "es": "– No como carne. – Yo tampoco.",
+          "context": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-7-R02",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Expressions of place",
+        "ru": "Выражения места",
+        "es": "Expresiones de lugar"
+      },
+      "description": {
+        "en": "To say where something is, use: a destra (di), a sinistra (di), davanti (a), dietro (a), accanto (a), vicino (a), lontano (da), sopra, sotto, dentro, and also di fronte a, tra / fra, al centro di, all'angolo, fuori da. Many of them need a preposition (di, a or da), which joins the article of the noun after it: a destra del bar, accanto all'edicola.",
+        "ru": "Чтобы сказать, где что-то находится, используйте: a destra (di), a sinistra (di), davanti (a), dietro (a), accanto (a), vicino (a), lontano (da), sopra, sotto, dentro, а также di fronte a, tra / fra, al centro di, all'angolo, fuori da. Многим из них нужен предлог (di, a или da), который сливается с артиклем следующего существительного: a destra del bar, accanto all'edicola.",
+        "es": "Para decir dónde está algo usa: a destra (di), a sinistra (di), davanti (a), dietro (a), accanto (a), vicino (a), lontano (da), sopra, sotto, dentro, y también di fronte a, tra / fra, al centro di, all'angolo, fuori da. Muchas necesitan una preposición (di, a o da), que se une al artículo del sustantivo que sigue: a destra del bar, accanto all'edicola."
+      },
+      "table": {
+        "headers": [
+          "espressione",
+          "esempio"
+        ],
+        "rows": [
+          [
+            "a destra di / a sinistra di",
+            "Il coltello è a destra del piatto."
+          ],
+          [
+            "davanti a / dietro a",
+            "La fermata è davanti al bar."
+          ],
+          [
+            "accanto a",
+            "Il sale è accanto al pepe."
+          ],
+          [
+            "vicino a / lontano da",
+            "La banca è vicino alla posta."
+          ],
+          [
+            "sopra / sotto",
+            "Il gatto è sotto il tavolo."
+          ],
+          [
+            "dentro / fuori da",
+            "Il pane è dentro il cestino."
+          ],
+          [
+            "di fronte a",
+            "Il cinema è di fronte alla stazione."
+          ],
+          [
+            "tra / fra",
+            "Il piatto è tra il coltello e la forchetta."
+          ],
+          [
+            "al centro di / all'angolo",
+            "La fontana è al centro della piazza."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "L'olio è sopra il tavolo.",
+          "en": "The oil is on the table.",
+          "ru": "Масло на столе.",
+          "es": "El aceite está encima de la mesa."
+        },
+        {
+          "it": "Il piatto è tra il coltello e la forchetta.",
+          "en": "The plate is between the knife and the fork.",
+          "ru": "Тарелка между ножом и вилкой.",
+          "es": "El plato está entre el cuchillo y el tenedor."
+        },
+        {
+          "it": "Il coltello è accanto al cucchiaio.",
+          "en": "The knife is next to the spoon.",
+          "ru": "Нож рядом с ложкой.",
+          "es": "El cuchillo está al lado de la cuchara."
+        },
+        {
+          "it": "La fermata dell'autobus è a destra del supermercato.",
+          "en": "The bus stop is to the right of the supermarket.",
+          "ru": "Автобусная остановка справа от супермаркета.",
+          "es": "La parada del autobús está a la derecha del supermercado."
+        },
+        {
+          "it": "Il cinema è di fronte alla stazione.",
+          "en": "The cinema is opposite the station.",
+          "ru": "Кинотеатр напротив вокзала.",
+          "es": "El cine está enfrente de la estación."
+        },
+        {
+          "it": "La fontana è al centro della piazza.",
+          "en": "The fountain is in the middle of the square.",
+          "ru": "Фонтан в центре площади.",
+          "es": "La fuente está en el centro de la plaza."
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-7-R03",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Vicino a / lontano da, dentro a / fuori da",
+        "ru": "Vicino a / lontano da, dentro a / fuori da",
+        "es": "Vicino a / lontano da, dentro a / fuori da"
+      },
+      "description": {
+        "en": "Watch the preposition: vicino takes a, but lontano takes da. In the same way dentro, when it has a preposition, takes a, while fuori takes da. The preposition joins the article: a + il = al, da + il = dal, a + la = alla, da + la = dalla. Sopra, sotto and dentro are often used with no preposition at all: sopra il tavolo, dentro il cestino.",
+        "ru": "Следите за предлогом: vicino требует a, а lontano — da. Так же dentro, если у него есть предлог, требует a, а fuori — da. Предлог сливается с артиклем: a + il = al, da + il = dal, a + la = alla, da + la = dalla. Sopra, sotto и dentro часто употребляются вообще без предлога: sopra il tavolo, dentro il cestino.",
+        "es": "Atención a la preposición: vicino lleva a, pero lontano lleva da. Del mismo modo dentro, cuando lleva preposición, usa a, mientras que fuori usa da. La preposición se une al artículo: a + il = al, da + il = dal, a + la = alla, da + la = dalla. Sopra, sotto y dentro se usan a menudo sin preposición: sopra il tavolo, dentro il cestino."
+      },
+      "table": {
+        "headers": [
+          "con a",
+          "con da"
+        ],
+        "rows": [
+          [
+            "vicino al lampione (a + il)",
+            "lontano dal lampione (da + il)"
+          ],
+          [
+            "dentro alla tenda (a + la)",
+            "fuori dalla tenda (da + la)"
+          ],
+          [
+            "vicino all'edicola (a + l')",
+            "lontano dall'edicola (da + l')"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Il gatto è vicino al lampione.",
+          "en": "The cat is near the street lamp.",
+          "ru": "Кошка возле фонаря.",
+          "es": "El gato está cerca de la farola."
+        },
+        {
+          "it": "Il gatto è lontano dal lampione.",
+          "en": "The cat is far from the street lamp.",
+          "ru": "Кошка далеко от фонаря.",
+          "es": "El gato está lejos de la farola."
+        },
+        {
+          "it": "Lo zaino è dentro alla tenda.",
+          "en": "The backpack is inside the tent.",
+          "ru": "Рюкзак в палатке.",
+          "es": "La mochila está dentro de la tienda."
+        },
+        {
+          "it": "Lo zaino è fuori dalla tenda.",
+          "en": "The backpack is outside the tent.",
+          "ru": "Рюкзак снаружи палатки.",
+          "es": "La mochila está fuera de la tienda."
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-7-R04",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Articulated prepositions",
+        "ru": "Слитные предлоги",
+        "es": "Preposiciones articuladas"
+      },
+      "description": {
+        "en": "The prepositions di, a, da, in and su join the definite article to make one word. Di and in change their form: di + il = del, in + il = nel. You need them all the time with expressions of place: davanti al distributore, accanto all'edicola, lontano dalla fontana, nel cestino, sul tavolo.",
+        "ru": "Предлоги di, a, da, in и su сливаются с определённым артиклем в одно слово. Di и in меняют форму: di + il = del, in + il = nel. Они постоянно нужны с выражениями места: davanti al distributore, accanto all'edicola, lontano dalla fontana, nel cestino, sul tavolo.",
+        "es": "Las preposiciones di, a, da, in y su se unen al artículo determinado y forman una sola palabra. Di e in cambian de forma: di + il = del, in + il = nel. Las necesitas siempre con las expresiones de lugar: davanti al distributore, accanto all'edicola, lontano dalla fontana, nel cestino, sul tavolo."
+      },
+      "table": {
+        "headers": [
+          "",
+          "il",
+          "lo",
+          "la",
+          "l'",
+          "i",
+          "gli",
+          "le"
+        ],
+        "rows": [
+          [
+            "di",
+            "del",
+            "dello",
+            "della",
+            "dell'",
+            "dei",
+            "degli",
+            "delle"
+          ],
+          [
+            "a",
+            "al",
+            "allo",
+            "alla",
+            "all'",
+            "ai",
+            "agli",
+            "alle"
+          ],
+          [
+            "da",
+            "dal",
+            "dallo",
+            "dalla",
+            "dall'",
+            "dai",
+            "dagli",
+            "dalle"
+          ],
+          [
+            "in",
+            "nel",
+            "nello",
+            "nella",
+            "nell'",
+            "nei",
+            "negli",
+            "nelle"
+          ],
+          [
+            "su",
+            "sul",
+            "sullo",
+            "sulla",
+            "sull'",
+            "sui",
+            "sugli",
+            "sulle"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "La farmacia è davanti al distributore.",
+          "en": "The pharmacy is in front of the petrol station.",
+          "ru": "Аптека перед заправкой.",
+          "es": "La farmacia está delante de la gasolinera."
+        },
+        {
+          "it": "Il bar è accanto all'edicola.",
+          "en": "The café is next to the newsstand.",
+          "ru": "Кафе рядом с газетным киоском.",
+          "es": "El bar está al lado del quiosco."
+        },
+        {
+          "it": "La banca è lontano dalla fontana.",
+          "en": "The bank is far from the fountain.",
+          "ru": "Банк далеко от фонтана.",
+          "es": "El banco está lejos de la fuente."
+        },
+        {
+          "it": "Le bottiglie sono nel frigorifero.",
+          "en": "The bottles are in the fridge.",
+          "ru": "Бутылки в холодильнике.",
+          "es": "Las botellas están en la nevera."
+        },
+        {
+          "it": "Gli occhiali sono sulla scrivania.",
+          "en": "The glasses are on the desk.",
+          "ru": "Очки на письменном столе.",
+          "es": "Las gafas están en el escritorio."
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-7-R05",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Potere and volere + infinitive",
+        "ru": "Potere и volere + инфинитив",
+        "es": "Potere y volere + infinitivo"
+      },
+      "description": {
+        "en": "Potere (can, to be able to) and volere (to want) are irregular in the present and are followed directly by an infinitive, with no preposition: Voglio fare una festa, Possiamo ballare. A pronoun can be joined to the end of the infinitive: Puoi consigliarmi qualche posto?",
+        "ru": "Potere (мочь) и volere (хотеть) — неправильные глаголы в настоящем времени; после них сразу, без предлога, идёт инфинитив: Voglio fare una festa, Possiamo ballare. Местоимение может присоединяться к концу инфинитива: Puoi consigliarmi qualche posto?",
+        "es": "Potere (poder) y volere (querer) son irregulares en presente y van seguidos directamente de un infinitivo, sin preposición: Voglio fare una festa, Possiamo ballare. Un pronombre puede unirse al final del infinitivo: Puoi consigliarmi qualche posto?"
+      },
+      "table": {
+        "headers": [
+          "",
+          "volere",
+          "potere"
+        ],
+        "rows": [
+          [
+            "io",
+            "voglio",
+            "posso"
+          ],
+          [
+            "tu",
+            "vuoi",
+            "puoi"
+          ],
+          [
+            "lui / lei / Lei",
+            "vuole",
+            "può"
+          ],
+          [
+            "noi",
+            "vogliamo",
+            "possiamo"
+          ],
+          [
+            "voi",
+            "volete",
+            "potete"
+          ],
+          [
+            "loro",
+            "vogliono",
+            "possono"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Voglio fare una festa per il mio compleanno.",
+          "en": "I want to have a party for my birthday.",
+          "ru": "Я хочу устроить праздник на день рождения.",
+          "es": "Quiero hacer una fiesta por mi cumpleaños."
+        },
+        {
+          "it": "In questo locale possiamo anche ballare.",
+          "en": "In this place we can also dance.",
+          "ru": "В этом заведении можно ещё и потанцевать.",
+          "es": "En este local también podemos bailar."
+        },
+        {
+          "it": "Puoi consigliarmi qualche posto?",
+          "en": "Can you recommend some places to me?",
+          "ru": "Можешь посоветовать мне какие-нибудь места?",
+          "es": "¿Puedes recomendarme algún sitio?"
+        },
+        {
+          "it": "Posso telefonare per prenotare, se vuoi.",
+          "en": "I can phone to book, if you want.",
+          "ru": "Я могу позвонить и забронировать, если хочешь.",
+          "es": "Puedo llamar para reservar, si quieres."
+        },
+        {
+          "it": "I bambini vogliono mangiare la pizza.",
+          "en": "The children want to eat pizza.",
+          "ru": "Дети хотят пиццу.",
+          "es": "Los niños quieren comer pizza."
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-7-R06",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "At the table: objects and tastes",
+        "ru": "За столом: предметы и вкусы",
+        "es": "En la mesa: objetos y sabores"
+      },
+      "description": {
+        "en": "On an Italian table you find il piatto, il bicchiere, la forchetta, il coltello, il cucchiaio, il tovagliolo, a bottiglia of water or wine, il pane, il sale, il pepe and l'olio. To describe a taste (il sapore) use dolce (sweet), salato (salty), amaro (bitter), piccante (spicy) and aspro (sour).",
+        "ru": "На итальянском столе есть il piatto (тарелка), il bicchiere (бокал, стакан), la forchetta (вилка), il coltello (нож), il cucchiaio (ложка), il tovagliolo (салфетка), бутылка (bottiglia) воды или вина, il pane, il sale, il pepe и l'olio. Чтобы описать вкус (il sapore), используйте dolce (сладкий), salato (солёный), amaro (горький), piccante (острый) и aspro (кислый).",
+        "es": "En una mesa italiana hay il piatto (plato), il bicchiere (vaso, copa), la forchetta (tenedor), il coltello (cuchillo), il cucchiaio (cuchara), il tovagliolo (servilleta), una bottiglia de agua o vino, il pane, il sale, il pepe y l'olio. Para describir un sabor (il sapore) usa dolce (dulce), salato (salado), amaro (amargo), piccante (picante) y aspro (ácido)."
+      },
+      "examples": [
+        {
+          "it": "La forchetta è a sinistra del piatto.",
+          "en": "The fork is to the left of the plate.",
+          "ru": "Вилка слева от тарелки.",
+          "es": "El tenedor está a la izquierda del plato."
+        },
+        {
+          "it": "Mi passi il sale, per favore?",
+          "en": "Could you pass me the salt, please?",
+          "ru": "Передай мне соль, пожалуйста.",
+          "es": "¿Me pasas la sal, por favor?"
+        },
+        {
+          "it": "Il caffè senza zucchero è amaro.",
+          "en": "Coffee without sugar is bitter.",
+          "ru": "Кофе без сахара горький.",
+          "es": "El café sin azúcar es amargo."
+        },
+        {
+          "it": "Il limone è aspro.",
+          "en": "Lemon is sour.",
+          "ru": "Лимон кислый.",
+          "es": "El limón es ácido."
+        },
+        {
+          "it": "Questo sugo è troppo piccante!",
+          "en": "This sauce is too spicy!",
+          "ru": "Этот соус слишком острый!",
+          "es": "¡Esta salsa pica demasiado!"
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-7-R07",
+      "category": {
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
+      },
+      "rule": {
+        "en": "At an Italian restaurant",
+        "ru": "В итальянском ресторане",
+        "es": "En un restaurante italiano"
+      },
+      "description": {
+        "en": "In Italy you don't sit at a table where strangers are already sitting. Bread arrives automatically, and you pay il coperto, a small fixed charge for bread and the table setting. The waiter usually brings one bill for the whole table, which is split equally; if you want to pay separately, you ask for i conti separati. A tip (la mancia) is not compulsory; if you leave one, you usually leave it on the table.",
+        "ru": "В Италии не садятся за столик, где уже сидят незнакомые люди. Хлеб приносят сразу, а за него и сервировку платят il coperto — небольшую фиксированную сумму. Официант обычно приносит один счёт на весь стол, и его делят поровну; если хотите платить отдельно, попросите i conti separati. Чаевые (la mancia) не обязательны; если их оставляют, то обычно на столе.",
+        "es": "En Italia no te sientas a una mesa donde ya hay desconocidos. El pan llega automáticamente y se paga il coperto, un pequeño cargo fijo por el pan y el servicio de mesa. El camarero suele traer una sola cuenta para toda la mesa, que se divide a partes iguales; si queréis pagar por separado, se piden i conti separati. La propina (la mancia) no es obligatoria; si se deja, normalmente se deja en la mesa."
+      },
+      "examples": [
+        {
+          "it": "Scusi, questo tavolo è occupato?",
+          "en": "Excuse me, is this table taken?",
+          "ru": "Извините, этот столик занят?",
+          "es": "Perdone, ¿esta mesa está ocupada?"
+        },
+        {
+          "it": "Il coperto costa due euro a persona.",
+          "en": "The cover charge is two euros per person.",
+          "ru": "Плата за обслуживание — два евро с человека.",
+          "es": "El cubierto cuesta dos euros por persona."
+        },
+        {
+          "it": "Possiamo avere i conti separati?",
+          "en": "Can we have separate bills?",
+          "ru": "Можно нам раздельные счета?",
+          "es": "¿Podemos pagar por separado?"
+        },
+        {
+          "it": "La mancia non è obbligatoria.",
+          "en": "The tip is not compulsory.",
+          "ru": "Чаевые не обязательны.",
+          "es": "La propina no es obligatoria."
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-7-R08",
+      "category": {
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
+      },
+      "rule": {
+        "en": "Italians at the table",
+        "ru": "Итальянцы за столом",
+        "es": "Los italianos a la mesa"
+      },
+      "description": {
+        "en": "Italian breakfast is quick, light and sweet: a coffee or cappuccino with a brioche, biscuits or bread with butter and jam. Lunch (about 12:30-14:30) traditionally has a primo, a secondo with a contorno and fruit, but many people now eat a piatto unico. Dinner (about 19:30-21:30) at home is often a secondo with a contorno, and merenda is a snack between meals. A cappuccino after a meal marks you as a foreigner, and pasta is never served on the same plate as meat. There are more than 300 pasta shapes, often regional, like orecchiette or bigoli.",
+        "ru": "Итальянский завтрак быстрый, лёгкий и сладкий: кофе или капучино с бриошью, печеньем или хлебом с маслом и вареньем. Обед (примерно 12:30–14:30) по традиции состоит из первого, второго с гарниром и фруктов, но сегодня многие едят одно блюдо (piatto unico). Ужин дома (примерно 19:30–21:30) — часто второе с гарниром, а merenda — перекус между приёмами пищи. Капучино после еды выдаёт иностранца, а пасту никогда не подают на одной тарелке с мясом. Видов пасты больше 300, и многие из них региональные, например orecchiette или bigoli.",
+        "es": "El desayuno italiano es rápido, ligero y dulce: un café o un capuchino con un bollo, galletas o pan con mantequilla y mermelada. La comida (hacia las 12:30-14:30) tiene tradicionalmente un primo, un secondo con contorno y fruta, pero hoy muchos toman un piatto unico. La cena en casa (hacia las 19:30-21:30) suele ser un segundo con guarnición, y la merenda es un tentempié entre comidas. Pedir un capuchino después de comer te delata como extranjero, y la pasta nunca se sirve en el mismo plato que la carne. Hay más de 300 formas de pasta, a menudo regionales, como las orecchiette o los bigoli."
+      },
+      "examples": [
+        {
+          "it": "A colazione prendo un cappuccino e una brioche.",
+          "en": "For breakfast I have a cappuccino and a brioche.",
+          "ru": "На завтрак я беру капучино и бриошь.",
+          "es": "Para desayunar tomo un capuchino y un bollo."
+        },
+        {
+          "it": "A pranzo mangio spesso un piatto unico.",
+          "en": "At lunch I often eat a one-course meal.",
+          "ru": "На обед я часто ем одно блюдо.",
+          "es": "En la comida tomo a menudo un plato único."
+        },
+        {
+          "it": "In Puglia mangiano le orecchiette.",
+          "en": "In Apulia they eat orecchiette.",
+          "ru": "В Апулии едят орекьетте.",
+          "es": "En Apulia comen orecchiette."
+        },
+        {
+          "it": "Quando ho fretta, prendo un panino o un pezzo di pizza.",
+          "en": "When I'm in a hurry, I have a sandwich or a slice of pizza.",
+          "ru": "Когда я тороплюсь, беру бутерброд или кусок пиццы.",
+          "es": "Cuando tengo prisa, me tomo un bocadillo o un trozo de pizza."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L9-7-P01",
+      "it": "Ti piace la carne?",
+      "en": "Do you like meat?",
+      "ru": "Тебе нравится мясо?",
+      "es": "¿Te gusta la carne?",
+      "function": {
+        "en": "asking about likes (informal)",
+        "ru": "спросить о вкусах (неофициально)",
+        "es": "preguntar por los gustos (informal)"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L9-7-P02",
+      "it": "Le piace la carne? — Sì, mi piace molto. E a Lei?",
+      "en": "Do you like meat? — Yes, I like it a lot. And you?",
+      "ru": "Вам нравится мясо? — Да, очень. А вам?",
+      "es": "¿Le gusta la carne? — Sí, me gusta mucho. ¿Y a usted?",
+      "function": {
+        "en": "asking about likes and returning the question (formal)",
+        "ru": "спросить о вкусах и вернуть вопрос (официально)",
+        "es": "preguntar por los gustos y devolver la pregunta (formal)"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L9-7-P03",
+      "it": "Anche a me. / A me, invece, no.",
+      "en": "So do I. / I don't, actually.",
+      "ru": "Мне тоже. / А мне нет.",
+      "es": "A mí también. / A mí, en cambio, no.",
+      "function": {
+        "en": "agreeing / disagreeing with a liking",
+        "ru": "согласиться / не согласиться о том, что нравится",
+        "es": "coincidir o no en un gusto"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-7-P04",
+      "it": "Neanche a me. / A me, invece, sì.",
+      "en": "Neither do I. / I do, actually.",
+      "ru": "Мне тоже нет. / А мне, наоборот, нравится.",
+      "es": "A mí tampoco. / A mí, en cambio, sí.",
+      "function": {
+        "en": "agreeing / disagreeing with a dislike",
+        "ru": "согласиться / не согласиться о том, что не нравится",
+        "es": "coincidir o no en algo que no gusta"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-7-P05",
+      "it": "Ami la cucina italiana? — Sì, e tu?",
+      "en": "Do you love Italian cooking? — Yes, and you?",
+      "ru": "Ты любишь итальянскую кухню? — Да, а ты?",
+      "es": "¿Te encanta la cocina italiana? — Sí, ¿y tú?",
+      "function": {
+        "en": "asking about tastes with amare",
+        "ru": "спросить о вкусах с помощью amare",
+        "es": "preguntar por los gustos con amare"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L9-7-P06",
+      "it": "Anch'io. / Io, invece, no.",
+      "en": "Me too. / I don't, actually.",
+      "ru": "Я тоже. / А я нет.",
+      "es": "Yo también. / Yo, en cambio, no.",
+      "function": {
+        "en": "agreeing / disagreeing with subject pronouns",
+        "ru": "согласиться / не согласиться с личными местоимениями",
+        "es": "estar o no de acuerdo con pronombres sujeto"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-7-P07",
+      "it": "Dov'è il pepe?",
+      "en": "Where is the pepper?",
+      "ru": "Где перец?",
+      "es": "¿Dónde está la pimienta?",
+      "function": {
+        "en": "asking where something is",
+        "ru": "спросить, где что-то находится",
+        "es": "preguntar dónde está algo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-7-P08",
+      "it": "È accanto al sale.",
+      "en": "It's next to the salt.",
+      "ru": "Рядом с солью.",
+      "es": "Está al lado de la sal.",
+      "function": {
+        "en": "saying where something is",
+        "ru": "сказать, где что-то находится",
+        "es": "decir dónde está algo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-7-P09",
+      "it": "Scusi, questo tavolo è occupato?",
+      "en": "Excuse me, is this table taken?",
+      "ru": "Извините, этот столик занят?",
+      "es": "Perdone, ¿esta mesa está ocupada?",
+      "function": {
+        "en": "checking if a table is free",
+        "ru": "проверить, свободен ли столик",
+        "es": "comprobar si una mesa está libre"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L9-7-P10",
+      "it": "Bisogna chiedere i conti separati.",
+      "en": "You have to ask for separate bills.",
+      "ru": "Нужно попросить раздельные счета.",
+      "es": "Hay que pedir cuentas separadas.",
+      "function": {
+        "en": "explaining how to pay separately",
+        "ru": "объяснить, как платить отдельно",
+        "es": "explicar cómo pagar por separado"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-7-P11",
+      "it": "La mancia è obbligatoria?",
+      "en": "Is the tip compulsory?",
+      "ru": "Чаевые обязательны?",
+      "es": "¿La propina es obligatoria?",
+      "function": {
+        "en": "asking about tipping",
+        "ru": "спросить о чаевых",
+        "es": "preguntar por la propina"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-7-P12",
+      "it": "Puoi consigliarmi qualche posto?",
+      "en": "Can you recommend some places to me?",
+      "ru": "Можешь посоветовать мне какие-нибудь места?",
+      "es": "¿Puedes recomendarme algún sitio?",
+      "function": {
+        "en": "asking someone to recommend a place",
+        "ru": "попросить посоветовать место",
+        "es": "pedir que te recomienden un sitio"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L9-7-P13",
+      "it": "Posso telefonare per prenotare, se vuoi.",
+      "en": "I can phone to book, if you want.",
+      "ru": "Я могу позвонить и забронировать, если хочешь.",
+      "es": "Puedo llamar para reservar, si quieres.",
+      "function": {
+        "en": "offering to book",
+        "ru": "предложить забронировать",
+        "es": "ofrecerse a reservar"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L9-7-P14",
+      "it": "Ti porto fuori a cena.",
+      "en": "I'm taking you out to dinner.",
+      "ru": "Я веду тебя ужинать в ресторан.",
+      "es": "Te invito a cenar fuera.",
+      "function": {
+        "en": "inviting someone out to dinner",
+        "ru": "пригласить на ужин",
+        "es": "invitar a alguien a cenar fuera"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L9-7-P15",
+      "it": "Mi sento bene quando...",
+      "en": "I feel good when...",
+      "ru": "Мне хорошо, когда...",
+      "es": "Me siento bien cuando...",
+      "function": {
+        "en": "talking about what makes you feel good",
+        "ru": "рассказать, от чего тебе хорошо",
+        "es": "hablar de lo que te hace sentir bien"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-7-P16",
+      "it": "E come funziona nel Paese dove vivi?",
+      "en": "And how does it work in the country where you live?",
+      "ru": "А как это устроено в стране, где ты живёшь?",
+      "es": "¿Y cómo funciona en el país donde vives?",
+      "function": {
+        "en": "asking about customs in another country",
+        "ru": "спросить об обычаях в другой стране",
+        "es": "preguntar por las costumbres de otro país"
+      },
+      "register": "informal"
+    }
+  ],
+  "classroom_instructions": [
+    {
+      "it": "Scegli un argomento e continua.",
+      "en": "Choose a topic and continue.",
+      "ru": "Выберите тему и продолжите.",
+      "es": "Elige un tema y continúa."
+    },
+    {
+      "it": "Segui il modello.",
+      "en": "Follow the model.",
+      "ru": "Действуйте по образцу.",
+      "es": "Sigue el modelo."
+    },
+    {
+      "it": "Indica le affermazioni corrette.",
+      "en": "Tick the correct statements.",
+      "ru": "Отметьте правильные утверждения.",
+      "es": "Señala las afirmaciones correctas."
+    },
+    {
+      "it": "Leggi e rispondi.",
+      "en": "Read and answer.",
+      "ru": "Прочитайте и ответьте.",
+      "es": "Lee y responde."
+    },
+    {
+      "it": "Osserva e rispondi.",
+      "en": "Look and answer.",
+      "ru": "Посмотрите и ответьте.",
+      "es": "Observa y responde."
+    },
+    {
+      "it": "Abbina. Attenzione all'intruso!",
+      "en": "Match. Watch out for the odd one out!",
+      "ru": "Соотнесите. Осторожно, есть лишнее!",
+      "es": "Relaciona. ¡Cuidado con el intruso!"
+    },
+    {
+      "it": "Metti in ordine. Comincia dalla parola in blu.",
+      "en": "Put in order. Start with the word in blue.",
+      "ru": "Расставьте по порядку. Начните со слова, выделенного синим.",
+      "es": "Ordena. Empieza por la palabra en azul."
+    },
+    {
+      "it": "Completa.",
+      "en": "Complete.",
+      "ru": "Дополните.",
+      "es": "Completa."
+    },
+    {
+      "it": "Abbina.",
+      "en": "Match.",
+      "ru": "Соотнесите.",
+      "es": "Relaciona."
+    },
+    {
+      "it": "Completa con potere o volere e il locale.",
+      "en": "Complete with potere or volere and the venue.",
+      "ru": "Дополните глаголом potere или volere и названием заведения.",
+      "es": "Completa con potere o volere y el local."
+    },
+    {
+      "it": "Soluzioni.",
+      "en": "Answer key.",
+      "ru": "Ответы.",
+      "es": "Soluciones."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "D-A1L9-7-01",
+      "title": "Dov'è il pepe?",
+      "register": "informal",
+      "context": {
+        "en": "Anna and Bruno are setting the table at home. Their friends are coming to dinner in half an hour.",
+        "ru": "Анна и Бруно накрывают на стол дома. Через полчаса к ним на ужин придут друзья.",
+        "es": "Anna y Bruno ponen la mesa en casa. Sus amigos vienen a cenar dentro de media hora."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Anna",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Bruno",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Bruno, gli ospiti arrivano fra mezz'ora! Mi aiuti a preparare la tavola?",
+          "en": "Bruno, the guests are arriving in half an hour! Will you help me set the table?",
+          "ru": "Бруно, гости придут через полчаса! Поможешь мне накрыть на стол?",
+          "es": "Bruno, ¡los invitados llegan dentro de media hora! ¿Me ayudas a poner la mesa?"
+        },
+        {
+          "speaker": "B",
+          "it": "Certo. Dove metto le forchette?",
+          "en": "Of course. Where do I put the forks?",
+          "ru": "Конечно. Куда класть вилки?",
+          "es": "Claro. ¿Dónde pongo los tenedores?"
+        },
+        {
+          "speaker": "A",
+          "it": "A sinistra del piatto. Il coltello e il cucchiaio vanno a destra.",
+          "en": "To the left of the plate. The knife and the spoon go on the right.",
+          "ru": "Слева от тарелки. Нож и ложка — справа.",
+          "es": "A la izquierda del plato. El cuchillo y la cuchara van a la derecha."
+        },
+        {
+          "speaker": "B",
+          "it": "E i bicchieri?",
+          "en": "And the glasses?",
+          "ru": "А бокалы?",
+          "es": "¿Y los vasos?"
+        },
+        {
+          "speaker": "A",
+          "it": "Davanti al piatto, un po' a destra. Il tovagliolo, invece, va sotto la forchetta.",
+          "en": "In front of the plate, a little to the right. The napkin, though, goes under the fork.",
+          "ru": "Перед тарелкой, чуть правее. А салфетку — под вилку.",
+          "es": "Delante del plato, un poco a la derecha. La servilleta, en cambio, va debajo del tenedor."
+        },
+        {
+          "speaker": "B",
+          "it": "Fatto! E il pane?",
+          "en": "Done! And the bread?",
+          "ru": "Готово! А хлеб?",
+          "es": "¡Hecho! ¿Y el pan?"
+        },
+        {
+          "speaker": "A",
+          "it": "Il pane è dentro al cestino, sopra il frigorifero. Al centro del tavolo, per favore.",
+          "en": "The bread is in the basket, on top of the fridge. In the middle of the table, please.",
+          "ru": "Хлеб в корзинке на холодильнике. Поставь его в центр стола, пожалуйста.",
+          "es": "El pan está dentro de la cesta, encima de la nevera. En el centro de la mesa, por favor."
+        },
+        {
+          "speaker": "B",
+          "it": "Anna, dov'è il pepe?",
+          "en": "Anna, where is the pepper?",
+          "ru": "Анна, где перец?",
+          "es": "Anna, ¿dónde está la pimienta?"
+        },
+        {
+          "speaker": "A",
+          "it": "Accanto al sale, vicino alla bottiglia dell'olio.",
+          "en": "Next to the salt, near the bottle of oil.",
+          "ru": "Рядом с солью, возле бутылки с маслом.",
+          "es": "Al lado de la sal, cerca de la botella de aceite."
+        },
+        {
+          "speaker": "B",
+          "it": "Ah, sì, ecco il pepe! Ma il sugo è piccante?",
+          "en": "Ah, yes, here's the pepper! But is the sauce spicy?",
+          "ru": "А, вот он, перец! А соус острый?",
+          "es": "¡Ah, sí, aquí está la pimienta! Pero ¿la salsa pica?"
+        },
+        {
+          "speaker": "A",
+          "it": "Un po'. Perché?",
+          "en": "A bit. Why?",
+          "ru": "Немного. А что?",
+          "es": "Un poco. ¿Por qué?"
+        },
+        {
+          "speaker": "B",
+          "it": "A Giorgio non piacciono per niente i piatti piccanti.",
+          "en": "Giorgio doesn't like spicy dishes at all.",
+          "ru": "Джорджо совсем не любит острое.",
+          "es": "A Giorgio no le gustan nada los platos picantes."
+        },
+        {
+          "speaker": "A",
+          "it": "Ah, è vero! Allora per lui c'è anche la pasta al pomodoro, senza pepe.",
+          "en": "Ah, that's true! Then for him there's also pasta with tomato sauce, without pepper.",
+          "ru": "А, точно! Тогда для него есть ещё паста с томатным соусом, без перца.",
+          "es": "¡Ah, es verdad! Entonces para él también hay pasta con tomate, sin pimienta."
+        },
+        {
+          "speaker": "B",
+          "it": "Perfetto. E il dolce?",
+          "en": "Perfect. And dessert?",
+          "ru": "Отлично. А десерт?",
+          "es": "Perfecto. ¿Y el postre?"
+        },
+        {
+          "speaker": "A",
+          "it": "Il tiramisù è nel frigorifero, ma è per gli ospiti!",
+          "en": "The tiramisu is in the fridge, but it's for the guests!",
+          "ru": "Тирамису в холодильнике, но оно для гостей!",
+          "es": "El tiramisú está en la nevera, ¡pero es para los invitados!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask where the pepper is.",
+            "ru": "Спросите, где перец.",
+            "es": "Pregunta dónde está la pimienta."
+          },
+          "expected_it": "Dov'è il pepe?",
+          "accepted_it": [
+            "Dov'è il pepe?",
+            "Anna, dov'è il pepe?",
+            "Scusa, dov'è il pepe?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that the pepper is next to the salt.",
+            "ru": "Скажите, что перец рядом с солью.",
+            "es": "Di que la pimienta está al lado de la sal."
+          },
+          "expected_it": "Il pepe è accanto al sale.",
+          "accepted_it": [
+            "Il pepe è accanto al sale.",
+            "È accanto al sale.",
+            "Il pepe è vicino al sale."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that the fork goes to the left of the plate.",
+            "ru": "Скажите, что вилка лежит слева от тарелки.",
+            "es": "Di que el tenedor va a la izquierda del plato."
+          },
+          "expected_it": "La forchetta va a sinistra del piatto.",
+          "accepted_it": [
+            "La forchetta va a sinistra del piatto.",
+            "La forchetta è a sinistra del piatto.",
+            "A sinistra del piatto."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L9-7-02",
+      "title": "Conti separati",
+      "register": "neutral",
+      "context": {
+        "en": "Carla takes her friend Emma, who is visiting Italy, to a trattoria. At the end of the meal Emma asks about bread, the cover charge and tips.",
+        "ru": "Карла приводит в тратторию свою подругу Эмму, которая приехала в Италию. В конце обеда Эмма спрашивает о хлебе, плате за обслуживание и чаевых.",
+        "es": "Carla lleva a su amiga Emma, que está de visita en Italia, a una trattoria. Al final de la comida, Emma pregunta por el pan, el cubierto y la propina."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Carla",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Emma",
+          "gender": "female"
+        },
+        {
+          "id": "C",
+          "name": "Paolo",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "B",
+          "it": "Carla, il pane è gratis?",
+          "en": "Carla, is the bread free?",
+          "ru": "Карла, хлеб бесплатный?",
+          "es": "Carla, ¿el pan es gratis?"
+        },
+        {
+          "speaker": "A",
+          "it": "Non proprio. In Italia il pane arriva sempre, ma c'è il coperto.",
+          "en": "Not exactly. In Italy bread always comes, but there's the cover charge.",
+          "ru": "Не совсем. В Италии хлеб приносят всегда, но есть «коперто».",
+          "es": "No exactamente. En Italia el pan llega siempre, pero se paga el cubierto."
+        },
+        {
+          "speaker": "B",
+          "it": "Il coperto? Che cos'è?",
+          "en": "The cover charge? What's that?",
+          "ru": "«Коперто»? Что это?",
+          "es": "¿El cubierto? ¿Qué es eso?"
+        },
+        {
+          "speaker": "A",
+          "it": "È un prezzo fisso per il pane e il tavolo: di solito due o tre euro a persona.",
+          "en": "It's a fixed price for the bread and the table: usually two or three euros per person.",
+          "ru": "Это фиксированная плата за хлеб и сервировку: обычно два-три евро с человека.",
+          "es": "Es un precio fijo por el pan y la mesa: normalmente dos o tres euros por persona."
+        },
+        {
+          "speaker": "B",
+          "it": "Ah, adesso è chiaro.",
+          "en": "Ah, now it's clear.",
+          "ru": "А, теперь понятно.",
+          "es": "Ah, ahora está claro."
+        },
+        {
+          "speaker": "C",
+          "it": "Tutto bene, signore? Volete un dolce o un caffè?",
+          "en": "Is everything all right, ladies? Would you like a dessert or a coffee?",
+          "ru": "Всё в порядке? Хотите десерт или кофе?",
+          "es": "¿Todo bien, señoras? ¿Quieren un postre o un café?"
+        },
+        {
+          "speaker": "B",
+          "it": "Per me un cappuccino, per favore.",
+          "en": "A cappuccino for me, please.",
+          "ru": "Мне капучино, пожалуйста.",
+          "es": "Para mí un capuchino, por favor."
+        },
+        {
+          "speaker": "A",
+          "it": "Emma, un cappuccino dopo pranzo? Gli italiani bevono il cappuccino solo a colazione!",
+          "en": "Emma, a cappuccino after lunch? Italians only drink cappuccino at breakfast!",
+          "ru": "Эмма, капучино после обеда? Итальянцы пьют капучино только на завтрак!",
+          "es": "Emma, ¿un capuchino después de comer? ¡Los italianos solo toman capuchino en el desayuno!"
+        },
+        {
+          "speaker": "B",
+          "it": "Ma a me piace molto!",
+          "en": "But I really like it!",
+          "ru": "Но мне он очень нравится!",
+          "es": "¡Pero a mí me gusta mucho!"
+        },
+        {
+          "speaker": "A",
+          "it": "Va bene, va bene. Allora un cappuccino e un caffè. E poi il conto, per favore.",
+          "en": "All right, all right. A cappuccino and an espresso, then. And then the bill, please.",
+          "ru": "Ладно, ладно. Тогда капучино и эспрессо. А потом счёт, пожалуйста.",
+          "es": "Vale, vale. Entonces un capuchino y un café. Y luego la cuenta, por favor."
+        },
+        {
+          "speaker": "C",
+          "it": "Un conto unico?",
+          "en": "One bill?",
+          "ru": "Один общий счёт?",
+          "es": "¿Una sola cuenta?"
+        },
+        {
+          "speaker": "B",
+          "it": "Possiamo avere i conti separati?",
+          "en": "Can we have separate bills?",
+          "ru": "Можно нам раздельные счета?",
+          "es": "¿Podemos pagar por separado?"
+        },
+        {
+          "speaker": "C",
+          "it": "Certo, nessun problema.",
+          "en": "Of course, no problem.",
+          "ru": "Конечно, без проблем.",
+          "es": "Claro, ningún problema."
+        },
+        {
+          "speaker": "B",
+          "it": "E la mancia? È obbligatoria?",
+          "en": "And the tip? Is it compulsory?",
+          "ru": "А чаевые? Они обязательны?",
+          "es": "¿Y la propina? ¿Es obligatoria?"
+        },
+        {
+          "speaker": "A",
+          "it": "No, non è obbligatoria. Se vuoi, puoi lasciare qualche euro sul tavolo.",
+          "en": "No, it's not compulsory. If you want, you can leave a few euros on the table.",
+          "ru": "Нет, не обязательны. Если хочешь, можешь оставить несколько евро на столе.",
+          "es": "No, no es obligatoria. Si quieres, puedes dejar unos euros en la mesa."
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask whether the tip is compulsory.",
+            "ru": "Спросите, обязательны ли чаевые.",
+            "es": "Pregunta si la propina es obligatoria."
+          },
+          "expected_it": "La mancia è obbligatoria?",
+          "accepted_it": [
+            "La mancia è obbligatoria?",
+            "E la mancia? È obbligatoria?",
+            "È obbligatoria la mancia?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask the waiter for separate bills.",
+            "ru": "Попросите у официанта раздельные счета.",
+            "es": "Pide al camarero cuentas separadas."
+          },
+          "expected_it": "Possiamo avere i conti separati?",
+          "accepted_it": [
+            "Possiamo avere i conti separati?",
+            "Possiamo avere i conti separati, per favore?",
+            "I conti separati, per favore."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that you really like cappuccino.",
+            "ru": "Скажите, что вам очень нравится капучино.",
+            "es": "Di que te gusta mucho el capuchino."
+          },
+          "expected_it": "A me piace molto il cappuccino!",
+          "accepted_it": [
+            "A me piace molto il cappuccino!",
+            "Mi piace molto il cappuccino!",
+            "Ma a me piace molto!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L9-7-03",
+      "title": "Dove andiamo stasera?",
+      "register": "informal",
+      "context": {
+        "en": "Alice wants to celebrate her birthday out with friends. She asks Massimo to recommend a place in town.",
+        "ru": "Алиса хочет отметить день рождения с друзьями вне дома. Она просит Массимо посоветовать место в городе.",
+        "es": "Alice quiere celebrar su cumpleaños fuera con sus amigos. Pide a Massimo que le recomiende un sitio en la ciudad."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Alice",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Massimo",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Massimo, venerdì è il mio compleanno. Voglio fare una festa, ma non a casa.",
+          "en": "Massimo, Friday is my birthday. I want to have a party, but not at home.",
+          "ru": "Массимо, в пятницу мой день рождения. Я хочу устроить праздник, но не дома.",
+          "es": "Massimo, el viernes es mi cumpleaños. Quiero hacer una fiesta, pero no en casa."
+        },
+        {
+          "speaker": "B",
+          "it": "Bella idea! Che tipo di locale vuoi?",
+          "en": "Great idea! What kind of place do you want?",
+          "ru": "Отличная идея! Какое заведение ты хочешь?",
+          "es": "¡Buena idea! ¿Qué tipo de local quieres?"
+        },
+        {
+          "speaker": "A",
+          "it": "Non so. Puoi consigliarmi qualche posto?",
+          "en": "I don't know. Can you recommend some places?",
+          "ru": "Не знаю. Можешь посоветовать какие-нибудь места?",
+          "es": "No sé. ¿Puedes recomendarme algún sitio?"
+        },
+        {
+          "speaker": "B",
+          "it": "C'è una vineria nuova in piazza Garibaldi, accanto all'edicola. Lì possiamo fare l'aperitivo.",
+          "en": "There's a new wine bar in Piazza Garibaldi, next to the newsstand. We can have an aperitivo there.",
+          "ru": "На площади Гарибальди, рядом с газетным киоском, есть новый винный бар. Там можно выпить аперитив.",
+          "es": "Hay una vinoteca nueva en la plaza Garibaldi, al lado del quiosco. Allí podemos tomar el aperitivo."
+        },
+        {
+          "speaker": "A",
+          "it": "Mmm, ma io voglio anche cenare. E un ristorante di cucina tradizionale?",
+          "en": "Mmm, but I want to have dinner too. What about a restaurant with traditional cooking?",
+          "ru": "Ммм, но я хочу ещё и поужинать. А ресторан с традиционной кухней?",
+          "es": "Mmm, pero también quiero cenar. ¿Y un restaurante de cocina tradicional?"
+        },
+        {
+          "speaker": "B",
+          "it": "Allora \"Da Nonna Rosa\", di fronte alla stazione. È buono e non è caro.",
+          "en": "Then \"Da Nonna Rosa\", opposite the station. It's good and not expensive.",
+          "ru": "Тогда «Da Nonna Rosa», напротив вокзала. Там вкусно и недорого.",
+          "es": "Entonces «Da Nonna Rosa», enfrente de la estación. Es bueno y no es caro."
+        },
+        {
+          "speaker": "A",
+          "it": "È lontano dal centro?",
+          "en": "Is it far from the centre?",
+          "ru": "Это далеко от центра?",
+          "es": "¿Está lejos del centro?"
+        },
+        {
+          "speaker": "B",
+          "it": "No, è vicino, a dieci minuti a piedi. Ma Sara e Tommaso vogliono provare la cucina etnica.",
+          "en": "No, it's close, ten minutes on foot. But Sara and Tommaso want to try ethnic food.",
+          "ru": "Нет, близко, в десяти минутах пешком. Но Сара и Томмазо хотят попробовать этническую кухню.",
+          "es": "No, está cerca, a diez minutos a pie. Pero Sara y Tommaso quieren probar comida étnica."
+        },
+        {
+          "speaker": "A",
+          "it": "È la mia festa: decido io! E poi loro non possono mangiare piccante.",
+          "en": "It's my party: I decide! And anyway, they can't eat spicy food.",
+          "ru": "Это мой праздник: решаю я! И потом, им нельзя острое.",
+          "es": "Es mi fiesta: ¡decido yo! Y además, ellos no pueden comer picante."
+        },
+        {
+          "speaker": "B",
+          "it": "Hai ragione. Allora \"Da Nonna Rosa\". Posso telefonare per prenotare, se vuoi.",
+          "en": "You're right. \"Da Nonna Rosa\", then. I can phone to book, if you want.",
+          "ru": "Ты права. Тогда «Da Nonna Rosa». Я могу позвонить и забронировать, если хочешь.",
+          "es": "Tienes razón. Entonces «Da Nonna Rosa». Puedo llamar para reservar, si quieres."
+        },
+        {
+          "speaker": "A",
+          "it": "Grazie! Un tavolo per otto, venerdì alle otto e mezza.",
+          "en": "Thanks! A table for eight, Friday at half past eight.",
+          "ru": "Спасибо! Столик на восемь человек, в пятницу в полдевятого.",
+          "es": "¡Gracias! Una mesa para ocho, el viernes a las ocho y media."
+        },
+        {
+          "speaker": "B",
+          "it": "Perfetto. E dopo cena possiamo andare in vineria per un bicchiere di vino!",
+          "en": "Perfect. And after dinner we can go to the wine bar for a glass of wine!",
+          "ru": "Отлично. А после ужина можем зайти в винный бар на бокал вина!",
+          "es": "Perfecto. ¡Y después de cenar podemos ir a la vinoteca a tomar una copa de vino!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask your friend to recommend some places.",
+            "ru": "Попросите друга посоветовать какие-нибудь места.",
+            "es": "Pide a tu amigo que te recomiende algún sitio."
+          },
+          "expected_it": "Puoi consigliarmi qualche posto?",
+          "accepted_it": [
+            "Puoi consigliarmi qualche posto?",
+            "Mi puoi consigliare qualche posto?",
+            "Mi consigli qualche posto?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask whether the restaurant is far from the centre.",
+            "ru": "Спросите, далеко ли ресторан от центра.",
+            "es": "Pregunta si el restaurante está lejos del centro."
+          },
+          "expected_it": "È lontano dal centro?",
+          "accepted_it": [
+            "È lontano dal centro?",
+            "Il ristorante è lontano dal centro?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Offer to phone to book.",
+            "ru": "Предложите позвонить и забронировать.",
+            "es": "Ofrécete a llamar para reservar."
+          },
+          "expected_it": "Posso telefonare per prenotare, se vuoi.",
+          "accepted_it": [
+            "Posso telefonare per prenotare, se vuoi.",
+            "Se vuoi, posso telefonare per prenotare.",
+            "Posso prenotare io, se vuoi."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L9-7-01",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completa con la preposizione articolata giusta.",
+        "en": "Complete with the right articulated preposition.",
+        "ru": "Вставьте нужный слитный предлог.",
+        "es": "Completa con la preposición articulada correcta."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "La forchetta è a sinistra ___ piatto.",
+          "answer_it": "del",
+          "accepted_it": [
+            "del"
+          ]
+        },
+        {
+          "prompt_it": "Il coltello è accanto ___ cucchiaio.",
+          "answer_it": "al",
+          "accepted_it": [
+            "al"
+          ]
+        },
+        {
+          "prompt_it": "Il bar è di fronte ___ stazione.",
+          "answer_it": "alla",
+          "accepted_it": [
+            "alla"
+          ]
+        },
+        {
+          "prompt_it": "La farmacia è vicino ___ banca.",
+          "answer_it": "alla",
+          "accepted_it": [
+            "alla"
+          ]
+        },
+        {
+          "prompt_it": "Il cinema è lontano ___ centro.",
+          "answer_it": "dal",
+          "accepted_it": [
+            "dal"
+          ]
+        },
+        {
+          "prompt_it": "Lo zaino è fuori ___ tenda.",
+          "answer_it": "dalla",
+          "accepted_it": [
+            "dalla"
+          ]
+        },
+        {
+          "prompt_it": "Il gatto dorme dietro ___ divano.",
+          "answer_it": "al",
+          "accepted_it": [
+            "al"
+          ]
+        },
+        {
+          "prompt_it": "La fermata dell'autobus è davanti ___ ufficio postale.",
+          "answer_it": "all'",
+          "accepted_it": [
+            "all'"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L9-7-02",
+      "type": "match",
+      "instruction": {
+        "it": "Abbina le espressioni contrarie.",
+        "en": "Match the opposite expressions.",
+        "ru": "Соотнесите противоположные выражения.",
+        "es": "Relaciona las expresiones contrarias."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "left": "a destra di",
+          "right": "a sinistra di"
+        },
+        {
+          "left": "davanti a",
+          "right": "dietro a"
+        },
+        {
+          "left": "sopra",
+          "right": "sotto"
+        },
+        {
+          "left": "vicino a",
+          "right": "lontano da"
+        },
+        {
+          "left": "dentro a",
+          "right": "fuori da"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L9-7-03",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completa con potere o volere al presente.",
+        "en": "Complete with potere or volere in the present tense.",
+        "ru": "Вставьте potere или volere в настоящем времени.",
+        "es": "Completa con potere o volere en presente."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Per il mio compleanno ___ (io, volere) fare una festa.",
+          "answer_it": "voglio",
+          "accepted_it": [
+            "voglio"
+          ]
+        },
+        {
+          "prompt_it": "In questo locale ___ (noi, potere) anche ballare.",
+          "answer_it": "possiamo",
+          "accepted_it": [
+            "possiamo"
+          ]
+        },
+        {
+          "prompt_it": "Marco, ___ (tu, potere) consigliarmi qualche posto?",
+          "answer_it": "puoi",
+          "accepted_it": [
+            "puoi"
+          ]
+        },
+        {
+          "prompt_it": "Se ___ (tu, volere), telefono io per prenotare.",
+          "answer_it": "vuoi",
+          "accepted_it": [
+            "vuoi"
+          ]
+        },
+        {
+          "prompt_it": "I miei amici ___ (volere) provare la cucina etnica.",
+          "answer_it": "vogliono",
+          "accepted_it": [
+            "vogliono"
+          ]
+        },
+        {
+          "prompt_it": "Scusi, ___ (Lei, potere) portare il pepe?",
+          "answer_it": "può",
+          "accepted_it": [
+            "può"
+          ]
+        },
+        {
+          "prompt_it": "Ragazzi, ___ (voi, volere) fare l'aperitivo in vineria?",
+          "answer_it": "volete",
+          "accepted_it": [
+            "volete"
+          ]
+        },
+        {
+          "prompt_it": "In questa trattoria i clienti non ___ (potere) pagare con la carta.",
+          "answer_it": "possono",
+          "accepted_it": [
+            "possono"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L9-7-04",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Al ristorante in Italia: scegli l'affermazione corretta.",
+        "en": "At a restaurant in Italy: choose the correct statement.",
+        "ru": "В ресторане в Италии: выберите правильное утверждение.",
+        "es": "En un restaurante en Italia: elige la afirmación correcta."
+      },
+      "skill": "listening_free",
+      "items": [
+        {
+          "prompt_it": "Il pane ___",
+          "options": [
+            "arriva sul tavolo senza chiederlo",
+            "si ordina sempre a parte",
+            "non c'è mai"
+          ],
+          "answer_it": "arriva sul tavolo senza chiederlo"
+        },
+        {
+          "prompt_it": "Il coperto è ___",
+          "options": [
+            "un prezzo fisso per il pane e il tavolo",
+            "un tipo di primo",
+            "il vino della casa"
+          ],
+          "answer_it": "un prezzo fisso per il pane e il tavolo"
+        },
+        {
+          "prompt_it": "Per pagare ognuno il suo, bisogna chiedere ___",
+          "options": [
+            "il coperto",
+            "i conti separati",
+            "la mancia"
+          ],
+          "answer_it": "i conti separati"
+        },
+        {
+          "prompt_it": "La mancia ___",
+          "options": [
+            "è sempre del venti per cento",
+            "non è obbligatoria",
+            "è nel coperto"
+          ],
+          "answer_it": "non è obbligatoria"
+        },
+        {
+          "prompt_it": "Dopo pranzo un italiano di solito non beve ___",
+          "options": [
+            "il caffè",
+            "l'acqua",
+            "il cappuccino"
+          ],
+          "answer_it": "il cappuccino"
+        },
+        {
+          "prompt_it": "Se a un tavolo ci sono altre persone, ___",
+          "options": [
+            "cerchiamo un altro tavolo",
+            "chiediamo di mangiare con loro",
+            "è normale stare con loro"
+          ],
+          "answer_it": "cerchiamo un altro tavolo"
+        },
+        {
+          "prompt_it": "Di solito gli italiani cenano ___",
+          "options": [
+            "alle cinque",
+            "tra le sette e mezza e le nove e mezza",
+            "a mezzanotte"
+          ],
+          "answer_it": "tra le sette e mezza e le nove e mezza"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L9-7-05",
+      "type": "reorder",
+      "instruction": {
+        "it": "Metti in ordine le parole.",
+        "en": "Put the words in order.",
+        "ru": "Расставьте слова по порядку.",
+        "es": "Ordena las palabras."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "words": [
+            "sopra",
+            "è",
+            "il",
+            "l'olio",
+            "tavolo"
+          ],
+          "answer_it": "L'olio è sopra il tavolo."
+        },
+        {
+          "words": [
+            "sotto",
+            "il",
+            "tavolo",
+            "dorme",
+            "il",
+            "cane"
+          ],
+          "answer_it": "Il cane dorme sotto il tavolo."
+        },
+        {
+          "words": [
+            "fronte",
+            "il",
+            "bar",
+            "è",
+            "di",
+            "alla",
+            "stazione"
+          ],
+          "answer_it": "Il bar è di fronte alla stazione."
+        },
+        {
+          "words": [
+            "vicino",
+            "il",
+            "gatto",
+            "al",
+            "è",
+            "lampione"
+          ],
+          "answer_it": "Il gatto è vicino al lampione."
+        },
+        {
+          "words": [
+            "accanto",
+            "l'edicola",
+            "farmacia",
+            "è",
+            "alla"
+          ],
+          "answer_it": "L'edicola è accanto alla farmacia."
+        },
+        {
+          "words": [
+            "sono",
+            "gli",
+            "dentro",
+            "occhiali",
+            "la",
+            "borsa"
+          ],
+          "answer_it": "Gli occhiali sono dentro la borsa."
+        }
+      ]
+    },
+    {
+      "id": "E-A1L9-7-06",
+      "type": "match",
+      "instruction": {
+        "it": "Abbina il cibo al sapore.",
+        "en": "Match the food with its taste.",
+        "ru": "Соотнесите продукт с его вкусом.",
+        "es": "Relaciona el alimento con su sabor."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "left": "il limone",
+          "right": "aspro"
+        },
+        {
+          "left": "il peperoncino",
+          "right": "piccante"
+        },
+        {
+          "left": "il tiramisù",
+          "right": "dolce"
+        },
+        {
+          "left": "le patatine fritte",
+          "right": "salato"
+        },
+        {
+          "left": "il caffè senza zucchero",
+          "right": "amaro"
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L9-7-01",
+      "title": {
+        "it": "A tavola",
+        "en": "At the table",
+        "ru": "За столом",
+        "es": "A la mesa"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "Lunch break with an Italian friend who is curious about eating habits and restaurant customs in your country.",
+        "ru": "Обеденный перерыв с итальянским другом, которому интересны привычки в еде и ресторанные обычаи вашей страны.",
+        "es": "Pausa para comer con un amigo italiano que tiene curiosidad por los hábitos alimentarios y las costumbres de los restaurantes de tu país."
+      },
+      "ai_role": {
+        "name": "Lorenzo",
+        "gender": "male",
+        "description": {
+          "en": "A curious Italian friend who explains Italian customs (coperto, one bill, tips, meal times) and asks how things work in your country.",
+          "ru": "Любознательный итальянский друг, который рассказывает об итальянских обычаях (коперто, общий счёт, чаевые, время еды) и спрашивает, как это устроено у вас.",
+          "es": "Un amigo italiano curioso que explica las costumbres italianas (coperto, cuenta única, propina, horarios) y pregunta cómo funciona en tu país."
+        }
+      },
+      "learner_role": {
+        "en": "A learner comparing their country's habits with Italian ones.",
+        "ru": "Учащийся, который сравнивает привычки своей страны с итальянскими.",
+        "es": "Un estudiante que compara las costumbres de su país con las italianas."
+      },
+      "goals": [
+        {
+          "en": "Say at what time people eat lunch and dinner in your country",
+          "ru": "Сказать, во сколько у вас в стране обедают и ужинают",
+          "es": "Decir a qué hora se come y se cena en tu país"
+        },
+        {
+          "en": "Explain how many courses a normal meal has",
+          "ru": "Объяснить, из скольких блюд состоит обычный обед",
+          "es": "Explicar cuántos platos tiene una comida normal"
+        },
+        {
+          "en": "Say how the bill and the tip work",
+          "ru": "Рассказать, как устроены счёт и чаевые",
+          "es": "Decir cómo funcionan la cuenta y la propina"
+        }
+      ],
+      "target_vocabulary": [
+        "coperto",
+        "conto",
+        "conti separati",
+        "mancia",
+        "obbligatorio",
+        "pranzo",
+        "cena",
+        "portata"
+      ],
+      "target_structures": [
+        "Nel mio Paese...",
+        "Di solito pranziamo alle...",
+        "La mancia (non) è obbligatoria.",
+        "Bisogna chiedere..."
+      ],
+      "opening_it": "Lo sai che in Italia al ristorante c'è il coperto? E nel tuo Paese come funziona?",
+      "hints_it": [
+        "Nel mio Paese non c'è il coperto.",
+        "Di solito ceniamo alle...",
+        "La mancia è...",
+        "E in Italia?"
+      ]
+    },
+    {
+      "id": "S-A1L9-7-02",
+      "title": {
+        "it": "Le piace...?",
+        "en": "Do you like...?",
+        "ru": "Вам нравится...?",
+        "es": "¿Le gusta...?"
+      },
+      "register": "formal",
+      "setting": {
+        "en": "A business dinner. You are sitting next to a new Italian colleague you address with Lei, and you talk about food while you look at the menu.",
+        "ru": "Деловой ужин. Вы сидите рядом с новым итальянским коллегой, к которому обращаетесь на Lei, и говорите о еде, просматривая меню.",
+        "es": "Una cena de trabajo. Estás sentado al lado de un nuevo compañero italiano al que tratas de Lei y habláis de comida mientras miráis la carta."
+      },
+      "ai_role": {
+        "name": "Dottor Bassi",
+        "gender": "male",
+        "description": {
+          "en": "A polite colleague who asks about your tastes with Le piace...? and reacts to your answers.",
+          "ru": "Вежливый коллега, который спрашивает о ваших вкусах (Le piace...?) и реагирует на ответы.",
+          "es": "Un compañero educado que pregunta por tus gustos con Le piace...? y reacciona a tus respuestas."
+        }
+      },
+      "learner_role": {
+        "en": "A learner who answers about tastes, agrees or disagrees and returns the questions formally.",
+        "ru": "Учащийся, который отвечает о своих вкусах, соглашается или не соглашается и вежливо задаёт встречные вопросы.",
+        "es": "Un estudiante que habla de sus gustos, está o no de acuerdo y devuelve las preguntas en forma de cortesía."
+      },
+      "goals": [
+        {
+          "en": "Answer at least three questions about food you like or don't like",
+          "ru": "Ответить хотя бы на три вопроса о еде, которую любите или не любите",
+          "es": "Responder al menos a tres preguntas sobre comida que te gusta o no"
+        },
+        {
+          "en": "Return the question with E a Lei?",
+          "ru": "Задать встречный вопрос: E a Lei?",
+          "es": "Devolver la pregunta con E a Lei?"
+        },
+        {
+          "en": "Agree once and disagree once with invece",
+          "ru": "Один раз согласиться и один раз не согласиться с помощью invece",
+          "es": "Estar de acuerdo una vez y en desacuerdo otra con invece"
+        }
+      ],
+      "target_vocabulary": [
+        "piacere",
+        "amare",
+        "anche",
+        "neanche",
+        "invece",
+        "carne",
+        "pesce",
+        "piccante"
+      ],
+      "target_structures": [
+        "Sì, mi piace molto. E a Lei?",
+        "Anche a me.",
+        "Neanche a me.",
+        "A me, invece, sì / no.",
+        "Anch'io. / Io, invece, no."
+      ],
+      "opening_it": "Buonasera! Allora, vediamo il menù... Le piace la cucina piccante?",
+      "hints_it": [
+        "Sì, mi piace molto. E a Lei?",
+        "No, non mi piace per niente.",
+        "Anche a me.",
+        "A me, invece, no."
+      ]
+    }
+  ],
+  "verbs": [
+    "volere",
+    "potere",
+    "piacere",
+    "amare"
+  ]
+}

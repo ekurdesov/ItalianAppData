@@ -3,50 +3,130 @@
     "id": "A1-L1-4",
     "title": "Piacere!",
     "level": "A1",
+    "unit": 1,
+    "session": 4,
+    "unit_title": {
+      "it": "Piacere!",
+      "en": "Nice to meet you!",
+      "ru": "Приятно познакомиться!",
+      "es": "¡Mucho gusto!"
+    },
     "objectives": {
       "it": [
         "Ripasso: essere e chiamarsi",
-        "Comprensione orale: 'Scusi, Lei come si chiama?'",
+        "Comprensione orale: Scusi, Lei come si chiama?",
         "Attività comunicativa: presentarsi",
-        "Fonetica: lettera G"
+        "Pronuncia: la lettera G"
       ],
       "en": [
         "Review: essere and chiamarsi",
-        "Listening comprehension: 'Excuse me, what is your name?'",
-        "Communicative activity: introducing yourself",
-        "Phonetics: letter G"
+        "Listening: \"Scusi, Lei come si chiama?\"",
+        "Speaking activity: introducing yourself",
+        "Pronunciation: the letter G"
       ],
       "ru": [
         "Повторение: essere и chiamarsi",
-        "Аудирование: 'Scusi, Lei come si chiama?'",
+        "Аудирование: «Scusi, Lei come si chiama?»",
         "Коммуникативное задание: представиться",
-        "Фонетика: буква G"
+        "Произношение: буква G"
       ],
       "es": [
-        "Reseña: essere y chiamarsi",
-        "Comprensión auditiva: 'Disculpe, ¿cómo se llama?'",
+        "Repaso: essere y chiamarsi",
+        "Comprensión auditiva: «Scusi, Lei come si chiama?»",
         "Actividad comunicativa: presentarse",
-        "Fonética: letra G"
+        "Pronunciación: la letra G"
       ]
+    },
+    "order": 3,
+    "source": {
+      "deck": "L1-4",
+      "note": null
     }
   },
   "language_rules": [
     {
+      "id": "A1-L1-4-R01",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "Present tense of essere",
-        "ru": "Настоящее время глагола essere",
-        "es": "Tiempo presente de essere"
+        "en": "Review: essere (to be)",
+        "ru": "Повторение: глагол essere (быть)",
+        "es": "Repaso: el verbo essere (ser/estar)"
       },
       "description": {
-        "en": "The verb 'essere' is used to identify people and state who someone is.",
-        "ru": "Глагол «essere» используется для идентификации людей и обозначения того, кем кто-либо является.",
-        "es": "El verbo 'essere' se utiliza para identificar personas y decir quién es alguien."
+        "en": "Use essere to say who someone is, where they are from, what they do and what they are like. The adjective after essere agrees with the person: Marco è simpatico, Giulia è simpatica. Remember: Lei (formal you) takes è, like lui and lei.",
+        "ru": "Глагол essere нужен, чтобы сказать, кто человек, откуда он, чем занимается и какой он. Прилагательное после essere согласуется с человеком: Marco è simpatico, Giulia è simpatica. Помните: с Lei (вежливое «вы») употребляется форма è, как с lui и lei.",
+        "es": "Con essere se dice quién es alguien, de dónde es, a qué se dedica y cómo es. El adjetivo después de essere concuerda con la persona: Marco è simpatico, Giulia è simpatica. Recuerda: Lei (usted) lleva è, igual que lui y lei."
       },
+      "table": {
+        "headers": [
+          "persona",
+          "essere"
+        ],
+        "rows": [
+          [
+            "io",
+            "sono"
+          ],
+          [
+            "tu",
+            "sei"
+          ],
+          [
+            "lui / lei / Lei",
+            "è"
+          ],
+          [
+            "noi",
+            "siamo"
+          ],
+          [
+            "voi",
+            "siete"
+          ],
+          [
+            "loro",
+            "sono"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Giulia è simpatica.",
+          "en": "Giulia is nice.",
+          "ru": "Джулия симпатичная.",
+          "es": "Giulia es simpática."
+        },
+        {
+          "it": "Tu sei insegnante d'italiano?",
+          "en": "Are you an Italian teacher?",
+          "ru": "Ты преподаватель итальянского?",
+          "es": "¿Eres profesor de italiano?",
+          "context": "informal"
+        },
+        {
+          "it": "Scusi, Lei è di Roma?",
+          "en": "Excuse me, are you from Rome?",
+          "ru": "Простите, вы из Рима?",
+          "es": "Perdone, ¿usted es de Roma?",
+          "context": "formal"
+        },
+        {
+          "it": "Voi siete italiani?",
+          "en": "Are you Italian? (to a group)",
+          "ru": "Вы итальянцы?",
+          "es": "¿Vosotros sois italianos?"
+        },
+        {
+          "it": "Noi siamo americani.",
+          "en": "We are American.",
+          "ru": "Мы американцы.",
+          "es": "Somos estadounidenses."
+        }
+      ],
       "conjugations": {
         "io": "sono",
         "tu": "sei",
@@ -57,21 +137,87 @@
       }
     },
     {
+      "id": "A1-L1-4-R02",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "Present tense of chiamarsi",
-        "ru": "Настоящее время глагола chiamarsi",
-        "es": "Tiempo presente de chiamarsi"
+        "en": "Review: chiamarsi, and Mi chiamo... = Sono...",
+        "ru": "Повторение: chiamarsi, и Mi chiamo... = Sono...",
+        "es": "Repaso: chiamarsi, y Mi chiamo... = Sono..."
       },
       "description": {
-        "en": "The reflexive verb 'chiamarsi' is used to ask and say names.",
-        "ru": "Возвратный глагол «chiamarsi» используется для того, чтобы спросить и сказать имя.",
-        "es": "El verbo reflexivo 'chiamarsi' se utiliza para preguntar y decir nombres."
+        "en": "Chiamarsi always needs its small pronoun before the verb: mi chiamo, ti chiami, si chiama, ci chiamiamo, vi chiamate, si chiamano. To give your name you can use chiamarsi or essere: \"Mi chiamo Carlo\" and \"Sono Carlo\" are both correct. Animals and things have names too: Il gatto si chiama Gigi.",
+        "ru": "Перед формой глагола chiamarsi всегда стоит маленькое местоимение: mi chiamo, ti chiami, si chiama, ci chiamiamo, vi chiamate, si chiamano. Чтобы назвать имя, можно использовать chiamarsi или essere: «Mi chiamo Carlo» и «Sono Carlo» — оба варианта правильные. Имена есть и у животных: Il gatto si chiama Gigi.",
+        "es": "Chiamarsi siempre necesita su pronombre delante del verbo: mi chiamo, ti chiami, si chiama, ci chiamiamo, vi chiamate, si chiamano. Para decir tu nombre puedes usar chiamarsi o essere: «Mi chiamo Carlo» y «Sono Carlo» son correctas. Los animales también tienen nombre: Il gatto si chiama Gigi."
       },
+      "table": {
+        "headers": [
+          "persona",
+          "chiamarsi"
+        ],
+        "rows": [
+          [
+            "io",
+            "mi chiamo"
+          ],
+          [
+            "tu",
+            "ti chiami"
+          ],
+          [
+            "lui / lei / Lei",
+            "si chiama"
+          ],
+          [
+            "noi",
+            "ci chiamiamo"
+          ],
+          [
+            "voi",
+            "vi chiamate"
+          ],
+          [
+            "loro",
+            "si chiamano"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Mi chiamo Carlo, piacere!",
+          "en": "My name is Carlo, nice to meet you!",
+          "ru": "Меня зовут Карло, очень приятно!",
+          "es": "Me llamo Carlo, ¡mucho gusto!"
+        },
+        {
+          "it": "Sono Carlo, piacere!",
+          "en": "I'm Carlo, nice to meet you!",
+          "ru": "Я Карло, очень приятно!",
+          "es": "Soy Carlo, ¡mucho gusto!"
+        },
+        {
+          "it": "Tu ti chiami Maria?",
+          "en": "Is your name Maria?",
+          "ru": "Тебя зовут Мария?",
+          "es": "¿Tú te llamas María?",
+          "context": "informal"
+        },
+        {
+          "it": "Il gatto si chiama Gigi.",
+          "en": "The cat's name is Gigi.",
+          "ru": "Кота зовут Джиджи.",
+          "es": "El gato se llama Gigi."
+        },
+        {
+          "it": "Come vi chiamate, ragazzi?",
+          "en": "What are your names, guys?",
+          "ru": "Как вас зовут, ребята?",
+          "es": "¿Cómo os llamáis, chicos?"
+        }
+      ],
       "conjugations": {
         "io": "mi chiamo",
         "tu": "ti chiami",
@@ -82,1046 +228,1741 @@
       }
     },
     {
+      "id": "A1-L1-4-R03",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "First name and surname: il mio nome, il mio cognome",
+        "ru": "Имя и фамилия: il mio nome, il mio cognome",
+        "es": "Nombre y apellido: il mio nome, il mio cognome"
+      },
+      "description": {
+        "en": "Italians often ask for the first name and the surname separately: \"Come ti chiami? E di cognome?\". To answer, say \"Il mio nome è...\" and \"Il mio cognome è...\". To ask back, say \"E il tuo?\" to a friend and \"E il Suo?\" (with a capital S) in formal situations. Then you can ask how it is spelled.",
+        "ru": "Итальянцы часто спрашивают имя и фамилию отдельно: «Come ti chiami? E di cognome?». В ответ говорят «Il mio nome è...» и «Il mio cognome è...». Чтобы спросить в ответ, другу говорят «E il tuo?», а в официальной ситуации — «E il Suo?» (с большой буквы S). Потом можно спросить, как это пишется.",
+        "es": "Los italianos suelen preguntar el nombre y el apellido por separado: «Come ti chiami? E di cognome?». Para responder se dice «Il mio nome è...» e «Il mio cognome è...». Para preguntar al otro se dice «E il tuo?» a un amigo y «E il Suo?» (con S mayúscula) en situaciones formales. Después puedes preguntar cómo se escribe."
+      },
+      "table": {
+        "headers": [
+          "",
+          "informale (tu)",
+          "formale (Lei)"
+        ],
+        "rows": [
+          [
+            "chiedere il nome",
+            "Come ti chiami?",
+            "Come si chiama?"
+          ],
+          [
+            "chiedere il cognome",
+            "E di cognome?",
+            "E di cognome?"
+          ],
+          [
+            "chiedere di nuovo",
+            "E il tuo?",
+            "E il Suo?"
+          ],
+          [
+            "chiedere lo spelling",
+            "Come si scrive il tuo nome?",
+            "Come si scrive il Suo nome?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Come ti chiami? E di cognome?",
+          "en": "What's your name? And your surname?",
+          "ru": "Как тебя зовут? А фамилия?",
+          "es": "¿Cómo te llamas? ¿Y de apellido?",
+          "context": "informal"
+        },
+        {
+          "it": "Il mio nome è Laura, il mio cognome è Bianchi.",
+          "en": "My first name is Laura, my surname is Bianchi.",
+          "ru": "Моё имя Лаура, моя фамилия Бьянки.",
+          "es": "Mi nombre es Laura y mi apellido es Bianchi."
+        },
+        {
+          "it": "Il mio cognome è Ferri. E il tuo?",
+          "en": "My surname is Ferri. And yours?",
+          "ru": "Моя фамилия Ферри. А твоя?",
+          "es": "Mi apellido es Ferri. ¿Y el tuyo?",
+          "context": "informal"
+        },
+        {
+          "it": "Come si scrive il Suo cognome?",
+          "en": "How do you spell your surname?",
+          "ru": "Как пишется ваша фамилия?",
+          "es": "¿Cómo se escribe su apellido?",
+          "context": "formal"
+        },
+        {
+          "it": "Come si scrive il tuo nome?",
+          "en": "How do you spell your name?",
+          "ru": "Как пишется твоё имя?",
+          "es": "¿Cómo se escribe tu nombre?",
+          "context": "informal"
+        }
+      ]
+    },
+    {
+      "id": "A1-L1-4-R04",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "Italian personal pronouns",
-        "ru": "Личные местоимения итальянского языка",
-        "es": "Pronombres personales italianos"
+        "en": "Pronoun and verb: tu or Lei?",
+        "ru": "Местоимение и глагол: tu или Lei?",
+        "es": "Pronombre y verbo: ¿tu o Lei?"
       },
       "description": {
-        "en": "The lesson reviews the core subject pronouns used with 'essere' and 'chiamarsi'.",
-        "ru": "В уроке повторяются основные местоимения-подлежащие, используемые с глаголами «essere» и «chiamarsi».",
-        "es": "La lección repasa los pronombres temáticos básicos utilizados con 'essere' y 'chiamarsi'."
+        "en": "The verb form tells you the person, so choose the pronoun that matches it: sei goes with tu, è with lui, lei or Lei. When you talk to a stranger, start with Scusi and use Lei; with a friend or classmate, use Scusa and tu. A common mistake is mixing them, as in \"Scusi, tu sei...?\".",
+        "ru": "Форма глагола показывает лицо, поэтому выбирайте местоимение, которое ей соответствует: sei — с tu, è — с lui, lei или Lei. С незнакомым человеком начинайте со Scusi и говорите Lei; с другом или одногруппником — Scusa и tu. Частая ошибка — смешивать их, например «Scusi, tu sei...?».",
+        "es": "La forma del verbo indica la persona, así que elige el pronombre que le corresponde: sei va con tu; è, con lui, lei o Lei. Con un desconocido empieza con Scusi y usa Lei; con un amigo o compañero, Scusa y tu. Un error frecuente es mezclarlos, como en «Scusi, tu sei...?»."
       },
       "examples": [
         {
-          "it": "io",
-          "en": "I",
-          "ru": "я",
-          "es": "yo"
+          "it": "Scusa, tu sei giapponese?",
+          "en": "Excuse me, are you Japanese?",
+          "ru": "Извини, ты японец?",
+          "es": "Perdona, ¿tú eres japonés?",
+          "context": "informal"
         },
         {
-          "it": "tu",
-          "en": "you (informal singular)",
-          "ru": "ты (неформально, ед. ч.)",
-          "es": "tú (singular informal)"
+          "it": "Scusi, Lei è di Roma?",
+          "en": "Excuse me, are you from Rome?",
+          "ru": "Простите, вы из Рима?",
+          "es": "Perdone, ¿usted es de Roma?",
+          "context": "formal"
         },
         {
-          "it": "lui / lei / Lei",
-          "en": "he / she / you (formal)",
-          "ru": "он / она / Вы (официально)",
-          "es": "él/ella/tú (formal)"
+          "it": "E tu? / E Lei?",
+          "en": "And you? (informal / formal)",
+          "ru": "А ты? / А вы?",
+          "es": "¿Y tú? / ¿Y usted?"
         },
         {
-          "it": "noi",
-          "en": "we",
-          "ru": "мы",
-          "es": "nosotros"
-        },
-        {
-          "it": "voi",
-          "en": "you (plural)",
-          "ru": "вы (множественное число)",
-          "es": "tú (plural)"
-        },
-        {
-          "it": "loro",
-          "en": "they",
-          "ru": "они",
-          "es": "ellos"
+          "it": "Loro sono argentini.",
+          "en": "They are Argentinian.",
+          "ru": "Они аргентинцы.",
+          "es": "Ellos son argentinos."
         }
       ]
     },
     {
+      "id": "A1-L1-4-R05",
       "category": {
-        "en": "Pragmatics",
-        "ru": "Прагматика",
-        "es": "Pragmática"
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
       },
       "rule": {
-        "en": "Asking and giving names: formal vs informal",
-        "ru": "Вопрос об имени и фамилии: официальный и разговорный стиль",
-        "es": "Preguntar y dar nombres: formal vs informal"
+        "en": "When you don't know a word",
+        "ru": "Когда вы не знаете слово",
+        "es": "Cuando no conoces una palabra"
       },
       "description": {
-        "en": "Italian distinguishes between informal 'tu' and formal 'Lei' when asking for someone's name and surname.",
-        "ru": "В итальянском языке различаются разговорная форма «tu» и официальная «Lei» при вопросе об имени и фамилии.",
-        "es": "El italiano distingue entre 'tu' informal y 'Lei' formal cuando se pregunta el nombre y apellido de alguien."
+        "en": "Italian has several ways to ask about meaning: Che cosa significa?, Cosa significa?, Che significa? and Cosa vuol dire? all mean \"What does it mean?\". To ask for a translation, say Come si traduce?. If you can't answer, say Non lo so! (I don't know) or Non ho capito (I didn't understand).",
+        "ru": "В итальянском есть несколько способов спросить о значении слова: Che cosa significa?, Cosa significa?, Che significa? и Cosa vuol dire? — все значат «Что это значит?». Чтобы попросить перевод, скажите Come si traduce?. Если не можете ответить, скажите Non lo so! (Не знаю) или Non ho capito (Я не понял(а)).",
+        "es": "En italiano hay varias formas de preguntar por el significado: Che cosa significa?, Cosa significa?, Che significa? y Cosa vuol dire? significan «¿Qué significa?». Para pedir una traducción, se dice Come si traduce?. Si no sabes responder, di Non lo so! (No lo sé) o Non ho capito (No he entendido)."
       },
       "examples": [
         {
-          "context": "informal",
-          "it": "Come ti chiami?",
-          "en": "What is your name?",
-          "ru": "Как тебя зовут?",
-          "es": "¿Cómo te llamas?"
+          "it": "Cosa vuol dire \"cognome\"?",
+          "en": "What does \"cognome\" mean?",
+          "ru": "Что значит «cognome»?",
+          "es": "¿Qué quiere decir «cognome»?"
         },
         {
-          "context": "formal",
-          "it": "Come si chiama?",
-          "en": "What is your name? (formal)",
-          "ru": "Как Вас зовут? (официально)",
-          "es": "¿Cómo te llamas? (formal)"
+          "it": "Come si traduce \"piacere\"?",
+          "en": "How do you translate \"piacere\"?",
+          "ru": "Как переводится «piacere»?",
+          "es": "¿Cómo se traduce «piacere»?"
         },
         {
-          "context": "informal",
-          "it": "E di cognome?",
-          "en": "And your surname?",
-          "ru": "А фамилия?",
-          "es": "¿Y tu apellido?"
+          "it": "Come si dice \"cat\" in italiano? – Gatto.",
+          "en": "How do you say \"cat\" in Italian? – Gatto.",
+          "ru": "Как по-итальянски «кошка»? – Gatto.",
+          "es": "¿Cómo se dice «gato» en italiano? – Gatto."
         },
         {
-          "context": "formal",
-          "it": "E il Suo?",
-          "en": "And yours? (formal)",
-          "ru": "А Ваша? (официально)",
-          "es": "¿Y el tuyo? (formal)"
+          "it": "Non lo so!",
+          "en": "I don't know!",
+          "ru": "Не знаю!",
+          "es": "¡No lo sé!"
         },
         {
-          "context": "statement",
-          "it": "Il mio nome è...",
-          "en": "My name is...",
-          "ru": "Моё имя — ...",
-          "es": "Mi nombre es..."
-        },
-        {
-          "context": "statement",
-          "it": "Il mio cognome è...",
-          "en": "My surname is...",
-          "ru": "Моя фамилия — ...",
-          "es": "Mi apellido es..."
+          "it": "Come? Puoi ripetere, per favore?",
+          "en": "Sorry? Can you repeat, please?",
+          "ru": "Что? Можешь повторить, пожалуйста?",
+          "es": "¿Cómo? ¿Puedes repetir, por favor?",
+          "context": "informal"
         }
       ]
     },
     {
+      "id": "A1-L1-4-R06",
       "category": {
-        "en": "Pragmatics",
-        "ru": "Прагматика",
-        "es": "Pragmática"
+        "en": "Pronunciation",
+        "ru": "Произношение",
+        "es": "Pronunciación"
       },
       "rule": {
-        "en": "Reacting during introductions",
-        "ru": "Реакция во время знакомства",
-        "es": "Reaccionar durante las presentaciones"
+        "en": "The letter G: hard [g] and soft [dʒ]",
+        "ru": "Буква G: твёрдое [г] и мягкое [дж]",
+        "es": "La letra G: dura [g] y suave [dʒ]"
       },
       "description": {
-        "en": "Standard formulas are used when meeting someone for the first time.",
-        "ru": "Стандартные формулы используются при знакомстве с кем-либо впервые.",
-        "es": "Se utilizan fórmulas estándar cuando se conoce a alguien por primera vez."
+        "en": "G works like C. Before a, o, u or a consonant it is hard [g], as in \"go\": gatto, grande. Before e and i it is soft [dʒ], as in \"gentle\": gente, Genova. Gh keeps the hard sound before e and i: spaghetti, dialoghi. Gi before a, o, u gives the soft sound, and the i is not pronounced: giorno, mangiare.",
+        "ru": "G ведёт себя так же, как C. Перед a, o, u и согласными она твёрдая [г]: gatto, grande. Перед e и i — мягкая [дж]: gente, Genova. Сочетание gh сохраняет твёрдый звук перед e и i: spaghetti, dialoghi. Gi перед a, o, u даёт мягкий звук, а i при этом не читается: giorno, mangiare.",
+        "es": "La G funciona como la C. Delante de a, o, u o de consonante es dura [g], como en «gato»: gatto, grande. Delante de e, i es suave [dʒ], como la «g» inglesa de «gentle» (no como la jota española): gente, Genova. Gh mantiene el sonido duro delante de e, i: spaghetti, dialoghi. Gi delante de a, o, u da el sonido suave y la i no se pronuncia: giorno, mangiare."
+      },
+      "table": {
+        "headers": [
+          "scrittura",
+          "suono",
+          "esempi"
+        ],
+        "rows": [
+          [
+            "ga, go, gu, g + consonante",
+            "[g]",
+            "gamba, agosto, regola, magro"
+          ],
+          [
+            "ge, gi",
+            "[dʒ]",
+            "girare, ginnastica, leggere, genitori"
+          ],
+          [
+            "ghe, ghi",
+            "[g]",
+            "ghetto, laghetto"
+          ],
+          [
+            "gia, gio, giu",
+            "[dʒ]",
+            "già, giusto, Giappone, giovane"
+          ]
+        ]
       },
       "examples": [
         {
-          "it": "Piacere di conoscerti.",
-          "en": "Nice to meet you. (informal)",
-          "ru": "Приятно познакомиться. (неформально)",
-          "es": "Encantado de conocerlo. (informal)"
+          "it": "gatto, gusto, grande",
+          "en": "cat, taste, big",
+          "ru": "кот, вкус, большой",
+          "es": "gato, gusto, grande"
         },
         {
-          "it": "Piacere di conoscerla.",
-          "en": "Nice to meet you. (formal)",
-          "ru": "Приятно познакомиться. (официально)",
-          "es": "Encantado de conocerlo. (formal)"
+          "it": "gente, Genova, oggi",
+          "en": "people, Genoa, today",
+          "ru": "люди, Генуя, сегодня",
+          "es": "gente, Génova, hoy"
         },
         {
-          "it": "Molto lieto/a.",
-          "en": "Very pleased.",
-          "ru": "Очень рад/рада.",
-          "es": "Muy contento."
+          "it": "spaghetti, laghi, Ungheria",
+          "en": "spaghetti, lakes, Hungary",
+          "ru": "спагетти, озёра, Венгрия",
+          "es": "espaguetis, lagos, Hungría"
         },
         {
-          "it": "Piacere.",
-          "en": "Pleasure.",
-          "ru": "Приятно.",
-          "es": "Placer."
-        },
-        {
-          "it": "Piacere mio.",
-          "en": "The pleasure is mine.",
-          "ru": "Мне приятно.",
-          "es": "El placer es mío."
-        },
-        {
-          "it": "Altrettanto.",
-          "en": "Likewise.",
-          "ru": "Взаимно.",
-          "es": "Asimismo."
+          "it": "giorno, viaggiare, formaggio",
+          "en": "day, to travel, cheese",
+          "ru": "день, путешествовать, сыр",
+          "es": "día, viajar, queso"
         }
       ]
     },
     {
+      "id": "A1-L1-4-R07",
       "category": {
-        "en": "Pragmatics",
-        "ru": "Прагматика",
-        "es": "Pragmática"
+        "en": "Pronunciation",
+        "ru": "Произношение",
+        "es": "Pronunciación"
       },
       "rule": {
-        "en": "Formal vs informal greetings",
-        "ru": "Официальные и разговорные приветствия",
-        "es": "Saludos formales versus informales"
+        "en": "Stress: piacere, conoscerti, conoscerLa",
+        "ru": "Ударение: piacere, conoscerti, conoscerLa",
+        "es": "El acento: piacere, conoscerti, conoscerLa"
       },
       "description": {
-        "en": "Greetings and leave-taking expressions vary by time of day and level of formality.",
-        "ru": "Приветствия и прощания меняются в зависимости от времени суток и степени официальности.",
-        "es": "Los saludos y las expresiones de despedida varían según la hora del día y el nivel de formalidad."
+        "en": "In \"Piacere di conoscerti\" the stress falls on co-NO-scer-ti, not on the end of the word; the same is true of co-NO-scer-La. In pia-CE-re the stress is on the second-to-last syllable. Learn the stress together with the word.",
+        "ru": "Во фразе «Piacere di conoscerti» ударение падает на co-NO-scer-ti, а не на конец слова; то же в co-NO-scer-La. В слове pia-CE-re ударение на предпоследнем слоге. Запоминайте ударение вместе со словом.",
+        "es": "En «Piacere di conoscerti» el acento cae en co-NO-scer-ti, no al final de la palabra; lo mismo ocurre en co-NO-scer-La. En pia-CE-re el acento está en la penúltima sílaba. Aprende el acento junto con la palabra."
       },
       "examples": [
         {
-          "context": "arrival informal",
-          "it": "Ciao!",
-          "en": "Hi!",
-          "ru": "Привет!",
-          "es": "¡Hola!"
+          "it": "Piacere di conoscerti!",
+          "en": "Nice to meet you!",
+          "ru": "Приятно познакомиться!",
+          "es": "¡Encantado de conocerte!",
+          "context": "informal"
         },
         {
-          "context": "arrival formal",
-          "it": "Buongiorno! / Buon dì!",
-          "en": "Good morning / good day!",
-          "ru": "Доброе утро / добрый день!",
-          "es": "¡Buenos días/buen día!"
+          "it": "Piacere di conoscerLa.",
+          "en": "Pleased to meet you.",
+          "ru": "Рад(а) с вами познакомиться.",
+          "es": "Encantado de conocerlo.",
+          "context": "formal"
         },
         {
-          "context": "arrival formal",
-          "it": "Buonasera!",
-          "en": "Good evening!",
-          "ru": "Добрый вечер!",
-          "es": "¡Buenas noches!"
-        },
-        {
-          "context": "arrival formal",
-          "it": "Salve!",
-          "en": "Hello!",
-          "ru": "Здравствуйте!",
-          "es": "¡Hola!"
-        },
-        {
-          "context": "departure formal",
-          "it": "ArrivederLa!",
-          "en": "Goodbye (formal)",
-          "ru": "До свидания (официально)",
-          "es": "Adiós (formal)"
-        },
-        {
-          "context": "departure",
-          "it": "Arrivederci!",
-          "en": "Goodbye",
-          "ru": "До свидания",
-          "es": "Adiós"
-        },
-        {
-          "context": "departure",
-          "it": "Buona giornata! / Buona serata!",
-          "en": "Have a nice day / evening!",
-          "ru": "Хорошего дня / хорошего вечера!",
-          "es": "¡Que tengas un buen día/tarde!"
+          "it": "Piacere!",
+          "en": "Nice to meet you!",
+          "ru": "Очень приятно!",
+          "es": "¡Mucho gusto!"
         }
       ]
     },
     {
+      "id": "A1-L1-4-R08",
       "category": {
-        "en": "Phonetics",
-        "ru": "Фонетика",
-        "es": "Fonética"
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
       },
       "rule": {
-        "en": "Pronunciation of letter G",
-        "ru": "Произношение буквы G",
-        "es": "Pronunciación de la letra G"
+        "en": "Your favourite Italian food",
+        "ru": "Ваша любимая итальянская еда",
+        "es": "Tu comida italiana favorita"
       },
       "description": {
-        "en": "The sound of 'g' changes according to the letters that follow it.",
-        "ru": "Звучание буквы «g» меняется в зависимости от следующих за ней букв.",
-        "es": "El sonido de la 'g' cambia según las letras que le siguen."
-      }
+        "en": "Italian food is famous all over the world, and many dishes are tied to a region: cannoli and arancini come from Sicily, bruschetta is toasted bread with tomato or garlic and olive oil, tiramisù is a dessert with coffee and mascarpone. Talking about food is an easy way to start a conversation in Italian.",
+        "ru": "Итальянская кухня известна во всём мире, и многие блюда связаны с определённым регионом: канноли и аранчини — из Сицилии, брускетта — поджаренный хлеб с помидорами или чесноком и оливковым маслом, тирамису — десерт с кофе и маскарпоне. Разговор о еде — простой способ начать беседу по-итальянски.",
+        "es": "La comida italiana es famosa en todo el mundo y muchos platos están ligados a una región: los cannoli y los arancini vienen de Sicilia, la bruschetta es pan tostado con tomate o ajo y aceite de oliva, y el tiramisú es un postre con café y mascarpone. Hablar de comida es una forma fácil de empezar una conversación en italiano."
+      },
+      "examples": [
+        {
+          "it": "Il mio cibo italiano preferito è la pizza. E il tuo?",
+          "en": "My favourite Italian food is pizza. And yours?",
+          "ru": "Моя любимая итальянская еда — пицца. А твоя?",
+          "es": "Mi comida italiana favorita es la pizza. ¿Y la tuya?"
+        },
+        {
+          "it": "Il mio cibo preferito è il tiramisù.",
+          "en": "My favourite food is tiramisu.",
+          "ru": "Моя любимая еда — тирамису.",
+          "es": "Mi comida favorita es el tiramisú."
+        },
+        {
+          "it": "l'arancino, il cannolo, la mozzarella, il prosciutto",
+          "en": "arancino, cannolo, mozzarella, prosciutto",
+          "ru": "аранчино, канноло, моцарелла, прошутто",
+          "es": "el arancino, el cannolo, la mozzarella, el jamón"
+        },
+        {
+          "it": "Secondo me la pizza è buonissima. Sei d'accordo?",
+          "en": "In my opinion pizza is delicious. Do you agree?",
+          "ru": "По-моему, пицца очень вкусная. Ты согласен (согласна)?",
+          "es": "Para mí, la pizza está buenísima. ¿Estás de acuerdo?"
+        }
+      ]
     }
   ],
   "flashcards": [
     {
-      "term": "sono",
-      "en": "I am; they are",
-      "ru": "я есть; они есть",
+      "id": "w_cibo",
+      "term": "il cibo",
+      "en": "food",
+      "ru": "еда, пища",
+      "es": "comida",
       "type": {
-        "en": "verb form",
-        "ru": "форма глагола",
-        "es": "forma verbal"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "Soy; ellos son"
+      "lemma": "cibo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "cibi",
+      "category": "food",
+      "example": {
+        "it": "Il cibo italiano è buonissimo.",
+        "en": "Italian food is delicious.",
+        "ru": "Итальянская еда очень вкусная.",
+        "es": "La comida italiana es buenísima."
+      }
     },
     {
-      "term": "sei",
-      "en": "you are",
-      "ru": "ты есть",
+      "id": "w_tiramisu",
+      "term": "il tiramisù",
+      "en": "tiramisu",
+      "ru": "тирамису",
+      "es": "tiramisú",
       "type": {
-        "en": "verb form",
-        "ru": "форма глагола",
-        "es": "forma verbal"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "eres"
+      "lemma": "tiramisù",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "tiramisù",
+      "category": "food",
+      "example": {
+        "it": "Per dolce prendo il tiramisù.",
+        "en": "For dessert I'll have the tiramisu.",
+        "ru": "На десерт я возьму тирамису.",
+        "es": "De postre tomo el tiramisú."
+      }
     },
     {
-      "term": "è",
-      "en": "he/she is; you are (formal)",
-      "ru": "он/она есть; Вы есть (официально)",
+      "id": "w_cannolo",
+      "term": "il cannolo",
+      "en": "cannolo (Sicilian filled pastry)",
+      "ru": "канноло (сицилийская трубочка с начинкой)",
+      "es": "cannoli (dulce siciliano relleno)",
       "type": {
-        "en": "verb form",
-        "ru": "форма глагола",
-        "es": "forma verbal"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "él/ella es; eres (formal)"
+      "lemma": "cannolo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "cannoli",
+      "category": "food",
+      "example": {
+        "it": "A Palermo mangio sempre un cannolo.",
+        "en": "In Palermo I always eat a cannolo.",
+        "ru": "В Палермо я всегда ем канноло.",
+        "es": "En Palermo siempre como un cannolo."
+      }
     },
     {
-      "term": "siamo",
-      "en": "we are",
-      "ru": "мы есть",
+      "id": "w_salame",
+      "term": "il salame",
+      "en": "salami",
+      "ru": "салями, колбаса",
+      "es": "salame",
       "type": {
-        "en": "verb form",
-        "ru": "форма глагола",
-        "es": "forma verbal"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "somos"
+      "lemma": "salame",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "salami",
+      "category": "food",
+      "example": {
+        "it": "Un panino con il salame, per favore.",
+        "en": "A salami sandwich, please.",
+        "ru": "Бутерброд с салями, пожалуйста.",
+        "es": "Un bocadillo de salame, por favor."
+      }
     },
     {
-      "term": "siete",
-      "en": "you all are",
-      "ru": "вы есть",
+      "id": "w_bruschetta",
+      "term": "la bruschetta",
+      "en": "bruschetta",
+      "ru": "брускетта",
+      "es": "bruschetta",
       "type": {
-        "en": "verb form",
-        "ru": "форма глагола",
-        "es": "forma verbal"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "todos ustedes lo son"
+      "lemma": "bruschetta",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "bruschette",
+      "category": "food",
+      "example": {
+        "it": "Come antipasto prendiamo la bruschetta.",
+        "en": "As a starter we'll have bruschetta.",
+        "ru": "На закуску мы возьмём брускетту.",
+        "es": "De entrante tomamos bruschetta."
+      }
     },
     {
-      "term": "mi chiamo",
-      "en": "my name is",
-      "ru": "меня зовут",
+      "id": "w_arancino",
+      "term": "l'arancino",
+      "en": "arancino (fried rice ball)",
+      "ru": "аранчино (жареный рисовый шарик)",
+      "es": "arancino (bola de arroz frita)",
       "type": {
-        "en": "verb form",
-        "ru": "форма глагола",
-        "es": "forma verbal"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "mi nombre es"
+      "lemma": "arancino",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "arancini",
+      "category": "food",
+      "example": {
+        "it": "L'arancino siciliano è delizioso.",
+        "en": "The Sicilian arancino is delicious.",
+        "ru": "Сицилийский аранчино очень вкусный.",
+        "es": "El arancino siciliano es delicioso."
+      }
     },
     {
-      "term": "ti chiami",
-      "en": "your name is; are you called",
-      "ru": "тебя зовут; как тебя зовут",
+      "id": "w_olio",
+      "term": "l'olio",
+      "en": "oil, olive oil",
+      "ru": "масло (растительное, оливковое)",
+      "es": "aceite",
       "type": {
-        "en": "verb form",
-        "ru": "форма глагола",
-        "es": "forma verbal"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "tu nombre es; ¿te llaman?"
+      "lemma": "olio",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "oli",
+      "category": "food",
+      "example": {
+        "it": "Metto un po' d'olio sull'insalata.",
+        "en": "I put a little oil on the salad.",
+        "ru": "Я добавляю немного масла в салат.",
+        "es": "Pongo un poco de aceite en la ensalada."
+      }
     },
     {
-      "term": "si chiama",
-      "en": "his/her name is; your name is (formal)",
-      "ru": "его/её зовут; Вас зовут (официально)",
+      "id": "w_mozzarella",
+      "term": "la mozzarella",
+      "en": "mozzarella",
+      "ru": "моцарелла",
+      "es": "mozzarella",
       "type": {
-        "en": "verb form",
-        "ru": "форма глагола",
-        "es": "forma verbal"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "su nombre es; tu nombre es (formal)"
+      "lemma": "mozzarella",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "mozzarelle",
+      "category": "food",
+      "example": {
+        "it": "La pizza con la mozzarella è buona.",
+        "en": "Pizza with mozzarella is good.",
+        "ru": "Пицца с моцареллой вкусная.",
+        "es": "La pizza con mozzarella está buena."
+      }
     },
     {
-      "term": "ci chiamiamo",
-      "en": "we are called",
-      "ru": "нас зовут",
+      "id": "w_prosciutto",
+      "term": "il prosciutto",
+      "en": "ham, prosciutto",
+      "ru": "ветчина, прошутто",
+      "es": "jamón",
       "type": {
-        "en": "verb form",
-        "ru": "форма глагола",
-        "es": "forma verbal"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "somos llamados"
+      "lemma": "prosciutto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "prosciutti",
+      "category": "food",
+      "example": {
+        "it": "Vorrei un etto di prosciutto.",
+        "en": "I'd like a hundred grams of ham.",
+        "ru": "Мне сто граммов ветчины, пожалуйста.",
+        "es": "Quisiera cien gramos de jamón."
+      }
     },
     {
-      "term": "vi chiamate",
-      "en": "you all are called",
-      "ru": "вас зовут",
+      "id": "w_spaghetti",
+      "term": "gli spaghetti",
+      "en": "spaghetti",
+      "ru": "спагетти",
+      "es": "espaguetis",
       "type": {
-        "en": "verb form",
-        "ru": "форма глагола",
-        "es": "forma verbal"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "todos ustedes son llamados"
+      "lemma": "spaghetti",
+      "pos": "noun",
+      "article": "gli",
+      "gender": "m",
+      "plural": "spaghetti",
+      "category": "food",
+      "example": {
+        "it": "Gli spaghetti sono pronti!",
+        "en": "The spaghetti is ready!",
+        "ru": "Спагетти готовы!",
+        "es": "¡Los espaguetis están listos!"
+      },
+      "note": "normally used in the plural"
     },
     {
-      "term": "si chiamano",
-      "en": "they are called",
-      "ru": "их зовут",
+      "id": "w_nome",
+      "term": "il nome",
+      "en": "name, first name; noun",
+      "ru": "имя; название; существительное",
+      "es": "nombre",
       "type": {
-        "en": "verb form",
-        "ru": "форма глагола",
-        "es": "forma verbal"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "ellos son llamados"
+      "lemma": "nome",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "nomi",
+      "category": "people",
+      "example": {
+        "it": "Qual è il tuo nome?",
+        "en": "What's your name?",
+        "ru": "Как твоё имя?",
+        "es": "¿Cuál es tu nombre?"
+      }
     },
     {
-      "term": "io",
-      "en": "I",
-      "ru": "я",
+      "id": "w_cognome",
+      "term": "il cognome",
+      "en": "surname, last name",
+      "ru": "фамилия",
+      "es": "apellido",
       "type": {
-        "en": "pronoun",
-        "ru": "местоимение",
-        "es": "pronombre"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "yo"
+      "lemma": "cognome",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "cognomi",
+      "category": "people",
+      "example": {
+        "it": "Il mio cognome è Rossi.",
+        "en": "My surname is Rossi.",
+        "ru": "Моя фамилия Росси.",
+        "es": "Mi apellido es Rossi."
+      }
     },
     {
-      "term": "tu",
-      "en": "you (informal singular)",
-      "ru": "ты (неформально, ед. ч.)",
+      "id": "w_simpatico",
+      "term": "simpatico",
+      "en": "nice, friendly, likeable",
+      "ru": "симпатичный, приятный, милый",
+      "es": "simpático",
       "type": {
-        "en": "pronoun",
-        "ru": "местоимение",
-        "es": "pronombre"
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
       },
-      "es": "tú (singular informal)"
+      "lemma": "simpatico",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "character",
+      "example": {
+        "it": "Il mio vicino è molto simpatico.",
+        "en": "My neighbour is very nice.",
+        "ru": "Мой сосед очень приятный.",
+        "es": "Mi vecino es muy simpático."
+      }
     },
     {
-      "term": "Lei",
-      "en": "you (formal)",
-      "ru": "Вы (официально)",
+      "id": "w_amico",
+      "term": "l'amico",
+      "en": "friend (male)",
+      "ru": "друг",
+      "es": "amigo",
       "type": {
-        "en": "pronoun",
-        "ru": "местоимение",
-        "es": "pronombre"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "tú (formal)"
+      "lemma": "amico",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "amici",
+      "category": "people",
+      "example": {
+        "it": "Marco è il mio migliore amico.",
+        "en": "Marco is my best friend.",
+        "ru": "Марко — мой лучший друг.",
+        "es": "Marco es mi mejor amigo."
+      }
     },
     {
-      "term": "lui",
-      "en": "he",
-      "ru": "он",
+      "id": "w_compagno_di_scuola",
+      "term": "il compagno di scuola",
+      "en": "schoolmate",
+      "ru": "одноклассник",
+      "es": "compañero de escuela",
       "type": {
-        "en": "pronoun",
-        "ru": "местоимение",
-        "es": "pronombre"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "él"
+      "lemma": "compagno di scuola",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "compagni di scuola",
+      "category": "school_classroom",
+      "example": {
+        "it": "Lui è un mio compagno di scuola.",
+        "en": "He's a schoolmate of mine.",
+        "ru": "Он мой одноклассник.",
+        "es": "Él es un compañero de escuela."
+      },
+      "note": "feminine: la compagna di scuola"
     },
     {
-      "term": "lei",
-      "en": "she",
-      "ru": "она",
+      "id": "w_gatto",
+      "term": "il gatto",
+      "en": "cat",
+      "ru": "кот, кошка",
+      "es": "gato",
       "type": {
-        "en": "pronoun",
-        "ru": "местоимение",
-        "es": "pronombre"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "ella"
+      "lemma": "gatto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "gatti",
+      "category": "other",
+      "example": {
+        "it": "Il mio gatto dorme sul divano.",
+        "en": "My cat sleeps on the sofa.",
+        "ru": "Мой кот спит на диване.",
+        "es": "Mi gato duerme en el sofá."
+      }
     },
     {
-      "term": "noi",
-      "en": "we",
-      "ru": "мы",
+      "id": "w_cane",
+      "term": "il cane",
+      "en": "dog",
+      "ru": "собака",
+      "es": "perro",
       "type": {
-        "en": "pronoun",
-        "ru": "местоимение",
-        "es": "pronombre"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "nosotros"
+      "lemma": "cane",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "cani",
+      "category": "other",
+      "example": {
+        "it": "Ho un cane piccolo e nero.",
+        "en": "I have a small black dog.",
+        "ru": "У меня маленькая чёрная собака.",
+        "es": "Tengo un perro pequeño y negro."
+      }
     },
     {
-      "term": "voi",
-      "en": "you (plural)",
-      "ru": "вы (множественное число)",
+      "id": "w_italiano_adje",
+      "term": "italiano",
+      "en": "Italian",
+      "ru": "итальянский",
+      "es": "italiano",
       "type": {
-        "en": "pronoun",
-        "ru": "местоимение",
-        "es": "pronombre"
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
       },
-      "es": "tú (plural)"
+      "lemma": "italiano",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Mia moglie è italiana.",
+        "en": "My wife is Italian.",
+        "ru": "Моя жена итальянка.",
+        "es": "Mi esposa es italiana."
+      }
     },
     {
-      "term": "loro",
-      "en": "they",
-      "ru": "они",
+      "id": "w_giapponese",
+      "term": "giapponese",
+      "en": "Japanese",
+      "ru": "японский",
+      "es": "japonés",
       "type": {
-        "en": "pronoun",
-        "ru": "местоимение",
-        "es": "pronombre"
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
       },
-      "es": "ellos"
+      "lemma": "giapponese",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Yuki è giapponese, di Tokyo.",
+        "en": "Yuki is Japanese, from Tokyo.",
+        "ru": "Юки — японка, из Токио.",
+        "es": "Yuki es japonesa, de Tokio."
+      }
     },
     {
-      "term": "come si chiama?",
-      "en": "what is your name? (formal)",
-      "ru": "как Вас зовут? (официально)",
+      "id": "w_argentino",
+      "term": "argentino",
+      "en": "Argentinian",
+      "ru": "аргентинский",
+      "es": "argentino",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "argentino",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Il tango è argentino.",
+        "en": "Tango is Argentinian.",
+        "ru": "Танго — аргентинский танец.",
+        "es": "El tango es argentino."
+      }
+    },
+    {
+      "id": "w_marocchino",
+      "term": "marocchino",
+      "en": "Moroccan",
+      "ru": "марокканский",
+      "es": "marroquí",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "marocchino",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Karim è marocchino.",
+        "en": "Karim is Moroccan.",
+        "ru": "Карим — марокканец.",
+        "es": "Karim es marroquí."
+      }
+    },
+    {
+      "id": "w_americano",
+      "term": "americano",
+      "en": "American",
+      "ru": "американский",
+      "es": "estadounidense, americano",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "americano",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "John è americano, di Boston.",
+        "en": "John is American, from Boston.",
+        "ru": "Джон — американец, из Бостона.",
+        "es": "John es estadounidense, de Boston."
+      }
+    },
+    {
+      "id": "w_spagnolo_adje",
+      "term": "spagnolo",
+      "en": "Spanish",
+      "ru": "испанский",
+      "es": "español",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "spagnolo",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Carmen è spagnola.",
+        "en": "Carmen is Spanish.",
+        "ru": "Кармен — испанка.",
+        "es": "Carmen es española."
+      }
+    },
+    {
+      "id": "w_archeologia",
+      "term": "l'archeologia",
+      "en": "archaeology",
+      "ru": "археология",
+      "es": "arqueología",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "archeologia",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": null,
+      "category": "school_classroom",
+      "example": {
+        "it": "Studio archeologia all'università.",
+        "en": "I study archaeology at university.",
+        "ru": "Я изучаю археологию в университете.",
+        "es": "Estudio arqueología en la universidad."
+      }
+    },
+    {
+      "id": "w_dialogo",
+      "term": "il dialogo",
+      "en": "dialogue",
+      "ru": "диалог",
+      "es": "diálogo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "dialogo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "dialoghi",
+      "category": "school_classroom",
+      "example": {
+        "it": "Leggete il dialogo in coppia.",
+        "en": "Read the dialogue in pairs.",
+        "ru": "Прочитайте диалог в парах.",
+        "es": "Lean el diálogo en parejas."
+      }
+    },
+    {
+      "id": "w_libero",
+      "term": "libero",
+      "en": "free, available",
+      "ru": "свободный",
+      "es": "libre",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "libero",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Scusi, questo posto è libero?",
+        "en": "Excuse me, is this seat free?",
+        "ru": "Извините, это место свободно?",
+        "es": "Perdone, ¿este asiento está libre?"
+      }
+    },
+    {
+      "id": "w_cuore",
+      "term": "il cuore",
+      "en": "heart",
+      "ru": "сердце",
+      "es": "corazón",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "cuore",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "cuori",
+      "category": "body_appearance",
+      "example": {
+        "it": "Ti ringrazio di cuore.",
+        "en": "I thank you from the heart.",
+        "ru": "Благодарю тебя от всего сердца.",
+        "es": "Te lo agradezco de corazón."
+      }
+    },
+    {
+      "id": "w_maschera",
+      "term": "la maschera",
+      "en": "mask",
+      "ru": "маска",
+      "es": "máscara",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "maschera",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "maschere",
+      "category": "celebrations",
+      "example": {
+        "it": "A Carnevale porto una maschera.",
+        "en": "At Carnival I wear a mask.",
+        "ru": "На карнавал я надеваю маску.",
+        "es": "En Carnaval llevo una máscara."
+      }
+    },
+    {
+      "id": "w_centro",
+      "term": "il centro",
+      "en": "centre, city centre",
+      "ru": "центр",
+      "es": "centro",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "centro",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "centri",
+      "category": "city_transport",
+      "example": {
+        "it": "Abito in centro.",
+        "en": "I live in the centre.",
+        "ru": "Я живу в центре.",
+        "es": "Vivo en el centro."
+      }
+    },
+    {
+      "id": "w_daccordo",
+      "term": "d'accordo",
+      "en": "agreed, OK; in agreement",
+      "ru": "согласен; договорились",
+      "es": "de acuerdo",
       "type": {
         "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
+        "ru": "выражение",
+        "es": "expresión"
       },
-      "es": "¿cómo te llamas? (formal)"
+      "lemma": "d'accordo",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Sono d'accordo con te.",
+        "en": "I agree with you.",
+        "ru": "Я с тобой согласен.",
+        "es": "Estoy de acuerdo contigo."
+      }
     },
     {
-      "term": "come ti chiami?",
-      "en": "what is your name?",
-      "ru": "как тебя зовут?",
+      "id": "w_tradurre",
+      "term": "tradurre",
+      "en": "to translate",
+      "ru": "переводить",
+      "es": "traducir",
       "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
       },
-      "es": "¿cómo te llamas?"
+      "lemma": "tradurre",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "school_classroom",
+      "example": {
+        "it": "Come si traduce \"cane\" in inglese?",
+        "en": "How do you translate \"cane\" into English?",
+        "ru": "Как перевести «cane» на английский?",
+        "es": "¿Cómo se traduce \"cane\" al inglés?"
+      }
     },
     {
-      "term": "e di cognome?",
-      "en": "and your surname?",
-      "ru": "а фамилия?",
+      "id": "w_voler_dire",
+      "term": "voler dire",
+      "en": "to mean",
+      "ru": "значить, означать",
+      "es": "querer decir",
       "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
       },
-      "es": "y tu apellido?"
+      "lemma": "voler dire",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "school_classroom",
+      "example": {
+        "it": "Cosa vuol dire questa parola?",
+        "en": "What does this word mean?",
+        "ru": "Что значит это слово?",
+        "es": "¿Qué quiere decir esta palabra?"
+      }
     },
     {
-      "term": "il mio nome è...",
-      "en": "my name is...",
-      "ru": "моё имя — ...",
+      "id": "w_sapere",
+      "term": "sapere",
+      "en": "to know; to know how to",
+      "ru": "знать; уметь",
+      "es": "saber",
       "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
       },
-      "es": "mi nombre es..."
-    },
-    {
-      "term": "il mio cognome è...",
-      "en": "my surname is...",
-      "ru": "моя фамилия — ...",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "mi apellido es..."
-    },
-    {
-      "term": "e il suo?",
-      "en": "and yours? (formal)",
-      "ru": "а Ваша? (официально)",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "¿y el tuyo? (formal)"
-    },
-    {
-      "term": "piacere di conoscerti",
-      "en": "nice to meet you (informal)",
-      "ru": "приятно познакомиться (неформально)",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "encantado de conocerte (informal)"
-    },
-    {
-      "term": "piacere di conoscerla",
-      "en": "nice to meet you (formal)",
-      "ru": "приятно познакомиться (официально)",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "encantado de conocerte (formal)"
-    },
-    {
-      "term": "molto lieto/a",
-      "en": "very pleased",
-      "ru": "очень рад/рада",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "muy contento"
-    },
-    {
-      "term": "piacere mio",
-      "en": "the pleasure is mine",
-      "ru": "мне приятно",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "el placer es mio"
-    },
-    {
-      "term": "altrettanto",
-      "en": "likewise",
-      "ru": "взаимно",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "asimismo"
-    },
-    {
-      "term": "non lo so",
-      "en": "I don't know",
-      "ru": "не знаю",
-      "type": {
-        "en": "classroom phrase",
-        "ru": "учебная фраза",
-        "es": "frase en el aula"
-      },
-      "es": "No sé"
-    },
-    {
-      "term": "cosa vuol dire?",
-      "en": "what does it mean?",
-      "ru": "что это значит?",
-      "type": {
-        "en": "classroom phrase",
-        "ru": "учебная фраза",
-        "es": "frase en el aula"
-      },
-      "es": "¿Qué significa?"
-    },
-    {
-      "term": "come si traduce?",
-      "en": "how is it translated?",
-      "ru": "как это переводится?",
-      "type": {
-        "en": "classroom phrase",
-        "ru": "учебная фраза",
-        "es": "frase en el aula"
-      },
-      "es": "¿cómo se traduce?"
-    },
-    {
-      "term": "non ho capito",
-      "en": "I didn't understand",
-      "ru": "я не понял/поняла",
-      "type": {
-        "en": "classroom phrase",
-        "ru": "учебная фраза",
-        "es": "frase en el aula"
-      },
-      "es": "no entendí"
-    },
-    {
-      "term": "puoi ripetere, per favore?",
-      "en": "can you repeat, please?",
-      "ru": "можешь повторить, пожалуйста?",
-      "type": {
-        "en": "classroom phrase",
-        "ru": "учебная фраза",
-        "es": "frase en el aula"
-      },
-      "es": "¿Puedes repetir, por favor?"
-    },
-    {
-      "term": "novità?",
-      "en": "any news?",
-      "ru": "есть новости?",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "¿hay noticias?"
-    },
-    {
-      "term": "niente di nuovo",
-      "en": "nothing new",
-      "ru": "ничего нового",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "nada nuevo"
-    },
-    {
-      "term": "la solita vita",
-      "en": "the usual life",
-      "ru": "всё та же жизнь",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "la vida habitual"
-    },
-    {
-      "term": "ciao",
-      "en": "hi; bye",
-      "ru": "привет; пока",
-      "type": {
-        "en": "greeting",
-        "ru": "приветствие",
-        "es": "saludo"
-      },
-      "es": "Hola; adiós"
-    },
-    {
-      "term": "buongiorno",
-      "en": "good morning; good day",
-      "ru": "доброе утро; добрый день",
-      "type": {
-        "en": "greeting",
-        "ru": "приветствие",
-        "es": "saludo"
-      },
-      "es": "buen día; buen día"
-    },
-    {
-      "term": "buonasera",
-      "en": "good evening",
-      "ru": "добрый вечер",
-      "type": {
-        "en": "greeting",
-        "ru": "приветствие",
-        "es": "saludo"
-      },
-      "es": "buenas noches"
-    },
-    {
-      "term": "arrivederci",
-      "en": "goodbye",
-      "ru": "до свидания",
-      "type": {
-        "en": "greeting",
-        "ru": "приветствие",
-        "es": "saludo"
-      },
-      "es": "adiós"
+      "lemma": "sapere",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Non lo so.",
+        "en": "I don't know.",
+        "ru": "Я не знаю.",
+        "es": "No lo sé."
+      }
     }
   ],
   "classroom_instructions": [
     {
       "it": "Completate con essere.",
-      "en": "Complete with 'essere'.",
-      "ru": "Дополните глаголом «essere».",
-      "es": "Completar con 'essere'."
+      "en": "Complete with essere.",
+      "ru": "Дополните глаголом essere.",
+      "es": "Completad con essere."
     },
     {
       "it": "Completate con chiamarsi.",
-      "en": "Complete with 'chiamarsi'.",
-      "ru": "Дополните глаголом «chiamarsi».",
-      "es": "Completar con 'chiamarsi'."
+      "en": "Complete with chiamarsi.",
+      "ru": "Дополните глаголом chiamarsi.",
+      "es": "Completad con chiamarsi."
     },
     {
       "it": "Completate con i pronomi.",
       "en": "Complete with the pronouns.",
       "ru": "Дополните местоимениями.",
-      "es": "Completa con los pronombres."
+      "es": "Completad con los pronombres."
     },
     {
       "it": "Ascoltate i dialoghi.",
       "en": "Listen to the dialogues.",
-      "ru": "Слушайте диалоги.",
-      "es": "Escuche los diálogos."
-    },
-    {
-      "it": "È formale o informale?",
-      "en": "Is it formal or informal?",
-      "ru": "Это официальный или разговорный стиль?",
-      "es": "¿Es formal o informal?"
-    },
-    {
-      "it": "Come si chiamano?",
-      "en": "What are their names?",
-      "ru": "Как их зовут?",
-      "es": "¿Cuáles son sus nombres?"
-    },
-    {
-      "it": "Come si scrive?",
-      "en": "How is it spelled?",
-      "ru": "Как это пишется?",
-      "es": "¿Cómo se escribe?"
+      "ru": "Послушайте диалоги.",
+      "es": "Escuchad los diálogos."
     },
     {
       "it": "Ripetete i dialoghi secondo il modello.",
       "en": "Repeat the dialogues following the model.",
-      "ru": "Повторяйте диалоги по образцу.",
-      "es": "Repetir los diálogos siguiendo el modelo."
-    },
-    {
-      "it": "Non lo so!",
-      "en": "I don't know!",
-      "ru": "Не знаю!",
-      "es": "¡No sé!"
-    },
-    {
-      "it": "Cosa vuol dire?",
-      "en": "What does it mean?",
-      "ru": "Что это значит?",
-      "es": "¿Qué significa?"
-    },
-    {
-      "it": "Come si traduce?",
-      "en": "How is it translated?",
-      "ru": "Как это переводится?",
-      "es": "¿Cómo se traduce?"
-    },
-    {
-      "it": "Non ho capito!",
-      "en": "I didn't understand!",
-      "ru": "Я не понял/поняла!",
-      "es": "¡No entendí!"
-    },
-    {
-      "it": "Come? Puoi ripetere, per favore?",
-      "en": "Sorry? Can you repeat, please?",
-      "ru": "Как? Можешь повторить, пожалуйста?",
-      "es": "¿Lo siento? ¿Puedes repetir, por favor?"
+      "ru": "Повторите диалоги по образцу.",
+      "es": "Repetid los diálogos según el modelo."
     },
     {
       "it": "Ascoltate e ripetete.",
       "en": "Listen and repeat.",
-      "ru": "Слушайте и повторяйте.",
-      "es": "Escuche y repita."
+      "ru": "Послушайте и повторите.",
+      "es": "Escuchad y repetid."
     },
     {
       "it": "Leggete le parole.",
       "en": "Read the words.",
-      "ru": "Читайте слова.",
-      "es": "Lee las palabras."
+      "ru": "Прочитайте слова.",
+      "es": "Leed las palabras."
     },
     {
       "it": "Trovate le parole per salutare.",
-      "en": "Find the words used for greeting.",
-      "ru": "Найдите слова для приветствия.",
-      "es": "Encuentra las palabras utilizadas para saludar."
+      "en": "Find the words for greeting.",
+      "ru": "Найдите слова приветствия.",
+      "es": "Encontrad las palabras para saludar."
     },
     {
       "it": "Ascoltate e abbinate.",
       "en": "Listen and match.",
-      "ru": "Слушайте и сопоставьте.",
-      "es": "Escuchar y combinar."
+      "ru": "Послушайте и соотнесите.",
+      "es": "Escuchad y relacionad."
     },
     {
       "it": "Ordinate le frasi.",
       "en": "Put the sentences in order.",
-      "ru": "Упорядочьте предложения.",
-      "es": "Ordena las frases."
+      "ru": "Расставьте фразы по порядку.",
+      "es": "Ordenad las frases."
     },
     {
-      "it": "Completate con essere o/e chiamarsi.",
-      "en": "Complete with 'essere' and/or 'chiamarsi'.",
-      "ru": "Дополните глаголами «essere» и/или «chiamarsi».",
-      "es": "Completar con 'essere' y/o 'chiamarsi'."
+      "it": "Completate con essere o chiamarsi.",
+      "en": "Complete with essere or chiamarsi.",
+      "ru": "Дополните глаголом essere или chiamarsi.",
+      "es": "Completad con essere o chiamarsi."
     }
   ],
   "dialogues": [
     {
       "id": "D-A1L1-4-01",
-      "title": "Prima volta: informale",
+      "title": "E di cognome?",
       "register": "informal",
       "context": {
-        "en": "Two people meet for the first time informally",
-        "ru": "Двое людей знакомятся в неформальной обстановке",
-        "es": "Dos personas se encuentran por primera vez de manera informal"
+        "en": "First day of an Italian course in Genoa. Davide asks Sara if the seat next to her is free; they exchange names and surnames and spell them.",
+        "ru": "Первый день курса итальянского в Генуе. Давиде спрашивает Сару, свободно ли место рядом с ней; они знакомятся, называют имена и фамилии и произносят их по буквам.",
+        "es": "Primer día de un curso de italiano en Génova. Davide pregunta a Sara si el sitio de al lado está libre; se dicen el nombre y el apellido y los deletrean."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Davide",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Sara",
+          "gender": "female"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Ciao. Come ti chiami?",
-          "en": "Hi. What's your name?",
-          "ru": "Привет. Как тебя зовут?",
-          "es": "Hola. ¿Cómo te llamas?"
+          "it": "Scusa, è libero qui?",
+          "en": "Excuse me, is this seat free?",
+          "ru": "Извини, здесь свободно?",
+          "es": "Perdona, ¿está libre?"
         },
         {
           "speaker": "B",
-          "it": "Paolo! E tu?",
-          "en": "Paolo! And you?",
-          "ru": "Паоло! А ты?",
-          "es": "¡Paolo! ¿Y tú?"
+          "it": "Sì, prego!",
+          "en": "Yes, go ahead!",
+          "ru": "Да, пожалуйста!",
+          "es": "¡Sí, claro!"
         },
         {
           "speaker": "A",
-          "it": "Mi chiamo Carlo, piacere!",
-          "en": "My name is Carlo, pleased to meet you!",
-          "ru": "Меня зовут Карло, приятно познакомиться!",
-          "es": "Mi nombre es Carlo, ¡encantado de conocerte!"
+          "it": "Grazie! Io sono Davide. E tu, come ti chiami?",
+          "en": "Thanks! I'm Davide. And you, what's your name?",
+          "ru": "Спасибо! Я Давиде. А тебя как зовут?",
+          "es": "¡Gracias! Soy Davide. ¿Y tú, cómo te llamas?"
+        },
+        {
+          "speaker": "B",
+          "it": "Mi chiamo Sara, piacere!",
+          "en": "My name is Sara, nice to meet you!",
+          "ru": "Меня зовут Сара, очень приятно!",
+          "es": "Me llamo Sara, ¡mucho gusto!"
+        },
+        {
+          "speaker": "A",
+          "it": "Piacere mio! E di cognome?",
+          "en": "Nice to meet you too! And your surname?",
+          "ru": "Мне тоже! А фамилия?",
+          "es": "¡El gusto es mío! ¿Y de apellido?"
+        },
+        {
+          "speaker": "B",
+          "it": "Kowalski.",
+          "en": "Kowalski.",
+          "ru": "Ковальски.",
+          "es": "Kowalski."
+        },
+        {
+          "speaker": "A",
+          "it": "Come? Puoi ripetere, per favore? Come si scrive?",
+          "en": "Sorry? Can you repeat, please? How do you spell it?",
+          "ru": "Что? Можешь повторить, пожалуйста? Как это пишется?",
+          "es": "¿Cómo? ¿Puedes repetir, por favor? ¿Cómo se escribe?"
+        },
+        {
+          "speaker": "B",
+          "it": "Cappa, o, doppia vu, a, elle, esse, cappa, i. È un cognome polacco.",
+          "en": "K, o, w, a, l, s, k, i. It's a Polish surname.",
+          "ru": "Cappa, o, doppia vu, a, elle, esse, cappa, i. Это польская фамилия.",
+          "es": "Cappa, o, doppia vu, a, elle, esse, cappa, i. Es un apellido polaco."
+        },
+        {
+          "speaker": "A",
+          "it": "Ah, ho capito! Il mio cognome è Ferri.",
+          "en": "Ah, I see! My surname is Ferri.",
+          "ru": "А, понятно! Моя фамилия Ферри.",
+          "es": "¡Ah, entendido! Mi apellido es Ferri."
+        },
+        {
+          "speaker": "B",
+          "it": "Ferri? Con la doppia erre?",
+          "en": "Ferri? With a double r?",
+          "ru": "Ферри? С двумя r?",
+          "es": "¿Ferri? ¿Con doble erre?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì: effe, e, doppia erre, i.",
+          "en": "Yes: f, e, double r, i.",
+          "ru": "Да: effe, e, двойное erre, i.",
+          "es": "Sí: effe, e, doble erre, i."
+        },
+        {
+          "speaker": "B",
+          "it": "Piacere, Davide Ferri! Sei italiano?",
+          "en": "Nice to meet you, Davide Ferri! Are you Italian?",
+          "ru": "Приятно познакомиться, Давиде Ферри! Ты итальянец?",
+          "es": "¡Encantada, Davide Ferri! ¿Eres italiano?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, sono di Genova. E tu?",
+          "en": "Yes, I'm from Genoa. And you?",
+          "ru": "Да, я из Генуи. А ты?",
+          "es": "Sí, soy de Génova. ¿Y tú?"
+        },
+        {
+          "speaker": "B",
+          "it": "Io sono polacca, di Cracovia.",
+          "en": "I'm Polish, from Kraków.",
+          "ru": "Я полька, из Кракова.",
+          "es": "Yo soy polaca, de Cracovia."
         }
       ],
       "practice_prompts": [
         {
           "cue": {
-            "en": "Greet and ask for someone's name (informal)",
-            "ru": "Поздоровайтесь и спросите имя (неформально)",
-            "es": "Saludar y preguntar el nombre de alguien (informal)"
+            "en": "Ask a classmate if the seat is free",
+            "ru": "Спросите одногруппника, свободно ли место",
+            "es": "Pregunta a un compañero si el sitio está libre"
           },
-          "expected_it": "Ciao. Come ti chiami?"
+          "expected_it": "Scusa, è libero qui?",
+          "accepted_it": [
+            "Scusa, è libero qui?",
+            "È libero qui?",
+            "Scusa, è libero?",
+            "È libero?"
+          ]
         },
         {
           "cue": {
-            "en": "Say your name and ask back",
-            "ru": "Назовите своё имя и спросите в ответ",
-            "es": "Di tu nombre y vuelve a preguntar."
+            "en": "Ask a friend for their surname",
+            "ru": "Спросите у друга фамилию",
+            "es": "Pregunta a un amigo su apellido"
           },
-          "expected_it": "[nome]! E tu?"
+          "expected_it": "E di cognome?",
+          "accepted_it": [
+            "E di cognome?",
+            "Come ti chiami di cognome?",
+            "E il tuo cognome?",
+            "Qual è il tuo cognome?"
+          ]
         },
         {
           "cue": {
-            "en": "Introduce yourself and express pleasure",
-            "ru": "Представьтесь и выразите удовольствие от знакомства",
-            "es": "Preséntate y expresa placer."
+            "en": "Ask a friend to repeat",
+            "ru": "Попросите друга повторить",
+            "es": "Pide a un amigo que repita"
           },
-          "expected_it": "Mi chiamo [nome], piacere!"
+          "expected_it": "Puoi ripetere, per favore?",
+          "accepted_it": [
+            "Puoi ripetere, per favore?",
+            "Come? Puoi ripetere, per favore?",
+            "Puoi ripetere?",
+            "Scusa, puoi ripetere, per favore?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that your surname is Ferri and ask back",
+            "ru": "Скажите, что ваша фамилия Ферри, и спросите в ответ",
+            "es": "Di que tu apellido es Ferri y pregunta al otro"
+          },
+          "expected_it": "Il mio cognome è Ferri. E il tuo?",
+          "accepted_it": [
+            "Il mio cognome è Ferri. E il tuo?",
+            "Il mio cognome è Ferri, e il tuo?",
+            "Di cognome sono Ferri. E tu?",
+            "Di cognome mi chiamo Ferri. E tu?"
+          ]
         }
       ]
     },
     {
       "id": "D-A1L1-4-02",
-      "title": "Prima volta: formale (sera)",
+      "title": "Alla reception",
       "register": "formal",
       "context": {
-        "en": "Two adults introduce themselves formally in the evening",
-        "ru": "Двое взрослых официально знакомятся вечером",
-        "es": "Dos adultos se presentan formalmente por la noche."
+        "en": "In the evening Olga, a Russian tourist, checks in at a small hotel in Bologna. The receptionist asks for her name and surname and how to spell them.",
+        "ru": "Вечером русская туристка Ольга заселяется в небольшую гостиницу в Болонье. Администратор спрашивает её имя и фамилию и как они пишутся.",
+        "es": "Por la tarde, Olga, una turista rusa, llega a un pequeño hotel de Bolonia. El recepcionista le pregunta el nombre y el apellido y cómo se escriben."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Roberto",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Olga",
+          "gender": "female"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Buonasera, io sono Clara Boni, e Lei?",
-          "en": "Good evening, I am Clara Boni, and you?",
-          "ru": "Добрый вечер, я Клара Бони, а Вы?",
-          "es": "Buenas noches, soy Clara Boni, ¿y usted?"
+          "it": "Buonasera, benvenuta!",
+          "en": "Good evening, welcome!",
+          "ru": "Добрый вечер, добро пожаловать!",
+          "es": "¡Buenas tardes, bienvenida!"
         },
         {
           "speaker": "B",
-          "it": "Buonasera, mi chiamo Giovanni Gori.",
-          "en": "Good evening, my name is Giovanni Gori.",
-          "ru": "Добрый вечер, меня зовут Джованни Гори.",
-          "es": "Buenas noches, mi nombre es Giovanni Gori."
+          "it": "Buonasera!",
+          "en": "Good evening!",
+          "ru": "Добрый вечер!",
+          "es": "¡Buenas tardes!"
+        },
+        {
+          "speaker": "A",
+          "it": "Scusi, Lei come si chiama?",
+          "en": "Excuse me, what's your name?",
+          "ru": "Простите, как вас зовут?",
+          "es": "Perdone, ¿cómo se llama?"
+        },
+        {
+          "speaker": "B",
+          "it": "Mi chiamo Olga.",
+          "en": "My name is Olga.",
+          "ru": "Меня зовут Ольга.",
+          "es": "Me llamo Olga."
+        },
+        {
+          "speaker": "A",
+          "it": "E di cognome?",
+          "en": "And your surname?",
+          "ru": "А фамилия?",
+          "es": "¿Y de apellido?"
+        },
+        {
+          "speaker": "B",
+          "it": "Ivanova.",
+          "en": "Ivanova.",
+          "ru": "Иванова.",
+          "es": "Ivanova."
+        },
+        {
+          "speaker": "A",
+          "it": "Come si scrive il Suo cognome, per favore?",
+          "en": "How do you spell your surname, please?",
+          "ru": "Как пишется ваша фамилия, пожалуйста?",
+          "es": "¿Cómo se escribe su apellido, por favor?"
+        },
+        {
+          "speaker": "B",
+          "it": "I, vu, a, enne, o, vu, a.",
+          "en": "I, v, a, n, o, v, a.",
+          "ru": "I, vu, a, enne, o, vu, a.",
+          "es": "I, vu, a, enne, o, vu, a."
+        },
+        {
+          "speaker": "A",
+          "it": "Grazie, signora Ivanova. Lei è russa?",
+          "en": "Thank you, Mrs Ivanova. Are you Russian?",
+          "ru": "Спасибо, синьора Иванова. Вы русская?",
+          "es": "Gracias, señora Ivanova. ¿Usted es rusa?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, sono di San Pietroburgo. E Lei, scusi, come si chiama?",
+          "en": "Yes, I'm from Saint Petersburg. And you, excuse me, what's your name?",
+          "ru": "Да, я из Санкт-Петербурга. А вас, простите, как зовут?",
+          "es": "Sí, soy de San Petersburgo. Y usted, perdone, ¿cómo se llama?"
+        },
+        {
+          "speaker": "A",
+          "it": "Io sono Roberto. Piacere di conoscerLa.",
+          "en": "I'm Roberto. Pleased to meet you.",
+          "ru": "Я Роберто. Рад с вами познакомиться.",
+          "es": "Soy Roberto. Encantado de conocerla."
+        },
+        {
+          "speaker": "B",
+          "it": "Piacere mio. Scusi, come si dice \"key\" in italiano?",
+          "en": "The pleasure is mine. Excuse me, how do you say \"key\" in Italian?",
+          "ru": "Мне тоже очень приятно. Простите, как по-итальянски «key»?",
+          "es": "El gusto es mío. Perdone, ¿cómo se dice «key» en italiano?"
+        },
+        {
+          "speaker": "A",
+          "it": "Si dice \"chiave\". Ecco la chiave: camera dodici.",
+          "en": "It's \"chiave\". Here's the key: room twelve.",
+          "ru": "«Chiave». Вот ключ: номер двенадцать.",
+          "es": "Se dice «chiave». Aquí tiene la llave: habitación doce."
+        },
+        {
+          "speaker": "B",
+          "it": "Grazie mille!",
+          "en": "Thank you very much!",
+          "ru": "Большое спасибо!",
+          "es": "¡Muchas gracias!"
+        },
+        {
+          "speaker": "A",
+          "it": "Prego! Buona serata, signora.",
+          "en": "You're welcome! Have a nice evening, madam.",
+          "ru": "Пожалуйста! Хорошего вечера, синьора.",
+          "es": "¡De nada! Que pase una buena tarde, señora."
+        },
+        {
+          "speaker": "B",
+          "it": "Grazie, altrettanto! ArrivederLa.",
+          "en": "Thank you, you too! Goodbye.",
+          "ru": "Спасибо, и вам! До свидания.",
+          "es": "¡Gracias, igualmente! Adiós."
         }
       ],
       "practice_prompts": [
         {
           "cue": {
-            "en": "Introduce yourself formally in the evening and ask who they are",
-            "ru": "Представьтесь официально вечером и спросите, кто собеседник",
-            "es": "Preséntate formalmente por la noche y pregunta quiénes son."
+            "en": "Politely ask a stranger's name",
+            "ru": "Вежливо спросите имя незнакомого человека",
+            "es": "Pregunta con cortesía el nombre a un desconocido"
           },
-          "expected_it": "Buonasera, io sono [nome], e Lei?"
+          "expected_it": "Scusi, Lei come si chiama?",
+          "accepted_it": [
+            "Scusi, Lei come si chiama?",
+            "Lei come si chiama?",
+            "Scusi, come si chiama?",
+            "Come si chiama?"
+          ]
         },
         {
           "cue": {
-            "en": "Give your name formally",
-            "ru": "Назовите своё имя официально",
-            "es": "Da tu nombre formalmente"
+            "en": "Ask a hotel guest how to spell their surname",
+            "ru": "Спросите гостя отеля, как пишется его фамилия",
+            "es": "Pregunta a un cliente del hotel cómo se escribe su apellido"
           },
-          "expected_it": "Buonasera, mi chiamo [nome]."
+          "expected_it": "Come si scrive il Suo cognome?",
+          "accepted_it": [
+            "Come si scrive il Suo cognome?",
+            "Come si scrive il Suo cognome, per favore?",
+            "Scusi, come si scrive il Suo cognome?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say \"pleased to meet you\" formally",
+            "ru": "Скажите вежливо «рад(а) познакомиться»",
+            "es": "Di «encantado de conocerlo» de manera formal"
+          },
+          "expected_it": "Piacere di conoscerLa.",
+          "accepted_it": [
+            "Piacere di conoscerLa.",
+            "Piacere di conoscerLa!",
+            "Molto lieto.",
+            "Molto lieta."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask how to say \"key\" in Italian",
+            "ru": "Спросите, как по-итальянски «key»",
+            "es": "Pregunta cómo se dice «key» en italiano"
+          },
+          "expected_it": "Come si dice \"key\" in italiano?",
+          "accepted_it": [
+            "Come si dice \"key\" in italiano?",
+            "Scusi, come si dice \"key\" in italiano?",
+            "Come si dice key in italiano?"
+          ]
         }
       ]
     },
     {
-      "id": "D-A1L1-4-03",
-      "title": "Conferma del nome (informale)",
+      "id": "D-A1L1-4-05",
+      "title": "Il mio cibo italiano preferito",
       "register": "informal",
       "context": {
-        "en": "Someone confirms another person's name",
-        "ru": "Один человек уточняет имя другого",
-        "es": "Alguien confirma el nombre de otra persona."
+        "en": "Gianni and Alice look at a café menu in Rome and talk about their favourite Italian food.",
+        "ru": "Джанни и Алиса смотрят меню в кафе в Риме и говорят о своей любимой итальянской еде.",
+        "es": "Gianni y Alice miran la carta de un café de Roma y hablan de su comida italiana favorita."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Gianni",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Alice",
+          "gender": "female"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Tu sei Marina?",
-          "en": "Are you Marina?",
-          "ru": "Ты Марина?",
-          "es": "¿Eres Marina?"
+          "it": "Alice, qual è il tuo cibo italiano preferito?",
+          "en": "Alice, what's your favourite Italian food?",
+          "ru": "Алиса, какая твоя любимая итальянская еда?",
+          "es": "Alice, ¿cuál es tu comida italiana favorita?"
         },
         {
           "speaker": "B",
-          "it": "Sì.",
-          "en": "Yes.",
-          "ru": "Да.",
-          "es": "Sí."
+          "it": "Il mio cibo italiano preferito è il tiramisù. E il tuo?",
+          "en": "My favourite Italian food is tiramisu. And yours?",
+          "ru": "Моя любимая итальянская еда — тирамису. А твоя?",
+          "es": "Mi comida italiana favorita es el tiramisú. ¿Y la tuya?"
+        },
+        {
+          "speaker": "A",
+          "it": "Il mio è l'arancino.",
+          "en": "Mine is arancino.",
+          "ru": "Моя — аранчино.",
+          "es": "La mía es el arancino."
+        },
+        {
+          "speaker": "B",
+          "it": "L'arancino? Che cosa vuol dire?",
+          "en": "Arancino? What does that mean?",
+          "ru": "Аранчино? Что это значит?",
+          "es": "¿El arancino? ¿Qué quiere decir?"
+        },
+        {
+          "speaker": "A",
+          "it": "È una specialità siciliana, con riso e mozzarella.",
+          "en": "It's a Sicilian speciality, with rice and mozzarella.",
+          "ru": "Это сицилийское блюдо, с рисом и моцареллой.",
+          "es": "Es una especialidad siciliana, con arroz y mozzarella."
+        },
+        {
+          "speaker": "B",
+          "it": "Ah, ho capito! E \"bruschetta\", come si pronuncia?",
+          "en": "Ah, I see! And \"bruschetta\", how do you pronounce it?",
+          "ru": "А, понятно! А «bruschetta» как произносится?",
+          "es": "¡Ah, entendido! ¿Y «bruschetta», cómo se pronuncia?"
+        },
+        {
+          "speaker": "A",
+          "it": "Brus-ket-ta: \"ch\" si pronuncia [k].",
+          "en": "Brus-ket-ta: \"ch\" is pronounced [k].",
+          "ru": "Брус-кет-та: «ch» читается как [к].",
+          "es": "Brus-ket-ta: «ch» se pronuncia [k]."
+        },
+        {
+          "speaker": "B",
+          "it": "Secondo me la pizza è il cibo italiano più famoso. Sei d'accordo?",
+          "en": "I think pizza is the most famous Italian food. Do you agree?",
+          "ru": "По-моему, пицца — самая известная итальянская еда. Ты согласен?",
+          "es": "Para mí, la pizza es la comida italiana más famosa. ¿Estás de acuerdo?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, sono d'accordo! E anche gli spaghetti.",
+          "en": "Yes, I agree! And spaghetti too.",
+          "ru": "Да, согласен! И ещё спагетти.",
+          "es": "¡Sí, estoy de acuerdo! Y también los espaguetis."
+        },
+        {
+          "speaker": "B",
+          "it": "E il gelato!",
+          "en": "And ice cream!",
+          "ru": "И мороженое!",
+          "es": "¡Y el helado!"
+        },
+        {
+          "speaker": "A",
+          "it": "Il gelato è buonissimo! Allora, un gelato?",
+          "en": "Ice cream is delicious! So, shall we get an ice cream?",
+          "ru": "Мороженое очень вкусное! Ну что, по мороженому?",
+          "es": "¡El helado está buenísimo! Entonces, ¿un helado?"
+        },
+        {
+          "speaker": "B",
+          "it": "D'accordo!",
+          "en": "Okay!",
+          "ru": "Договорились!",
+          "es": "¡Vale!"
         }
       ],
       "practice_prompts": [
         {
           "cue": {
-            "en": "Ask if someone is [name] (informal)",
-            "ru": "Спросите, правда ли что кого-то зовут [имя] (неформально)",
-            "es": "Preguntar si alguien es [nombre] (informal)"
+            "en": "Say that your favourite Italian food is pizza and ask back",
+            "ru": "Скажите, что ваша любимая итальянская еда — пицца, и спросите собеседника",
+            "es": "Di que tu comida italiana favorita es la pizza y pregunta al otro"
           },
-          "expected_it": "Tu sei [nome]?"
+          "expected_it": "Il mio cibo italiano preferito è la pizza. E il tuo?",
+          "accepted_it": [
+            "Il mio cibo italiano preferito è la pizza. E il tuo?",
+            "Il mio cibo italiano preferito è la pizza, e il tuo?",
+            "Il mio cibo preferito è la pizza. E il tuo?"
+          ]
         },
         {
           "cue": {
-            "en": "Confirm you are [name]",
-            "ru": "Подтвердите своё имя",
-            "es": "Confirma que eres [nombre]"
+            "en": "Ask what \"arancino\" means",
+            "ru": "Спросите, что значит «arancino»",
+            "es": "Pregunta qué quiere decir «arancino»"
           },
-          "expected_it": "Sì."
-        }
-      ]
-    },
-    {
-      "id": "D-A1L1-4-04",
-      "title": "Conferma del nome (formale)",
-      "register": "formal",
-      "context": {
-        "en": "A formal identity check — asking if someone is who you think they are",
-        "ru": "Официальная проверка личности — вопрос о том, тот ли это человек",
-        "es": "Una verificación de identidad formal: preguntar si alguien es quien usted cree que es"
-      },
-      "turns": [
-        {
-          "speaker": "A",
-          "it": "Buongiorno, Lei è Barbara Raspetti?",
-          "en": "Good morning, are you Barbara Raspetti?",
-          "ru": "Доброе утро, Вы Барбара Распетти?",
-          "es": "Buenos días, ¿eres Barbara Raspetti?"
-        },
-        {
-          "speaker": "B",
-          "it": "Sì. E Lei?",
-          "en": "Yes. And you?",
-          "ru": "Да. А Вы?",
-          "es": "Sí. ¿Y tú?"
-        },
-        {
-          "speaker": "A",
-          "it": "Mi chiamo Antonella Rosi.",
-          "en": "My name is Antonella Rosi.",
-          "ru": "Меня зовут Антонелла Рози.",
-          "es": "Mi nombre es Antonella Rosi."
-        }
-      ],
-      "practice_prompts": [
-        {
-          "cue": {
-            "en": "Ask if someone is [name] formally",
-            "ru": "Спросите официально, правда ли что кого-то зовут [имя]",
-            "es": "Preguntar si alguien es [nombre] formalmente"
-          },
-          "expected_it": "Buongiorno, Lei è [nome]?"
+          "expected_it": "Che cosa vuol dire \"arancino\"?",
+          "accepted_it": [
+            "Che cosa vuol dire \"arancino\"?",
+            "Cosa vuol dire \"arancino\"?",
+            "Che cosa significa \"arancino\"?",
+            "Cosa significa arancino?"
+          ]
         },
         {
           "cue": {
-            "en": "Confirm and ask who they are (formal)",
-            "ru": "Подтвердите и спросите, кто собеседник (официально)",
-            "es": "Confirmar y preguntar quiénes son (formal)"
+            "en": "Say that you agree",
+            "ru": "Скажите, что вы согласны",
+            "es": "Di que estás de acuerdo"
           },
-          "expected_it": "Sì. E Lei?"
+          "expected_it": "Sono d'accordo.",
+          "accepted_it": [
+            "Sono d'accordo.",
+            "Sì, sono d'accordo!",
+            "Sono d'accordo!",
+            "D'accordo!"
+          ]
         },
         {
           "cue": {
-            "en": "Give your full name",
-            "ru": "Назовите полное имя и фамилию",
-            "es": "Da tu nombre completo"
+            "en": "Give your opinion: in your view tiramisu is delicious",
+            "ru": "Выскажите мнение: по-вашему, тирамису очень вкусный",
+            "es": "Da tu opinión: para ti el tiramisú está buenísimo"
           },
-          "expected_it": "Mi chiamo [nome e cognome]."
+          "expected_it": "Secondo me il tiramisù è buonissimo.",
+          "accepted_it": [
+            "Secondo me il tiramisù è buonissimo.",
+            "Secondo me, il tiramisù è buonissimo.",
+            "Il tiramisù secondo me è buonissimo."
+          ]
         }
       ]
     }
@@ -1132,7 +1973,7 @@
       "translation": {
         "en": "to be",
         "ru": "быть",
-        "es": "ser"
+        "es": "ser, estar"
       },
       "forms": {
         "io": "sono",
@@ -1141,14 +1982,16 @@
         "noi": "siamo",
         "voi": "siete",
         "loro": "sono"
-      }
+      },
+      "reflexive": false,
+      "irregular": true
     },
     {
       "infinitive": "chiamarsi",
       "translation": {
-        "en": "to be called",
-        "ru": "называться / зваться",
-        "es": "ser llamado"
+        "en": "to be called, to be named",
+        "ru": "называться, зваться",
+        "es": "llamarse"
       },
       "forms": {
         "io": "mi chiamo",
@@ -1157,7 +2000,991 @@
         "noi": "ci chiamiamo",
         "voi": "vi chiamate",
         "loro": "si chiamano"
-      }
+      },
+      "reflexive": true,
+      "irregular": false
+    },
+    {
+      "infinitive": "presentarsi",
+      "translation": {
+        "en": "to introduce oneself",
+        "ru": "представляться",
+        "es": "presentarse"
+      },
+      "forms": {
+        "io": "mi presento",
+        "tu": "ti presenti",
+        "lui/lei/Lei": "si presenta",
+        "noi": "ci presentiamo",
+        "voi": "vi presentate",
+        "loro": "si presentano"
+      },
+      "reflexive": true,
+      "irregular": false
+    },
+    {
+      "infinitive": "salutare",
+      "translation": {
+        "en": "to greet, to say goodbye",
+        "ru": "здороваться, прощаться",
+        "es": "saludar"
+      },
+      "forms": {
+        "io": "saluto",
+        "tu": "saluti",
+        "lui/lei/Lei": "saluta",
+        "noi": "salutiamo",
+        "voi": "salutate",
+        "loro": "salutano"
+      },
+      "reflexive": false,
+      "irregular": false
     }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L1-4-P01",
+      "it": "Il mio cibo italiano preferito è il gelato. E il tuo?",
+      "en": "My favourite Italian food is ice cream. And yours?",
+      "ru": "Моя любимая итальянская еда — мороженое. А твоя?",
+      "es": "Mi comida italiana favorita es el helado. ¿Y la tuya?",
+      "function": {
+        "en": "naming your favourite Italian food and asking back",
+        "ru": "назвать любимую итальянскую еду и спросить собеседника",
+        "es": "decir tu comida italiana favorita y preguntar al otro"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L1-4-P02",
+      "it": "Come ti chiami? E di cognome?",
+      "en": "What's your name? And your surname?",
+      "ru": "Как тебя зовут? А фамилия?",
+      "es": "¿Cómo te llamas? ¿Y de apellido?",
+      "function": {
+        "en": "asking for first name and surname",
+        "ru": "спросить имя и фамилию",
+        "es": "preguntar el nombre y el apellido"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L1-4-P03",
+      "it": "Scusi, Lei come si chiama?",
+      "en": "Excuse me, what's your name?",
+      "ru": "Простите, как вас зовут?",
+      "es": "Perdone, ¿cómo se llama usted?",
+      "function": {
+        "en": "politely asking a stranger's name",
+        "ru": "вежливо спросить имя незнакомого человека",
+        "es": "preguntar con cortesía el nombre a un desconocido"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L1-4-P04",
+      "it": "Il mio nome è Laura. Il mio cognome è Bianchi.",
+      "en": "My first name is Laura. My surname is Bianchi.",
+      "ru": "Моё имя Лаура. Моя фамилия Бьянки.",
+      "es": "Mi nombre es Laura. Mi apellido es Bianchi.",
+      "function": {
+        "en": "giving your first name and surname",
+        "ru": "назвать имя и фамилию",
+        "es": "decir tu nombre y apellido"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-4-P05",
+      "it": "E il tuo?",
+      "en": "And yours?",
+      "ru": "А твоё? / А твоя?",
+      "es": "¿Y el tuyo?",
+      "function": {
+        "en": "asking back about someone's name",
+        "ru": "спросить в ответ об имени собеседника",
+        "es": "preguntar al otro por su nombre"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L1-4-P06",
+      "it": "E il Suo?",
+      "en": "And yours?",
+      "ru": "А ваше? / А ваша?",
+      "es": "¿Y el suyo?",
+      "function": {
+        "en": "asking back about someone's name, politely",
+        "ru": "вежливо спросить в ответ об имени",
+        "es": "preguntar con cortesía por el nombre del otro"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L1-4-P07",
+      "it": "Come si scrive il Suo cognome?",
+      "en": "How do you spell your surname?",
+      "ru": "Как пишется ваша фамилия?",
+      "es": "¿Cómo se escribe su apellido?",
+      "function": {
+        "en": "asking how a surname is spelled",
+        "ru": "спросить, как пишется фамилия",
+        "es": "preguntar cómo se escribe un apellido"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L1-4-P08",
+      "it": "Come si scrive il tuo nome?",
+      "en": "How do you spell your name?",
+      "ru": "Как пишется твоё имя?",
+      "es": "¿Cómo se escribe tu nombre?",
+      "function": {
+        "en": "asking how a name is spelled",
+        "ru": "спросить, как пишется имя",
+        "es": "preguntar cómo se escribe un nombre"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L1-4-P09",
+      "it": "Piacere di conoscerLa.",
+      "en": "Pleased to meet you.",
+      "ru": "Рад(а) с вами познакомиться.",
+      "es": "Encantado de conocerlo.",
+      "function": {
+        "en": "saying you are pleased to meet someone, politely",
+        "ru": "вежливо сказать, что рады знакомству",
+        "es": "decir con cortesía que te alegra conocer a alguien"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L1-4-P10",
+      "it": "È libero qui?",
+      "en": "Is this seat free?",
+      "ru": "Здесь свободно?",
+      "es": "¿Está libre?",
+      "function": {
+        "en": "asking whether a seat is free",
+        "ru": "спросить, свободно ли место",
+        "es": "preguntar si un sitio está libre"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-4-P11",
+      "it": "Secondo me...",
+      "en": "In my opinion...",
+      "ru": "По-моему...",
+      "es": "En mi opinión...",
+      "function": {
+        "en": "giving an opinion",
+        "ru": "высказать мнение",
+        "es": "dar una opinión"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-4-P12",
+      "it": "È d'accordo? – Sì, sono d'accordo.",
+      "en": "Do you agree? – Yes, I agree.",
+      "ru": "Вы согласны? – Да, согласен (согласна).",
+      "es": "¿Está de acuerdo? – Sí, estoy de acuerdo.",
+      "function": {
+        "en": "asking for and expressing agreement",
+        "ru": "спросить о согласии и согласиться",
+        "es": "preguntar si alguien está de acuerdo y expresar acuerdo"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L1-4-P13",
+      "it": "Cosa vuol dire?",
+      "en": "What does it mean?",
+      "ru": "Что это значит?",
+      "es": "¿Qué quiere decir?",
+      "function": {
+        "en": "asking what something means",
+        "ru": "спросить, что что-то значит",
+        "es": "preguntar qué significa algo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-4-P14",
+      "it": "Che cosa significa?",
+      "en": "What does it mean?",
+      "ru": "Что это значит?",
+      "es": "¿Qué significa?",
+      "function": {
+        "en": "asking what a word means",
+        "ru": "спросить значение слова",
+        "es": "preguntar qué significa una palabra"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-4-P15",
+      "it": "Come si traduce?",
+      "en": "How do you translate it?",
+      "ru": "Как это переводится?",
+      "es": "¿Cómo se traduce?",
+      "function": {
+        "en": "asking for a translation",
+        "ru": "попросить перевод",
+        "es": "pedir una traducción"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-4-P16",
+      "it": "Come si pronuncia?",
+      "en": "How do you pronounce it?",
+      "ru": "Как это произносится?",
+      "es": "¿Cómo se pronuncia?",
+      "function": {
+        "en": "asking how to pronounce a word",
+        "ru": "спросить, как произносится слово",
+        "es": "preguntar cómo se pronuncia una palabra"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-4-P17",
+      "it": "Non lo so!",
+      "en": "I don't know!",
+      "ru": "Не знаю!",
+      "es": "¡No lo sé!",
+      "function": {
+        "en": "saying you don't know",
+        "ru": "сказать, что не знаете",
+        "es": "decir que no sabes"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-4-P18",
+      "it": "Come? Puoi ripetere, per favore?",
+      "en": "Sorry? Can you repeat, please?",
+      "ru": "Что? Можешь повторить, пожалуйста?",
+      "es": "¿Cómo? ¿Puedes repetir, por favor?",
+      "function": {
+        "en": "asking a friend to repeat",
+        "ru": "попросить друга повторить",
+        "es": "pedir a un amigo que repita"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L1-4-P19",
+      "it": "Buonasera, sono la vostra insegnante.",
+      "en": "Good evening, I'm your teacher.",
+      "ru": "Добрый вечер, я ваша преподавательница.",
+      "es": "Buenas tardes, soy vuestra profesora.",
+      "function": {
+        "en": "a teacher introducing herself to a class",
+        "ru": "преподавательница представляется группе",
+        "es": "una profesora se presenta a la clase"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-4-P20",
+      "it": "Benissimo, arrivederci.",
+      "en": "Very good, goodbye.",
+      "ru": "Очень хорошо, до свидания.",
+      "es": "Muy bien, adiós.",
+      "function": {
+        "en": "closing a formal exchange",
+        "ru": "завершить официальный разговор",
+        "es": "cerrar una conversación formal"
+      },
+      "register": "formal"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L1-4-01",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con essere.",
+        "en": "Complete with essere.",
+        "ru": "Дополните глаголом essere.",
+        "es": "Completad con essere."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Giulia ___ (essere) simpatica.",
+          "answer_it": "è",
+          "accepted_it": [
+            "è"
+          ]
+        },
+        {
+          "prompt_it": "Tu ___ (essere) insegnante d'italiano?",
+          "answer_it": "sei",
+          "accepted_it": [
+            "sei"
+          ]
+        },
+        {
+          "prompt_it": "Noi ___ (essere) americani.",
+          "answer_it": "siamo",
+          "accepted_it": [
+            "siamo"
+          ]
+        },
+        {
+          "prompt_it": "Ragazzi, voi ___ (essere) italiani?",
+          "answer_it": "siete",
+          "accepted_it": [
+            "siete"
+          ]
+        },
+        {
+          "prompt_it": "Io ___ (essere) Carlo, piacere!",
+          "answer_it": "sono",
+          "accepted_it": [
+            "sono"
+          ]
+        },
+        {
+          "prompt_it": "Pablo e Lucía ___ (essere) argentini.",
+          "answer_it": "sono",
+          "accepted_it": [
+            "sono"
+          ]
+        },
+        {
+          "prompt_it": "Scusi, Lei ___ (essere) di Roma?",
+          "answer_it": "è",
+          "accepted_it": [
+            "è"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L1-4-02",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con chiamarsi (pronome + verbo).",
+        "en": "Complete with chiamarsi (pronoun + verb).",
+        "ru": "Дополните глаголом chiamarsi (местоимение + глагол).",
+        "es": "Completad con chiamarsi (pronombre + verbo)."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Il gatto ___ (chiamarsi) Gigi.",
+          "answer_it": "si chiama",
+          "accepted_it": [
+            "si chiama"
+          ]
+        },
+        {
+          "prompt_it": "E tu, come ___ (chiamarsi)?",
+          "answer_it": "ti chiami",
+          "accepted_it": [
+            "ti chiami"
+          ]
+        },
+        {
+          "prompt_it": "Io ___ (chiamarsi) Paolo.",
+          "answer_it": "mi chiamo",
+          "accepted_it": [
+            "mi chiamo"
+          ]
+        },
+        {
+          "prompt_it": "Noi ___ (chiamarsi) Sara e Davide.",
+          "answer_it": "ci chiamiamo",
+          "accepted_it": [
+            "ci chiamiamo"
+          ]
+        },
+        {
+          "prompt_it": "Ragazzi, come ___ (chiamarsi)?",
+          "answer_it": "vi chiamate",
+          "accepted_it": [
+            "vi chiamate"
+          ]
+        },
+        {
+          "prompt_it": "Il cane e il gatto ___ (chiamarsi) Rex e Micio.",
+          "answer_it": "si chiamano",
+          "accepted_it": [
+            "si chiamano"
+          ]
+        },
+        {
+          "prompt_it": "Scusi, Lei come ___ (chiamarsi)?",
+          "answer_it": "si chiama",
+          "accepted_it": [
+            "si chiama"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L1-4-03",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con i pronomi.",
+        "en": "Complete with the pronouns.",
+        "ru": "Дополните местоимениями.",
+        "es": "Completad con los pronombres."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Scusa, ___ sei giapponese?",
+          "answer_it": "tu",
+          "accepted_it": [
+            "tu",
+            "Tu"
+          ]
+        },
+        {
+          "prompt_it": "Scusi, ___ è di Roma?",
+          "answer_it": "Lei",
+          "accepted_it": [
+            "Lei"
+          ]
+        },
+        {
+          "prompt_it": "___ siamo americani.",
+          "answer_it": "Noi",
+          "accepted_it": [
+            "Noi",
+            "noi"
+          ]
+        },
+        {
+          "prompt_it": "___ siete italiani?",
+          "answer_it": "Voi",
+          "accepted_it": [
+            "Voi",
+            "voi"
+          ]
+        },
+        {
+          "prompt_it": "___ mi chiamo Carlo.",
+          "answer_it": "Io",
+          "accepted_it": [
+            "Io",
+            "io"
+          ]
+        },
+        {
+          "prompt_it": "Pedro e Luis? ___ sono spagnoli.",
+          "answer_it": "Loro",
+          "accepted_it": [
+            "Loro",
+            "loro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L1-4-04",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Informale o formale? Scegliete la forma giusta.",
+        "en": "Informal or formal? Choose the right form.",
+        "ru": "Неформально или вежливо? Выберите правильный вариант.",
+        "es": "¿Informal o formal? Elegid la forma correcta."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "(formale) Come si scrive il ___ cognome?",
+          "options": [
+            "tuo",
+            "Suo"
+          ],
+          "answer_it": "Suo"
+        },
+        {
+          "prompt_it": "(informale) Il mio nome è Sara. E il ___?",
+          "options": [
+            "tuo",
+            "Suo"
+          ],
+          "answer_it": "tuo"
+        },
+        {
+          "prompt_it": "(formale) Piacere di ___.",
+          "options": [
+            "conoscerti",
+            "conoscerLa"
+          ],
+          "answer_it": "conoscerLa"
+        },
+        {
+          "prompt_it": "___, Lei come si chiama?",
+          "options": [
+            "Scusa",
+            "Scusi"
+          ],
+          "answer_it": "Scusi"
+        },
+        {
+          "prompt_it": "___, tu sei Marco?",
+          "options": [
+            "Scusa",
+            "Scusi"
+          ],
+          "answer_it": "Scusa"
+        },
+        {
+          "prompt_it": "(informale) Come? ___ ripetere, per favore?",
+          "options": [
+            "Puoi",
+            "Può"
+          ],
+          "answer_it": "Puoi"
+        },
+        {
+          "prompt_it": "(formale) Mi chiamo Rossi. E ___?",
+          "options": [
+            "tu",
+            "Lei"
+          ],
+          "answer_it": "Lei"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L1-4-05",
+      "type": "reorder",
+      "instruction": {
+        "it": "Ordinate le frasi.",
+        "en": "Put the sentences in order.",
+        "ru": "Расставьте слова в предложениях по порядку.",
+        "es": "Ordenad las frases."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "words": [
+            "come",
+            "Lei",
+            "si",
+            "chiama",
+            "scusi"
+          ],
+          "answer_it": "Scusi, Lei come si chiama?"
+        },
+        {
+          "words": [
+            "il",
+            "mio",
+            "è",
+            "Rossi",
+            "cognome"
+          ],
+          "answer_it": "Il mio cognome è Rossi."
+        },
+        {
+          "words": [
+            "qui",
+            "libero",
+            "è"
+          ],
+          "answer_it": "È libero qui?"
+        },
+        {
+          "words": [
+            "si",
+            "il",
+            "scrive",
+            "come",
+            "tuo",
+            "nome"
+          ],
+          "answer_it": "Come si scrive il tuo nome?"
+        },
+        {
+          "words": [
+            "lo",
+            "so",
+            "non"
+          ],
+          "answer_it": "Non lo so!"
+        },
+        {
+          "words": [
+            "preferito",
+            "cibo",
+            "il",
+            "mio",
+            "è",
+            "la",
+            "pizza"
+          ],
+          "answer_it": "Il mio cibo preferito è la pizza."
+        }
+      ]
+    },
+    {
+      "id": "E-A1L1-4-06",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traducete in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведите на итальянский.",
+        "es": "Traducid al italiano."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt": {
+            "en": "My first name is Laura and my surname is Bianchi.",
+            "ru": "Моё имя Лаура, а фамилия Бьянки.",
+            "es": "Mi nombre es Laura y mi apellido es Bianchi."
+          },
+          "answer_it": "Il mio nome è Laura e il mio cognome è Bianchi.",
+          "accepted_it": [
+            "Il mio nome è Laura e il mio cognome è Bianchi.",
+            "Mi chiamo Laura e il mio cognome è Bianchi.",
+            "Il mio nome è Laura, il mio cognome è Bianchi."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What does it mean?",
+            "ru": "Что это значит?",
+            "es": "¿Qué quiere decir?"
+          },
+          "answer_it": "Cosa vuol dire?",
+          "accepted_it": [
+            "Cosa vuol dire?",
+            "Che cosa vuol dire?",
+            "Che cosa significa?",
+            "Cosa significa?",
+            "Che significa?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "How do you translate it?",
+            "ru": "Как это переводится?",
+            "es": "¿Cómo se traduce?"
+          },
+          "answer_it": "Come si traduce?",
+          "accepted_it": [
+            "Come si traduce?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I don't know!",
+            "ru": "Не знаю!",
+            "es": "¡No lo sé!"
+          },
+          "answer_it": "Non lo so!",
+          "accepted_it": [
+            "Non lo so!"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Is this seat free?",
+            "ru": "Здесь свободно?",
+            "es": "¿Está libre?"
+          },
+          "answer_it": "È libero qui?",
+          "accepted_it": [
+            "È libero qui?",
+            "È libero?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Yes, I agree.",
+            "ru": "Да, я согласен (согласна).",
+            "es": "Sí, estoy de acuerdo."
+          },
+          "answer_it": "Sì, sono d'accordo.",
+          "accepted_it": [
+            "Sì, sono d'accordo."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "My favourite Italian food is tiramisu. And yours?",
+            "ru": "Моя любимая итальянская еда — тирамису. А твоя?",
+            "es": "Mi comida italiana favorita es el tiramisú. ¿Y la tuya?"
+          },
+          "answer_it": "Il mio cibo italiano preferito è il tiramisù. E il tuo?",
+          "accepted_it": [
+            "Il mio cibo italiano preferito è il tiramisù. E il tuo?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L1-4-07",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Leggete la parola: la g è dura [g] o dolce [dʒ]?",
+        "en": "Read the word: is the g hard [g] or soft [dʒ]?",
+        "ru": "Прочитайте слово: g твёрдая [г] или мягкая [дж]?",
+        "es": "Leed la palabra: ¿la g es dura [g] o suave [dʒ]?"
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "prompt_it": "gatto",
+          "options": [
+            "[g]",
+            "[dʒ]"
+          ],
+          "answer_it": "[g]"
+        },
+        {
+          "prompt_it": "gente",
+          "options": [
+            "[g]",
+            "[dʒ]"
+          ],
+          "answer_it": "[dʒ]"
+        },
+        {
+          "prompt_it": "spaghetti",
+          "options": [
+            "[g]",
+            "[dʒ]"
+          ],
+          "answer_it": "[g]"
+        },
+        {
+          "prompt_it": "giorno",
+          "options": [
+            "[g]",
+            "[dʒ]"
+          ],
+          "answer_it": "[dʒ]"
+        },
+        {
+          "prompt_it": "gusto",
+          "options": [
+            "[g]",
+            "[dʒ]"
+          ],
+          "answer_it": "[g]"
+        },
+        {
+          "prompt_it": "Genova",
+          "options": [
+            "[g]",
+            "[dʒ]"
+          ],
+          "answer_it": "[dʒ]"
+        },
+        {
+          "prompt_it": "dialoghi",
+          "options": [
+            "[g]",
+            "[dʒ]"
+          ],
+          "answer_it": "[g]"
+        },
+        {
+          "prompt_it": "mangiare",
+          "options": [
+            "[g]",
+            "[dʒ]"
+          ],
+          "answer_it": "[dʒ]"
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L1-4-01",
+      "title": {
+        "it": "Scusi, Lei come si chiama?",
+        "en": "Excuse me, what's your name?",
+        "ru": "Простите, как вас зовут?",
+        "es": "Perdone, ¿cómo se llama?"
+      },
+      "register": "formal",
+      "setting": {
+        "en": "The office of a language school in Siena. You are enrolling in an Italian course and the secretary fills in a form with your details.",
+        "ru": "Офис языковой школы в Сиене. Вы записываетесь на курс итальянского, и секретарь заполняет анкету с вашими данными.",
+        "es": "La secretaría de una escuela de idiomas de Siena. Te estás inscribiendo en un curso de italiano y la secretaria rellena un formulario con tus datos."
+      },
+      "ai_role": {
+        "name": "Lucia",
+        "gender": "female",
+        "description": {
+          "en": "A polite secretary who uses Lei, asks for first name and surname separately and always asks how to spell them.",
+          "ru": "Вежливая секретарь, которая обращается на «вы» (Lei), спрашивает имя и фамилию отдельно и всегда уточняет, как они пишутся.",
+          "es": "Una secretaria educada que trata de usted, pregunta el nombre y el apellido por separado y siempre pide que se deletreen."
+        }
+      },
+      "learner_role": {
+        "en": "A new student enrolling in the course.",
+        "ru": "Новый студент, который записывается на курс.",
+        "es": "Un estudiante nuevo que se inscribe en el curso."
+      },
+      "goals": [
+        {
+          "en": "Give your first name and surname",
+          "ru": "Назвать имя и фамилию",
+          "es": "Decir tu nombre y tu apellido"
+        },
+        {
+          "en": "Spell your surname letter by letter",
+          "ru": "Произнести фамилию по буквам",
+          "es": "Deletrear tu apellido letra por letra"
+        },
+        {
+          "en": "Ask the secretary's name with E Lei? or E il Suo?",
+          "ru": "Спросить имя секретаря с помощью E Lei? или E il Suo?",
+          "es": "Preguntar el nombre de la secretaria con E Lei? o E il Suo?"
+        },
+        {
+          "en": "Ask what a word means if you don't understand",
+          "ru": "Спросить, что значит слово, если не поняли",
+          "es": "Preguntar qué significa una palabra si no la entiendes"
+        }
+      ],
+      "target_vocabulary": [
+        "nome",
+        "cognome",
+        "chiamarsi",
+        "essere",
+        "scrivere",
+        "piacere",
+        "significare"
+      ],
+      "target_structures": [
+        "Mi chiamo...",
+        "Il mio cognome è...",
+        "Si scrive...",
+        "E il Suo?",
+        "Che cosa significa...?",
+        "Piacere di conoscerLa."
+      ],
+      "opening_it": "Buongiorno! Scusi, Lei come si chiama?",
+      "hints_it": [
+        "Mi chiamo...",
+        "Il mio cognome è...",
+        "Si scrive: ...",
+        "E Lei come si chiama?",
+        "Scusi, che cosa significa...?"
+      ]
+    },
+    {
+      "id": "S-A1L1-4-02",
+      "title": {
+        "it": "Il mio cibo italiano preferito",
+        "en": "My favourite Italian food",
+        "ru": "Моя любимая итальянская еда",
+        "es": "Mi comida italiana favorita"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "Before class, in a café near the school. A classmate sits down next to you and starts chatting about Italian food.",
+        "ru": "Перед уроком, в кафе рядом со школой. Одногруппник садится рядом с вами и начинает разговор об итальянской еде.",
+        "es": "Antes de clase, en un café cerca de la escuela. Un compañero se sienta a tu lado y empieza a hablar de comida italiana."
+      },
+      "ai_role": {
+        "name": "Bruno",
+        "gender": "male",
+        "description": {
+          "en": "A friendly classmate from Naples who loves food, uses tu, gives his opinion with \"secondo me\" and asks if you agree.",
+          "ru": "Дружелюбный одногруппник из Неаполя, который обожает еду, обращается на «ты», высказывает мнение со словами «secondo me» и спрашивает, согласны ли вы.",
+          "es": "Un compañero simpático de Nápoles al que le encanta la comida, que tutea, da su opinión con «secondo me» y pregunta si estás de acuerdo."
+        }
+      },
+      "learner_role": {
+        "en": "A classmate who wants to get to know Bruno.",
+        "ru": "Одногруппник, который хочет познакомиться с Бруно.",
+        "es": "Un compañero que quiere conocer a Bruno."
+      },
+      "goals": [
+        {
+          "en": "Ask if the seat is free and introduce yourself with name and surname",
+          "ru": "Спросить, свободно ли место, и представиться: имя и фамилия",
+          "es": "Preguntar si el sitio está libre y presentarte con nombre y apellido"
+        },
+        {
+          "en": "Say your favourite Italian food and ask back",
+          "ru": "Назвать любимую итальянскую еду и спросить собеседника",
+          "es": "Decir tu comida italiana favorita y preguntar al otro"
+        },
+        {
+          "en": "Ask what an unknown food word means",
+          "ru": "Спросить, что значит незнакомое название блюда",
+          "es": "Preguntar qué significa el nombre de un plato desconocido"
+        },
+        {
+          "en": "Agree or disagree with Bruno's opinion",
+          "ru": "Согласиться или не согласиться с мнением Бруно",
+          "es": "Estar o no de acuerdo con la opinión de Bruno"
+        }
+      ],
+      "target_vocabulary": [
+        "cibo",
+        "preferito",
+        "pizza",
+        "gelato",
+        "tiramisù",
+        "arancino",
+        "nome",
+        "cognome"
+      ],
+      "target_structures": [
+        "È libero qui?",
+        "Il mio cibo italiano preferito è... E il tuo?",
+        "Cosa vuol dire...?",
+        "Secondo me...",
+        "Sono d'accordo."
+      ],
+      "opening_it": "Ciao! Io sono Bruno, sono nel tuo corso. Il mio cibo italiano preferito è la pizza. E il tuo?",
+      "hints_it": [
+        "Il mio cibo italiano preferito è...",
+        "E di cognome?",
+        "Cosa vuol dire...?",
+        "Secondo me...",
+        "Sì, sono d'accordo!"
+      ]
+    }
+  ],
+  "review_vocabulary": [
+    "w_pasta",
+    "w_gelato",
+    "w_vino",
+    "w_pizza",
+    "w_studente",
+    "w_insegnante",
+    "w_lingua",
+    "w_io",
+    "w_tu",
+    "w_lui",
+    "w_lei",
+    "w_noi",
+    "w_voi",
+    "w_loro",
+    "w_essere",
+    "w_chiamarsi",
+    "w_salutare",
+    "w_presentarsi",
+    "w_ragazzo",
+    "w_ragazza",
+    "w_signore",
+    "w_preferito",
+    "w_formale",
+    "w_informale",
+    "w_ripetere",
+    "w_pronunciare",
+    "w_significare"
   ]
 }

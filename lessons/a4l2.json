@@ -3,6 +3,14 @@
     "id": "A1-L4-2",
     "title": "Un incontro",
     "level": "A1",
+    "unit": 4,
+    "session": 2,
+    "unit_title": {
+      "it": "Un incontro",
+      "en": "A meeting",
+      "ru": "Встреча",
+      "es": "Un encuentro"
+    },
     "objectives": {
       "it": [
         "Ripasso: Cosa fanno?",
@@ -11,678 +19,114 @@
         "Attività comunicativa: E tu che cosa prendi?"
       ],
       "en": [
-        "Review: What are they doing?",
+        "Review: «Cosa fanno?» (What are they doing?)",
         "Vocabulary: drinks and snacks",
-        "Listening comprehension: At the bar",
-        "Communicative activity: And what are you having?"
+        "Listening: «Al bar»",
+        "Speaking activity: «E tu che cosa prendi?» (And what are you having?)"
       ],
       "ru": [
-        "Повторение: Cosa fanno?",
-        "Лексика: bevande e spuntini",
-        "Аудирование: Al bar",
-        "Коммуникативное задание: E tu che cosa prendi?"
+        "Повторение: «Cosa fanno?» (Что они делают?)",
+        "Лексика: напитки и закуски",
+        "Аудирование: «Al bar»",
+        "Коммуникативное задание: «E tu che cosa prendi?» (А ты что возьмёшь?)"
       ],
       "es": [
-        "Reseña: ¿Qué están haciendo?",
-        "Vocabulario: bebidas y snacks.",
-        "Comprensión auditiva: en el bar",
-        "Actividad comunicativa: ¿Y tú qué estás tomando?"
+        "Repaso: «Cosa fanno?» (¿Qué hacen?)",
+        "Vocabulario: bebidas y tentempiés",
+        "Comprensión auditiva: «Al bar»",
+        "Actividad comunicativa: «E tu che cosa prendi?» (¿Y tú qué tomas?)"
       ]
+    },
+    "order": 24,
+    "source": {
+      "deck": "L4-2",
+      "note": null
     }
   },
   "language_rules": [
     {
+      "id": "A1-L4-2-R01",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "Review: fare expressions",
-        "ru": "Повторение: выражения с fare",
-        "es": "Revisión: expresiones de tarifas"
+        "en": "Review: fare and andare",
+        "ru": "Повторение: fare и andare",
+        "es": "Repaso: fare y andare"
       },
       "description": {
-        "en": "The verb 'fare' is used in many fixed expressions about daily activities. Review of all key 'fare + noun' combinations.",
-        "ru": "Глагол «fare» используется во многих устойчивых выражениях о повседневных делах. Повторение всех ключевых сочетаний «fare + существительное».",
-        "es": "El verbo 'fare' se utiliza en muchas expresiones fijas sobre las actividades diarias. Revisión de todas las combinaciones clave de 'tarifa + sustantivo'."
+        "en": "Fare and andare are irregular in the present and are used all the time, so it pays to know them perfectly. In a question about habits with voi you use fate and andate: «Fate colazione al bar?», «Andate spesso al cinema?». With the polite Lei you use the third person: «Signora, fa colazione al bar?».",
+        "ru": "Fare и andare — неправильные глаголы, которые употребляются постоянно, поэтому их стоит знать безупречно. В вопросе о привычках к группе (voi) используются fate и andate: «Fate colazione al bar?» («Вы завтракаете в баре?»), «Andate spesso al cinema?». При вежливом обращении Lei — третье лицо: «Signora, fa colazione al bar?».",
+        "es": "Fare y andare son irregulares en presente y se usan constantemente, así que conviene saberlos a la perfección. En una pregunta sobre costumbres con voi se usa fate y andate: «Fate colazione al bar?» («¿Desayunáis en el bar?»), «Andate spesso al cinema?». Con el Lei de cortesía se usa la tercera persona: «Signora, fa colazione al bar?»."
+      },
+      "table": {
+        "headers": [
+          "",
+          "fare",
+          "andare"
+        ],
+        "rows": [
+          [
+            "io",
+            "faccio",
+            "vado"
+          ],
+          [
+            "tu",
+            "fai",
+            "vai"
+          ],
+          [
+            "lui / lei / Lei",
+            "fa",
+            "va"
+          ],
+          [
+            "noi",
+            "facciamo",
+            "andiamo"
+          ],
+          [
+            "voi",
+            "fate",
+            "andate"
+          ],
+          [
+            "loro",
+            "fanno",
+            "vanno"
+          ]
+        ]
       },
       "examples": [
+        {
+          "it": "Facciamo le valigie e andiamo al mare!",
+          "en": "We pack our suitcases and off we go to the seaside!",
+          "ru": "Собираем чемоданы и едем на море!",
+          "es": "¡Hacemos las maletas y nos vamos a la playa!"
+        },
         {
           "it": "Fate colazione con il caffè o con il tè?",
-          "en": "Do you have breakfast with coffee or tea?",
-          "ru": "Вы завтракаете с кофе или чаем?",
-          "es": "¿Desayunas con café o té?"
+          "en": "Do you have coffee or tea for breakfast?",
+          "ru": "Вы завтракаете с кофе или с чаем?",
+          "es": "¿Desayunáis con café o con té?"
         },
         {
-          "it": "Fate la doccia la mattina o la sera?",
-          "en": "Do you take a shower in the morning or in the evening?",
-          "ru": "Вы принимаете душ утром или вечером?",
-          "es": "¿Te duchas por la mañana o por la noche?"
+          "it": "Signora, fa la spesa al mercato?",
+          "en": "Do you do your shopping at the market, madam?",
+          "ru": "Синьора, вы ходите за продуктами на рынок?",
+          "es": "Señora, ¿hace la compra en el mercado?"
         },
         {
-          "it": "Fate la spesa al mercato o al supermercato?",
-          "en": "Do you do the shopping at the market or at the supermarket?",
-          "ru": "Вы делаете покупки на рынке или в супермаркете?",
-          "es": "¿Haces las compras en el mercado o en el supermercado?"
-        },
-        {
-          "it": "Fate molte foto in vacanza?",
-          "en": "Do you take many photos on holiday?",
-          "ru": "Вы много фотографируете в отпуске?",
-          "es": "¿Haces muchas fotos en vacaciones?"
-        }
-      ]
-    },
-    {
-      "category": {
-        "en": "Vocabulary",
-        "ru": "Лексика",
-        "es": "Vocabulario"
-      },
-      "rule": {
-        "en": "Drinks: bevande",
-        "ru": "Напитки: bevande",
-        "es": "Bebidas: bebida"
-      },
-      "description": {
-        "en": "Key vocabulary for drinks ordered at an Italian bar.",
-        "ru": "Основная лексика для напитков, которые заказывают в итальянском баре.",
-        "es": "Vocabulario clave para bebidas pedidas en un bar italiano."
-      },
-      "examples": [
-        {
-          "it": "un caffè / un espresso",
-          "en": "an espresso",
-          "ru": "кофе / эспрессо",
-          "es": "un expreso"
-        },
-        {
-          "it": "un cappuccino",
-          "en": "a cappuccino",
-          "ru": "капучино",
-          "es": "un capuchino"
-        },
-        {
-          "it": "un tè",
-          "en": "a tea",
-          "ru": "чай",
-          "es": "un te"
-        },
-        {
-          "it": "un'aranciata",
-          "en": "an orange soda",
-          "ru": "апельсиновая газировка",
-          "es": "un refresco de naranja"
-        },
-        {
-          "it": "un succo di frutta",
-          "en": "a fruit juice",
-          "ru": "фруктовый сок",
-          "es": "un jugo de fruta"
-        },
-        {
-          "it": "un bicchiere di acqua minerale",
-          "en": "a glass of mineral water",
-          "ru": "стакан минеральной воды",
-          "es": "un vaso de agua mineral"
-        }
-      ]
-    },
-    {
-      "category": {
-        "en": "Vocabulary",
-        "ru": "Лексика",
-        "es": "Vocabulario"
-      },
-      "rule": {
-        "en": "Snacks: spuntini",
-        "ru": "Закуски: spuntini",
-        "es": "Aperitivos: spuntini"
-      },
-      "description": {
-        "en": "Key vocabulary for food items available at an Italian bar.",
-        "ru": "Основная лексика для еды, которую можно купить в итальянском баре.",
-        "es": "Vocabulario clave para los alimentos disponibles en un bar italiano."
-      },
-      "examples": [
-        {
-          "it": "un cornetto",
-          "en": "a croissant",
-          "ru": "круассан",
-          "es": "un croissant"
-        },
-        {
-          "it": "un panino",
-          "en": "a sandwich",
-          "ru": "бутерброд",
-          "es": "un sándwich"
-        },
-        {
-          "it": "un tramezzino",
-          "en": "a triangular sandwich",
-          "ru": "треугольный бутерброд",
-          "es": "un sándwich triangular"
-        },
-        {
-          "it": "una piadina",
-          "en": "a flatbread wrap",
-          "ru": "лепёшка с начинкой",
-          "es": "una envoltura de pan plano"
-        },
-        {
-          "it": "un toast",
-          "en": "a toasted sandwich",
-          "ru": "горячий бутерброд",
-          "es": "un sándwich tostado"
-        }
-      ]
-    },
-    {
-      "category": {
-        "en": "Pragmatics",
-        "ru": "Прагматика",
-        "es": "Pragmática"
-      },
-      "rule": {
-        "en": "Ordering at the bar: E tu che cosa prendi?",
-        "ru": "Заказ в баре: E tu che cosa prendi?",
-        "es": "Pedir en el bar: E tu che cosa prendi?"
-      },
-      "description": {
-        "en": "Asking and saying what you will have at the bar.",
-        "ru": "Как спросить и сказать, что вы будете заказывать в баре.",
-        "es": "Preguntar y decir qué tomarás en el bar."
-      },
-      "examples": [
-        {
-          "context": "question",
-          "it": "Che cosa prendi?",
-          "en": "What will you have?",
-          "ru": "Что ты будешь?",
-          "es": "¿Qué tendrás?"
-        },
-        {
-          "context": "answer",
-          "it": "Prendo un cappuccino e un cornetto.",
-          "en": "I'll have a cappuccino and a croissant.",
-          "ru": "Я возьму капучино и круассан.",
-          "es": "Tomaré un capuchino y un croissant."
-        },
-        {
-          "context": "question",
-          "it": "Come bevanda prendi…?",
-          "en": "As a drink, will you have…?",
-          "ru": "Что ты будешь пить?",
-          "es": "Como bebida, ¿tendrás…?"
-        },
-        {
-          "context": "answer",
-          "it": "Come spuntino prendo un tramezzino.",
-          "en": "As a snack I'll have a triangular sandwich.",
-          "ru": "На закуску возьму треугольный бутерброд.",
-          "es": "Como merienda tomaré un sándwich triangular."
-        }
-      ]
-    },
-    {
-      "category": {
-        "en": "Vocabulary",
-        "ru": "Лексика",
-        "es": "Vocabulario"
-      },
-      "rule": {
-        "en": "Bar furniture and staff",
-        "ru": "Мебель и персонал бара",
-        "es": "Mobiliario y personal de bar"
-      },
-      "description": {
-        "en": "Vocabulary for the physical layout of an Italian bar.",
-        "ru": "Лексика для описания интерьера итальянского бара.",
-        "es": "Vocabulario para la distribución física de un bar italiano."
-      },
-      "examples": [
-        {
-          "it": "il banco",
-          "en": "the counter",
-          "ru": "стойка бара",
-          "es": "el mostrador"
-        },
-        {
-          "it": "il tavolino",
-          "en": "the small table",
-          "ru": "столик",
-          "es": "la mesa pequeña"
-        },
-        {
-          "it": "la cassa",
-          "en": "the till / cash desk",
-          "ru": "касса",
-          "es": "la caja registradora"
-        },
-        {
-          "it": "il barista",
-          "en": "the barista / bar person",
-          "ru": "бариста",
-          "es": "el barista/persona del bar"
-        },
-        {
-          "it": "la macchina per il caffè",
-          "en": "the coffee machine",
-          "ru": "кофемашина",
-          "es": "la maquina de cafe"
-        }
-      ]
-    }
-  ],
-  "flashcards": [
-    {
-      "term": "la bevanda",
-      "en": "drink, beverage",
-      "ru": "напиток",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "bebida, bebida"
-    },
-    {
-      "term": "lo spuntino",
-      "en": "snack",
-      "ru": "закуска, перекус",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "bocadillo"
-    },
-    {
-      "term": "il caffè",
-      "en": "coffee / espresso",
-      "ru": "кофе / эспрессо",
-      "type": {
-        "en": "drink",
-        "ru": "напиток",
-        "es": "beber"
-      },
-      "es": "café / expreso"
-    },
-    {
-      "term": "il cappuccino",
-      "en": "cappuccino",
-      "ru": "капучино",
-      "type": {
-        "en": "drink",
-        "ru": "напиток",
-        "es": "beber"
-      },
-      "es": "capuchino"
-    },
-    {
-      "term": "il tè",
-      "en": "tea",
-      "ru": "чай",
-      "type": {
-        "en": "drink",
-        "ru": "напиток",
-        "es": "beber"
-      },
-      "es": "té"
-    },
-    {
-      "term": "l'aranciata",
-      "en": "orange soda",
-      "ru": "апельсиновая газировка",
-      "type": {
-        "en": "drink",
-        "ru": "напиток",
-        "es": "beber"
-      },
-      "es": "refresco de naranja"
-    },
-    {
-      "term": "il succo di frutta",
-      "en": "fruit juice",
-      "ru": "фруктовый сок",
-      "type": {
-        "en": "drink",
-        "ru": "напиток",
-        "es": "beber"
-      },
-      "es": "zumo de frutas"
-    },
-    {
-      "term": "l'acqua minerale",
-      "en": "mineral water",
-      "ru": "минеральная вода",
-      "type": {
-        "en": "drink",
-        "ru": "напиток",
-        "es": "beber"
-      },
-      "es": "agua mineral"
-    },
-    {
-      "term": "il cornetto",
-      "en": "croissant",
-      "ru": "круассан",
-      "type": {
-        "en": "food",
-        "ru": "еда",
-        "es": "alimento"
-      },
-      "es": "cuerno"
-    },
-    {
-      "term": "il panino",
-      "en": "sandwich, bread roll",
-      "ru": "бутерброд",
-      "type": {
-        "en": "food",
-        "ru": "еда",
-        "es": "alimento"
-      },
-      "es": "sándwich, panecillo"
-    },
-    {
-      "term": "il tramezzino",
-      "en": "triangular sandwich",
-      "ru": "треугольный бутерброд",
-      "type": {
-        "en": "food",
-        "ru": "еда",
-        "es": "alimento"
-      },
-      "es": "sándwich triangular"
-    },
-    {
-      "term": "la piadina",
-      "en": "flatbread wrap",
-      "ru": "лепёшка с начинкой",
-      "type": {
-        "en": "food",
-        "ru": "еда",
-        "es": "alimento"
-      },
-      "es": "envoltura de pan plano"
-    },
-    {
-      "term": "il toast",
-      "en": "toasted sandwich",
-      "ru": "горячий бутерброд",
-      "type": {
-        "en": "food",
-        "ru": "еда",
-        "es": "alimento"
-      },
-      "es": "sándwich tostado"
-    },
-    {
-      "term": "il banco",
-      "en": "bar counter",
-      "ru": "стойка бара",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "barra de bar"
-    },
-    {
-      "term": "il tavolino",
-      "en": "small table",
-      "ru": "столик",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "mesita"
-    },
-    {
-      "term": "la cassa",
-      "en": "till, cash desk",
-      "ru": "касса",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "caja registradora"
-    },
-    {
-      "term": "il barista",
-      "en": "barista, bar person",
-      "ru": "бариста",
-      "type": {
-        "en": "profession",
-        "ru": "профессия",
-        "es": "profesión"
-      },
-      "es": "barista, persona de bar"
-    },
-    {
-      "term": "pagare alla cassa",
-      "en": "to pay at the till",
-      "ru": "платить в кассе",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "pagar en caja"
-    },
-    {
-      "term": "stare in compagnia",
-      "en": "to spend time with others",
-      "ru": "проводить время в компании",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "pasar tiempo con los demás"
-    },
-    {
-      "term": "Che cosa prendi?",
-      "en": "What will you have?",
-      "ru": "Что ты будешь?",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "¿Qué tendrás?"
-    },
-    {
-      "term": "Prendo…",
-      "en": "I'll have…",
-      "ru": "Я возьму…",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "tendré…"
-    },
-    {
-      "term": "il pisolino",
-      "en": "nap",
-      "ru": "дневной сон, тихий час",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "siesta"
-    }
-  ],
-  "classroom_instructions": [
-    {
-      "it": "Osservate e rispondete.",
-      "en": "Look and answer.",
-      "ru": "Посмотрите и ответьте.",
-      "es": "Mira y responde."
-    },
-    {
-      "it": "Abbinate.",
-      "en": "Match.",
-      "ru": "Соедините.",
-      "es": "Fósforo."
-    },
-    {
-      "it": "Completate.",
-      "en": "Complete.",
-      "ru": "Дополните.",
-      "es": "Completo."
-    },
-    {
-      "it": "Rispondete.",
-      "en": "Answer.",
-      "ru": "Ответьте.",
-      "es": "Respuesta."
-    },
-    {
-      "it": "Che cosa prendete?",
-      "en": "What will you have?",
-      "ru": "Что вы будете?",
-      "es": "¿Qué tendrás?"
-    }
-  ],
-  "dialogues": [
-    {
-      "id": "D-A1L4-2-01",
-      "title": "Al bar",
-      "register": "informal",
-      "context": {
-        "en": "Two friends are at the bar and order drinks and snacks.",
-        "ru": "Двое друзей в баре заказывают напитки и закуски.",
-        "es": "Dos amigos están en el bar y piden bebidas y bocadillos."
-      },
-      "turns": [
-        {
-          "speaker": "A",
-          "it": "Allora, che cosa prendi?",
-          "en": "So, what will you have?",
-          "ru": "Ну что, что ты будешь?",
-          "es": "Entonces, ¿qué tendrás?"
-        },
-        {
-          "speaker": "B",
-          "it": "Prendo un cappuccino e un cornetto. E tu?",
-          "en": "I'll have a cappuccino and a croissant. And you?",
-          "ru": "Я возьму капучино и круассан. А ты?",
-          "es": "Tomaré un capuchino y un croissant. ¿Y tú?"
-        },
-        {
-          "speaker": "A",
-          "it": "Io prendo un caffè e un tramezzino al tonno.",
-          "en": "I'll have an espresso and a tuna sandwich.",
-          "ru": "Я возьму эспрессо и бутерброд с тунцом.",
-          "es": "Tomaré un espresso y un sándwich de atún."
-        },
-        {
-          "speaker": "B",
-          "it": "Paghiamo alla cassa?",
-          "en": "Shall we pay at the till?",
-          "ru": "Платим в кассе?",
-          "es": "¿Pagamos en caja?"
-        },
-        {
-          "speaker": "A",
-          "it": "Sì, oggi offro io!",
-          "en": "Yes, today it's my treat!",
-          "ru": "Да, сегодня угощаю я!",
-          "es": "¡Sí, hoy es mi regalo!"
+          "it": "Il sabato vanno al cinema.",
+          "en": "On Saturdays they go to the cinema.",
+          "ru": "По субботам они ходят в кино.",
+          "es": "Los sábados van al cine."
         }
       ],
-      "practice_prompts": [
-        {
-          "cue": {
-            "en": "Ask what someone will have",
-            "ru": "Спросить, что кто-то будет",
-            "es": "Preguntar qué tendrá alguien"
-          },
-          "expected_it": "Che cosa prendi?"
-        },
-        {
-          "cue": {
-            "en": "Order a drink and a snack",
-            "ru": "Заказать напиток и закуску",
-            "es": "Pide una bebida y un snack"
-          },
-          "expected_it": "Prendo un/una … e un/una …"
-        },
-        {
-          "cue": {
-            "en": "Say it is your treat",
-            "ru": "Сказать, что угощаешь",
-            "es": "Di que es tu regalo"
-          },
-          "expected_it": "Oggi offro io!"
-        }
-      ]
-    }
-  ],
-  "verb_tables": [
-    {
-      "infinitive": "essere",
-      "translation": {
-        "en": "to be",
-        "ru": "быть",
-        "es": "ser"
-      },
-      "forms": {
-        "io": "sono",
-        "tu": "sei",
-        "lui/lei/Lei": "è",
-        "noi": "siamo",
-        "voi": "siete",
-        "loro": "sono"
-      }
-    },
-    {
-      "infinitive": "avere",
-      "translation": {
-        "en": "to have",
-        "ru": "иметь",
-        "es": "tener"
-      },
-      "forms": {
-        "io": "ho",
-        "tu": "hai",
-        "lui/lei/Lei": "ha",
-        "noi": "abbiamo",
-        "voi": "avete",
-        "loro": "hanno"
-      }
-    },
-    {
-      "infinitive": "andare",
-      "translation": {
-        "en": "to go",
-        "ru": "идти / ехать",
-        "es": "ir"
-      },
-      "forms": {
-        "io": "vado",
-        "tu": "vai",
-        "lui/lei/Lei": "va",
-        "noi": "andiamo",
-        "voi": "andate",
-        "loro": "vanno"
-      }
-    },
-    {
-      "infinitive": "fare",
-      "translation": {
-        "en": "to do / to make",
-        "ru": "делать / совершать",
-        "es": "hacer / hacer"
-      },
-      "forms": {
+      "conjugations": {
         "io": "faccio",
         "tu": "fai",
         "lui/lei/Lei": "fa",
@@ -692,27 +136,1736 @@
       }
     },
     {
-      "infinitive": "bere",
+      "id": "A1-L4-2-R02",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "Everyday activities with fare",
+        "ru": "Повседневные дела с глаголом fare",
+        "es": "Actividades cotidianas con fare"
+      },
+      "description": {
+        "en": "Fare + noun describes many daily routines: fare colazione (have breakfast), fare la doccia (have a shower), fare la spesa (do the grocery shopping), fare spese / fare shopping (go shopping), fare le pulizie (do the cleaning), fare un dolce (bake a cake), fare una foto (take a photo), fare una telefonata (make a call), fare la valigia (pack), fare un viaggio (go on a trip), fare un pisolino (take a nap), fare i compiti (do homework). Also: farsi la barba (to shave).",
+        "ru": "Fare + существительное описывает множество повседневных дел: fare colazione (завтракать), fare la doccia (принимать душ), fare la spesa (покупать продукты), fare spese / fare shopping (ходить по магазинам), fare le pulizie (убираться), fare un dolce (печь торт, готовить десерт), fare una foto (фотографировать), fare una telefonata (звонить), fare la valigia (собирать чемодан), fare un viaggio (путешествовать), fare un pisolino (вздремнуть), fare i compiti (делать уроки). А также farsi la barba (бриться).",
+        "es": "Fare + sustantivo describe muchas rutinas diarias: fare colazione (desayunar), fare la doccia (ducharse), fare la spesa (hacer la compra), fare spese / fare shopping (ir de compras), fare le pulizie (limpiar la casa), fare un dolce (hacer un postre), fare una foto (hacer una foto), fare una telefonata (hacer una llamada), fare la valigia (hacer la maleta), fare un viaggio (hacer un viaje), fare un pisolino (echarse una siesta), fare i compiti (hacer los deberes). También farsi la barba (afeitarse)."
+      },
+      "examples": [
+        {
+          "it": "Fate la doccia la mattina o la sera?",
+          "en": "Do you shower in the morning or in the evening?",
+          "ru": "Вы принимаете душ утром или вечером?",
+          "es": "¿Os ducháis por la mañana o por la noche?"
+        },
+        {
+          "it": "Il pomeriggio faccio un pisolino.",
+          "en": "In the afternoon I take a nap.",
+          "ru": "Днём я немного сплю.",
+          "es": "Por la tarde me echo una siesta."
+        },
+        {
+          "it": "Il sabato facciamo le pulizie.",
+          "en": "On Saturdays we do the cleaning.",
+          "ru": "По субботам мы убираемся.",
+          "es": "Los sábados limpiamos la casa."
+        },
+        {
+          "it": "In vacanza fanno molte foto.",
+          "en": "On holiday they take lots of photos.",
+          "ru": "В отпуске они много фотографируют.",
+          "es": "En vacaciones hacen muchas fotos."
+        },
+        {
+          "it": "Faccio la spesa da sola.",
+          "en": "I do the shopping on my own.",
+          "ru": "Я хожу за продуктами одна.",
+          "es": "Hago la compra sola."
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-2-R03",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Talking about the weather",
+        "ru": "Как говорить о погоде",
+        "es": "Hablar del tiempo"
+      },
+      "description": {
+        "en": "For the weather Italian uses fare in the third person: fa caldo (it's hot), fa freddo (it's cold). To ask about the temperature: «Quanti gradi ci sono?» – «Ci sono venticinque gradi». A useful question for small talk: «In questi giorni fa freddo o fa caldo?».",
+        "ru": "Для погоды в итальянском используется fare в третьем лице: fa caldo (жарко), fa freddo (холодно). Спросить о температуре: «Quanti gradi ci sono?» («Сколько градусов?») – «Ci sono venticinque gradi» («Двадцать пять градусов»). Удобный вопрос для светской беседы: «In questi giorni fa freddo o fa caldo?» («Сейчас у вас холодно или жарко?»).",
+        "es": "Para el tiempo, el italiano usa fare en tercera persona, como el español: fa caldo (hace calor), fa freddo (hace frío). Para preguntar la temperatura: «Quanti gradi ci sono?» («¿Cuántos grados hace?») – «Ci sono venticinque gradi» («Hace veinticinco grados»). Una pregunta útil para charlar: «In questi giorni fa freddo o fa caldo?»."
+      },
+      "examples": [
+        {
+          "it": "Oggi fa molto caldo.",
+          "en": "It's very hot today.",
+          "ru": "Сегодня очень жарко.",
+          "es": "Hoy hace mucho calor."
+        },
+        {
+          "it": "A gennaio fa freddo.",
+          "en": "It's cold in January.",
+          "ru": "В январе холодно.",
+          "es": "En enero hace frío."
+        },
+        {
+          "it": "Quanti gradi ci sono? – Ci sono trenta gradi.",
+          "en": "What's the temperature? – It's thirty degrees.",
+          "ru": "Сколько градусов? – Тридцать.",
+          "es": "¿Cuántos grados hace? – Hace treinta grados."
+        },
+        {
+          "it": "Che cosa adorate fare quando fa caldo?",
+          "en": "What do you love doing when it's hot?",
+          "ru": "Что вы обожаете делать, когда жарко?",
+          "es": "¿Qué os encanta hacer cuando hace calor?"
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-2-R04",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Fra + time: talking about the future",
+        "ru": "Fra + время: как говорить о будущем",
+        "es": "Fra + tiempo: hablar del futuro"
+      },
+      "description": {
+        "en": "At this level the present tense also talks about the future. To say when something will happen, use fra + a period of time: fra tre giorni (in three days), fra una settimana (in a week), fra due settimane, fra un mese, fra sei mesi. Fra counts from now.",
+        "ru": "На этом уровне настоящее время используется и для будущего. Чтобы сказать, когда что-то произойдёт, используйте fra + промежуток времени: fra tre giorni (через три дня), fra una settimana (через неделю), fra due settimane (через две недели), fra un mese (через месяц), fra sei mesi (через полгода). Fra отсчитывает время от настоящего момента.",
+        "es": "En este nivel el presente sirve también para hablar del futuro. Para decir cuándo pasará algo, usa fra + un periodo de tiempo: fra tre giorni (dentro de tres días), fra una settimana (dentro de una semana), fra due settimane, fra un mese, fra sei mesi. Fra cuenta a partir de ahora."
+      },
+      "examples": [
+        {
+          "it": "Quando fate un viaggio? – Fra un mese.",
+          "en": "When are you going on a trip? – In a month.",
+          "ru": "Когда вы поедете в путешествие? – Через месяц.",
+          "es": "¿Cuándo hacéis un viaje? – Dentro de un mes."
+        },
+        {
+          "it": "Parto fra tre giorni.",
+          "en": "I'm leaving in three days.",
+          "ru": "Я уезжаю через три дня.",
+          "es": "Me voy dentro de tres días."
+        },
+        {
+          "it": "Fra una settimana andiamo al mare.",
+          "en": "In a week we're going to the seaside.",
+          "ru": "Через неделю мы едем на море.",
+          "es": "Dentro de una semana vamos a la playa."
+        },
+        {
+          "it": "Il treno parte fra dieci minuti.",
+          "en": "The train leaves in ten minutes.",
+          "ru": "Поезд отправляется через десять минут.",
+          "es": "El tren sale dentro de diez minutos."
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-2-R05",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Un, uno, una, un': drinks and snacks",
+        "ru": "Un, uno, una, un': напитки и закуски",
+        "es": "Un, uno, una, un': bebidas y tentempiés"
+      },
+      "description": {
+        "en": "The indefinite article agrees with the noun. Masculine: un (un caffè, un aperitivo), but uno before s + consonant, z, ps, gn (uno spuntino, uno snack, uno zucchero). Feminine: una before a consonant (una birra), un' before a vowel (un'aranciata). So: «Il cappuccino è una bevanda» (bevanda is feminine) and «Il tramezzino è uno spuntino».",
+        "ru": "Неопределённый артикль согласуется с существительным. Мужской род: un (un caffè, un aperitivo), но uno перед s + согласная, z, ps, gn (uno spuntino, uno snack, uno zucchero). Женский род: una перед согласной (una birra), un' перед гласной (un'aranciata). Поэтому: «Il cappuccino è una bevanda» (bevanda — женского рода) и «Il tramezzino è uno spuntino».",
+        "es": "El artículo indeterminado concuerda con el sustantivo. Masculino: un (un caffè, un aperitivo), pero uno delante de s + consonante, z, ps, gn (uno spuntino, uno snack, uno zucchero). Femenino: una delante de consonante (una birra) y un' delante de vocal (un'aranciata). Por eso: «Il cappuccino è una bevanda» (bevanda es femenino) e «Il tramezzino è uno spuntino»."
+      },
+      "table": {
+        "headers": [
+          "",
+          "+ consonante",
+          "+ vocale",
+          "+ s + consonante, z"
+        ],
+        "rows": [
+          [
+            "maschile",
+            "un caffè",
+            "un aperitivo",
+            "uno spuntino"
+          ],
+          [
+            "femminile",
+            "una birra",
+            "un'aranciata",
+            "una spremuta"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Il cappuccino è una bevanda.",
+          "en": "Cappuccino is a drink.",
+          "ru": "Капучино — это напиток.",
+          "es": "El capuchino es una bebida."
+        },
+        {
+          "it": "Il tramezzino è uno spuntino.",
+          "en": "A tramezzino is a snack.",
+          "ru": "Трамеццино — это закуска.",
+          "es": "El tramezzino es un tentempié."
+        },
+        {
+          "it": "Un'aranciata e una piadina, per favore.",
+          "en": "An orange soda and a piadina, please.",
+          "ru": "Апельсиновую газировку и пьядину, пожалуйста.",
+          "es": "Una naranjada y una piadina, por favor."
+        },
+        {
+          "it": "Per me un amaro.",
+          "en": "An amaro for me.",
+          "ru": "Мне амаро.",
+          "es": "Para mí un amaro."
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-2-R06",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "Drinks and snacks at the bar",
+        "ru": "Напитки и закуски в баре",
+        "es": "Bebidas y tentempiés en el bar"
+      },
+      "description": {
+        "en": "Bar menus usually have four groups. Caffetteria: il caffè, il cappuccino, il tè, il latte. Bevande: l'acqua minerale, la spremuta d'arancia (freshly squeezed), l'aranciata (orange soda), la coca-cola. Alcolici: la birra, il vino, l'aperitivo, l'amaro (bitter herbal liqueur). Snack e pasticceria: il cornetto, il panino, il tramezzino (soft white-bread sandwich), il toast, la piadina (flatbread from Romagna).",
+        "ru": "В меню бара обычно четыре раздела. Caffetteria (кофейные напитки): il caffè, il cappuccino, il tè, il latte. Bevande (напитки): l'acqua minerale (минеральная вода), la spremuta d'arancia (свежевыжатый апельсиновый сок), l'aranciata (апельсиновая газировка), la coca-cola. Alcolici (алкоголь): la birra (пиво), il vino (вино), l'aperitivo, l'amaro (горький травяной ликёр). Snack e pasticceria (закуски и выпечка): il cornetto (круассан), il panino (бутерброд), il tramezzino (сэндвич из мягкого белого хлеба), il toast (горячий сэндвич), la piadina (лепёшка из Романьи).",
+        "es": "Las cartas de los bares suelen tener cuatro grupos. Caffetteria: il caffè, il cappuccino, il tè, il latte. Bevande (bebidas): l'acqua minerale (agua mineral), la spremuta d'arancia (zumo de naranja natural), l'aranciata (naranjada), la coca-cola. Alcolici: la birra (cerveza), il vino, l'aperitivo, l'amaro (licor amargo de hierbas). Snack e pasticceria: il cornetto (cruasán), il panino (bocadillo), il tramezzino (sándwich de pan de molde), il toast (sándwich caliente), la piadina (pan plano de la Romaña)."
+      },
+      "examples": [
+        {
+          "it": "Un caffè e una spremuta d'arancia, per favore.",
+          "en": "A coffee and a fresh orange juice, please.",
+          "ru": "Кофе и свежевыжатый апельсиновый сок, пожалуйста.",
+          "es": "Un café y un zumo de naranja natural, por favor."
+        },
+        {
+          "it": "Per me un toast e un'acqua minerale.",
+          "en": "A toastie and a mineral water for me.",
+          "ru": "Мне горячий сэндвич и минеральную воду.",
+          "es": "Para mí un sándwich caliente y un agua mineral."
+        },
+        {
+          "it": "La birra è un alcolico.",
+          "en": "Beer is an alcoholic drink.",
+          "ru": "Пиво — алкогольный напиток.",
+          "es": "La cerveza es una bebida alcohólica."
+        },
+        {
+          "it": "La piadina è uno spuntino tipico della Romagna.",
+          "en": "Piadina is a typical snack from Romagna.",
+          "ru": "Пьядина — типичная закуска Романьи.",
+          "es": "La piadina es un tentempié típico de la Romaña."
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-2-R07",
+      "category": {
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
+      },
+      "rule": {
+        "en": "Brioche or cornetto? Customs at the bar",
+        "ru": "Бриошь или корнетто? Обычаи итальянского бара",
+        "es": "¿Brioche o cornetto? Costumbres en el bar"
+      },
+      "description": {
+        "en": "The typical bar breakfast is a coffee or cappuccino with a pastry: in northern Italy people order «un caffè e una brioche», in central and southern Italy «un caffè e un cornetto» — it's the same croissant with two regional names. In many bars you pay first at the till (cassa) and then drink standing at the counter (banco); sitting at a small table (tavolino) can cost more.",
+        "ru": "Типичный завтрак в баре — кофе или капучино с выпечкой: на севере Италии заказывают «un caffè e una brioche», в центре и на юге — «un caffè e un cornetto». Это один и тот же круассан, просто в разных регионах его называют по-разному. Во многих барах сначала платят на кассе (cassa), а потом пьют кофе стоя у стойки (banco); за столиком (tavolino) может быть дороже.",
+        "es": "El desayuno típico en el bar es un café o un capuchino con un bollo: en el norte de Italia se pide «un caffè e una brioche» y en el centro y el sur «un caffè e un cornetto»; es el mismo cruasán con dos nombres regionales. En muchos bares primero se paga en la caja (cassa) y luego se toma de pie en la barra (banco); sentarse a una mesita (tavolino) puede costar más."
+      },
+      "examples": [
+        {
+          "it": "A Milano: un caffè e una brioche!",
+          "en": "In Milan: a coffee and a brioche!",
+          "ru": "В Милане: кофе и бриошь!",
+          "es": "En Milán: ¡un café y una brioche!"
+        },
+        {
+          "it": "A Roma: un caffè e un cornetto!",
+          "en": "In Rome: a coffee and a cornetto!",
+          "ru": "В Риме: кофе и корнетто!",
+          "es": "En Roma: ¡un café y un cornetto!"
+        },
+        {
+          "it": "Pago alla cassa e poi bevo il caffè al banco.",
+          "en": "I pay at the till and then drink my coffee at the counter.",
+          "ru": "Я плачу на кассе, а потом пью кофе у стойки.",
+          "es": "Pago en la caja y luego me tomo el café en la barra."
+        },
+        {
+          "it": "Prendiamo il caffè al tavolino?",
+          "en": "Shall we have our coffee at a table?",
+          "ru": "Выпьем кофе за столиком?",
+          "es": "¿Nos tomamos el café en una mesita?"
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "w_fa_freddo",
+      "term": "fa freddo",
+      "en": "it's cold",
+      "ru": "холодно",
+      "es": "hace frío",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "fa freddo",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "weather_seasons",
+      "example": {
+        "it": "A gennaio fa freddo.",
+        "en": "In January it's cold.",
+        "ru": "В январе холодно.",
+        "es": "En enero hace frío."
+      }
+    },
+    {
+      "id": "w_grado",
+      "term": "il grado",
+      "en": "degree (temperature)",
+      "ru": "градус",
+      "es": "grado",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "grado",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "gradi",
+      "category": "weather_seasons",
+      "example": {
+        "it": "Oggi ci sono trenta gradi.",
+        "en": "It's thirty degrees today.",
+        "ru": "Сегодня тридцать градусов.",
+        "es": "Hoy hace treinta grados."
+      }
+    },
+    {
+      "id": "w_lavorare_in_giardino",
+      "term": "lavorare in giardino",
+      "en": "to work in the garden, to do gardening",
+      "ru": "работать в саду",
+      "es": "trabajar en el jardín",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "lavorare in giardino",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "La domenica lavoro in giardino.",
+        "en": "On Sundays I work in the garden.",
+        "ru": "По воскресеньям я работаю в саду.",
+        "es": "Los domingos trabajo en el jardín."
+      }
+    },
+    {
+      "id": "w_stare_in_giardino",
+      "term": "stare in giardino",
+      "en": "to spend time in the garden",
+      "ru": "проводить время в саду",
+      "es": "estar en el jardín",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "stare in giardino",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Quando c'è il sole stiamo in giardino.",
+        "en": "When it's sunny we stay in the garden.",
+        "ru": "Когда солнечно, мы сидим в саду.",
+        "es": "Cuando hace sol estamos en el jardín."
+      }
+    },
+    {
+      "id": "w_giornata",
+      "term": "la giornata",
+      "en": "day (its duration)",
+      "ru": "день (как отрезок времени)",
+      "es": "día, jornada",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "giornata",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "giornate",
+      "category": "time_calendar",
+      "example": {
+        "it": "Buona giornata!",
+        "en": "Have a nice day!",
+        "ru": "Хорошего дня!",
+        "es": "¡Que tengas un buen día!"
+      }
+    },
+    {
+      "id": "w_stressante",
+      "term": "stressante",
+      "en": "stressful",
+      "ru": "напряжённый, стрессовый",
+      "es": "estresante",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "stressante",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Il mio lavoro è molto stressante.",
+        "en": "My job is very stressful.",
+        "ru": "Моя работа очень напряжённая.",
+        "es": "Mi trabajo es muy estresante."
+      }
+    },
+    {
+      "id": "w_pranzo",
+      "term": "il pranzo",
+      "en": "lunch",
+      "ru": "обед",
+      "es": "almuerzo, comida",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "pranzo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "pranzi",
+      "category": "food",
+      "example": {
+        "it": "Il pranzo è pronto!",
+        "en": "Lunch is ready!",
+        "ru": "Обед готов!",
+        "es": "¡El almuerzo está listo!"
+      }
+    },
+    {
+      "id": "w_normalmente",
+      "term": "normalmente",
+      "en": "normally, usually",
+      "ru": "обычно",
+      "es": "normalmente",
+      "type": {
+        "en": "adverb",
+        "ru": "наречие",
+        "es": "adverbio"
+      },
+      "lemma": "normalmente",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Normalmente ceno alle otto.",
+        "en": "I usually have dinner at eight.",
+        "ru": "Обычно я ужинаю в восемь.",
+        "es": "Normalmente ceno a las ocho."
+      }
+    },
+    {
+      "id": "w_fare_le_pulizie",
+      "term": "fare le pulizie",
+      "en": "to do the cleaning",
+      "ru": "делать уборку",
+      "es": "hacer la limpieza",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "fare le pulizie",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "daily_routine",
+      "example": {
+        "it": "Il sabato mattina faccio le pulizie.",
+        "en": "On Saturday mornings I do the cleaning.",
+        "ru": "В субботу утром я делаю уборку.",
+        "es": "Los sábados por la mañana hago la limpieza."
+      }
+    },
+    {
+      "id": "w_fare_un_dolce",
+      "term": "fare un dolce",
+      "en": "to make a dessert, to bake a cake",
+      "ru": "приготовить десерт",
+      "es": "hacer un postre",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "fare un dolce",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Per la festa faccio un dolce.",
+        "en": "I'm making a dessert for the party.",
+        "ru": "Для праздника я готовлю десерт.",
+        "es": "Para la fiesta hago un postre."
+      }
+    },
+    {
+      "id": "w_farsi_la_barba_expr",
+      "term": "farsi la barba",
+      "en": "to shave",
+      "ru": "бриться",
+      "es": "afeitarse, rasurarse",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "farsi la barba",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "daily_routine",
+      "example": {
+        "it": "Mio padre si fa la barba ogni mattina.",
+        "en": "My father shaves every morning.",
+        "ru": "Мой отец бреется каждое утро.",
+        "es": "Mi padre se afeita todas las mañanas."
+      }
+    },
+    {
+      "id": "w_fare_un_pisolino",
+      "term": "fare un pisolino",
+      "en": "to take a nap",
+      "ru": "вздремнуть",
+      "es": "echarse una siesta",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "fare un pisolino",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "daily_routine",
+      "example": {
+        "it": "Dopo pranzo faccio un pisolino.",
+        "en": "After lunch I take a nap.",
+        "ru": "После обеда я дремлю.",
+        "es": "Después de comer me echo una siesta."
+      }
+    },
+    {
+      "id": "w_fare_i_compiti",
+      "term": "fare i compiti",
+      "en": "to do homework",
+      "ru": "делать домашнее задание",
+      "es": "hacer los deberes, hacer la tarea",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "fare i compiti",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "school_classroom",
+      "example": {
+        "it": "Dopo cena faccio i compiti.",
+        "en": "After dinner I do my homework.",
+        "ru": "После ужина я делаю домашнее задание.",
+        "es": "Después de cenar hago los deberes."
+      }
+    },
+    {
+      "id": "w_fare_un_viaggio",
+      "term": "fare un viaggio",
+      "en": "to take a trip, to go on a journey",
+      "ru": "отправиться в путешествие, съездить",
+      "es": "hacer un viaje",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "fare un viaggio",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "travel_holidays",
+      "example": {
+        "it": "Quest'estate facciamo un viaggio in Sicilia.",
+        "en": "This summer we're taking a trip to Sicily.",
+        "ru": "Этим летом мы едем в путешествие на Сицилию.",
+        "es": "Este verano hacemos un viaje a Sicilia."
+      }
+    },
+    {
+      "id": "w_fare_spese_expr",
+      "term": "fare spese",
+      "en": "to go shopping",
+      "ru": "ходить по магазинам",
+      "es": "ir de compras",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "fare spese",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Il sabato faccio spese in centro.",
+        "en": "On Saturdays I go shopping in town.",
+        "ru": "По субботам я хожу по магазинам в центре.",
+        "es": "Los sábados voy de compras al centro."
+      }
+    },
+    {
+      "id": "w_fare_shopping",
+      "term": "fare shopping",
+      "en": "to go shopping",
+      "ru": "ходить по магазинам, делать покупки",
+      "es": "ir de compras",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "fare shopping",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Ti piace fare shopping con le amiche?",
+        "en": "Do you like going shopping with your friends?",
+        "ru": "Тебе нравится ходить по магазинам с подругами?",
+        "es": "¿Te gusta ir de compras con tus amigas?"
+      }
+    },
+    {
+      "id": "w_centro_storico",
+      "term": "il centro storico",
+      "en": "historic centre, old town",
+      "ru": "исторический центр, старый город",
+      "es": "centro histórico, casco antiguo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "centro storico",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "centri storici",
+      "category": "city_transport",
+      "example": {
+        "it": "Il centro storico di Roma è bellissimo.",
+        "en": "Rome's old town is beautiful.",
+        "ru": "Исторический центр Рима очень красивый.",
+        "es": "El centro histórico de Roma es precioso."
+      }
+    },
+    {
+      "id": "w_controvoglia",
+      "term": "controvoglia",
+      "en": "reluctantly, unwillingly",
+      "ru": "неохотно, против воли",
+      "es": "de mala gana, a regañadientes",
+      "type": {
+        "en": "adverb",
+        "ru": "наречие",
+        "es": "adverbio"
+      },
+      "lemma": "controvoglia",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "emotions",
+      "example": {
+        "it": "Il lunedì vado al lavoro controvoglia.",
+        "en": "On Mondays I go to work reluctantly.",
+        "ru": "По понедельникам я иду на работу неохотно.",
+        "es": "Los lunes voy al trabajo de mala gana."
+      }
+    },
+    {
+      "id": "w_fra_una_settimana",
+      "term": "fra una settimana",
+      "en": "in a week, in a week's time",
+      "ru": "через неделю",
+      "es": "dentro de una semana",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "fra una settimana",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Parto per Milano fra una settimana.",
+        "en": "I leave for Milan in a week.",
+        "ru": "Я уезжаю в Милан через неделю.",
+        "es": "Salgo para Milán dentro de una semana."
+      }
+    },
+    {
+      "id": "w_fra_un_mese",
+      "term": "fra un mese",
+      "en": "in a month, in a month's time",
+      "ru": "через месяц",
+      "es": "dentro de un mes",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "fra un mese",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Fra un mese è il mio compleanno.",
+        "en": "My birthday is in a month.",
+        "ru": "Через месяц мой день рождения.",
+        "es": "Dentro de un mes es mi cumpleaños."
+      }
+    },
+    {
+      "id": "w_insieme_a",
+      "term": "insieme a",
+      "en": "together with",
+      "ru": "вместе с",
+      "es": "junto con",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "insieme a",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "Vado al cinema insieme a Marco.",
+        "en": "I'm going to the cinema together with Marco.",
+        "ru": "Я иду в кино вместе с Марко.",
+        "es": "Voy al cine junto con Marco."
+      }
+    },
+    {
+      "id": "w_pagare_alla_cassa",
+      "term": "pagare alla cassa",
+      "en": "to pay at the till",
+      "ru": "платить на кассе",
+      "es": "pagar en la caja",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "pagare alla cassa",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "drinks_bar",
+      "example": {
+        "it": "Al bar prima pago alla cassa.",
+        "en": "At the café I pay at the till first.",
+        "ru": "В баре я сначала плачу на кассе.",
+        "es": "En el bar primero pago en la caja."
+      }
+    },
+    {
+      "id": "w_comunicare_con_un_amico",
+      "term": "comunicare con un amico",
+      "en": "to communicate with a friend",
+      "ru": "общаться с другом",
+      "es": "comunicarse con un amigo",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "comunicare con un amico",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Comunico con un amico via email.",
+        "en": "I communicate with a friend by email.",
+        "ru": "Я общаюсь с другом по электронной почте.",
+        "es": "Me comunico con un amigo por correo electrónico."
+      }
+    },
+    {
+      "id": "w_prendere_un_caffe",
+      "term": "prendere un caffè",
+      "en": "to have a coffee",
+      "ru": "выпить кофе",
+      "es": "tomar un café",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "prendere un caffè",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "drinks_bar",
+      "example": {
+        "it": "Prendiamo un caffè insieme?",
+        "en": "Shall we have a coffee together?",
+        "ru": "Выпьем кофе вместе?",
+        "es": "¿Tomamos un café juntos?"
+      }
+    },
+    {
+      "id": "w_preparare_il_caffe",
+      "term": "preparare il caffè",
+      "en": "to make coffee",
+      "ru": "варить кофе, готовить кофе",
+      "es": "preparar el café, hacer café",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "preparare il caffè",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "drinks_bar",
+      "example": {
+        "it": "La mattina preparo il caffè per tutti.",
+        "en": "In the morning I make coffee for everyone.",
+        "ru": "Утром я варю кофе для всех.",
+        "es": "Por la mañana preparo el café para todos."
+      }
+    },
+    {
+      "id": "w_mangiare_un_cornetto",
+      "term": "mangiare un cornetto",
+      "en": "to eat a croissant",
+      "ru": "съесть круассан",
+      "es": "comer un cruasán",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "mangiare un cornetto",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "A colazione mangio un cornetto al bar.",
+        "en": "For breakfast I eat a croissant at the café.",
+        "ru": "На завтрак я ем круассан в кафе.",
+        "es": "En el desayuno como un cruasán en el bar."
+      }
+    },
+    {
+      "id": "w_tavolino",
+      "term": "il tavolino",
+      "en": "small table, café table",
+      "ru": "столик",
+      "es": "mesita",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "tavolino",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "tavolini",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Ci sediamo a quel tavolino vicino alla finestra?",
+        "en": "Shall we sit at that little table by the window?",
+        "ru": "Сядем за тот столик у окна?",
+        "es": "¿Nos sentamos en esa mesita junto a la ventana?"
+      }
+    },
+    {
+      "id": "w_cassa",
+      "term": "la cassa",
+      "en": "till, cash desk, checkout",
+      "ru": "касса",
+      "es": "caja",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "cassa",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "casse",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Paghiamo alla cassa, vicino alla porta.",
+        "en": "We pay at the till, near the door.",
+        "ru": "Мы платим на кассе, у двери.",
+        "es": "Pagamos en la caja, cerca de la puerta."
+      }
+    },
+    {
+      "id": "w_macchina_per_il_caffe",
+      "term": "la macchina per il caffè",
+      "en": "coffee machine",
+      "ru": "кофемашина",
+      "es": "cafetera, máquina de café",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "macchina per il caffè",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "macchine per il caffè",
+      "category": "drinks_bar",
+      "example": {
+        "it": "La macchina per il caffè è nuova.",
+        "en": "The coffee machine is new.",
+        "ru": "Кофемашина новая.",
+        "es": "La cafetera es nueva."
+      }
+    },
+    {
+      "id": "w_bevanda",
+      "term": "la bevanda",
+      "en": "drink, beverage",
+      "ru": "напиток",
+      "es": "bebida",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "bevanda",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "bevande",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Quale bevanda preferisci?",
+        "en": "Which drink do you prefer?",
+        "ru": "Какой напиток ты предпочитаешь?",
+        "es": "¿Qué bebida prefieres?"
+      }
+    },
+    {
+      "id": "w_spuntino",
+      "term": "lo spuntino",
+      "en": "snack",
+      "ru": "перекус",
+      "es": "tentempié, merienda",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "spuntino",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": "spuntini",
+      "category": "food",
+      "example": {
+        "it": "Alle quattro faccio uno spuntino.",
+        "en": "At four I have a snack.",
+        "ru": "В четыре я перекусываю.",
+        "es": "A las cuatro tomo un tentempié."
+      }
+    },
+    {
+      "id": "w_snack",
+      "term": "lo snack",
+      "en": "snack",
+      "ru": "снек, лёгкая закуска",
+      "es": "snack, tentempié",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "snack",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": "snack",
+      "category": "food",
+      "example": {
+        "it": "Al bar prendo uno snack salato.",
+        "en": "At the café I get a savoury snack.",
+        "ru": "В баре я беру солёную закуску.",
+        "es": "En el bar tomo un snack salado."
+      },
+      "note": "English loanword, invariable in Italian"
+    },
+    {
+      "id": "w_piadina",
+      "term": "la piadina",
+      "en": "piadina (flatbread sandwich)",
+      "ru": "пьядина (лепёшка с начинкой)",
+      "es": "piadina (pan plano relleno)",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "piadina",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "piadine",
+      "category": "food",
+      "example": {
+        "it": "Per pranzo mangio una piadina al prosciutto.",
+        "en": "For lunch I eat a ham piadina.",
+        "ru": "На обед я ем пьядину с ветчиной.",
+        "es": "Para almorzar como una piadina de jamón."
+      }
+    },
+    {
+      "id": "w_toast",
+      "term": "il toast",
+      "en": "toasted sandwich, toastie",
+      "ru": "горячий бутерброд, тост",
+      "es": "sándwich tostado, sándwich mixto",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "toast",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "toast",
+      "category": "food",
+      "example": {
+        "it": "Vorrei un toast prosciutto e formaggio.",
+        "en": "I'd like a ham and cheese toastie.",
+        "ru": "Мне тост с ветчиной и сыром, пожалуйста.",
+        "es": "Quisiera un sándwich tostado de jamón y queso."
+      },
+      "note": "In Italy 'toast' means a grilled sandwich, not plain toasted bread"
+    },
+    {
+      "id": "w_spremuta_darancia",
+      "term": "la spremuta d'arancia",
+      "en": "freshly squeezed orange juice",
+      "ru": "свежевыжатый апельсиновый сок",
+      "es": "zumo de naranja natural, jugo de naranja natural",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "spremuta d'arancia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "spremute d'arancia",
+      "category": "drinks_bar",
+      "example": {
+        "it": "A colazione bevo una spremuta d'arancia.",
+        "en": "At breakfast I drink a fresh orange juice.",
+        "ru": "На завтрак я пью свежевыжатый апельсиновый сок.",
+        "es": "En el desayuno bebo un zumo de naranja natural."
+      }
+    },
+    {
+      "id": "w_amaro_noun",
+      "term": "l'amaro",
+      "en": "amaro (bitter herbal liqueur)",
+      "ru": "амаро (горький травяной ликёр)",
+      "es": "amaro (licor amargo de hierbas)",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "amaro",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "amari",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Dopo cena il nonno beve un amaro.",
+        "en": "After dinner Grandpa drinks an amaro.",
+        "ru": "После ужина дедушка пьёт амаро.",
+        "es": "Después de cenar el abuelo bebe un amaro."
+      }
+    },
+    {
+      "id": "w_acqua_minerale",
+      "term": "l'acqua minerale",
+      "en": "mineral water",
+      "ru": "минеральная вода",
+      "es": "agua mineral",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "acqua minerale",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "acque minerali",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Una bottiglia di acqua minerale, per favore.",
+        "en": "A bottle of mineral water, please.",
+        "ru": "Бутылку минеральной воды, пожалуйста.",
+        "es": "Una botella de agua mineral, por favor."
+      }
+    },
+    {
+      "id": "w_tramezzino",
+      "term": "il tramezzino",
+      "en": "triangular sandwich",
+      "ru": "треугольный сэндвич (трамеццино)",
+      "es": "sándwich triangular (tramezzino)",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "tramezzino",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "tramezzini",
+      "category": "food",
+      "example": {
+        "it": "Prendo un tramezzino al tonno.",
+        "en": "I'll have a tuna sandwich.",
+        "ru": "Я возьму трамеццино с тунцом.",
+        "es": "Tomo un tramezzino de atún."
+      }
+    },
+    {
+      "id": "w_latte",
+      "term": "il latte",
+      "en": "milk",
+      "ru": "молоко",
+      "es": "leche",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "latte",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "drinks_bar",
+      "example": {
+        "it": "Il bambino beve il latte ogni mattina.",
+        "en": "The child drinks milk every morning.",
+        "ru": "Ребёнок пьёт молоко каждое утро.",
+        "es": "El niño bebe leche todas las mañanas."
+      },
+      "note": "mass noun: plural set to null (candidate had 'latti', rarely used)"
+    },
+    {
+      "id": "w_caffetteria",
+      "term": "la caffetteria",
+      "en": "coffee shop; coffee drinks (on a menu)",
+      "ru": "кофейня; кофейные напитки (в меню)",
+      "es": "cafetería; cafés (en la carta)",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "caffetteria",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "caffetterie",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Questa caffetteria fa un ottimo cappuccino.",
+        "en": "This coffee shop makes an excellent cappuccino.",
+        "ru": "Эта кофейня готовит отличный капучино.",
+        "es": "Esta cafetería hace un capuchino excelente."
+      },
+      "note": "in the course it appears as the menu heading for coffee drinks"
+    },
+    {
+      "id": "w_brioche",
+      "term": "la brioche",
+      "en": "croissant, sweet pastry",
+      "ru": "круассан, бриошь",
+      "es": "cruasán, bollo dulce",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "brioche",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "brioche",
+      "category": "food",
+      "example": {
+        "it": "Un cappuccino e una brioche, per favore.",
+        "en": "A cappuccino and a croissant, please.",
+        "ru": "Капучино и круассан, пожалуйста.",
+        "es": "Un capuchino y un cruasán, por favor."
+      },
+      "note": "northern Italian word for 'cornetto'"
+    }
+  ],
+  "classroom_instructions": [
+    {
+      "it": "Osservate e rispondete.",
+      "en": "Look and answer.",
+      "ru": "Посмотрите и ответьте.",
+      "es": "Observad y responded."
+    },
+    {
+      "it": "Abbinate.",
+      "en": "Match.",
+      "ru": "Соедините.",
+      "es": "Relacionad."
+    },
+    {
+      "it": "Completate.",
+      "en": "Complete.",
+      "ru": "Дополните.",
+      "es": "Completad."
+    },
+    {
+      "it": "Tocca una scatola per aprirla.",
+      "en": "Tap a box to open it.",
+      "ru": "Нажми на коробку, чтобы открыть её.",
+      "es": "Toca una caja para abrirla."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "D-A1L4-2-01",
+      "title": "Al bar",
+      "register": "informal",
+      "context": {
+        "en": "Alice and Gianni, two friends, stop at a bar in Rome mid-morning and order drinks and snacks.",
+        "ru": "Друзья Алиса и Джанни заходят в бар в Риме в середине утра и заказывают напитки и закуски.",
+        "es": "Alice y Gianni, dos amigos, entran en un bar de Roma a media mañana y piden bebidas y algo de comer."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Alice",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Gianni",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Allora, che cosa prendi?",
+          "en": "So, what are you having?",
+          "ru": "Ну, что ты возьмёшь?",
+          "es": "Bueno, ¿qué tomas?"
+        },
+        {
+          "speaker": "B",
+          "it": "Prendo un cappuccino e un cornetto. E tu?",
+          "en": "I'll have a cappuccino and a croissant. And you?",
+          "ru": "Я возьму капучино и круассан. А ты?",
+          "es": "Yo tomo un capuchino y un cruasán. ¿Y tú?"
+        },
+        {
+          "speaker": "A",
+          "it": "Io prendo un caffè e un tramezzino al tonno.",
+          "en": "I'll have a coffee and a tuna tramezzino.",
+          "ru": "Я возьму кофе и трамеццино с тунцом.",
+          "es": "Yo tomo un café y un tramezzino de atún."
+        },
+        {
+          "speaker": "B",
+          "it": "Un tramezzino alle dieci di mattina?",
+          "en": "A tramezzino at ten in the morning?",
+          "ru": "Трамеццино в десять утра?",
+          "es": "¿Un tramezzino a las diez de la mañana?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, ho fame! Normalmente faccio colazione a casa, ma oggi no.",
+          "en": "Yes, I'm hungry! I usually have breakfast at home, but not today.",
+          "ru": "Да, я голодная! Обычно я завтракаю дома, но не сегодня.",
+          "es": "¡Sí, tengo hambre! Normalmente desayuno en casa, pero hoy no."
+        },
+        {
+          "speaker": "B",
+          "it": "Io invece faccio colazione al bar tutti i giorni.",
+          "en": "I have breakfast at the bar every day instead.",
+          "ru": "А я завтракаю в баре каждый день.",
+          "es": "Yo, en cambio, desayuno en el bar todos los días."
+        },
+        {
+          "speaker": "A",
+          "it": "Con un cornetto?",
+          "en": "With a croissant?",
+          "ru": "С круассаном?",
+          "es": "¿Con un cruasán?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, ma a Milano, la mia città, è una brioche!",
+          "en": "Yes, but in Milan, my home town, it's a brioche!",
+          "ru": "Да, только в Милане, моём городе, это бриошь!",
+          "es": "Sí, pero en Milán, mi ciudad, ¡es una brioche!"
+        },
+        {
+          "speaker": "A",
+          "it": "È vero! Prendi anche una spremuta d'arancia?",
+          "en": "That's true! Are you having a fresh orange juice too?",
+          "ru": "Точно! Возьмёшь ещё свежевыжатый апельсиновый сок?",
+          "es": "¡Es verdad! ¿Tomas también un zumo de naranja natural?"
+        },
+        {
+          "speaker": "B",
+          "it": "No, per me un bicchiere d'acqua minerale, grazie.",
+          "en": "No, a glass of mineral water for me, thanks.",
+          "ru": "Нет, мне стакан минеральной воды, спасибо.",
+          "es": "No, para mí un vaso de agua mineral, gracias."
+        },
+        {
+          "speaker": "A",
+          "it": "Beviamo al banco o al tavolino?",
+          "en": "Shall we drink at the counter or at a table?",
+          "ru": "Выпьем у стойки или за столиком?",
+          "es": "¿Tomamos en la barra o en una mesita?"
+        },
+        {
+          "speaker": "B",
+          "it": "Al tavolino, così parliamo un po'.",
+          "en": "At a table, so we can chat a bit.",
+          "ru": "За столиком, так поболтаем немного.",
+          "es": "En una mesita, así charlamos un poco."
+        },
+        {
+          "speaker": "A",
+          "it": "Va bene. Paghiamo alla cassa?",
+          "en": "OK. Shall we pay at the till?",
+          "ru": "Хорошо. Платим на кассе?",
+          "es": "Vale. ¿Pagamos en la caja?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, ma oggi offro io!",
+          "en": "Yes, but today it's my treat!",
+          "ru": "Да, но сегодня угощаю я!",
+          "es": "Sí, pero ¡hoy invito yo!"
+        },
+        {
+          "speaker": "A",
+          "it": "Grazie! La prossima volta offro io.",
+          "en": "Thanks! Next time it's on me.",
+          "ru": "Спасибо! В следующий раз угощаю я.",
+          "es": "¡Gracias! La próxima vez invito yo."
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask your friend what they are having",
+            "ru": "Спросите друга, что он возьмёт",
+            "es": "Pregunta a tu amigo qué va a tomar"
+          },
+          "expected_it": "Che cosa prendi?",
+          "accepted_it": [
+            "Che cosa prendi?",
+            "Cosa prendi?",
+            "E tu che cosa prendi?",
+            "Che prendi?",
+            "Tu che cosa prendi?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Order a coffee and a croissant",
+            "ru": "Закажите кофе и круассан",
+            "es": "Pide un café y un cruasán"
+          },
+          "expected_it": "Prendo un caffè e un cornetto.",
+          "accepted_it": [
+            "Prendo un caffè e un cornetto.",
+            "Un caffè e un cornetto, per favore.",
+            "Prendo un caffè e una brioche.",
+            "Io prendo un caffè e un cornetto."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask whether to drink at the counter or at a table",
+            "ru": "Спросите, пить у стойки или за столиком",
+            "es": "Pregunta si tomáis en la barra o en una mesita"
+          },
+          "expected_it": "Beviamo al banco o al tavolino?",
+          "accepted_it": [
+            "Beviamo al banco o al tavolino?",
+            "Al banco o al tavolino?",
+            "Beviamo al tavolino o al banco?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say it's your treat today",
+            "ru": "Скажите, что сегодня угощаете вы",
+            "es": "Di que hoy invitas tú"
+          },
+          "expected_it": "Oggi offro io!",
+          "accepted_it": [
+            "Oggi offro io!",
+            "Offro io!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L4-2-02",
+      "title": "Un'intervista sulle abitudini",
+      "register": "formal",
+      "context": {
+        "en": "Giorgio, a university student, is doing a survey on daily habits and interviews Signora Ferri in the street. He uses the polite form Lei.",
+        "ru": "Студент Джорджо проводит опрос о повседневных привычках и на улице интервьюирует синьору Ферри. Он обращается к ней на Lei.",
+        "es": "Giorgio, un estudiante universitario, hace una encuesta sobre costumbres diarias y entrevista a la señora Ferri por la calle. La trata de usted (Lei)."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Giorgio",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Signora Ferri",
+          "gender": "female"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Buongiorno, signora. Faccio un'intervista sulle abitudini quotidiane. Ha cinque minuti?",
+          "en": "Good morning, madam. I'm doing a survey on daily habits. Do you have five minutes?",
+          "ru": "Здравствуйте, синьора. Я провожу опрос о повседневных привычках. У вас есть пять минут?",
+          "es": "Buenos días, señora. Estoy haciendo una encuesta sobre costumbres diarias. ¿Tiene cinco minutos?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, certo. Prego.",
+          "en": "Yes, of course. Go ahead.",
+          "ru": "Да, конечно. Пожалуйста.",
+          "es": "Sí, claro. Adelante."
+        },
+        {
+          "speaker": "A",
+          "it": "Fa colazione con il caffè o con il tè?",
+          "en": "Do you have coffee or tea for breakfast?",
+          "ru": "Вы завтракаете с кофе или с чаем?",
+          "es": "¿Desayuna con café o con té?"
+        },
+        {
+          "speaker": "B",
+          "it": "Con il caffè, naturalmente! Un caffè e una brioche.",
+          "en": "With coffee, of course! A coffee and a brioche.",
+          "ru": "С кофе, конечно! Кофе и бриошь.",
+          "es": "¡Con café, por supuesto! Un café y una brioche."
+        },
+        {
+          "speaker": "A",
+          "it": "Fa la doccia la mattina o la sera?",
+          "en": "Do you shower in the morning or in the evening?",
+          "ru": "Вы принимаете душ утром или вечером?",
+          "es": "¿Se ducha por la mañana o por la noche?"
+        },
+        {
+          "speaker": "B",
+          "it": "La mattina, prima del lavoro.",
+          "en": "In the morning, before work.",
+          "ru": "Утром, перед работой.",
+          "es": "Por la mañana, antes del trabajo."
+        },
+        {
+          "speaker": "A",
+          "it": "Ha molto lavoro in questo periodo?",
+          "en": "Do you have a lot of work at the moment?",
+          "ru": "У вас сейчас много работы?",
+          "es": "¿Tiene mucho trabajo en esta época?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, tantissimo. Oggi è una giornata stressante!",
+          "en": "Yes, loads. Today is a stressful day!",
+          "ru": "Да, очень много. Сегодня тяжёлый день!",
+          "es": "Sí, muchísimo. ¡Hoy es un día estresante!"
+        },
+        {
+          "speaker": "A",
+          "it": "Allora fa un pisolino il pomeriggio?",
+          "en": "So do you take a nap in the afternoon?",
+          "ru": "Тогда, может, вы спите днём?",
+          "es": "Entonces, ¿se echa una siesta por la tarde?"
+        },
+        {
+          "speaker": "B",
+          "it": "Magari! No, il pomeriggio lavoro.",
+          "en": "I wish! No, I work in the afternoon.",
+          "ru": "Если бы! Нет, днём я работаю.",
+          "es": "¡Ojalá! No, por la tarde trabajo."
+        },
+        {
+          "speaker": "A",
+          "it": "Fa la spesa volentieri?",
+          "en": "Do you like doing the shopping?",
+          "ru": "Вы охотно ходите за продуктами?",
+          "es": "¿Hace la compra con gusto?"
+        },
+        {
+          "speaker": "B",
+          "it": "Dipende. Il sabato al mercato volentieri, ma la sera al supermercato... controvoglia!",
+          "en": "It depends. On Saturday at the market, gladly, but in the evening at the supermarket... reluctantly!",
+          "ru": "Смотря где. В субботу на рынке — с удовольствием, а вечером в супермаркете... неохотно!",
+          "es": "Depende. El sábado en el mercado, con gusto; pero por la noche en el supermercado... ¡a regañadientes!"
+        },
+        {
+          "speaker": "A",
+          "it": "E quando fa un viaggio?",
+          "en": "And when are you going on a trip?",
+          "ru": "А когда вы поедете в путешествие?",
+          "es": "¿Y cuándo hace un viaje?"
+        },
+        {
+          "speaker": "B",
+          "it": "Fra due settimane. Vado a Napoli con mio marito.",
+          "en": "In two weeks. I'm going to Naples with my husband.",
+          "ru": "Через две недели. Еду в Неаполь с мужем.",
+          "es": "Dentro de dos semanas. Voy a Nápoles con mi marido."
+        },
+        {
+          "speaker": "A",
+          "it": "Fa molte foto in vacanza?",
+          "en": "Do you take lots of photos on holiday?",
+          "ru": "Вы много фотографируете в отпуске?",
+          "es": "¿Hace muchas fotos en vacaciones?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, faccio sempre molte foto con il cellulare.",
+          "en": "Yes, I always take lots of photos with my phone.",
+          "ru": "Да, я всегда много снимаю на телефон.",
+          "es": "Sí, siempre hago muchas fotos con el móvil."
+        },
+        {
+          "speaker": "A",
+          "it": "Grazie mille, signora. Buona giornata!",
+          "en": "Thank you very much, madam. Have a nice day!",
+          "ru": "Большое спасибо, синьора. Хорошего дня!",
+          "es": "Muchas gracias, señora. ¡Que tenga un buen día!"
+        },
+        {
+          "speaker": "B",
+          "it": "Prego, buona giornata!",
+          "en": "You're welcome, have a nice day!",
+          "ru": "Пожалуйста, хорошего дня!",
+          "es": "¡De nada, buen día!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask the lady politely if she has breakfast with coffee or tea",
+            "ru": "Вежливо спросите синьору, завтракает ли она с кофе или с чаем",
+            "es": "Pregunta a la señora con cortesía si desayuna con café o con té"
+          },
+          "expected_it": "Fa colazione con il caffè o con il tè?",
+          "accepted_it": [
+            "Fa colazione con il caffè o con il tè?",
+            "Signora, fa colazione con il caffè o con il tè?",
+            "Lei fa colazione con il caffè o con il tè?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask politely if she has a lot of work",
+            "ru": "Вежливо спросите, много ли у неё работы",
+            "es": "Pregunta con cortesía si tiene mucho trabajo"
+          },
+          "expected_it": "Ha molto lavoro?",
+          "accepted_it": [
+            "Ha molto lavoro?",
+            "Lei ha molto lavoro?",
+            "Ha molto lavoro in questo periodo?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you're going on a trip in two weeks",
+            "ru": "Скажите, что поедете в путешествие через две недели",
+            "es": "Di que haces un viaje dentro de dos semanas"
+          },
+          "expected_it": "Faccio un viaggio fra due settimane.",
+          "accepted_it": [
+            "Fra due settimane faccio un viaggio.",
+            "Faccio un viaggio fra due settimane.",
+            "Parto fra due settimane."
+          ]
+        }
+      ]
+    }
+  ],
+  "verb_tables": [
+    {
+      "infinitive": "fare",
       "translation": {
-        "en": "to drink",
-        "ru": "пить",
-        "es": "beber"
+        "en": "to do, to make",
+        "ru": "делать",
+        "es": "hacer"
       },
       "forms": {
-        "io": "bevo",
-        "tu": "bevi",
-        "lui/lei/Lei": "beve",
-        "noi": "beviamo",
-        "voi": "bevete",
-        "loro": "bevono"
-      }
+        "io": "faccio",
+        "tu": "fai",
+        "lui/lei/Lei": "fa",
+        "noi": "facciamo",
+        "voi": "fate",
+        "loro": "fanno"
+      },
+      "reflexive": false,
+      "irregular": true
+    },
+    {
+      "infinitive": "andare",
+      "translation": {
+        "en": "to go",
+        "ru": "идти, ехать",
+        "es": "ir"
+      },
+      "forms": {
+        "io": "vado",
+        "tu": "vai",
+        "lui/lei/Lei": "va",
+        "noi": "andiamo",
+        "voi": "andate",
+        "loro": "vanno"
+      },
+      "reflexive": false,
+      "irregular": true
     },
     {
       "infinitive": "prendere",
       "translation": {
-        "en": "to take",
-        "ru": "брать / заказывать / садиться на транспорт",
-        "es": "tomar"
+        "en": "to take, to have (food, drink)",
+        "ru": "брать, принимать",
+        "es": "tomar, coger"
       },
       "forms": {
         "io": "prendo",
@@ -721,7 +1874,914 @@
         "noi": "prendiamo",
         "voi": "prendete",
         "loro": "prendono"
-      }
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "irregular participle preso"
+    },
+    {
+      "infinitive": "amare",
+      "translation": {
+        "en": "to love",
+        "ru": "любить",
+        "es": "amar, querer"
+      },
+      "forms": {
+        "io": "amo",
+        "tu": "ami",
+        "lui/lei/Lei": "ama",
+        "noi": "amiamo",
+        "voi": "amate",
+        "loro": "amano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "vivere",
+      "translation": {
+        "en": "to live",
+        "ru": "жить",
+        "es": "vivir"
+      },
+      "forms": {
+        "io": "vivo",
+        "tu": "vivi",
+        "lui/lei/Lei": "vive",
+        "noi": "viviamo",
+        "voi": "vivete",
+        "loro": "vivono"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "Also essere when intransitive (sono vissuto/a a Roma); avere is the most common."
+    },
+    {
+      "infinitive": "dormire",
+      "translation": {
+        "en": "to sleep",
+        "ru": "спать",
+        "es": "dormir"
+      },
+      "forms": {
+        "io": "dormo",
+        "tu": "dormi",
+        "lui/lei/Lei": "dorme",
+        "noi": "dormiamo",
+        "voi": "dormite",
+        "loro": "dormono"
+      },
+      "reflexive": false,
+      "irregular": false
     }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L4-2-P01",
+      "it": "Fa freddo o fa caldo?",
+      "en": "Is it cold or hot?",
+      "ru": "Холодно или жарко?",
+      "es": "¿Hace frío o calor?",
+      "function": {
+        "en": "asking about the weather",
+        "ru": "спросить о погоде",
+        "es": "preguntar por el tiempo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-2-P02",
+      "it": "Quanti gradi ci sono?",
+      "en": "What's the temperature?",
+      "ru": "Сколько градусов?",
+      "es": "¿Cuántos grados hace?",
+      "function": {
+        "en": "asking the temperature",
+        "ru": "спросить температуру",
+        "es": "preguntar la temperatura"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-2-P03",
+      "it": "Che cosa adorate fare quando fa caldo?",
+      "en": "What do you love doing when it's hot?",
+      "ru": "Что вы обожаете делать, когда жарко?",
+      "es": "¿Qué os encanta hacer cuando hace calor?",
+      "function": {
+        "en": "asking a group what they love doing in hot weather",
+        "ru": "спросить группу, что они любят делать в жару",
+        "es": "preguntar a un grupo qué le encanta hacer cuando hace calor"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-2-P04",
+      "it": "Ha molto lavoro?",
+      "en": "Do you have a lot of work?",
+      "ru": "У вас много работы?",
+      "es": "¿Tiene mucho trabajo?",
+      "function": {
+        "en": "asking politely if someone is busy at work",
+        "ru": "вежливо спросить, много ли у человека работы",
+        "es": "preguntar con cortesía si alguien tiene mucho trabajo"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L4-2-P05",
+      "it": "È una giornata difficile?",
+      "en": "Is it a hard day?",
+      "ru": "Тяжёлый день?",
+      "es": "¿Es un día difícil?",
+      "function": {
+        "en": "asking if someone is having a hard day",
+        "ru": "спросить, тяжёлый ли у человека день",
+        "es": "preguntar si alguien tiene un día difícil"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-2-P06",
+      "it": "Dipende dalla situazione.",
+      "en": "It depends on the situation.",
+      "ru": "Зависит от ситуации.",
+      "es": "Depende de la situación.",
+      "function": {
+        "en": "giving a non-committal answer",
+        "ru": "дать уклончивый ответ",
+        "es": "dar una respuesta que depende de las circunstancias"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-2-P07",
+      "it": "Cosa fai?",
+      "en": "What are you doing? / What do you do?",
+      "ru": "Что ты делаешь?",
+      "es": "¿Qué haces?",
+      "function": {
+        "en": "asking what someone is doing",
+        "ru": "спросить, что человек делает",
+        "es": "preguntar qué hace alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-2-P08",
+      "it": "Fa la spesa o fa una passeggiata? – Fa la spesa. – Giusto!",
+      "en": "Is he doing the shopping or going for a walk? – He's doing the shopping. – Right!",
+      "ru": "Он ходит за продуктами или гуляет? – Ходит за продуктами. – Правильно!",
+      "es": "¿Hace la compra o da un paseo? – Hace la compra. – ¡Correcto!",
+      "function": {
+        "en": "guessing what someone is doing and confirming",
+        "ru": "угадать, что делает человек, и подтвердить",
+        "es": "adivinar qué hace alguien y confirmarlo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-2-P09",
+      "it": "Fate colazione con il caffè o con il tè?",
+      "en": "Do you have coffee or tea for breakfast?",
+      "ru": "Вы завтракаете с кофе или с чаем?",
+      "es": "¿Desayunáis con café o con té?",
+      "function": {
+        "en": "asking about breakfast habits",
+        "ru": "спросить о привычках за завтраком",
+        "es": "preguntar por las costumbres del desayuno"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-2-P10",
+      "it": "Quando fate un viaggio? – Fra un mese.",
+      "en": "When are you going on a trip? – In a month.",
+      "ru": "Когда вы поедете в путешествие? – Через месяц.",
+      "es": "¿Cuándo hacéis un viaje? – Dentro de un mes.",
+      "function": {
+        "en": "asking and saying when you will travel",
+        "ru": "спросить и сказать, когда будет поездка",
+        "es": "preguntar y decir cuándo vas a viajar"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-2-P11",
+      "it": "Il cappuccino è una bevanda.",
+      "en": "Cappuccino is a drink.",
+      "ru": "Капучино — это напиток.",
+      "es": "El capuchino es una bebida.",
+      "function": {
+        "en": "classifying an item as a drink",
+        "ru": "отнести продукт к напиткам",
+        "es": "clasificar algo como bebida"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-2-P12",
+      "it": "Il tramezzino è uno spuntino.",
+      "en": "A tramezzino is a snack.",
+      "ru": "Трамеццино — это закуска.",
+      "es": "El tramezzino es un tentempié.",
+      "function": {
+        "en": "classifying an item as a snack",
+        "ru": "отнести продукт к закускам",
+        "es": "clasificar algo como tentempié"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-2-P13",
+      "it": "E tu che cosa prendi?",
+      "en": "And what are you having?",
+      "ru": "А ты что возьмёшь?",
+      "es": "¿Y tú qué tomas?",
+      "function": {
+        "en": "asking a friend what they will have",
+        "ru": "спросить друга, что он закажет",
+        "es": "preguntar a un amigo qué va a tomar"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-2-P14",
+      "it": "Un caffè e una brioche, per favore.",
+      "en": "A coffee and a brioche, please.",
+      "ru": "Кофе и бриошь, пожалуйста.",
+      "es": "Un café y una brioche, por favor.",
+      "function": {
+        "en": "ordering breakfast (northern Italy)",
+        "ru": "заказать завтрак (север Италии)",
+        "es": "pedir el desayuno (norte de Italia)"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-2-P15",
+      "it": "Un caffè e un cornetto, per favore.",
+      "en": "A coffee and a cornetto, please.",
+      "ru": "Кофе и корнетто, пожалуйста.",
+      "es": "Un café y un cornetto, por favor.",
+      "function": {
+        "en": "ordering breakfast (central and southern Italy)",
+        "ru": "заказать завтрак (центр и юг Италии)",
+        "es": "pedir el desayuno (centro y sur de Italia)"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-2-P16",
+      "it": "Faccio la spesa volentieri, ma le pulizie controvoglia!",
+      "en": "I'm happy to do the shopping, but I do the cleaning reluctantly!",
+      "ru": "За продуктами я хожу с удовольствием, а убираюсь неохотно!",
+      "es": "Hago la compra con gusto, pero limpio a regañadientes.",
+      "function": {
+        "en": "saying how willingly you do something",
+        "ru": "сказать, охотно ли ты что-то делаешь",
+        "es": "decir con qué ganas haces algo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-2-P17",
+      "it": "Normalmente dopo pranzo prendo un caffè.",
+      "en": "I usually have a coffee after lunch.",
+      "ru": "Обычно после обеда я пью кофе.",
+      "es": "Normalmente después de comer me tomo un café.",
+      "function": {
+        "en": "describing a habit",
+        "ru": "рассказать о привычке",
+        "es": "describir una costumbre"
+      },
+      "register": "neutral"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L4-2-01",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Scegliete l'articolo indeterminativo giusto.",
+        "en": "Choose the right indefinite article.",
+        "ru": "Выберите правильный неопределённый артикль.",
+        "es": "Elegid el artículo indeterminado correcto."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "___ spuntino",
+          "options": [
+            "un",
+            "uno",
+            "una",
+            "un'"
+          ],
+          "answer_it": "uno"
+        },
+        {
+          "prompt_it": "___ aranciata",
+          "options": [
+            "un",
+            "uno",
+            "una",
+            "un'"
+          ],
+          "answer_it": "un'"
+        },
+        {
+          "prompt_it": "___ birra",
+          "options": [
+            "un",
+            "uno",
+            "una",
+            "un'"
+          ],
+          "answer_it": "una"
+        },
+        {
+          "prompt_it": "___ cappuccino",
+          "options": [
+            "un",
+            "uno",
+            "una",
+            "un'"
+          ],
+          "answer_it": "un"
+        },
+        {
+          "prompt_it": "___ spremuta d'arancia",
+          "options": [
+            "un",
+            "uno",
+            "una",
+            "un'"
+          ],
+          "answer_it": "una"
+        },
+        {
+          "prompt_it": "___ amaro",
+          "options": [
+            "un",
+            "uno",
+            "una",
+            "un'"
+          ],
+          "answer_it": "un"
+        },
+        {
+          "prompt_it": "___ snack",
+          "options": [
+            "un",
+            "uno",
+            "una",
+            "un'"
+          ],
+          "answer_it": "uno"
+        },
+        {
+          "prompt_it": "___ acqua minerale",
+          "options": [
+            "un",
+            "uno",
+            "una",
+            "un'"
+          ],
+          "answer_it": "un'"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-2-02",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "È una bevanda o uno spuntino?",
+        "en": "Is it a drink or a snack?",
+        "ru": "Это напиток или закуска?",
+        "es": "¿Es una bebida o un tentempié?"
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "prompt_it": "Il tramezzino è ___.",
+          "options": [
+            "una bevanda",
+            "uno spuntino"
+          ],
+          "answer_it": "uno spuntino"
+        },
+        {
+          "prompt_it": "La spremuta d'arancia è ___.",
+          "options": [
+            "una bevanda",
+            "uno spuntino"
+          ],
+          "answer_it": "una bevanda"
+        },
+        {
+          "prompt_it": "La piadina è ___.",
+          "options": [
+            "una bevanda",
+            "uno spuntino"
+          ],
+          "answer_it": "uno spuntino"
+        },
+        {
+          "prompt_it": "L'aranciata è ___.",
+          "options": [
+            "una bevanda",
+            "uno spuntino"
+          ],
+          "answer_it": "una bevanda"
+        },
+        {
+          "prompt_it": "Il toast è ___.",
+          "options": [
+            "una bevanda",
+            "uno spuntino"
+          ],
+          "answer_it": "uno spuntino"
+        },
+        {
+          "prompt_it": "Il tè è ___.",
+          "options": [
+            "una bevanda",
+            "uno spuntino"
+          ],
+          "answer_it": "una bevanda"
+        },
+        {
+          "prompt_it": "Il cornetto è ___.",
+          "options": [
+            "una bevanda",
+            "uno spuntino"
+          ],
+          "answer_it": "uno spuntino"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-2-03",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate le espressioni con fare.",
+        "en": "Complete the expressions with fare.",
+        "ru": "Дополните выражения с fare.",
+        "es": "Completad las expresiones con fare."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "prompt_it": "Prima di partire faccio la ___.",
+          "answer_it": "valigia",
+          "accepted_it": [
+            "valigia"
+          ]
+        },
+        {
+          "prompt_it": "Dopo pranzo faccio un ___ sul divano.",
+          "answer_it": "pisolino",
+          "accepted_it": [
+            "pisolino"
+          ]
+        },
+        {
+          "prompt_it": "Il sabato faccio la ___ al mercato.",
+          "answer_it": "spesa",
+          "accepted_it": [
+            "spesa"
+          ]
+        },
+        {
+          "prompt_it": "In vacanza faccio molte ___ con il cellulare.",
+          "answer_it": "foto",
+          "accepted_it": [
+            "foto",
+            "fotografie"
+          ]
+        },
+        {
+          "prompt_it": "Stasera faccio una ___ a mia madre.",
+          "answer_it": "telefonata",
+          "accepted_it": [
+            "telefonata"
+          ]
+        },
+        {
+          "prompt_it": "Oggi fa molto ___: ci sono trentacinque gradi!",
+          "answer_it": "caldo",
+          "accepted_it": [
+            "caldo"
+          ]
+        },
+        {
+          "prompt_it": "A gennaio fa ___.",
+          "answer_it": "freddo",
+          "accepted_it": [
+            "freddo"
+          ]
+        },
+        {
+          "prompt_it": "La domenica facciamo una ___ al parco.",
+          "answer_it": "passeggiata",
+          "accepted_it": [
+            "passeggiata"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-2-04",
+      "type": "match",
+      "instruction": {
+        "it": "Abbinate l'attività e il luogo o il momento.",
+        "en": "Match the activity with the place or time.",
+        "ru": "Соедините занятие с местом или временем.",
+        "es": "Relacionad la actividad con el lugar o el momento."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "left": "fare la doccia",
+          "right": "in bagno"
+        },
+        {
+          "left": "fare la spesa",
+          "right": "al supermercato"
+        },
+        {
+          "left": "fare una passeggiata",
+          "right": "al parco"
+        },
+        {
+          "left": "fare colazione",
+          "right": "la mattina"
+        },
+        {
+          "left": "fare la valigia",
+          "right": "prima di un viaggio"
+        },
+        {
+          "left": "fare i compiti",
+          "right": "dopo la scuola"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-2-05",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traducete in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведите на итальянский.",
+        "es": "Traducid al italiano."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt": {
+            "en": "Is it cold or hot?",
+            "ru": "Холодно или жарко?",
+            "es": "¿Hace frío o calor?"
+          },
+          "answer_it": "Fa freddo o fa caldo?",
+          "accepted_it": [
+            "Fa freddo o fa caldo?",
+            "Fa caldo o fa freddo?",
+            "Fa freddo o caldo?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What's the temperature? (How many degrees?)",
+            "ru": "Сколько градусов?",
+            "es": "¿Cuántos grados hace?"
+          },
+          "answer_it": "Quanti gradi ci sono?",
+          "accepted_it": [
+            "Quanti gradi ci sono?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I'm going on a trip in a week.",
+            "ru": "Через неделю я поеду в путешествие.",
+            "es": "Dentro de una semana hago un viaje."
+          },
+          "answer_it": "Faccio un viaggio fra una settimana.",
+          "accepted_it": [
+            "Faccio un viaggio fra una settimana.",
+            "Fra una settimana faccio un viaggio.",
+            "Faccio un viaggio tra una settimana.",
+            "Tra una settimana faccio un viaggio."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "And what are you having? (to a friend)",
+            "ru": "А ты что возьмёшь?",
+            "es": "¿Y tú qué tomas?"
+          },
+          "answer_it": "E tu che cosa prendi?",
+          "accepted_it": [
+            "E tu che cosa prendi?",
+            "E tu cosa prendi?",
+            "E tu che prendi?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "A coffee and a croissant, please.",
+            "ru": "Кофе и круассан, пожалуйста.",
+            "es": "Un café y un cruasán, por favor."
+          },
+          "answer_it": "Un caffè e un cornetto, per favore.",
+          "accepted_it": [
+            "Un caffè e un cornetto, per favore.",
+            "Un caffè e una brioche, per favore.",
+            "Un caffè e un cornetto, per piacere."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "It depends on the situation.",
+            "ru": "Зависит от ситуации.",
+            "es": "Depende de la situación."
+          },
+          "answer_it": "Dipende dalla situazione.",
+          "accepted_it": [
+            "Dipende dalla situazione."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Cappuccino is a drink.",
+            "ru": "Капучино — это напиток.",
+            "es": "El capuchino es una bebida."
+          },
+          "answer_it": "Il cappuccino è una bevanda.",
+          "accepted_it": [
+            "Il cappuccino è una bevanda."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-2-06",
+      "type": "answer_question",
+      "instruction": {
+        "it": "Rispondete alle domande.",
+        "en": "Answer the questions.",
+        "ru": "Ответьте на вопросы.",
+        "es": "Responded a las preguntas."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "In questi giorni nella tua città fa freddo o fa caldo?",
+          "answer_it": "In questi giorni fa caldo: ci sono ventotto gradi.",
+          "accepted_it": [
+            "Fa freddo.",
+            "Fa molto caldo."
+          ]
+        },
+        {
+          "prompt_it": "Fai colazione con il caffè o con il tè?",
+          "answer_it": "Faccio colazione con il caffè.",
+          "accepted_it": [
+            "Con il tè.",
+            "Faccio colazione con un cappuccino."
+          ]
+        },
+        {
+          "prompt_it": "Fai la doccia la mattina o la sera?",
+          "answer_it": "Faccio la doccia la mattina.",
+          "accepted_it": [
+            "La sera.",
+            "Faccio la doccia la sera."
+          ]
+        },
+        {
+          "prompt_it": "Quando fai un viaggio la prossima volta?",
+          "answer_it": "Faccio un viaggio fra un mese.",
+          "accepted_it": [
+            "Fra due settimane.",
+            "Fra tre mesi."
+          ]
+        },
+        {
+          "prompt_it": "Fai la spesa volentieri?",
+          "answer_it": "Sì, faccio la spesa volentieri.",
+          "accepted_it": [
+            "No, controvoglia.",
+            "Dipende."
+          ]
+        },
+        {
+          "prompt_it": "Al bar che cosa prendi di solito?",
+          "answer_it": "Di solito prendo un caffè e un cornetto.",
+          "accepted_it": [
+            "Prendo un cappuccino.",
+            "Una spremuta d'arancia."
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L4-2-01",
+      "title": {
+        "it": "E tu che cosa prendi?",
+        "en": "And what are you having?",
+        "ru": "А ты что возьмёшь?",
+        "es": "¿Y tú qué tomas?"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A busy bar in the centre of Bologna at 10 a.m. You and a friend look at the menu on the wall and decide what to order.",
+        "ru": "Оживлённый бар в центре Болоньи, десять утра. Вы с подругой смотрите на меню на стене и решаете, что заказать.",
+        "es": "Un bar concurrido del centro de Bolonia a las diez de la mañana. Tú y una amiga miráis la carta de la pared y decidís qué pedir."
+      },
+      "ai_role": {
+        "name": "Giulia",
+        "gender": "female",
+        "description": {
+          "en": "A hungry, cheerful friend who knows the bar well and suggests drinks and snacks.",
+          "ru": "Голодная и весёлая подруга, которая хорошо знает этот бар и советует напитки и закуски.",
+          "es": "Una amiga alegre y con hambre que conoce bien el bar y sugiere bebidas y tentempiés."
+        }
+      },
+      "learner_role": {
+        "en": "A friend who chooses a drink and a snack and decides where to sit and who pays.",
+        "ru": "Друг, который выбирает напиток и закуску и решает, где сесть и кто платит.",
+        "es": "Un amigo que elige una bebida y un tentempié y decide dónde sentarse y quién paga."
+      },
+      "goals": [
+        {
+          "en": "Say what you are having: a drink and a snack",
+          "ru": "Сказать, что вы возьмёте: напиток и закуску",
+          "es": "Decir qué tomas: una bebida y un tentempié"
+        },
+        {
+          "en": "Ask Giulia what she is having",
+          "ru": "Спросить Джулию, что возьмёт она",
+          "es": "Preguntar a Giulia qué toma ella"
+        },
+        {
+          "en": "Use un, uno, una, un' correctly",
+          "ru": "Правильно употреблять un, uno, una, un'",
+          "es": "Usar bien un, uno, una, un'"
+        },
+        {
+          "en": "Decide: counter or table, and who pays at the till",
+          "ru": "Решить: у стойки или за столиком и кто платит на кассе",
+          "es": "Decidir: barra o mesita, y quién paga en la caja"
+        }
+      ],
+      "target_vocabulary": [
+        "caffè",
+        "cappuccino",
+        "spremuta",
+        "aranciata",
+        "acqua minerale",
+        "cornetto",
+        "tramezzino",
+        "piadina",
+        "banco",
+        "tavolino",
+        "cassa"
+      ],
+      "target_structures": [
+        "Io prendo un / uno / una / un'...",
+        "E tu che cosa prendi?",
+        "... è una bevanda / uno spuntino.",
+        "Oggi offro io!"
+      ],
+      "opening_it": "Che fame! Io prendo un cappuccino e un cornetto. E tu che cosa prendi?",
+      "hints_it": [
+        "Io prendo un caffè.",
+        "Per me una spremuta d'arancia.",
+        "E uno spuntino: un tramezzino.",
+        "Al banco o al tavolino?",
+        "Oggi offro io!"
+      ]
+    },
+    {
+      "id": "S-A1L4-2-02",
+      "title": {
+        "it": "Un'intervista sulle abitudini",
+        "en": "A survey about habits",
+        "ru": "Опрос о привычках",
+        "es": "Una encuesta sobre costumbres"
+      },
+      "register": "formal",
+      "setting": {
+        "en": "A university student stops you in the street for a short survey about daily habits. He uses Lei with you, and you use Lei with him.",
+        "ru": "На улице вас останавливает студент для короткого опроса о повседневных привычках. Он обращается к вам на Lei, вы к нему тоже.",
+        "es": "Un estudiante universitario te para por la calle para una breve encuesta sobre costumbres diarias. Te trata de usted y tú a él también."
+      },
+      "ai_role": {
+        "name": "Giorgio",
+        "gender": "male",
+        "description": {
+          "en": "A polite student researcher who asks one simple question at a time and repeats if needed.",
+          "ru": "Вежливый студент-исследователь: задаёт по одному простому вопросу и при необходимости повторяет.",
+          "es": "Un estudiante investigador educado que hace una pregunta sencilla cada vez y la repite si hace falta."
+        }
+      },
+      "learner_role": {
+        "en": "A passer-by who answers questions about their routine.",
+        "ru": "Прохожий, который отвечает на вопросы о своём распорядке дня.",
+        "es": "Un transeúnte que responde preguntas sobre su rutina."
+      },
+      "goals": [
+        {
+          "en": "Talk about breakfast, shower and shopping habits with fare",
+          "ru": "Рассказать о завтраке, душе и покупках с помощью fare",
+          "es": "Hablar del desayuno, la ducha y la compra con fare"
+        },
+        {
+          "en": "Say when your next trip is with fra",
+          "ru": "Сказать с помощью fra, когда ваша следующая поездка",
+          "es": "Decir con fra cuándo es tu próximo viaje"
+        },
+        {
+          "en": "Say whether you do things volentieri or controvoglia",
+          "ru": "Сказать, делаете ли вы что-то volentieri или controvoglia",
+          "es": "Decir si haces las cosas volentieri o controvoglia"
+        },
+        {
+          "en": "Talk about the weather in your city",
+          "ru": "Рассказать о погоде в вашем городе",
+          "es": "Hablar del tiempo en tu ciudad"
+        }
+      ],
+      "target_vocabulary": [
+        "colazione",
+        "doccia",
+        "spesa",
+        "pisolino",
+        "viaggio",
+        "foto",
+        "volentieri",
+        "controvoglia",
+        "fra",
+        "fa caldo",
+        "fa freddo"
+      ],
+      "target_structures": [
+        "Faccio colazione con...",
+        "Faccio la doccia la mattina / la sera.",
+        "Faccio un viaggio fra...",
+        "Dipende.",
+        "Fa caldo / fa freddo."
+      ],
+      "opening_it": "Buongiorno! Faccio un'intervista sulle abitudini quotidiane. Ha cinque minuti?",
+      "hints_it": [
+        "Sì, certo.",
+        "Faccio colazione con il caffè.",
+        "Faccio la spesa volentieri.",
+        "Faccio un viaggio fra un mese.",
+        "Dipende."
+      ]
+    }
+  ],
+  "review_vocabulary": [
+    "w_vino",
+    "w_mercato",
+    "w_cappuccino",
+    "w_difficile",
+    "w_banco",
+    "w_colazione",
+    "w_cellulare",
+    "w_birra",
+    "w_lavoro",
+    "w_caffe",
+    "w_te",
+    "w_supermercato",
+    "w_panino",
+    "w_parco",
+    "w_aranciata",
+    "w_fare_la_valigia",
+    "w_adorare",
+    "w_vacanza",
+    "w_giardino",
+    "w_pasticceria",
+    "w_aperitivo",
+    "w_fare_colazione",
+    "w_stare_in_compagnia",
+    "w_fare_la_spesa_expr",
+    "w_fare_una_passeggiata",
+    "w_fare_la_doccia",
+    "w_fare_una_telefonata",
+    "w_fa_caldo",
+    "w_macchina_fotografica",
+    "w_cornetto",
+    "w_alcolici",
+    "w_barista",
+    "w_da_solo",
+    "w_volentieri"
   ]
 }

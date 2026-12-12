@@ -3,6 +3,14 @@
     "id": "A1-L3-2",
     "title": "I vicini di casa",
     "level": "A1",
+    "unit": 3,
+    "session": 2,
+    "unit_title": {
+      "it": "I vicini di casa",
+      "en": "The neighbours",
+      "ru": "Соседи",
+      "es": "Los vecinos"
+    },
     "objectives": {
       "it": [
         "Ripasso: Intervista doppia",
@@ -11,611 +19,1624 @@
         "Chiedere e dire l'indirizzo e lo stato civile"
       ],
       "en": [
-        "Review: double interview",
-        "Grammar: Where do you live?",
-        "Listening comprehension: A strange couple",
-        "Asking for and giving an address and civil status"
+        "Review: \"Intervista doppia\" (double interview)",
+        "Grammar: Dove abiti?",
+        "Listening: \"Una strana coppia\"",
+        "Asking for and giving your address and marital status"
       ],
       "ru": [
-        "Повторение: Intervista doppia",
+        "Повторение: «Intervista doppia» (двойное интервью)",
         "Грамматика: Dove abiti?",
-        "Аудирование: Una strana coppia",
-        "Спрашивать и говорить об адресе и семейном положении"
+        "Аудирование: «Una strana coppia»",
+        "Как спросить и назвать адрес и семейное положение"
       ],
       "es": [
-        "Reseña: doble entrevista",
-        "Gramática: ¿Dónde vives?",
-        "Comprensión auditiva: Una pareja extraña",
-        "Pedir y dar dirección y estado civil"
+        "Repaso: «Intervista doppia» (entrevista doble)",
+        "Gramática: Dove abiti?",
+        "Comprensión auditiva: «Una strana coppia»",
+        "Preguntar y decir la dirección y el estado civil"
       ]
+    },
+    "order": 15,
+    "source": {
+      "deck": "L3-2",
+      "note": null
     }
   },
   "language_rules": [
     {
+      "id": "A1-L3-2-R01",
       "category": {
-        "en": "Pragmatics",
-        "ru": "Прагматика",
-        "es": "Pragmática"
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
       },
       "rule": {
-        "en": "Asking about civil status",
-        "ru": "Как спрашивать о семейном положении",
-        "es": "Preguntar sobre el estado civil"
+        "en": "Di dove sei? Dove sei? Dove abiti?",
+        "ru": "Di dove sei? Dove sei? Dove abiti?",
+        "es": "Di dove sei? Dove sei? Dove abiti?"
       },
       "description": {
-        "en": "Italian uses adjective-based questions to ask whether someone is married, single, engaged, separated, divorced or widowed.",
-        "ru": "В итальянском для вопроса о семейном положении используются формы с прилагательными: женат / замужем, не женат / не замужем, помолвлен / помолвлена, в разводе, вдовец / вдова.",
-        "es": "El italiano utiliza preguntas basadas en adjetivos para preguntar si alguien está casado, soltero, comprometido, separado, divorciado o viudo."
+        "en": "Three similar questions ask three different things. Di dove sei? asks where someone comes from (Sono di Palermo). Dove sei? asks where someone is right now (Sono a Roma). Dove abiti? asks where someone lives (Abito a Milano). With Lei: Di dov'è? Dov'è? Dove abita?",
+        "ru": "Три похожих вопроса спрашивают о разном. Di dove sei? — откуда человек родом (Sono di Palermo). Dove sei? — где он сейчас (Sono a Roma). Dove abiti? — где он живёт (Abito a Milano). На Lei: Di dov'è? Dov'è? Dove abita?",
+        "es": "Tres preguntas parecidas piden cosas distintas. Di dove sei? pregunta de dónde es alguien (Sono di Palermo). Dove sei? pregunta dónde está ahora (Sono a Roma). Dove abiti? pregunta dónde vive (Abito a Milano). Con Lei: Di dov'è? Dov'è? Dove abita?"
+      },
+      "table": {
+        "headers": [
+          "domanda",
+          "significato",
+          "risposta"
+        ],
+        "rows": [
+          [
+            "Di dove sei?",
+            "provenienza",
+            "Sono di + città."
+          ],
+          [
+            "Dove sei?",
+            "dove si trova adesso",
+            "Sono a + città."
+          ],
+          [
+            "Dove abiti?",
+            "residenza",
+            "Abito a + città / in + paese."
+          ]
+        ]
       },
       "examples": [
         {
-          "context": "informal",
-          "it": "Sei sposato/a?",
+          "it": "Di dov'è Luca? – Luca è di Palermo.",
+          "en": "Where is Luca from? – Luca is from Palermo.",
+          "ru": "Откуда Лука? – Лука из Палермо.",
+          "es": "¿De dónde es Luca? – Luca es de Palermo."
+        },
+        {
+          "it": "Dov'è Carla oggi? – È a Bologna.",
+          "en": "Where is Carla today? – She's in Bologna.",
+          "ru": "Где Карла сегодня? – В Болонье.",
+          "es": "¿Dónde está Carla hoy? – Está en Bolonia."
+        },
+        {
+          "it": "Dove abitano Giulia e Matteo? – Abitano a Verona.",
+          "en": "Where do Giulia and Matteo live? – They live in Verona.",
+          "ru": "Где живут Джулия и Маттео? – В Вероне.",
+          "es": "¿Dónde viven Giulia y Matteo? – Viven en Verona."
+        },
+        {
+          "it": "Gianna, abiti in Veneto?",
+          "en": "Gianna, do you live in Veneto?",
+          "ru": "Джанна, ты живёшь в Венето?",
+          "es": "Gianna, ¿vives en el Véneto?",
+          "context": "informal"
+        }
+      ]
+    },
+    {
+      "id": "A1-L3-2-R02",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Marital status: adjectives that agree",
+        "ru": "Семейное положение: прилагательные согласуются",
+        "es": "Estado civil: adjetivos que concuerdan"
+      },
+      "description": {
+        "en": "Marital-status words are adjectives, so they end in -o for a man and -a for a woman: sposato / sposata, vedovo / vedova. Single does not change. Say who you are married to with con, and for how long with da: Sono sposata con Marco da vent'anni. Ho un ragazzo / una ragazza means you have a boyfriend / girlfriend.",
+        "ru": "Слова семейного положения — прилагательные: -o для мужчины и -a для женщины: sposato / sposata, vedovo / vedova. Single не меняется. С кем человек в браке, говорят через con, как долго — через da: Sono sposata con Marco da vent'anni. Ho un ragazzo / una ragazza — «у меня есть парень / девушка».",
+        "es": "Las palabras del estado civil son adjetivos: terminan en -o para un hombre y en -a para una mujer: sposato / sposata, vedovo / vedova. Single no cambia. Con quién se está casado se dice con con, y desde cuándo, con da: Sono sposata con Marco da vent'anni. Ho un ragazzo / una ragazza significa tener novio / novia."
+      },
+      "table": {
+        "headers": [
+          "uomo",
+          "donna"
+        ],
+        "rows": [
+          [
+            "sposato",
+            "sposata"
+          ],
+          [
+            "fidanzato",
+            "fidanzata"
+          ],
+          [
+            "separato",
+            "separata"
+          ],
+          [
+            "divorziato",
+            "divorziata"
+          ],
+          [
+            "vedovo",
+            "vedova"
+          ],
+          [
+            "single",
+            "single"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Sei sposato?",
           "en": "Are you married?",
-          "ru": "Ты женат / замужем?",
-          "es": "¿Está casado?"
+          "ru": "Ты женат?",
+          "es": "¿Estás casado?",
+          "context": "informal"
         },
         {
-          "context": "formal",
-          "it": "È sposato/a?",
-          "en": "Are you married? (formal)",
-          "ru": "Вы женаты / замужем?",
-          "es": "¿Está casado? (formal)"
+          "it": "È sposata, signora?",
+          "en": "Are you married, madam?",
+          "ru": "Вы замужем, синьора?",
+          "es": "¿Está casada, señora?",
+          "context": "formal"
         },
         {
-          "it": "Sono sposata con Marco da vent'anni.",
-          "en": "I have been married to Marco for twenty years.",
-          "ru": "Я замужем за Марко уже двадцать лет.",
-          "es": "Estoy casada con Marco desde hace veinte años."
+          "it": "Sì, sono sposata con Marco da vent'anni.",
+          "en": "Yes, I've been married to Marco for twenty years.",
+          "ru": "Да, я замужем за Марко уже двадцать лет.",
+          "es": "Sí, estoy casada con Marco desde hace veinte años."
         },
         {
-          "it": "Ho un ragazzo. / Ho una ragazza.",
-          "en": "I have a boyfriend. / I have a girlfriend.",
-          "ru": "У меня есть парень. / У меня есть девушка.",
-          "es": "Tengo novio. / Tengo novia."
+          "it": "No, sono single, ma ho un ragazzo.",
+          "en": "No, I'm single, but I have a boyfriend.",
+          "ru": "Нет, я не замужем, но у меня есть парень.",
+          "es": "No, estoy soltera, pero tengo novio."
+        },
+        {
+          "it": "Il signor Bassi è vedovo.",
+          "en": "Mr Bassi is a widower.",
+          "ru": "Синьор Басси — вдовец.",
+          "es": "El señor Bassi es viudo."
         }
       ]
     },
     {
+      "id": "A1-L3-2-R03",
       "category": {
-        "en": "Pragmatics",
-        "ru": "Прагматика",
-        "es": "Pragmática"
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
       },
       "rule": {
-        "en": "Asking for an address: informal vs formal",
-        "ru": "Как спросить адрес: неформально и официально",
-        "es": "Solicitar una dirección: informal versus formal"
+        "en": "Giving an address: a + city, in + street",
+        "ru": "Как назвать адрес: a + город, in + улица",
+        "es": "Dar una dirección: a + ciudad, in + calle"
       },
       "description": {
-        "en": "Italian distinguishes between informal 'tu' and formal 'Lei' when asking where someone lives and what their address is.",
-        "ru": "В итальянском различаются неформальное 'tu' и официальное 'Lei', когда спрашивают, где человек живёт и каков его адрес.",
-        "es": "El italiano distingue entre 'tu' informal y 'Lei' formal cuando se pregunta dónde vive alguien y cuál es su dirección."
+        "en": "Use a before the city and in before the type of street (via, piazza, corso, vicolo). In Italian the street type comes first, then the name, then the house number (numero civico): Abito a Roma in via Garibaldi, 8. To ask, say Qual è il tuo indirizzo? or, formally, Qual è il Suo indirizzo?",
+        "ru": "Перед городом ставится a, перед типом улицы (via, piazza, corso, vicolo) — in. В итальянском сначала тип улицы, потом название, потом номер дома (numero civico): Abito a Roma in via Garibaldi, 8. Спросить: Qual è il tuo indirizzo? или вежливо Qual è il Suo indirizzo?",
+        "es": "Se usa a delante de la ciudad e in delante del tipo de calle (via, piazza, corso, vicolo). En italiano primero va el tipo de calle, después el nombre y al final el número (numero civico): Abito a Roma in via Garibaldi, 8. Para preguntar: Qual è il tuo indirizzo? o, formal, Qual è il Suo indirizzo?"
       },
-      "examples": [
-        {
-          "context": "informal",
-          "it": "Dove abiti?",
-          "en": "Where do you live?",
-          "ru": "Где ты живёшь?",
-          "es": "¿Dónde vive?"
-        },
-        {
-          "context": "formal",
-          "it": "Dove abita?",
-          "en": "Where do you live? (formal)",
-          "ru": "Где Вы живёте?",
-          "es": "¿Dónde vive? (formal)"
-        },
-        {
-          "context": "informal",
-          "it": "Qual è il tuo indirizzo?",
-          "en": "What is your address?",
-          "ru": "Какой у тебя адрес?",
-          "es": "¿Cuál es su dirección?"
-        },
-        {
-          "context": "formal",
-          "it": "Qual è il Suo indirizzo?",
-          "en": "What is your address? (formal)",
-          "ru": "Какой у Вас адрес?",
-          "es": "¿Cuál es su dirección? (formal)"
-        }
-      ]
-    },
-    {
-      "category": {
-        "en": "Pragmatics",
-        "ru": "Прагматика",
-        "es": "Pragmática"
-      },
-      "rule": {
-        "en": "Saying an address",
-        "ru": "Как назвать адрес",
-        "es": "diciendo una dirección"
-      },
-      "description": {
-        "en": "Addresses are commonly given with the pattern 'abitare a + city + in + street + number' or by stating the address directly.",
-        "ru": "Адрес часто сообщается по модели 'abitare a + город + in + улица + номер' или прямой формулой с 'indirizzo'.",
-        "es": "Las direcciones se dan comúnmente con el patrón 'abitare a + ciudad + en + calle + número' o indicando la dirección directamente."
+      "table": {
+        "headers": [
+          "",
+          "esempio"
+        ],
+        "rows": [
+          [
+            "via (strada)",
+            "in via Dante, 5"
+          ],
+          [
+            "piazza",
+            "in piazza Navona, 12"
+          ],
+          [
+            "corso (strada grande)",
+            "in corso Italia, 40"
+          ],
+          [
+            "vicolo (strada piccola)",
+            "in vicolo Stretto, 3"
+          ],
+          [
+            "numero civico",
+            "via Verdi, 21"
+          ]
+        ]
       },
       "examples": [
         {
           "it": "Abito a Roma in via Garibaldi, 8.",
-          "en": "I live in Rome at Via Garibaldi 8.",
+          "en": "I live in Rome, at 8 Via Garibaldi.",
           "ru": "Я живу в Риме, на улице Гарибальди, дом 8.",
-          "es": "Vivo en Roma en Via Garibaldi 8."
+          "es": "Vivo en Roma, en la calle Garibaldi, 8."
         },
         {
           "it": "Il mio indirizzo è via Garibaldi, 8.",
-          "en": "My address is Via Garibaldi 8.",
-          "ru": "Мой адрес: улица Гарибальди, дом 8.",
-          "es": "Mi dirección es Via Garibaldi 8."
+          "en": "My address is 8 Via Garibaldi.",
+          "ru": "Мой адрес: улица Гарибальди, 8.",
+          "es": "Mi dirección es calle Garibaldi, 8."
+        },
+        {
+          "it": "Sono Sergio Sarti, abito a Torino, in corso Umberto 10.",
+          "en": "I'm Sergio Sarti, I live in Turin, at 10 Corso Umberto.",
+          "ru": "Я Серджо Сарти, живу в Турине, на проспекте Умберто, 10.",
+          "es": "Soy Sergio Sarti, vivo en Turín, en el corso Umberto, 10."
         },
         {
           "it": "Alice abita a Roma in via Brescia, 68.",
-          "en": "Alice lives in Rome at Via Brescia 68.",
-          "ru": "Аличе живёт в Риме, на улице Брешиа, дом 68.",
-          "es": "Alice vive en Roma en Via Brescia 68."
+          "en": "Alice lives in Rome, at 68 Via Brescia.",
+          "ru": "Алиса живёт в Риме, на улице Брешиа, 68.",
+          "es": "Alice vive en Roma, en la calle Brescia, 68."
+        },
+        {
+          "it": "Qual è il Suo indirizzo?",
+          "en": "What's your address?",
+          "ru": "Какой у вас адрес?",
+          "es": "¿Cuál es su dirección?",
+          "context": "formal"
         }
       ]
     },
     {
+      "id": "A1-L3-2-R04",
       "category": {
-        "en": "Vocabulary",
-        "ru": "Лексика",
-        "es": "Vocabulario"
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
       },
       "rule": {
-        "en": "Useful address words",
-        "ru": "Полезные слова для адреса",
-        "es": "Palabras de dirección útiles"
+        "en": "Possessives: il mio, il tuo, il Suo",
+        "ru": "Притяжательные: il mio, il tuo, il Suo",
+        "es": "Posesivos: il mio, il tuo, il Suo"
       },
       "description": {
-        "en": "Italian addresses often include road-type nouns and a house number.",
-        "ru": "В итальянских адресах часто используются существительные для типа улицы и номер дома.",
-        "es": "Las direcciones italianas suelen incluir sustantivos tipo carretera y un número de casa."
+        "en": "In Italian the possessive usually comes with the article: il mio indirizzo (my address), la mia famiglia (my family). It agrees with the thing owned, not with the owner. Il tuo is for tu; il Suo, with a capital S, is for Lei.",
+        "ru": "В итальянском притяжательное слово обычно стоит с артиклем: il mio indirizzo (мой адрес), la mia famiglia (моя семья). Оно согласуется с предметом, а не с владельцем. Il tuo — для tu; il Suo с заглавной S — для Lei.",
+        "es": "En italiano el posesivo suele ir con artículo: il mio indirizzo (mi dirección), la mia famiglia (mi familia). Concuerda con la cosa poseída, no con el dueño. Il tuo es para tu; il Suo, con S mayúscula, es para Lei."
+      },
+      "table": {
+        "headers": [
+          "",
+          "maschile",
+          "femminile"
+        ],
+        "rows": [
+          [
+            "io",
+            "il mio indirizzo",
+            "la mia famiglia"
+          ],
+          [
+            "tu",
+            "il tuo indirizzo",
+            "la tua famiglia"
+          ],
+          [
+            "Lei",
+            "il Suo indirizzo",
+            "la Sua famiglia"
+          ]
+        ]
       },
       "examples": [
         {
-          "it": "via",
-          "en": "street",
-          "ru": "улица",
-          "es": "calle"
+          "it": "Qual è il tuo indirizzo? – Il mio indirizzo è via Garibaldi, 8.",
+          "en": "What's your address? – My address is 8 Via Garibaldi.",
+          "ru": "Какой у тебя адрес? – Мой адрес: улица Гарибальди, 8.",
+          "es": "¿Cuál es tu dirección? – Mi dirección es calle Garibaldi, 8.",
+          "context": "informal"
         },
         {
-          "it": "piazza",
-          "en": "square",
-          "ru": "площадь",
-          "es": "cuadrado"
+          "it": "Qual è il Suo indirizzo, signora?",
+          "en": "What's your address, madam?",
+          "ru": "Какой у вас адрес, синьора?",
+          "es": "¿Cuál es su dirección, señora?",
+          "context": "formal"
         },
         {
-          "it": "corso",
-          "en": "avenue",
-          "ru": "проспект",
-          "es": "avenida"
+          "it": "Com'è la Sua famiglia? – La mia famiglia è piccola.",
+          "en": "What's your family like? – My family is small.",
+          "ru": "Какая у вас семья? – У меня маленькая семья.",
+          "es": "¿Cómo es su familia? – Mi familia es pequeña.",
+          "context": "formal"
         },
         {
-          "it": "vicolo",
-          "en": "lane, alley",
-          "ru": "переулок",
-          "es": "carril, callejón"
-        },
-        {
-          "it": "numero civico",
-          "en": "house number",
-          "ru": "номер дома",
-          "es": "numero de casa"
+          "it": "Il mio numero è sei. E il tuo?",
+          "en": "My number is six. And yours?",
+          "ru": "Мой номер шесть. А твой?",
+          "es": "Mi número es el seis. ¿Y el tuyo?",
+          "context": "informal"
         }
       ]
     },
     {
+      "id": "A1-L3-2-R05",
       "category": {
-        "en": "Vocabulary",
-        "ru": "Лексика",
-        "es": "Vocabulario"
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
       },
       "rule": {
-        "en": "Neighbour and household context",
-        "ru": "Соседи и бытовой контекст дома",
-        "es": "Contexto del vecino y del hogar"
+        "en": "From tu to Lei",
+        "ru": "От tu к Lei",
+        "es": "De tu a Lei"
       },
       "description": {
-        "en": "The lesson introduces vocabulary for neighbours and everyday building-life interactions.",
-        "ru": "В уроке появляется лексика, связанная с соседями и повседневными ситуациями в доме.",
-        "es": "La lección presenta vocabulario para los vecinos y las interacciones cotidianas entre el edificio y la vida."
+        "en": "The same questions can be informal (tu) or formal (Lei). With Lei the verb goes from the second to the third person singular, tuo becomes Suo, and E tu? becomes E Lei?",
+        "ru": "Одни и те же вопросы бывают неформальными (tu) и вежливыми (Lei). С Lei глагол переходит из второго лица в третье лицо единственного числа, tuo становится Suo, а E tu? — E Lei?",
+        "es": "Las mismas preguntas pueden ser informales (tu) o formales (Lei). Con Lei el verbo pasa de la segunda a la tercera persona del singular, tuo pasa a Suo y E tu? pasa a E Lei?"
+      },
+      "table": {
+        "headers": [
+          "informale (tu)",
+          "formale (Lei)"
+        ],
+        "rows": [
+          [
+            "Dove abiti?",
+            "Dove abita?"
+          ],
+          [
+            "Di dove sei?",
+            "Di dov'è?"
+          ],
+          [
+            "Sei sposato/a?",
+            "È sposato/a?"
+          ],
+          [
+            "Qual è il tuo indirizzo?",
+            "Qual è il Suo indirizzo?"
+          ],
+          [
+            "E tu?",
+            "E Lei?"
+          ]
+        ]
       },
       "examples": [
         {
-          "it": "vicino di casa",
-          "en": "neighbour",
-          "ru": "сосед",
-          "es": "vecino"
+          "it": "Dove abiti? – Dove abita?",
+          "en": "Where do you live? (informal – formal)",
+          "ru": "Где ты живёшь? – Где вы живёте?",
+          "es": "¿Dónde vives? – ¿Dónde vive?"
         },
         {
-          "it": "chi abita nello stesso palazzo",
-          "en": "someone who lives in the same building",
-          "ru": "тот, кто живёт в том же доме",
-          "es": "alguien que vive en el mismo edificio"
+          "it": "Sei sposato? – È sposato?",
+          "en": "Are you married? (informal – formal)",
+          "ru": "Ты женат? – Вы женаты?",
+          "es": "¿Estás casado? – ¿Está casado?"
         },
         {
-          "it": "avviso postale",
-          "en": "postal notice",
-          "ru": "почтовое уведомление",
-          "es": "aviso postal"
+          "it": "Qual è il tuo indirizzo? – Qual è il Suo indirizzo?",
+          "en": "What's your address? (informal – formal)",
+          "ru": "Какой у тебя адрес? – Какой у вас адрес?",
+          "es": "¿Cuál es tu dirección? – ¿Cuál es su dirección?"
         },
         {
-          "it": "pacco",
-          "en": "package",
-          "ru": "посылка",
-          "es": "paquete"
+          "it": "Abito a Udine. E tu? – E Lei?",
+          "en": "I live in Udine. And you? (informal – formal)",
+          "ru": "Я живу в Удине. А ты? – А вы?",
+          "es": "Vivo en Udine. ¿Y tú? – ¿Y usted?"
+        }
+      ]
+    },
+    {
+      "id": "A1-L3-2-R06",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "ad and ed before a vowel",
+        "ru": "ad и ed перед гласной",
+        "es": "ad y ed delante de vocal"
+      },
+      "description": {
+        "en": "Before a word that begins with a vowel, the preposition a can become ad and the word e (and) can become ed. This is almost always done before the same vowel (ad Ancona, bello ed elegante) and is optional before other vowels (a Udine or ad Udine).",
+        "ru": "Перед словом на гласную предлог a может становиться ad, а союз e (и) — ed. Почти всегда так делают перед той же гласной (ad Ancona, bello ed elegante), перед другими гласными — по желанию (a Udine или ad Udine).",
+        "es": "Delante de una palabra que empieza por vocal, la preposición a puede convertirse en ad y la conjunción e (y) en ed. Casi siempre se hace delante de la misma vocal (ad Ancona, bello ed elegante) y es opcional delante de otras vocales (a Udine o ad Udine)."
+      },
+      "examples": [
+        {
+          "it": "Abito ad Ancona.",
+          "en": "I live in Ancona.",
+          "ru": "Я живу в Анконе.",
+          "es": "Vivo en Ancona."
+        },
+        {
+          "it": "Lavoro a Verona.",
+          "en": "I work in Verona.",
+          "ru": "Я работаю в Вероне.",
+          "es": "Trabajo en Verona."
+        },
+        {
+          "it": "Giorgio abita a Udine. / ...ad Udine.",
+          "en": "Giorgio lives in Udine.",
+          "ru": "Джорджо живёт в Удине.",
+          "es": "Giorgio vive en Udine."
+        },
+        {
+          "it": "Il nuovo vicino è bello ed elegante.",
+          "en": "The new neighbour is handsome and elegant.",
+          "ru": "Новый сосед красивый и элегантный.",
+          "es": "El nuevo vecino es guapo y elegante."
+        },
+        {
+          "it": "Anna è bella e simpatica.",
+          "en": "Anna is beautiful and nice.",
+          "ru": "Анна красивая и симпатичная.",
+          "es": "Anna es guapa y simpática."
+        }
+      ]
+    },
+    {
+      "id": "A1-L3-2-R07",
+      "category": {
+        "en": "Pronunciation",
+        "ru": "Произношение",
+        "es": "Pronunciación"
+      },
+      "rule": {
+        "en": "Stress: àutobus, vìcolo, nùmero cìvico",
+        "ru": "Ударение: àutobus, vìcolo, nùmero cìvico",
+        "es": "Acento: àutobus, vìcolo, nùmero cìvico"
+      },
+      "description": {
+        "en": "Some everyday words are stressed on the third-to-last syllable, and learners often get them wrong: àutobus, vìcolo, nùmero cìvico, vèdovo, àbitano, lìtiga, and the cities Mòdena and Gènova. The accent marks here only show the stress; Italians don't write them.",
+        "ru": "Некоторые обычные слова имеют ударение на третьем слоге от конца, и в них часто ошибаются: àutobus, vìcolo, nùmero cìvico, vèdovo, àbitano, lìtiga, а также города Mòdena и Gènova. Значки здесь только показывают ударение; итальянцы их не пишут.",
+        "es": "Algunas palabras cotidianas son esdrújulas y los estudiantes suelen equivocarse: àutobus, vìcolo, nùmero cìvico, vèdovo, àbitano, lìtiga, y las ciudades Mòdena y Gènova. Las tildes aquí solo marcan el acento; los italianos no las escriben."
+      },
+      "examples": [
+        {
+          "it": "Torno a casa in àutobus.",
+          "en": "I go home by bus.",
+          "ru": "Я еду домой на автобусе.",
+          "es": "Vuelvo a casa en autobús."
+        },
+        {
+          "it": "Àbitano in un vìcolo.",
+          "en": "They live in a little alley.",
+          "ru": "Они живут в переулке.",
+          "es": "Viven en un callejón."
+        },
+        {
+          "it": "Qual è il nùmero cìvico?",
+          "en": "What's the house number?",
+          "ru": "Какой номер дома?",
+          "es": "¿Cuál es el número de la casa?"
+        },
+        {
+          "it": "La coppia lìtiga spesso.",
+          "en": "The couple often argue.",
+          "ru": "Эта пара часто ссорится.",
+          "es": "La pareja discute a menudo."
+        },
+        {
+          "it": "Sono di Gènova.",
+          "en": "I'm from Genoa.",
+          "ru": "Я из Генуи.",
+          "es": "Soy de Génova."
+        }
+      ]
+    },
+    {
+      "id": "A1-L3-2-R08",
+      "category": {
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
+      },
+      "rule": {
+        "en": "Addresses, buildings and neighbours",
+        "ru": "Адреса, дома и соседи",
+        "es": "Direcciones, edificios y vecinos"
+      },
+      "description": {
+        "en": "Many Italians in cities live in a palazzo, an apartment building, so their vicini di casa (neighbours) are the people on the same stairs. Italian addresses start with the street type (via, piazza, corso), then the name and the numero civico. When a parcel can't be delivered, the post office leaves an avviso (a notice), and you collect the parcel at the post office.",
+        "ru": "Многие итальянцы в городах живут в palazzo — многоквартирном доме, поэтому vicini di casa (соседи) — это люди с той же лестницы. Итальянский адрес начинается с типа улицы (via, piazza, corso), затем название и numero civico. Если посылку не удалось доставить, почта оставляет avviso (извещение), и посылку забирают на почте.",
+        "es": "En las ciudades muchos italianos viven en un palazzo, un edificio de pisos, así que sus vicini di casa (vecinos) son los de la misma escalera. Las direcciones italianas empiezan por el tipo de calle (via, piazza, corso), luego el nombre y el numero civico. Cuando no pueden entregar un paquete, Correos deja un avviso (un aviso) y el paquete se recoge en la oficina de correos."
+      },
+      "examples": [
+        {
+          "it": "La signora Bassi è la mia vicina di casa.",
+          "en": "Mrs Bassi is my neighbour.",
+          "ru": "Синьора Басси — моя соседка.",
+          "es": "La señora Bassi es mi vecina."
+        },
+        {
+          "it": "Siamo vicini di casa: abitiamo in via Roma, 5.",
+          "en": "We're neighbours: we live at 5 Via Roma.",
+          "ru": "Мы соседи: живём на улице Рома, 5.",
+          "es": "Somos vecinos: vivimos en la calle Roma, 5."
+        },
+        {
+          "it": "Signora, ecco un avviso postale: è per un pacco.",
+          "en": "Madam, here's a postal notice: it's for a parcel.",
+          "ru": "Синьора, вот извещение: это на посылку.",
+          "es": "Señora, aquí tiene un aviso de correos: es por un paquete.",
+          "context": "formal"
+        },
+        {
+          "it": "Il mio indirizzo è piazza Duomo, 3.",
+          "en": "My address is 3 Piazza Duomo.",
+          "ru": "Мой адрес: площадь Дуомо, 3.",
+          "es": "Mi dirección es plaza del Duomo, 3."
         }
       ]
     }
   ],
   "flashcards": [
     {
-      "term": "vicino di casa",
-      "en": "neighbour",
-      "ru": "сосед",
+      "id": "w_oggi",
+      "term": "oggi",
+      "en": "today",
+      "ru": "сегодня",
+      "es": "hoy",
       "type": {
-        "en": "people",
-        "ru": "люди",
-        "es": "gente"
+        "en": "adverb",
+        "ru": "наречие",
+        "es": "adverbio"
       },
-      "es": "vecino"
+      "lemma": "oggi",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Oggi è lunedì.",
+        "en": "Today is Monday.",
+        "ru": "Сегодня понедельник.",
+        "es": "Hoy es lunes."
+      }
     },
     {
-      "term": "palazzo",
-      "en": "building",
-      "ru": "дом, здание",
+      "id": "w_adesso",
+      "term": "adesso",
+      "en": "now",
+      "ru": "сейчас",
+      "es": "ahora",
       "type": {
-        "en": "place",
-        "ru": "место",
-        "es": "lugar"
+        "en": "adverb",
+        "ru": "наречие",
+        "es": "adverbio"
       },
-      "es": "edificio"
+      "lemma": "adesso",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Adesso non posso, sono al lavoro.",
+        "en": "I can't now, I'm at work.",
+        "ru": "Сейчас не могу, я на работе.",
+        "es": "Ahora no puedo, estoy en el trabajo."
+      }
     },
     {
-      "term": "indirizzo",
-      "en": "address",
-      "ru": "адрес",
-      "type": {
-        "en": "grammar vocabulary",
-        "ru": "грамматическая лексика",
-        "es": "vocabulario de gramática"
-      },
-      "es": "DIRECCIÓN"
-    },
-    {
-      "term": "via",
-      "en": "street",
-      "ru": "улица",
-      "type": {
-        "en": "address vocabulary",
-        "ru": "лексика адреса",
-        "es": "vocabulario de direcciones"
-      },
-      "es": "calle"
-    },
-    {
-      "term": "piazza",
-      "en": "square",
-      "ru": "площадь",
-      "type": {
-        "en": "address vocabulary",
-        "ru": "лексика адреса",
-        "es": "vocabulario de direcciones"
-      },
-      "es": "cuadrado"
-    },
-    {
-      "term": "corso",
-      "en": "avenue",
-      "ru": "проспект",
-      "type": {
-        "en": "address vocabulary",
-        "ru": "лексика адреса",
-        "es": "vocabulario de direcciones"
-      },
-      "es": "avenida"
-    },
-    {
-      "term": "vicolo",
-      "en": "lane, alley",
-      "ru": "переулок",
-      "type": {
-        "en": "address vocabulary",
-        "ru": "лексика адреса",
-        "es": "vocabulario de direcciones"
-      },
-      "es": "carril, callejón"
-    },
-    {
-      "term": "numero civico",
-      "en": "house number",
-      "ru": "номер дома",
-      "type": {
-        "en": "address vocabulary",
-        "ru": "лексика адреса",
-        "es": "vocabulario de direcciones"
-      },
-      "es": "numero de casa"
-    },
-    {
-      "term": "stato civile",
-      "en": "civil status, marital status",
+      "id": "w_stato_civile",
+      "term": "lo stato civile",
+      "en": "marital status",
       "ru": "семейное положение",
+      "es": "estado civil",
       "type": {
-        "en": "grammar vocabulary",
-        "ru": "грамматическая лексика",
-        "es": "vocabulario de gramática"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "estado civil, estado civil"
+      "lemma": "stato civile",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": null,
+      "category": "people",
+      "example": {
+        "it": "Qual è il suo stato civile?",
+        "en": "What is your marital status?",
+        "ru": "Каково ваше семейное положение?",
+        "es": "¿Cuál es su estado civil?"
+      }
     },
     {
-      "term": "sposato/a",
-      "en": "married",
-      "ru": "женат / замужем",
-      "type": {
-        "en": "civil status",
-        "ru": "семейное положение",
-        "es": "estado civil"
-      },
-      "es": "casado"
-    },
-    {
+      "id": "w_single",
       "term": "single",
       "en": "single",
-      "ru": "холостой / незамужняя; одинокий / одинокая",
-      "type": {
-        "en": "civil status",
-        "ru": "семейное положение",
-        "es": "estado civil"
-      },
-      "es": "soltero"
-    },
-    {
-      "term": "fidanzato/a",
-      "en": "engaged; in a relationship",
-      "ru": "помолвлен / помолвлена; в отношениях",
-      "type": {
-        "en": "civil status",
-        "ru": "семейное положение",
-        "es": "estado civil"
-      },
-      "es": "comprometido; en una relación"
-    },
-    {
-      "term": "separato/a",
-      "en": "separated",
-      "ru": "в раздельном проживании",
-      "type": {
-        "en": "civil status",
-        "ru": "семейное положение",
-        "es": "estado civil"
-      },
-      "es": "apartado"
-    },
-    {
-      "term": "divorziato/a",
-      "en": "divorced",
-      "ru": "разведён / разведена",
-      "type": {
-        "en": "civil status",
-        "ru": "семейное положение",
-        "es": "estado civil"
-      },
-      "es": "divorciado"
-    },
-    {
-      "term": "vedovo/a",
-      "en": "widowed",
-      "ru": "вдовец / вдова",
-      "type": {
-        "en": "civil status",
-        "ru": "семейное положение",
-        "es": "estado civil"
-      },
-      "es": "viudo"
-    },
-    {
-      "term": "partner",
-      "en": "partner",
-      "ru": "партнёр / партнёрша",
-      "type": {
-        "en": "people",
-        "ru": "люди",
-        "es": "gente"
-      },
-      "es": "pareja"
-    },
-    {
-      "term": "ragazzo",
-      "en": "boyfriend",
-      "ru": "парень; молодой человек",
-      "type": {
-        "en": "people",
-        "ru": "люди",
-        "es": "gente"
-      },
-      "es": "novio"
-    },
-    {
-      "term": "ragazza",
-      "en": "girlfriend",
-      "ru": "девушка",
-      "type": {
-        "en": "people",
-        "ru": "люди",
-        "es": "gente"
-      },
-      "es": "novia"
-    },
-    {
-      "term": "autobus",
-      "en": "bus",
-      "ru": "автобус",
-      "type": {
-        "en": "transport",
-        "ru": "транспорт",
-        "es": "transporte"
-      },
-      "es": "autobús"
-    },
-    {
-      "term": "metro",
-      "en": "metro",
-      "ru": "метро",
-      "type": {
-        "en": "transport",
-        "ru": "транспорт",
-        "es": "transporte"
-      },
-      "es": "metro"
-    },
-    {
-      "term": "a piedi",
-      "en": "on foot",
-      "ru": "пешком",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "a pie"
-    },
-    {
-      "term": "cognome",
-      "en": "surname",
-      "ru": "фамилия",
-      "type": {
-        "en": "personal details",
-        "ru": "личные данные",
-        "es": "datos personales"
-      },
-      "es": "apellido"
-    },
-    {
-      "term": "capelli",
-      "en": "hair",
-      "ru": "волосы",
-      "type": {
-        "en": "body",
-        "ru": "тело",
-        "es": "cuerpo"
-      },
-      "es": "cabello"
-    },
-    {
-      "term": "nero",
-      "en": "black",
-      "ru": "чёрный",
+      "ru": "холостой, незамужняя, одинокий",
+      "es": "soltero",
       "type": {
         "en": "adjective",
         "ru": "прилагательное",
         "es": "adjetivo"
       },
-      "es": "negro"
-    },
-    {
-      "term": "gelato al cioccolato",
-      "en": "chocolate ice cream",
-      "ru": "шоколадное мороженое",
-      "type": {
-        "en": "food",
-        "ru": "еда",
-        "es": "alimento"
+      "lemma": "single",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "people",
+      "example": {
+        "it": "Mio fratello è ancora single.",
+        "en": "My brother is still single.",
+        "ru": "Мой брат всё ещё не женат.",
+        "es": "Mi hermano todavía está soltero."
       },
-      "es": "helado de chocolate"
+      "note": "Invariable."
     },
     {
-      "term": "pacco",
-      "en": "package",
+      "id": "w_separato",
+      "term": "separato",
+      "en": "separated",
+      "ru": "живущий раздельно (о супругах)",
+      "es": "separado",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "separato",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "people",
+      "example": {
+        "it": "I miei genitori sono separati.",
+        "en": "My parents are separated.",
+        "ru": "Мои родители живут раздельно.",
+        "es": "Mis padres están separados."
+      }
+    },
+    {
+      "id": "w_divorziato",
+      "term": "divorziato",
+      "en": "divorced",
+      "ru": "разведённый",
+      "es": "divorciado",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "divorziato",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "people",
+      "example": {
+        "it": "Paolo è divorziato e ha due figli.",
+        "en": "Paolo is divorced and has two children.",
+        "ru": "Паоло разведён, у него двое детей.",
+        "es": "Paolo está divorciado y tiene dos hijos."
+      }
+    },
+    {
+      "id": "w_vedovo",
+      "term": "vedovo",
+      "en": "widowed",
+      "ru": "овдовевший, вдовец",
+      "es": "viudo",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "vedovo",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "people",
+      "example": {
+        "it": "Mio nonno è vedovo.",
+        "en": "My grandfather is a widower.",
+        "ru": "Мой дедушка — вдовец.",
+        "es": "Mi abuelo es viudo."
+      },
+      "note": "Also a noun: il vedovo / la vedova (widower / widow)."
+    },
+    {
+      "id": "w_fidanzato_adje",
+      "term": "fidanzato",
+      "en": "engaged, in a relationship",
+      "ru": "помолвленный, встречающийся",
+      "es": "prometido, de novio",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "fidanzato",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "people",
+      "example": {
+        "it": "Sara è fidanzata con Marco.",
+        "en": "Sara is engaged to Marco.",
+        "ru": "Сара помолвлена с Марко.",
+        "es": "Sara está prometida con Marco."
+      },
+      "note": "Also a noun: il fidanzato / la fidanzata (boyfriend / girlfriend, fiancé(e))."
+    },
+    {
+      "id": "w_partner",
+      "term": "il/la partner",
+      "en": "partner",
+      "ru": "партнёр, партнёрша",
+      "es": "pareja, compañero",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "partner",
+      "pos": "noun",
+      "article": "il/la",
+      "gender": "mf",
+      "plural": "partner",
+      "category": "people",
+      "example": {
+        "it": "Vengo alla festa con il mio partner.",
+        "en": "I'm coming to the party with my partner.",
+        "ru": "Я приду на праздник со своим партнёром.",
+        "es": "Voy a la fiesta con mi pareja."
+      },
+      "note": "Gender corrected to mf; invariable."
+    },
+    {
+      "id": "w_ventanni",
+      "term": "vent'anni",
+      "en": "twenty years, twenty years old",
+      "ru": "двадцать лет",
+      "es": "veinte años",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "vent'anni",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Ho vent'anni e studio a Roma.",
+        "en": "I'm twenty and I study in Rome.",
+        "ru": "Мне двадцать лет, и я учусь в Риме.",
+        "es": "Tengo veinte años y estudio en Roma."
+      },
+      "note": "venti + anni with elision."
+    },
+    {
+      "id": "w_vicino_di_casa",
+      "term": "il vicino di casa",
+      "en": "neighbour",
+      "ru": "сосед",
+      "es": "vecino",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "vicino di casa",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "vicini di casa",
+      "category": "people",
+      "example": {
+        "it": "Il mio vicino di casa è simpatico.",
+        "en": "My neighbour is nice.",
+        "ru": "Мой сосед симпатичный.",
+        "es": "Mi vecino es simpático."
+      },
+      "note": "f: la vicina di casa, pl. le vicine di casa."
+    },
+    {
+      "id": "w_stesso",
+      "term": "stesso",
+      "en": "same",
+      "ru": "тот же, одинаковый",
+      "es": "mismo",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "stesso",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Abitiamo nella stessa via.",
+        "en": "We live on the same street.",
+        "ru": "Мы живём на одной улице.",
+        "es": "Vivimos en la misma calle."
+      }
+    },
+    {
+      "id": "w_coppia",
+      "term": "la coppia",
+      "en": "couple",
+      "ru": "пара",
+      "es": "pareja",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "coppia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "coppie",
+      "category": "people",
+      "example": {
+        "it": "Marco e Sara sono una bella coppia.",
+        "en": "Marco and Sara are a lovely couple.",
+        "ru": "Марко и Сара — красивая пара.",
+        "es": "Marco y Sara son una pareja bonita."
+      }
+    },
+    {
+      "id": "w_strano",
+      "term": "strano",
+      "en": "strange, odd",
+      "ru": "странный",
+      "es": "raro, extraño",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "strano",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "character",
+      "example": {
+        "it": "Il mio vicino è un tipo strano.",
+        "en": "My neighbour is a strange guy.",
+        "ru": "Мой сосед — странный тип.",
+        "es": "Mi vecino es un tipo raro."
+      }
+    },
+    {
+      "id": "w_autobus",
+      "term": "l'autobus",
+      "en": "bus",
+      "ru": "автобус",
+      "es": "autobús, bus",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "autobus",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "autobus",
+      "category": "city_transport",
+      "example": {
+        "it": "Prendo l'autobus per andare al lavoro.",
+        "en": "I take the bus to go to work.",
+        "ru": "Я езжу на работу на автобусе.",
+        "es": "Tomo el autobús para ir al trabajo."
+      },
+      "note": "Invariable."
+    },
+    {
+      "id": "w_capelli",
+      "term": "i capelli",
+      "en": "hair",
+      "ru": "волосы",
+      "es": "pelo, cabello",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "capelli",
+      "pos": "noun",
+      "article": "i",
+      "gender": "m",
+      "plural": "capelli",
+      "category": "body_appearance",
+      "example": {
+        "it": "Anna ha i capelli lunghi e biondi.",
+        "en": "Anna has long blond hair.",
+        "ru": "У Анны длинные светлые волосы.",
+        "es": "Anna tiene el pelo largo y rubio."
+      },
+      "note": "Used in the plural for hair on the head; singular il capello = a single hair."
+    },
+    {
+      "id": "w_avviso_postale",
+      "term": "l'avviso postale",
+      "en": "postal notice, parcel slip",
+      "ru": "извещение (почтовое)",
+      "es": "aviso postal",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "avviso postale",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "avvisi postali",
+      "category": "communication",
+      "example": {
+        "it": "Nella cassetta c'è un avviso postale.",
+        "en": "There is a postal notice in the letterbox.",
+        "ru": "В почтовом ящике извещение.",
+        "es": "En el buzón hay un aviso postal."
+      }
+    },
+    {
+      "id": "w_pacco",
+      "term": "il pacco",
+      "en": "parcel, package",
       "ru": "посылка",
+      "es": "paquete",
       "type": {
-        "en": "vocabulary",
-        "ru": "лексика",
-        "es": "vocabulario"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "paquete"
+      "lemma": "pacco",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "pacchi",
+      "category": "communication",
+      "example": {
+        "it": "Oggi arriva un pacco per te.",
+        "en": "A parcel is arriving for you today.",
+        "ru": "Сегодня для тебя придёт посылка.",
+        "es": "Hoy llega un paquete para ti."
+      }
     },
     {
-      "term": "avviso postale",
-      "en": "postal notice",
-      "ru": "почтовое уведомление",
-      "type": {
-        "en": "vocabulary",
-        "ru": "лексика",
-        "es": "vocabulario"
-      },
-      "es": "aviso postal"
-    },
-    {
+      "id": "w_svizzera_prop",
       "term": "Svizzera",
       "en": "Switzerland",
       "ru": "Швейцария",
+      "es": "Suiza",
       "type": {
-        "en": "country",
-        "ru": "страна",
-        "es": "país"
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
       },
-      "es": "Suiza"
+      "lemma": "Svizzera",
+      "pos": "proper_noun",
+      "article": "la",
+      "gender": "f",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "In Svizzera si parla anche italiano.",
+        "en": "Italian is also spoken in Switzerland.",
+        "ru": "В Швейцарии говорят и по-итальянски.",
+        "es": "En Suiza también se habla italiano."
+      }
     },
     {
+      "id": "w_brescia",
       "term": "Brescia",
       "en": "Brescia",
       "ru": "Брешиа",
+      "es": "Brescia",
       "type": {
-        "en": "city",
-        "ru": "город",
-        "es": "ciudad"
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
       },
-      "es": "Brescia"
+      "lemma": "Brescia",
+      "pos": "proper_noun",
+      "article": null,
+      "gender": "f",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "Brescia è in Lombardia.",
+        "en": "Brescia is in Lombardy.",
+        "ru": "Брешиа находится в Ломбардии.",
+        "es": "Brescia está en Lombardía."
+      },
+      "note": "City in Lombardy."
     },
     {
+      "id": "w_nero",
+      "term": "nero",
+      "en": "black",
+      "ru": "чёрный",
+      "es": "negro",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "nero",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "colors",
+      "example": {
+        "it": "Ho un gatto nero.",
+        "en": "I have a black cat.",
+        "ru": "У меня чёрный кот.",
+        "es": "Tengo un gato negro."
+      }
+    },
+    {
+      "id": "w_tavolo",
+      "term": "il tavolo",
+      "en": "table",
+      "ru": "стол, столик",
+      "es": "mesa",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "tavolo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "tavoli",
+      "category": "home",
+      "example": {
+        "it": "Vorrei prenotare un tavolo per due.",
+        "en": "I'd like to book a table for two.",
+        "ru": "Я бы хотел забронировать столик на двоих.",
+        "es": "Quisiera reservar una mesa para dos."
+      }
+    },
+    {
+      "id": "w_madre",
+      "term": "la madre",
+      "en": "mother",
+      "ru": "мать",
+      "es": "madre",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "madre",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "madri",
+      "category": "family",
+      "example": {
+        "it": "Mia madre si chiama Teresa.",
+        "en": "My mother's name is Teresa.",
+        "ru": "Мою маму зовут Тереза.",
+        "es": "Mi madre se llama Teresa."
+      }
+    },
+    {
+      "id": "w_tornare_a_casa",
+      "term": "tornare a casa",
+      "en": "to go back home, to return home",
+      "ru": "возвращаться домой",
+      "es": "volver a casa",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "tornare a casa",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "daily_routine",
+      "example": {
+        "it": "Torno a casa alle sei.",
+        "en": "I go back home at six.",
+        "ru": "Я возвращаюсь домой в шесть.",
+        "es": "Vuelvo a casa a las seis."
+      }
+    },
+    {
+      "id": "w_in_autobus",
+      "term": "in autobus",
+      "en": "by bus",
+      "ru": "на автобусе",
+      "es": "en autobús",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "in autobus",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "city_transport",
+      "example": {
+        "it": "Vado a scuola in autobus.",
+        "en": "I go to school by bus.",
+        "ru": "Я езжу в школу на автобусе.",
+        "es": "Voy a la escuela en autobús."
+      }
+    },
+    {
+      "id": "w_a_piedi_expr",
+      "term": "a piedi",
+      "en": "on foot",
+      "ru": "пешком",
+      "es": "a pie, caminando",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "a piedi",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "city_transport",
+      "example": {
+        "it": "Vado al lavoro a piedi.",
+        "en": "I go to work on foot.",
+        "ru": "Я хожу на работу пешком.",
+        "es": "Voy al trabajo a pie."
+      }
+    },
+    {
+      "id": "w_in_metro",
+      "term": "in metro",
+      "en": "by metro, by subway",
+      "ru": "на метро",
+      "es": "en metro",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "in metro",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "city_transport",
+      "example": {
+        "it": "A Milano vado sempre in metro.",
+        "en": "In Milan I always go by metro.",
+        "ru": "В Милане я всегда езжу на метро.",
+        "es": "En Milán siempre voy en metro."
+      }
+    },
+    {
+      "id": "w_litigare",
       "term": "litigare",
-      "en": "to argue, quarrel",
-      "ru": "ссориться",
+      "en": "to argue, to quarrel",
+      "ru": "ссориться, спорить",
+      "es": "discutir, pelearse",
       "type": {
         "en": "verb",
         "ru": "глагол",
         "es": "verbo"
       },
-      "es": "discutir, pelear"
+      "lemma": "litigare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "I miei vicini litigano spesso.",
+        "en": "My neighbours often argue.",
+        "ru": "Мои соседи часто ссорятся.",
+        "es": "Mis vecinos discuten a menudo."
+      }
     },
     {
-      "term": "strano/a",
-      "en": "strange",
-      "ru": "странный / странная",
+      "id": "w_spesso",
+      "term": "spesso",
+      "en": "often",
+      "ru": "часто",
+      "es": "a menudo, seguido",
+      "type": {
+        "en": "adverb",
+        "ru": "наречие",
+        "es": "adverbio"
+      },
+      "lemma": "spesso",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Vado spesso al cinema.",
+        "en": "I often go to the cinema.",
+        "ru": "Я часто хожу в кино.",
+        "es": "Voy a menudo al cine."
+      }
+    },
+    {
+      "id": "w_intelligente",
+      "term": "intelligente",
+      "en": "intelligent, clever",
+      "ru": "умный",
+      "es": "inteligente",
       "type": {
         "en": "adjective",
         "ru": "прилагательное",
         "es": "adjetivo"
       },
-      "es": "extraño"
+      "lemma": "intelligente",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "character",
+      "example": {
+        "it": "La tua amica è molto intelligente.",
+        "en": "Your friend is very intelligent.",
+        "ru": "Твоя подруга очень умная.",
+        "es": "Tu amiga es muy inteligente."
+      },
+      "note": "Same form for m and f (pl. intelligenti)."
     },
     {
-      "term": "coppia",
-      "en": "couple",
-      "ru": "пара",
+      "id": "w_elegante",
+      "term": "elegante",
+      "en": "elegant, smart",
+      "ru": "элегантный",
+      "es": "elegante",
       "type": {
-        "en": "people",
-        "ru": "люди",
-        "es": "gente"
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
       },
-      "es": "pareja"
+      "lemma": "elegante",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Stasera sei molto elegante!",
+        "en": "You look very elegant tonight!",
+        "ru": "Сегодня вечером ты очень элегантна!",
+        "es": "¡Esta noche estás muy elegante!"
+      },
+      "note": "Same form for m and f (pl. eleganti)."
     },
     {
-      "term": "torna a casa",
-      "en": "returns home",
-      "ru": "возвращается домой",
+      "id": "w_indirizzo",
+      "term": "l'indirizzo",
+      "en": "address",
+      "ru": "адрес",
+      "es": "dirección",
       "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "regresa a casa"
+      "lemma": "indirizzo",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "indirizzi",
+      "category": "communication",
+      "example": {
+        "it": "Qual è il tuo indirizzo?",
+        "en": "What is your address?",
+        "ru": "Какой у тебя адрес?",
+        "es": "¿Cuál es tu dirección?"
+      }
+    },
+    {
+      "id": "w_corso",
+      "term": "il corso",
+      "en": "course, avenue",
+      "ru": "курс, проспект",
+      "es": "curso, avenida",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "corso",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "corsi",
+      "category": "school_classroom",
+      "example": {
+        "it": "Faccio un corso di italiano.",
+        "en": "I'm taking an Italian course.",
+        "ru": "Я хожу на курс итальянского.",
+        "es": "Hago un curso de italiano."
+      },
+      "note": "In addresses: corso = main street, avenue."
+    },
+    {
+      "id": "w_vicolo",
+      "term": "il vicolo",
+      "en": "alley, lane",
+      "ru": "переулок",
+      "es": "callejón",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "vicolo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "vicoli",
+      "category": "city_transport",
+      "example": {
+        "it": "Il ristorante è in un piccolo vicolo.",
+        "en": "The restaurant is in a small alley.",
+        "ru": "Ресторан находится в маленьком переулке.",
+        "es": "El restaurante está en un pequeño callejón."
+      }
+    },
+    {
+      "id": "w_numero_civico",
+      "term": "il numero civico",
+      "en": "house number, street number",
+      "ru": "номер дома",
+      "es": "número de la casa, número de portal",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "numero civico",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "numeri civici",
+      "category": "city_transport",
+      "example": {
+        "it": "Qual è il numero civico?",
+        "en": "What is the house number?",
+        "ru": "Какой номер дома?",
+        "es": "¿Cuál es el número de la casa?"
+      }
+    },
+    {
+      "id": "w_regalo",
+      "term": "il regalo",
+      "en": "gift, present",
+      "ru": "подарок",
+      "es": "regalo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "regalo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "regali",
+      "category": "celebrations",
+      "example": {
+        "it": "Questo regalo è per te.",
+        "en": "This present is for you.",
+        "ru": "Этот подарок для тебя.",
+        "es": "Este regalo es para ti."
+      }
+    },
+    {
+      "id": "w_film",
+      "term": "il film",
+      "en": "film, movie",
+      "ru": "фильм",
+      "es": "película",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "film",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "film",
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Stasera guardiamo un film?",
+        "en": "Shall we watch a film tonight?",
+        "ru": "Посмотрим сегодня вечером фильм?",
+        "es": "¿Vemos una película esta noche?"
+      },
+      "note": "Invariable."
+    },
+    {
+      "id": "w_iniziare",
+      "term": "iniziare",
+      "en": "to begin, to start",
+      "ru": "начинать",
+      "es": "empezar, comenzar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "iniziare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Il corso inizia lunedì.",
+        "en": "The course starts on Monday.",
+        "ru": "Курс начинается в понедельник.",
+        "es": "El curso empieza el lunes."
+      }
+    },
+    {
+      "id": "w_lavorare",
+      "term": "lavorare",
+      "en": "to work",
+      "ru": "работать",
+      "es": "trabajar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "lavorare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "work_professions",
+      "example": {
+        "it": "Lavoro in un negozio in centro.",
+        "en": "I work in a shop in the centre.",
+        "ru": "Я работаю в магазине в центре.",
+        "es": "Trabajo en una tienda en el centro."
+      }
+    },
+    {
+      "id": "w_veneto",
+      "term": "Veneto",
+      "en": "Veneto (region)",
+      "ru": "Венето",
+      "es": "Véneto",
+      "type": {
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
+      },
+      "lemma": "Veneto",
+      "pos": "proper_noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "Venezia è nel Veneto.",
+        "en": "Venice is in Veneto.",
+        "ru": "Венеция находится в области Венето.",
+        "es": "Venecia está en el Véneto."
+      }
+    },
+    {
+      "id": "w_berlino",
+      "term": "Berlino",
+      "en": "Berlin",
+      "ru": "Берлин",
+      "es": "Berlín",
+      "type": {
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
+      },
+      "lemma": "Berlino",
+      "pos": "proper_noun",
+      "article": null,
+      "gender": "f",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "Berlino è la capitale della Germania.",
+        "en": "Berlin is the capital of Germany.",
+        "ru": "Берлин — столица Германии.",
+        "es": "Berlín es la capital de Alemania."
+      }
+    },
+    {
+      "id": "w_genova",
+      "term": "Genova",
+      "en": "Genoa",
+      "ru": "Генуя",
+      "es": "Génova",
+      "type": {
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
+      },
+      "lemma": "Genova",
+      "pos": "proper_noun",
+      "article": null,
+      "gender": "f",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "Genova è una città di mare.",
+        "en": "Genoa is a seaside city.",
+        "ru": "Генуя — приморский город.",
+        "es": "Génova es una ciudad costera."
+      }
+    },
+    {
+      "id": "w_udine",
+      "term": "Udine",
+      "en": "Udine",
+      "ru": "Удине",
+      "es": "Udine",
+      "type": {
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
+      },
+      "lemma": "Udine",
+      "pos": "proper_noun",
+      "article": null,
+      "gender": "f",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "Udine è vicino all'Austria.",
+        "en": "Udine is near Austria.",
+        "ru": "Удине находится недалеко от Австрии.",
+        "es": "Udine está cerca de Austria."
+      },
+      "note": "City in Friuli-Venezia Giulia."
+    },
+    {
+      "id": "w_ancona",
+      "term": "Ancona",
+      "en": "Ancona",
+      "ru": "Анкона",
+      "es": "Ancona",
+      "type": {
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
+      },
+      "lemma": "Ancona",
+      "pos": "proper_noun",
+      "article": null,
+      "gender": "f",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "Ancona è nelle Marche.",
+        "en": "Ancona is in the Marche region.",
+        "ru": "Анкона находится в регионе Марке.",
+        "es": "Ancona está en las Marcas."
+      },
+      "note": "City in the Marche region."
     }
   ],
   "classroom_instructions": [
@@ -623,359 +1644,528 @@
       "it": "Rispondete.",
       "en": "Answer.",
       "ru": "Ответьте.",
-      "es": "Respuesta."
+      "es": "Responded."
     },
     {
       "it": "Osservate e completate.",
-      "en": "Observe and complete.",
-      "ru": "Посмотрите и дополните.",
-      "es": "Observa y completa."
+      "en": "Look and complete.",
+      "ru": "Рассмотрите и дополните.",
+      "es": "Observad y completad."
     },
     {
       "it": "Ascoltate e segnate.",
-      "en": "Listen and mark.",
+      "en": "Listen and tick.",
       "ru": "Послушайте и отметьте.",
-      "es": "Escuche y marque."
+      "es": "Escuchad y marcad."
+    },
+    {
+      "it": "Completate.",
+      "en": "Complete.",
+      "ru": "Дополните.",
+      "es": "Completad."
     },
     {
       "it": "Osservate e rispondete.",
-      "en": "Observe and answer.",
-      "ru": "Посмотрите и ответьте.",
-      "es": "Observa y responde."
+      "en": "Look and answer.",
+      "ru": "Рассмотрите и ответьте.",
+      "es": "Observad y responded."
     },
     {
       "it": "Guardate e rispondete.",
-      "en": "Watch and answer.",
+      "en": "Look and answer.",
       "ru": "Посмотрите и ответьте.",
-      "es": "Mira y responde."
+      "es": "Mirad y responded."
     },
     {
       "it": "Leggete e verificate.",
       "en": "Read and check.",
       "ru": "Прочитайте и проверьте.",
-      "es": "Lee y comprueba."
+      "es": "Leed y comprobad."
     },
     {
       "it": "Continuate.",
       "en": "Continue.",
       "ru": "Продолжите.",
-      "es": "Continuar."
+      "es": "Continuad."
     },
     {
       "it": "Usate le parole in blu del dialogo.",
-      "en": "Use the blue words from the dialogue.",
-      "ru": "Используйте слова, выделенные синим, из диалога.",
-      "es": "Utilice las palabras azules del diálogo."
+      "en": "Use the words in blue from the dialogue.",
+      "ru": "Используйте слова из диалога, выделенные синим.",
+      "es": "Usad las palabras en azul del diálogo."
     },
     {
       "it": "Abbinate.",
       "en": "Match.",
-      "ru": "Сопоставьте.",
-      "es": "Fósforo."
+      "ru": "Соотнесите.",
+      "es": "Relacionad."
     }
   ],
   "dialogues": [
     {
       "id": "D-A1L3-2-01",
       "title": "Intervista doppia",
-      "register": "neutral",
+      "register": "informal",
       "context": {
-        "en": "Two people answer questions about civil status and relationship situation.",
-        "ru": "Два человека отвечают на вопросы о семейном положении и отношениях.",
-        "es": "Dos personas responden preguntas sobre el estado civil y la situación sentimental."
+        "en": "Two friends play the \"double interview\" game in a café and ask each other where they live and about their love life.",
+        "ru": "Двое друзей в кафе играют в «двойное интервью» и спрашивают друг друга, где они живут и как обстоят дела в личной жизни.",
+        "es": "Dos amigos juegan a la «entrevista doble» en una cafetería y se preguntan dónde viven y cómo va su vida sentimental."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Federica",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Stefano",
+          "gender": "male"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Sei sposata?",
-          "en": "Are you married?",
-          "ru": "Ты замужем?",
-          "es": "¿Está casado?"
+          "it": "Facciamo l'intervista doppia? Prima domanda: di dove sei?",
+          "en": "Shall we do the double interview? First question: where are you from?",
+          "ru": "Сыграем в двойное интервью? Первый вопрос: откуда ты?",
+          "es": "¿Hacemos la entrevista doble? Primera pregunta: ¿de dónde eres?"
         },
         {
           "speaker": "B",
-          "it": "Sì, sono sposata con Marco da vent'anni.",
-          "en": "Yes, I have been married to Marco for twenty years.",
-          "ru": "Да, я замужем за Марко уже двадцать лет.",
-          "es": "Sí, estoy casada con Marco desde hace veinte años."
+          "it": "Sono di Genova. E tu?",
+          "en": "I'm from Genoa. And you?",
+          "ru": "Я из Генуи. А ты?",
+          "es": "Soy de Génova. ¿Y tú?"
         },
         {
           "speaker": "A",
-          "it": "E tua sorella?",
-          "en": "And your sister?",
-          "ru": "А твоя сестра?",
-          "es": "¿Y tu hermana?"
+          "it": "Io sono di Udine, ma abito a Torino. Seconda domanda: dove abiti?",
+          "en": "I'm from Udine, but I live in Turin. Second question: where do you live?",
+          "ru": "Я из Удине, но живу в Турине. Второй вопрос: где ты живёшь?",
+          "es": "Yo soy de Udine, pero vivo en Turín. Segunda pregunta: ¿dónde vives?"
         },
         {
           "speaker": "B",
-          "it": "No, è single, ma ha un ragazzo.",
-          "en": "No, she is single, but she has a boyfriend.",
-          "ru": "Нет, она не замужем, но у неё есть парень.",
-          "es": "No, ella es soltera, pero tiene novio."
+          "it": "Abito a Torino anch'io, in corso Francia. E tu?",
+          "en": "I live in Turin too, on Corso Francia. And you?",
+          "ru": "Я тоже живу в Турине, на проспекте Франча. А ты?",
+          "es": "Yo también vivo en Turín, en el corso Francia. ¿Y tú?"
+        },
+        {
+          "speaker": "A",
+          "it": "Io abito in piazza Vittorio. Terza domanda: sei sposato?",
+          "en": "I live on Piazza Vittorio. Third question: are you married?",
+          "ru": "Я живу на площади Витторио. Третий вопрос: ты женат?",
+          "es": "Yo vivo en la plaza Vittorio. Tercera pregunta: ¿estás casado?"
+        },
+        {
+          "speaker": "B",
+          "it": "No, non sono sposato. Sono single. E tu, sei sposata?",
+          "en": "No, I'm not married. I'm single. And you, are you married?",
+          "ru": "Нет, не женат. Я холост. А ты замужем?",
+          "es": "No, no estoy casado. Estoy soltero. ¿Y tú, estás casada?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, sono sposata con Marco da dieci anni.",
+          "en": "Yes, I've been married to Marco for ten years.",
+          "ru": "Да, я замужем за Марко уже десять лет.",
+          "es": "Sí, estoy casada con Marco desde hace diez años."
+        },
+        {
+          "speaker": "B",
+          "it": "Da dieci anni? Complimenti! E Giulia, la tua amica?",
+          "en": "Ten years? Congratulations! And Giulia, your friend?",
+          "ru": "Десять лет? Поздравляю! А Джулия, твоя подруга?",
+          "es": "¿Diez años? ¡Enhorabuena! ¿Y Giulia, tu amiga?"
+        },
+        {
+          "speaker": "A",
+          "it": "Giulia è separata, ma adesso ha un ragazzo.",
+          "en": "Giulia is separated, but now she has a boyfriend.",
+          "ru": "Джулия в разводе, но сейчас у неё есть парень.",
+          "es": "Giulia está separada, pero ahora tiene novio."
+        },
+        {
+          "speaker": "B",
+          "it": "E Luca?",
+          "en": "And Luca?",
+          "ru": "А Лука?",
+          "es": "¿Y Luca?"
+        },
+        {
+          "speaker": "A",
+          "it": "Luca è fidanzato con Anna. Sono una bella coppia!",
+          "en": "Luca is engaged to Anna. They're a lovely couple!",
+          "ru": "Лука помолвлен с Анной. Они прекрасная пара!",
+          "es": "Luca está prometido con Anna. ¡Son una pareja muy bonita!"
+        },
+        {
+          "speaker": "B",
+          "it": "Ultima domanda: hai fretta o hai tempo per un altro caffè?",
+          "en": "Last question: are you in a hurry or do you have time for another coffee?",
+          "ru": "Последний вопрос: ты спешишь или есть время ещё на один кофе?",
+          "es": "Última pregunta: ¿tienes prisa o tienes tiempo para otro café?"
+        },
+        {
+          "speaker": "A",
+          "it": "Ho tempo!",
+          "en": "I've got time!",
+          "ru": "Время есть!",
+          "es": "¡Tengo tiempo!"
         }
       ],
       "practice_prompts": [
         {
           "cue": {
-            "en": "Ask if someone is married",
-            "ru": "Спросить, женат ли человек",
-            "es": "Preguntar si alguien está casado"
+            "en": "Ask a man if he is married (informal)",
+            "ru": "Спросите мужчину, женат ли он (неформально)",
+            "es": "Pregunta a un hombre si está casado (informal)"
           },
-          "expected_it": "Sei sposato/a?"
+          "expected_it": "Sei sposato?",
+          "accepted_it": [
+            "Sei sposato?",
+            "Tu sei sposato?"
+          ]
         },
         {
           "cue": {
             "en": "Say you are single",
-            "ru": "Сказать, что вы не в браке",
-            "es": "di que estas soltero"
+            "ru": "Скажите, что вы не в браке",
+            "es": "Di que estás soltero"
           },
-          "expected_it": "Sono single."
+          "expected_it": "Sono single.",
+          "accepted_it": [
+            "Sono single.",
+            "Io sono single.",
+            "No, sono single."
+          ]
         },
         {
           "cue": {
-            "en": "Say you have a boyfriend/girlfriend",
-            "ru": "Сказать, что у вас есть парень или девушка",
-            "es": "Di que tienes novio/novia"
+            "en": "Say you have been married to Marco for ten years (you are a woman)",
+            "ru": "Скажите, что вы десять лет замужем за Марко",
+            "es": "Di que estás casada con Marco desde hace diez años"
           },
-          "expected_it": "Ho un ragazzo. / Ho una ragazza."
+          "expected_it": "Sono sposata con Marco da dieci anni.",
+          "accepted_it": [
+            "Sono sposata con Marco da dieci anni.",
+            "Sì, sono sposata con Marco da dieci anni.",
+            "Io sono sposata con Marco da dieci anni."
+          ]
         }
       ]
     },
     {
       "id": "D-A1L3-2-02",
-      "title": "Dove abiti? Qual è il tuo indirizzo?",
+      "title": "Qual è il tuo indirizzo?",
       "register": "informal",
       "context": {
-        "en": "Two neighbours exchange address details.",
-        "ru": "Два соседа обмениваются адресами.",
-        "es": "Dos vecinos intercambian datos de dirección."
+        "en": "Two classmates in Turin: Alice has a small present for Massimo and asks for his address.",
+        "ru": "Двое одногруппников в Турине: у Алисы есть небольшой подарок для Массимо, и она спрашивает его адрес.",
+        "es": "Dos compañeros de clase en Turín: Alice tiene un regalito para Massimo y le pregunta su dirección."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Alice",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Massimo",
+          "gender": "male"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Dove abiti?",
-          "en": "Where do you live?",
-          "ru": "Где ты живёшь?",
-          "es": "¿Dónde vive?"
+          "it": "Massimo, dove abiti?",
+          "en": "Massimo, where do you live?",
+          "ru": "Массимо, где ты живёшь?",
+          "es": "Massimo, ¿dónde vives?"
         },
         {
           "speaker": "B",
-          "it": "Abito a Torino, in corso Umberto 10.",
-          "en": "I live in Turin, at Corso Umberto 10.",
-          "ru": "Я живу в Турине, на проспекте Умберто, 10.",
-          "es": "Vivo en Turín, en Corso Umberto 10."
+          "it": "Abito a Torino, in corso Umberto. Perché?",
+          "en": "I live in Turin, on Corso Umberto. Why?",
+          "ru": "В Турине, на проспекте Умберто. А что?",
+          "es": "Vivo en Turín, en el corso Umberto. ¿Por qué?"
         },
         {
           "speaker": "A",
-          "it": "Qual è il tuo indirizzo a Milano?",
-          "en": "What is your address in Milan?",
-          "ru": "Какой у тебя адрес в Милане?",
-          "es": "¿Cuál es su dirección en Milán?"
+          "it": "Qual è il tuo indirizzo esatto? Ho un piccolo regalo per te.",
+          "en": "What's your exact address? I have a little present for you.",
+          "ru": "Какой у тебя точный адрес? У меня для тебя небольшой подарок.",
+          "es": "¿Cuál es tu dirección exacta? Tengo un regalito para ti."
         },
         {
           "speaker": "B",
-          "it": "Il mio indirizzo è via Canonica 7.",
-          "en": "My address is Via Canonica 7.",
-          "ru": "Мой адрес: улица Каноника, 7.",
-          "es": "Mi dirección es Via Canonica 7."
+          "it": "Davvero? Grazie! Il mio indirizzo è corso Umberto, 10.",
+          "en": "Really? Thanks! My address is 10 Corso Umberto.",
+          "ru": "Правда? Спасибо! Мой адрес: проспект Умберто, 10.",
+          "es": "¿De verdad? ¡Gracias! Mi dirección es corso Umberto, 10."
+        },
+        {
+          "speaker": "A",
+          "it": "Dieci o dodici?",
+          "en": "Ten or twelve?",
+          "ru": "Десять или двенадцать?",
+          "es": "¿Diez o doce?"
+        },
+        {
+          "speaker": "B",
+          "it": "Dieci. E tu, dove abiti?",
+          "en": "Ten. And you, where do you live?",
+          "ru": "Десять. А ты где живёшь?",
+          "es": "Diez. ¿Y tú, dónde vives?"
+        },
+        {
+          "speaker": "A",
+          "it": "Io abito in via Garibaldi, 8, vicino a piazza Castello.",
+          "en": "I live at 8 Via Garibaldi, near Piazza Castello.",
+          "ru": "Я живу на улице Гарибальди, 8, рядом с площадью Кастелло.",
+          "es": "Yo vivo en la calle Garibaldi, 8, cerca de la plaza Castello."
+        },
+        {
+          "speaker": "B",
+          "it": "Ah, in centro! Abiti da sola?",
+          "en": "Oh, in the centre! Do you live alone?",
+          "ru": "О, в центре! Ты живёшь одна?",
+          "es": "¡Ah, en el centro! ¿Vives sola?"
+        },
+        {
+          "speaker": "A",
+          "it": "No, abito con il mio ragazzo. E tu?",
+          "en": "No, I live with my boyfriend. And you?",
+          "ru": "Нет, с моим парнем. А ты?",
+          "es": "No, vivo con mi novio. ¿Y tú?"
+        },
+        {
+          "speaker": "B",
+          "it": "Io abito con due amici. Torni a casa in autobus?",
+          "en": "I live with two friends. Do you go home by bus?",
+          "ru": "Я живу с двумя друзьями. Ты едешь домой на автобусе?",
+          "es": "Yo vivo con dos amigos. ¿Vuelves a casa en autobús?"
+        },
+        {
+          "speaker": "A",
+          "it": "No, torno a casa a piedi. E tu?",
+          "en": "No, I walk home. And you?",
+          "ru": "Нет, иду пешком. А ты?",
+          "es": "No, vuelvo a casa a pie. ¿Y tú?"
+        },
+        {
+          "speaker": "B",
+          "it": "Io in metro. Allora grazie per il regalo!",
+          "en": "I take the metro. Thanks for the present, then!",
+          "ru": "Я на метро. Ну, спасибо за подарок!",
+          "es": "Yo, en metro. ¡Pues gracias por el regalo!"
+        },
+        {
+          "speaker": "A",
+          "it": "Prego! A domani!",
+          "en": "You're welcome! See you tomorrow!",
+          "ru": "Пожалуйста! До завтра!",
+          "es": "¡De nada! ¡Hasta mañana!"
         }
       ],
       "practice_prompts": [
         {
           "cue": {
-            "en": "Ask for someone's address",
-            "ru": "Спросить адрес",
-            "es": "pedir la dirección de alguien"
+            "en": "Ask a friend for their address",
+            "ru": "Спросите у друга адрес",
+            "es": "Pregunta a un amigo su dirección"
           },
-          "expected_it": "Qual è il tuo indirizzo?"
+          "expected_it": "Qual è il tuo indirizzo?",
+          "accepted_it": [
+            "Qual è il tuo indirizzo?",
+            "Dove abiti?",
+            "Qual è il tuo indirizzo esatto?"
+          ]
         },
         {
           "cue": {
-            "en": "State your address",
-            "ru": "Назвать свой адрес",
-            "es": "Indique su dirección"
+            "en": "Give your address: 10 Corso Umberto",
+            "ru": "Назовите адрес: проспект Умберто, 10",
+            "es": "Da tu dirección: corso Umberto, 10"
           },
-          "expected_it": "Il mio indirizzo è [via/piazza/corso], [numero]."
+          "expected_it": "Il mio indirizzo è corso Umberto, 10.",
+          "accepted_it": [
+            "Il mio indirizzo è corso Umberto, 10.",
+            "Abito in corso Umberto, 10.",
+            "Corso Umberto, 10."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you walk home",
+            "ru": "Скажите, что идёте домой пешком",
+            "es": "Di que vuelves a casa a pie"
+          },
+          "expected_it": "Torno a casa a piedi.",
+          "accepted_it": [
+            "Torno a casa a piedi.",
+            "Io torno a casa a piedi.",
+            "A piedi."
+          ]
         }
       ]
     },
     {
-      "id": "D-A1L3-2-03",
-      "title": "Una strana coppia di vicini",
-      "register": "informal",
+      "id": "D-A1L3-2-04",
+      "title": "Nuovi vicini di casa",
+      "register": "formal",
       "context": {
-        "en": "Two neighbors discuss people in the building and ask for clarification.",
-        "ru": "Два соседа обсуждают людей в доме и уточняют информацию.",
-        "es": "Dos vecinos hablan sobre la gente del edificio y piden aclaraciones."
+        "en": "Evening, on the stairs of an apartment building in Turin. An elderly lady meets the young man who has just moved in.",
+        "ru": "Вечер, лестница многоквартирного дома в Турине. Пожилая синьора знакомится с молодым человеком, который только что въехал.",
+        "es": "Por la noche, en la escalera de un edificio de Turín. Una señora mayor conoce al chico que se acaba de mudar."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "signora Bassi",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Luca Ferri",
+          "gender": "male"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Hai visto il nuovo vicino?",
-          "en": "Have you seen the new neighbor?",
-          "ru": "Ты видел нового соседа?",
-          "es": "¿Has visto al nuevo vecino?"
+          "it": "Buonasera! Lei è il nuovo vicino di casa?",
+          "en": "Good evening! Are you the new neighbour?",
+          "ru": "Добрый вечер! Вы наш новый сосед?",
+          "es": "¡Buenas noches! ¿Es usted el nuevo vecino?"
         },
         {
           "speaker": "B",
-          "it": "Sì, ma non so come si chiama.",
-          "en": "Yes, but I don't know his name.",
-          "ru": "Да, но не знаю, как его зовут.",
-          "es": "Sí, pero no sé su nombre."
+          "it": "Sì, buonasera. Mi chiamo Luca Ferri. Abito qui da una settimana.",
+          "en": "Yes, good evening. My name is Luca Ferri. I've lived here for a week.",
+          "ru": "Да, добрый вечер. Меня зовут Лука Ферри. Я живу здесь неделю.",
+          "es": "Sí, buenas noches. Me llamo Luca Ferri. Vivo aquí desde hace una semana."
         },
         {
           "speaker": "A",
-          "it": "Credo che si chiami Davide.",
-          "en": "I think his name is Davide.",
-          "ru": "Думаю, его зовут Давиде.",
-          "es": "Creo que su nombre es Davide."
+          "it": "Piacere, io sono la signora Bassi. Abito qui da trent'anni!",
+          "en": "Nice to meet you, I'm Mrs Bassi. I've lived here for thirty years!",
+          "ru": "Очень приятно, я синьора Басси. Я живу здесь тридцать лет!",
+          "es": "Encantada, yo soy la señora Bassi. ¡Vivo aquí desde hace treinta años!"
         },
         {
           "speaker": "B",
-          "it": "Davide? Il ragazzo alto?",
-          "en": "Davide? The tall guy?",
-          "ru": "Давиде? Высокий парень?",
-          "es": "¿David? ¿El tipo alto?"
+          "it": "Trent'anni! E abita da sola?",
+          "en": "Thirty years! And do you live alone?",
+          "ru": "Тридцать лет! А вы живёте одна?",
+          "es": "¡Treinta años! ¿Y vive sola?"
         },
         {
           "speaker": "A",
-          "it": "Sì, alto, moro e con gli occhiali.",
-          "en": "Yes, tall, dark-haired, and with glasses.",
-          "ru": "Да, высокий, тёмноволосый и в очках.",
-          "es": "Sí, alto, moreno y con gafas."
+          "it": "Sì, sono vedova. E Lei, signor Ferri, è sposato?",
+          "en": "Yes, I'm a widow. And you, Mr Ferri, are you married?",
+          "ru": "Да, я вдова. А вы, синьор Ферри, женаты?",
+          "es": "Sí, soy viuda. ¿Y usted, señor Ferri, está casado?"
         },
         {
           "speaker": "B",
-          "it": "Non sono d'accordo. Il ragazzo con gli occhiali si chiama Marco.",
-          "en": "I disagree. The guy with glasses is called Marco.",
-          "ru": "Не согласен. Парня в очках зовут Марко.",
-          "es": "No estoy de acuerdo. El chico de las gafas se llama Marco."
+          "it": "No, sono fidanzato. La mia ragazza abita a Verona, ma è spesso qui.",
+          "en": "No, I'm engaged. My girlfriend lives in Verona, but she's often here.",
+          "ru": "Нет, я помолвлен. Моя девушка живёт в Вероне, но часто бывает здесь.",
+          "es": "No, estoy prometido. Mi novia vive en Verona, pero viene a menudo."
         },
         {
           "speaker": "A",
-          "it": "Davvero? Allora chi è Davide?",
-          "en": "Really? Then who is Davide?",
-          "ru": "Правда? Тогда кто такой Давиде?",
-          "es": "¿En realidad? ¿Entonces quién es Davide?"
+          "it": "E Lei di dov'è?",
+          "en": "And where are you from?",
+          "ru": "А вы откуда?",
+          "es": "¿Y usted de dónde es?"
         },
         {
           "speaker": "B",
-          "it": "Davide è basso e biondo.",
-          "en": "Davide is short and blond.",
-          "ru": "Давиде невысокий и блондин.",
-          "es": "Davide es bajo y rubio."
+          "it": "Sono di Ancona. E Lei, signora?",
+          "en": "I'm from Ancona. And you, madam?",
+          "ru": "Я из Анконы. А вы, синьора?",
+          "es": "Soy de Ancona. ¿Y usted, señora?"
         },
         {
           "speaker": "A",
-          "it": "Ah, adesso capisco.",
-          "en": "Ah, now I understand.",
-          "ru": "А, теперь понимаю.",
-          "es": "Ah, ahora lo entiendo."
+          "it": "Io sono torinese. Ecco, questo è un piccolo regalo per Lei.",
+          "en": "I'm from Turin. Here, this is a little present for you.",
+          "ru": "Я туринка. Вот, это вам небольшой подарок.",
+          "es": "Yo soy de Turín. Mire, esto es un regalito para usted."
         },
         {
           "speaker": "B",
-          "it": "Perché chiedi?",
-          "en": "Why do you ask?",
-          "ru": "Почему спрашиваешь?",
-          "es": "¿Por qué lo preguntas?"
+          "it": "Oh, grazie! Che gentile!",
+          "en": "Oh, thank you! How kind!",
+          "ru": "Ой, спасибо! Как мило!",
+          "es": "¡Oh, gracias! ¡Qué amable!"
         },
         {
           "speaker": "A",
-          "it": "Perché abita accanto a me.",
-          "en": "Because he lives next to me.",
-          "ru": "Потому что он живёт рядом со мной.",
-          "es": "Porque vive a mi lado."
+          "it": "Prego. La mia porta è qui, il numero quattro.",
+          "en": "You're welcome. My door is here, number four.",
+          "ru": "Не за что. Моя дверь вот здесь, номер четыре.",
+          "es": "De nada. Mi puerta es esta, la número cuatro."
         },
         {
           "speaker": "B",
-          "it": "In che interno?",
-          "en": "In which apartment?",
-          "ru": "В какой квартире?",
-          "es": "¿En qué apartamento?"
+          "it": "Grazie mille, signora. Buonanotte!",
+          "en": "Thank you very much, madam. Good night!",
+          "ru": "Большое спасибо, синьора. Спокойной ночи!",
+          "es": "Muchas gracias, señora. ¡Buenas noches!"
         },
         {
           "speaker": "A",
-          "it": "Interno cinque.",
-          "en": "Apartment five.",
-          "ru": "Квартира пять.",
-          "es": "Apartamento cinco."
+          "it": "Buonanotte! A domani!",
+          "en": "Good night! See you tomorrow!",
+          "ru": "Спокойной ночи! До завтра!",
+          "es": "¡Buenas noches! ¡Hasta mañana!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask an older lady if she lives alone (formal)",
+            "ru": "Вежливо спросите пожилую синьору, живёт ли она одна",
+            "es": "Pregunta con cortesía a una señora mayor si vive sola"
+          },
+          "expected_it": "Abita da sola?",
+          "accepted_it": [
+            "Abita da sola?",
+            "Lei abita da sola?",
+            "E abita da sola?"
+          ]
         },
         {
-          "speaker": "B",
-          "it": "Allora sì, è Davide.",
-          "en": "Then yes, it's Davide.",
-          "ru": "Тогда да, это Давиде.",
-          "es": "Entonces sí, es Davide."
+          "cue": {
+            "en": "Ask a man where he is from, using Lei",
+            "ru": "Спросите мужчину на Lei, откуда он",
+            "es": "Pregunta a un hombre de dónde es, tratándolo de usted"
+          },
+          "expected_it": "Di dov'è?",
+          "accepted_it": [
+            "Di dov'è?",
+            "Lei di dov'è?",
+            "Di dove è?"
+          ]
         },
         {
-          "speaker": "A",
-          "it": "Parla italiano?",
-          "en": "Does he speak Italian?",
-          "ru": "Он говорит по-итальянски?",
-          "es": "¿Habla italiano?"
-        },
-        {
-          "speaker": "B",
-          "it": "Sì, parla italiano e inglese.",
-          "en": "Yes, he speaks Italian and English.",
-          "ru": "Да, говорит по-итальянски и по-английски.",
-          "es": "Sí, habla italiano e inglés."
-        },
-        {
-          "speaker": "A",
-          "it": "Studia con noi?",
-          "en": "Does he study with us?",
-          "ru": "Он учится с нами?",
-          "es": "¿Estudia con nosotros?"
-        },
-        {
-          "speaker": "B",
-          "it": "No, lavora in centro.",
-          "en": "No, he works downtown.",
-          "ru": "Нет, он работает в центре.",
-          "es": "No, trabaja en el centro."
-        },
-        {
-          "speaker": "A",
-          "it": "Interessante. È simpatico?",
-          "en": "Interesting. Is he nice?",
-          "ru": "Интересно. Он приятный?",
-          "es": "Interesante. ¿Es amable?"
-        },
-        {
-          "speaker": "B",
-          "it": "Sì, molto simpatico.",
-          "en": "Yes, very nice.",
-          "ru": "Да, очень приятный.",
-          "es": "Sí, muy bonito."
-        },
-        {
-          "speaker": "A",
-          "it": "Voglio presentarmi.",
-          "en": "I want to introduce myself.",
-          "ru": "Хочу представиться.",
-          "es": "Quiero presentarme."
-        },
-        {
-          "speaker": "B",
-          "it": "Possiamo salutarlo domani.",
-          "en": "We can say hi to him tomorrow.",
-          "ru": "Можем поздороваться с ним завтра.",
-          "es": "Podemos saludarlo mañana."
-        },
-        {
-          "speaker": "A",
-          "it": "Buona idea.",
-          "en": "Good idea.",
-          "ru": "Хорошая идея.",
-          "es": "Buena idea."
-        },
-        {
-          "speaker": "B",
-          "it": "Sì, così conosci il tuo vicino.",
-          "en": "Yes, that way you'll know your neighbor.",
-          "ru": "Да, так ты познакомишься с соседом.",
-          "es": "Sí, así conocerás a tu vecino."
+          "cue": {
+            "en": "Thank her for the present",
+            "ru": "Поблагодарите её за подарок",
+            "es": "Dale las gracias por el regalo"
+          },
+          "expected_it": "Grazie! Che gentile!",
+          "accepted_it": [
+            "Grazie! Che gentile!",
+            "Grazie mille!",
+            "Grazie per il regalo!"
+          ]
         }
       ]
     }
@@ -986,7 +2176,7 @@
       "translation": {
         "en": "to be",
         "ru": "быть",
-        "es": "ser"
+        "es": "ser, estar"
       },
       "forms": {
         "io": "sono",
@@ -995,30 +2185,16 @@
         "noi": "siamo",
         "voi": "siete",
         "loro": "sono"
-      }
-    },
-    {
-      "infinitive": "avere",
-      "translation": {
-        "en": "to have",
-        "ru": "иметь",
-        "es": "tener"
       },
-      "forms": {
-        "io": "ho",
-        "tu": "hai",
-        "lui/lei/Lei": "ha",
-        "noi": "abbiamo",
-        "voi": "avete",
-        "loro": "hanno"
-      }
+      "reflexive": false,
+      "irregular": true
     },
     {
       "infinitive": "abitare",
       "translation": {
-        "en": "to live / to reside",
-        "ru": "жить / проживать",
-        "es": "vivir / residir"
+        "en": "to live, to reside",
+        "ru": "жить, проживать",
+        "es": "vivir, habitar"
       },
       "forms": {
         "io": "abito",
@@ -1027,7 +2203,943 @@
         "noi": "abitiamo",
         "voi": "abitate",
         "loro": "abitano"
-      }
+      },
+      "reflexive": false,
+      "irregular": false
     }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L3-2-P01",
+      "it": "Di dov'è Luca? – Luca è di Palermo.",
+      "en": "Where is Luca from? – Luca is from Palermo.",
+      "ru": "Откуда Лука? – Лука из Палермо.",
+      "es": "¿De dónde es Luca? – Luca es de Palermo.",
+      "function": {
+        "en": "asking and saying where someone is from",
+        "ru": "спросить и сказать, откуда человек",
+        "es": "preguntar y decir de dónde es alguien"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-2-P02",
+      "it": "Dove sei adesso?",
+      "en": "Where are you now?",
+      "ru": "Где ты сейчас?",
+      "es": "¿Dónde estás ahora?",
+      "function": {
+        "en": "asking where someone is now",
+        "ru": "спросить, где человек сейчас",
+        "es": "preguntar dónde está alguien ahora"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-2-P03",
+      "it": "Sei sposato? / Sei sposata?",
+      "en": "Are you married?",
+      "ru": "Ты женат? / Ты замужем?",
+      "es": "¿Estás casado? / ¿Estás casada?",
+      "function": {
+        "en": "asking about marital status",
+        "ru": "спросить о семейном положении",
+        "es": "preguntar el estado civil"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-2-P04",
+      "it": "È sposato? / È sposata?",
+      "en": "Are you married?",
+      "ru": "Вы женаты? / Вы замужем?",
+      "es": "¿Está casado? / ¿Está casada?",
+      "function": {
+        "en": "asking about marital status politely",
+        "ru": "вежливо спросить о семейном положении",
+        "es": "preguntar el estado civil con cortesía"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L3-2-P05",
+      "it": "Sono sposata con Marco da vent'anni.",
+      "en": "I've been married to Marco for twenty years.",
+      "ru": "Я замужем за Марко двадцать лет.",
+      "es": "Estoy casada con Marco desde hace veinte años.",
+      "function": {
+        "en": "saying who you are married to and for how long",
+        "ru": "сказать, с кем и сколько лет в браке",
+        "es": "decir con quién y desde cuándo estás casado"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-2-P06",
+      "it": "Sono single.",
+      "en": "I'm single.",
+      "ru": "Я не женат / не замужем.",
+      "es": "Estoy soltero / soltera.",
+      "function": {
+        "en": "saying you are single",
+        "ru": "сказать, что вы не в браке",
+        "es": "decir que estás soltero"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-2-P07",
+      "it": "Ho un ragazzo. / Ho una ragazza.",
+      "en": "I have a boyfriend. / I have a girlfriend.",
+      "ru": "У меня есть парень. / У меня есть девушка.",
+      "es": "Tengo novio. / Tengo novia.",
+      "function": {
+        "en": "saying you have a partner",
+        "ru": "сказать, что у вас есть пара",
+        "es": "decir que tienes pareja"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-2-P08",
+      "it": "Qual è il tuo indirizzo?",
+      "en": "What's your address?",
+      "ru": "Какой у тебя адрес?",
+      "es": "¿Cuál es tu dirección?",
+      "function": {
+        "en": "asking someone's address",
+        "ru": "спросить адрес",
+        "es": "preguntar la dirección"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-2-P09",
+      "it": "Qual è il Suo indirizzo?",
+      "en": "What's your address?",
+      "ru": "Какой у вас адрес?",
+      "es": "¿Cuál es su dirección?",
+      "function": {
+        "en": "asking someone's address politely",
+        "ru": "вежливо спросить адрес",
+        "es": "preguntar la dirección con cortesía"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L3-2-P10",
+      "it": "Abito a Roma in via Garibaldi, 8.",
+      "en": "I live in Rome, at 8 Via Garibaldi.",
+      "ru": "Я живу в Риме, на улице Гарибальди, 8.",
+      "es": "Vivo en Roma, en la calle Garibaldi, 8.",
+      "function": {
+        "en": "giving your address",
+        "ru": "назвать свой адрес",
+        "es": "dar tu dirección"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-2-P11",
+      "it": "Il mio indirizzo è piazza Duomo, 3.",
+      "en": "My address is 3 Piazza Duomo.",
+      "ru": "Мой адрес: площадь Дуомо, 3.",
+      "es": "Mi dirección es plaza del Duomo, 3.",
+      "function": {
+        "en": "giving your address",
+        "ru": "назвать свой адрес",
+        "es": "dar tu dirección"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-2-P12",
+      "it": "Torno a casa a piedi / in autobus.",
+      "en": "I go home on foot / by bus.",
+      "ru": "Я иду домой пешком / еду на автобусе.",
+      "es": "Vuelvo a casa a pie / en autobús.",
+      "function": {
+        "en": "saying how you get home",
+        "ru": "сказать, как добираешься домой",
+        "es": "decir cómo vuelves a casa"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-2-P13",
+      "it": "Come stai? – Abbastanza bene.",
+      "en": "How are you? – Quite well.",
+      "ru": "Как дела? – Довольно неплохо.",
+      "es": "¿Cómo estás? – Bastante bien.",
+      "function": {
+        "en": "asking how someone is and answering 'quite well'",
+        "ru": "спросить, как дела, и ответить «довольно хорошо»",
+        "es": "preguntar cómo está alguien y responder «bastante bien»"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-2-P14",
+      "it": "Tutto bene?",
+      "en": "Everything OK?",
+      "ru": "Всё хорошо?",
+      "es": "¿Todo bien?",
+      "function": {
+        "en": "checking if all is well",
+        "ru": "спросить, всё ли в порядке",
+        "es": "preguntar si todo va bien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-2-P15",
+      "it": "Questo è un piccolo regalo per te! – Grazie!",
+      "en": "This is a little present for you! – Thank you!",
+      "ru": "Это небольшой подарок для тебя! – Спасибо!",
+      "es": "¡Esto es un regalito para ti! – ¡Gracias!",
+      "function": {
+        "en": "giving a present and thanking",
+        "ru": "подарить подарок и поблагодарить",
+        "es": "dar un regalo y dar las gracias"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-2-P16",
+      "it": "Buonanotte! A domani!",
+      "en": "Good night! See you tomorrow!",
+      "ru": "Спокойной ночи! До завтра!",
+      "es": "¡Buenas noches! ¡Hasta mañana!",
+      "function": {
+        "en": "saying good night",
+        "ru": "пожелать спокойной ночи",
+        "es": "despedirse por la noche"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-2-P17",
+      "it": "È vero.",
+      "en": "That's true.",
+      "ru": "Это правда.",
+      "es": "Es verdad.",
+      "function": {
+        "en": "agreeing",
+        "ru": "согласиться",
+        "es": "mostrar acuerdo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-2-P18",
+      "it": "Secondo voi, chi è?",
+      "en": "Who do you think it is?",
+      "ru": "Как вы думаете, кто это?",
+      "es": "¿Quién creéis que es?",
+      "function": {
+        "en": "asking a group for their opinion",
+        "ru": "спросить мнение группы",
+        "es": "pedir la opinión de un grupo"
+      },
+      "register": "neutral"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L3-2-01",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Stato civile: scegliete la forma giusta.",
+        "en": "Marital status: choose the right form.",
+        "ru": "Семейное положение: выберите правильную форму.",
+        "es": "Estado civil: elegid la forma correcta."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Anna è ___.",
+          "options": [
+            "sposato",
+            "sposata"
+          ],
+          "answer_it": "sposata"
+        },
+        {
+          "prompt_it": "Marco è ___.",
+          "options": [
+            "fidanzato",
+            "fidanzata"
+          ],
+          "answer_it": "fidanzato"
+        },
+        {
+          "prompt_it": "La signora Rossi è ___.",
+          "options": [
+            "vedovo",
+            "vedova"
+          ],
+          "answer_it": "vedova"
+        },
+        {
+          "prompt_it": "Paolo e Luisa sono ___.",
+          "options": [
+            "separati",
+            "separate"
+          ],
+          "answer_it": "separati"
+        },
+        {
+          "prompt_it": "Giulia e Sara sono ___.",
+          "options": [
+            "single",
+            "singole"
+          ],
+          "answer_it": "single"
+        },
+        {
+          "prompt_it": "Sono sposata ___ Marco.",
+          "options": [
+            "con",
+            "di",
+            "a"
+          ],
+          "answer_it": "con"
+        },
+        {
+          "prompt_it": "Sono sposato ___ vent'anni.",
+          "options": [
+            "da",
+            "di",
+            "in"
+          ],
+          "answer_it": "da"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-2-02",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con mio, mia, tuo, tua, Suo, Sua.",
+        "en": "Complete with mio, mia, tuo, tua, Suo, Sua.",
+        "ru": "Дополните словами mio, mia, tuo, tua, Suo, Sua.",
+        "es": "Completad con mio, mia, tuo, tua, Suo, Sua."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Luca, qual è il ___ indirizzo?",
+          "answer_it": "tuo",
+          "accepted_it": [
+            "tuo"
+          ]
+        },
+        {
+          "prompt_it": "Signora, qual è il ___ indirizzo?",
+          "answer_it": "Suo",
+          "accepted_it": [
+            "Suo",
+            "suo"
+          ]
+        },
+        {
+          "prompt_it": "Il ___ indirizzo è via Garibaldi, 8. (io)",
+          "answer_it": "mio",
+          "accepted_it": [
+            "mio"
+          ]
+        },
+        {
+          "prompt_it": "Signor Rossi, com'è la ___ famiglia?",
+          "answer_it": "Sua",
+          "accepted_it": [
+            "Sua",
+            "sua"
+          ]
+        },
+        {
+          "prompt_it": "Ciao Anna! Questa è la ___ penna?",
+          "answer_it": "tua",
+          "accepted_it": [
+            "tua"
+          ]
+        },
+        {
+          "prompt_it": "La ___ città è Genova. (io)",
+          "answer_it": "mia",
+          "accepted_it": [
+            "mia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-2-03",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con a, ad, in, di, ed.",
+        "en": "Complete with a, ad, in, di, ed.",
+        "ru": "Дополните словами a, ad, in, di, ed.",
+        "es": "Completad con a, ad, in, di, ed."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Abito ___ Roma, in via Garibaldi.",
+          "answer_it": "a",
+          "accepted_it": [
+            "a"
+          ]
+        },
+        {
+          "prompt_it": "Alice abita a Roma ___ via Brescia, 68.",
+          "answer_it": "in",
+          "accepted_it": [
+            "in"
+          ]
+        },
+        {
+          "prompt_it": "Il bar è ___ piazza Dante.",
+          "answer_it": "in",
+          "accepted_it": [
+            "in"
+          ]
+        },
+        {
+          "prompt_it": "Loro abitano ___ Ancona.",
+          "answer_it": "ad",
+          "accepted_it": [
+            "ad"
+          ]
+        },
+        {
+          "prompt_it": "Il nuovo vicino è bello ___ elegante.",
+          "answer_it": "ed",
+          "accepted_it": [
+            "ed"
+          ]
+        },
+        {
+          "prompt_it": "Abito ___ corso Umberto, 10.",
+          "answer_it": "in",
+          "accepted_it": [
+            "in"
+          ]
+        },
+        {
+          "prompt_it": "Il signor Ghezzi è ___ Siena.",
+          "answer_it": "di",
+          "accepted_it": [
+            "di"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-2-04",
+      "type": "match",
+      "instruction": {
+        "it": "Dal tu al Lei: abbinate.",
+        "en": "From tu to Lei: match.",
+        "ru": "От tu к Lei: соотнесите.",
+        "es": "De tu a Lei: relacionad."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "left": "Dove abiti?",
+          "right": "Dove abita?"
+        },
+        {
+          "left": "Sei sposato?",
+          "right": "È sposato?"
+        },
+        {
+          "left": "Qual è il tuo indirizzo?",
+          "right": "Qual è il Suo indirizzo?"
+        },
+        {
+          "left": "E tu?",
+          "right": "E Lei?"
+        },
+        {
+          "left": "Come ti chiami?",
+          "right": "Come si chiama?"
+        },
+        {
+          "left": "Di dove sei?",
+          "right": "Di dov'è?"
+        },
+        {
+          "left": "Come stai?",
+          "right": "Come sta?"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-2-05",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traducete in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведите на итальянский.",
+        "es": "Traducid al italiano."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt": {
+            "en": "Are you married? (formal, to a woman)",
+            "ru": "Вы замужем?",
+            "es": "¿Está usted casada?"
+          },
+          "answer_it": "È sposata?",
+          "accepted_it": [
+            "È sposata?",
+            "Lei è sposata?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I'm single.",
+            "ru": "Я не женат / не замужем.",
+            "es": "Estoy soltero."
+          },
+          "answer_it": "Sono single.",
+          "accepted_it": [
+            "Sono single.",
+            "Io sono single."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I live in Rome, at 8 Via Garibaldi.",
+            "ru": "Я живу в Риме, на улице Гарибальди, 8.",
+            "es": "Vivo en Roma, en la calle Garibaldi, 8."
+          },
+          "answer_it": "Abito a Roma in via Garibaldi, 8.",
+          "accepted_it": [
+            "Abito a Roma in via Garibaldi, 8.",
+            "Abito a Roma, in via Garibaldi 8.",
+            "Abito a Roma in via Garibaldi 8."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What's your address? (informal)",
+            "ru": "Какой у тебя адрес?",
+            "es": "¿Cuál es tu dirección?"
+          },
+          "answer_it": "Qual è il tuo indirizzo?",
+          "accepted_it": [
+            "Qual è il tuo indirizzo?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I've been married to Marco for twenty years. (a woman speaking)",
+            "ru": "Я замужем за Марко двадцать лет.",
+            "es": "Estoy casada con Marco desde hace veinte años."
+          },
+          "answer_it": "Sono sposata con Marco da vent'anni.",
+          "accepted_it": [
+            "Sono sposata con Marco da vent'anni.",
+            "Sono sposata con Marco da venti anni."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I go home on foot.",
+            "ru": "Я иду домой пешком.",
+            "es": "Vuelvo a casa a pie."
+          },
+          "answer_it": "Torno a casa a piedi.",
+          "accepted_it": [
+            "Torno a casa a piedi.",
+            "Io torno a casa a piedi."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Good night! See you tomorrow!",
+            "ru": "Спокойной ночи! До завтра!",
+            "es": "¡Buenas noches! ¡Hasta mañana!"
+          },
+          "answer_it": "Buonanotte! A domani!",
+          "accepted_it": [
+            "Buonanotte! A domani!",
+            "Buona notte! A domani!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-2-06",
+      "type": "answer_question",
+      "instruction": {
+        "it": "Intervista doppia: rispondete.",
+        "en": "Double interview: answer.",
+        "ru": "Двойное интервью: ответьте.",
+        "es": "Entrevista doble: responded."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "Di dove sei?",
+          "answer_it": "Sono di Siviglia.",
+          "accepted_it": [
+            "Sono di Siviglia.",
+            "Sono di Kiev.",
+            "Sono di Boston."
+          ]
+        },
+        {
+          "prompt_it": "Dove abiti?",
+          "answer_it": "Abito a Milano, in via Dante.",
+          "accepted_it": [
+            "Abito a Milano, in via Dante.",
+            "Abito a Madrid, in Spagna.",
+            "Abito a Mosca."
+          ]
+        },
+        {
+          "prompt_it": "Qual è il tuo indirizzo?",
+          "answer_it": "Il mio indirizzo è via Dante, 12.",
+          "accepted_it": [
+            "Il mio indirizzo è via Dante, 12.",
+            "Abito in piazza Verdi, 3."
+          ]
+        },
+        {
+          "prompt_it": "Sei sposato o sei single?",
+          "answer_it": "Sono single.",
+          "accepted_it": [
+            "Sono single.",
+            "Sono sposato.",
+            "Sono sposata da cinque anni."
+          ]
+        },
+        {
+          "prompt_it": "Come torni a casa?",
+          "answer_it": "Torno a casa in autobus.",
+          "accepted_it": [
+            "Torno a casa in autobus.",
+            "Torno a casa a piedi.",
+            "In metro."
+          ]
+        },
+        {
+          "prompt_it": "Dove sei adesso?",
+          "answer_it": "Sono a casa.",
+          "accepted_it": [
+            "Sono a casa.",
+            "Sono a lezione.",
+            "Sono a Roma."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-2-07",
+      "type": "reorder",
+      "instruction": {
+        "it": "Mettete in ordine le parole.",
+        "en": "Put the words in order.",
+        "ru": "Расставьте слова по порядку.",
+        "es": "Ordenad las palabras."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "words": [
+            "indirizzo",
+            "il",
+            "Qual",
+            "Suo",
+            "è"
+          ],
+          "answer_it": "Qual è il Suo indirizzo?"
+        },
+        {
+          "words": [
+            "Roma",
+            "Abito",
+            "via",
+            "a",
+            "in",
+            "Garibaldi"
+          ],
+          "answer_it": "Abito a Roma in via Garibaldi."
+        },
+        {
+          "words": [
+            "sposata",
+            "Sono",
+            "Marco",
+            "con"
+          ],
+          "answer_it": "Sono sposata con Marco."
+        },
+        {
+          "words": [
+            "casa",
+            "Torno",
+            "piedi",
+            "a",
+            "a"
+          ],
+          "answer_it": "Torno a casa a piedi."
+        },
+        {
+          "words": [
+            "è",
+            "Lei",
+            "sposato"
+          ],
+          "answer_it": "Lei è sposato?"
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L3-2-01",
+      "title": {
+        "it": "Il nuovo vicino",
+        "en": "The new neighbour",
+        "ru": "Новый сосед",
+        "es": "El nuevo vecino"
+      },
+      "register": "formal",
+      "setting": {
+        "en": "You have just moved into a flat in an old apartment building in Bologna. On the stairs you meet an elderly neighbour.",
+        "ru": "Вы только что въехали в квартиру в старом доме в Болонье. На лестнице вы встречаете пожилого соседа.",
+        "es": "Te acabas de mudar a un piso de un edificio antiguo de Bolonia. En la escalera te encuentras con un vecino mayor."
+      },
+      "ai_role": {
+        "name": "signor Moretti",
+        "gender": "male",
+        "description": {
+          "en": "A curious but kind retired neighbour who uses Lei, asks where you are from, whether you are married, and offers a little welcome gift.",
+          "ru": "Любопытный, но добрый сосед-пенсионер, который обращается на Lei, спрашивает, откуда вы, женаты ли вы, и дарит небольшой подарок.",
+          "es": "Un vecino jubilado, curioso pero amable, que trata de usted, pregunta de dónde eres y si estás casado, y te ofrece un regalito de bienvenida."
+        }
+      },
+      "learner_role": {
+        "en": "The new tenant.",
+        "ru": "Новый жилец.",
+        "es": "El nuevo inquilino."
+      },
+      "goals": [
+        {
+          "en": "Introduce yourself and say where you are from",
+          "ru": "Представиться и сказать, откуда вы",
+          "es": "Presentarte y decir de dónde eres"
+        },
+        {
+          "en": "Say how long you have lived here with da",
+          "ru": "Сказать с da, как давно вы здесь живёте",
+          "es": "Decir con da cuánto tiempo llevas aquí"
+        },
+        {
+          "en": "Answer about your marital status (you can invent it)",
+          "ru": "Ответить о семейном положении (можно придумать)",
+          "es": "Responder sobre tu estado civil (puedes inventarlo)"
+        },
+        {
+          "en": "Thank him for the gift and say good night",
+          "ru": "Поблагодарить за подарок и пожелать спокойной ночи",
+          "es": "Agradecer el regalo y despedirte con buenas noches"
+        }
+      ],
+      "target_vocabulary": [
+        "vicino di casa",
+        "palazzo",
+        "sposato",
+        "single",
+        "fidanzato",
+        "regalo"
+      ],
+      "target_structures": [
+        "Mi chiamo...",
+        "Sono di...",
+        "Abito qui da...",
+        "Sono sposato/a / single.",
+        "E Lei?",
+        "Che gentile!"
+      ],
+      "opening_it": "Buonasera! Lei è il nuovo vicino di casa, vero?",
+      "hints_it": [
+        "Sì, buonasera. Mi chiamo...",
+        "Sono di...",
+        "Abito qui da una settimana.",
+        "No, sono single.",
+        "Grazie! Che gentile!",
+        "Buonanotte!"
+      ]
+    },
+    {
+      "id": "S-A1L3-2-02",
+      "title": {
+        "it": "Intervista doppia",
+        "en": "Double interview",
+        "ru": "Двойное интервью",
+        "es": "Entrevista doble"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "Italian class. The teacher asks the students to interview each other in pairs, and your partner starts.",
+        "ru": "Урок итальянского. Преподаватель просит студентов взять интервью друг у друга в парах, и ваша партнёрша начинает.",
+        "es": "Clase de italiano. La profesora pide que los estudiantes se entrevisten en parejas y tu compañera empieza."
+      },
+      "ai_role": {
+        "name": "Federica",
+        "gender": "female",
+        "description": {
+          "en": "A friendly classmate who asks quick questions: origin, residence, address, marital status, and how you get home.",
+          "ru": "Дружелюбная одногруппница, которая быстро задаёт вопросы: откуда вы, где живёте, ваш адрес, семейное положение и как вы добираетесь домой.",
+          "es": "Una compañera simpática que hace preguntas rápidas: origen, residencia, dirección, estado civil y cómo vuelves a casa."
+        }
+      },
+      "learner_role": {
+        "en": "Her partner in the interview, who answers and then asks the same questions.",
+        "ru": "Её партнёр по интервью, который отвечает и задаёт те же вопросы.",
+        "es": "Su pareja en la entrevista, que responde y luego hace las mismas preguntas."
+      },
+      "goals": [
+        {
+          "en": "Answer about origin and residence with di, a, in",
+          "ru": "Ответить о происхождении и месте жительства с di, a, in",
+          "es": "Responder sobre origen y residencia con di, a, in"
+        },
+        {
+          "en": "Give an address in the Italian order (via, name, number)",
+          "ru": "Назвать адрес в итальянском порядке (via, название, номер)",
+          "es": "Dar una dirección en el orden italiano (via, nombre, número)"
+        },
+        {
+          "en": "Ask her at least three questions back",
+          "ru": "Задать ей хотя бы три встречных вопроса",
+          "es": "Hacerle al menos tres preguntas"
+        }
+      ],
+      "target_vocabulary": [
+        "indirizzo",
+        "via",
+        "piazza",
+        "numero civico",
+        "sposato",
+        "single",
+        "autobus",
+        "a piedi"
+      ],
+      "target_structures": [
+        "Di dove sei?",
+        "Dove abiti?",
+        "Qual è il tuo indirizzo?",
+        "Sei sposato/a?",
+        "Torno a casa in.../a piedi."
+      ],
+      "opening_it": "Allora, prima domanda: di dove sei?",
+      "hints_it": [
+        "Sono di...",
+        "Abito a..., in via...",
+        "Il mio indirizzo è...",
+        "Sono single.",
+        "E tu?"
+      ]
+    },
+    {
+      "id": "S-A1L3-2-03",
+      "title": {
+        "it": "All'ufficio postale",
+        "en": "At the post office",
+        "ru": "На почте",
+        "es": "En la oficina de correos"
+      },
+      "register": "formal",
+      "setting": {
+        "en": "A post office in Rome. You found a postal notice in your letterbox and you have come to collect a parcel.",
+        "ru": "Почтовое отделение в Риме. Вы нашли в почтовом ящике извещение и пришли забрать посылку.",
+        "es": "Una oficina de correos en Roma. Has encontrado un aviso en el buzón y vienes a recoger un paquete."
+      },
+      "ai_role": {
+        "name": "signora Russo",
+        "gender": "female",
+        "description": {
+          "en": "A patient post office clerk who uses Lei and checks your name, surname and address before giving you the parcel.",
+          "ru": "Терпеливая сотрудница почты, которая обращается на Lei и проверяет имя, фамилию и адрес, прежде чем отдать посылку.",
+          "es": "Una empleada de correos paciente que trata de usted y comprueba tu nombre, apellido y dirección antes de darte el paquete."
+        }
+      },
+      "learner_role": {
+        "en": "A customer collecting a parcel.",
+        "ru": "Клиент, который забирает посылку.",
+        "es": "Un cliente que recoge un paquete."
+      },
+      "goals": [
+        {
+          "en": "Say you have a postal notice for a parcel",
+          "ru": "Сказать, что у вас извещение на посылку",
+          "es": "Decir que tienes un aviso por un paquete"
+        },
+        {
+          "en": "Give your name and spell your surname",
+          "ru": "Назвать имя и продиктовать фамилию по буквам",
+          "es": "Dar tu nombre y deletrear tu apellido"
+        },
+        {
+          "en": "Give your full address in the Italian order",
+          "ru": "Назвать полный адрес в итальянском порядке",
+          "es": "Dar tu dirección completa en el orden italiano"
+        }
+      ],
+      "target_vocabulary": [
+        "avviso postale",
+        "pacco",
+        "indirizzo",
+        "cognome",
+        "numero civico"
+      ],
+      "target_structures": [
+        "Ho un avviso per un pacco.",
+        "Mi chiamo...",
+        "Il mio indirizzo è...",
+        "Abito a... in via..."
+      ],
+      "opening_it": "Buongiorno! Mi dica.",
+      "hints_it": [
+        "Buongiorno, ho un avviso per un pacco.",
+        "Mi chiamo...",
+        "Il mio cognome è...",
+        "Il mio indirizzo è via..., numero...",
+        "Grazie, arrivederci!"
+      ]
+    }
+  ],
+  "review_vocabulary": [
+    "w_gelato",
+    "w_piazza",
+    "w_famiglia",
+    "w_ragazzo",
+    "w_ragazza",
+    "w_signora",
+    "w_professore",
+    "w_cognome",
+    "w_simpatico",
+    "w_palazzo",
+    "w_bello",
+    "w_piccolo",
+    "w_rosso",
+    "w_amica",
+    "w_vicina_di_casa",
+    "w_francia_prop",
+    "w_germania_prop",
+    "w_svizzero",
+    "w_cioccolato",
+    "w_via",
+    "w_sposato",
+    "w_abitare",
+    "w_torino"
   ]
 }

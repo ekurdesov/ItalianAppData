@@ -1,0 +1,1832 @@
+{
+  "deck": "L9-7",
+  "unit": 9,
+  "unit_title_it": "Al ristorante",
+  "session": 7,
+  "page_count": 50,
+  "objectives_it": [
+    "Ripasso: E a te? A me no!",
+    "Comprensione scritta: Al ristorante",
+    "Grammatica: espressioni di spazio",
+    "Attività comunicativa: A tavola"
+  ],
+  "vocabulary": [
+    {
+      "it": "acqua",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le acque",
+      "gloss_en": "water",
+      "topic": "table",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "pane",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i pani",
+      "gloss_en": "bread",
+      "topic": "food",
+      "pages": [
+        16,
+        19,
+        26
+      ]
+    },
+    {
+      "it": "pepe",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "",
+      "gloss_en": "pepper",
+      "topic": "table",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "olio",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli oli",
+      "gloss_en": "oil",
+      "topic": "table",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "sale",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i sali",
+      "gloss_en": "salt",
+      "topic": "table",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "bicchiere",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i bicchieri",
+      "gloss_en": "glass",
+      "topic": "table",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "cucchiaio",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i cucchiai",
+      "gloss_en": "spoon",
+      "topic": "table",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "coltello",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i coltelli",
+      "gloss_en": "knife",
+      "topic": "table",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "forchetta",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le forchette",
+      "gloss_en": "fork",
+      "topic": "table",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "piatto",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i piatti",
+      "gloss_en": "plate; dish",
+      "topic": "table",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "tovagliolo",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i tovaglioli",
+      "gloss_en": "napkin",
+      "topic": "table",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "bottiglia",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le bottiglie",
+      "gloss_en": "bottle",
+      "topic": "table",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "tavolo",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i tavoli",
+      "gloss_en": "table",
+      "topic": "restaurant",
+      "pages": [
+        19,
+        26
+      ]
+    },
+    {
+      "it": "verdura",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le verdure",
+      "gloss_en": "vegetables",
+      "topic": "food",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "frutta",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "",
+      "gloss_en": "fruit",
+      "topic": "food",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "latte",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i latti",
+      "gloss_en": "milk",
+      "topic": "food",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "uovo",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "le uova",
+      "gloss_en": "egg",
+      "topic": "food",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "formaggio",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i formaggi",
+      "gloss_en": "cheese",
+      "topic": "food",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "carne",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le carni",
+      "gloss_en": "meat",
+      "topic": "food",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "pesce",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i pesci",
+      "gloss_en": "fish",
+      "topic": "food",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "salumi",
+      "article": "i",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i salumi",
+      "gloss_en": "cured meats, cold cuts",
+      "topic": "food",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "spinaci",
+      "article": "gli",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli spinaci",
+      "gloss_en": "spinach",
+      "topic": "food",
+      "pages": [
+        16,
+        17
+      ]
+    },
+    {
+      "it": "sapore",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i sapori",
+      "gloss_en": "taste, flavour",
+      "topic": "taste",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "dolce",
+      "article": "",
+      "pos": "adjective",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "sweet",
+      "topic": "taste",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "salato",
+      "article": "",
+      "pos": "adjective",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "salty, savoury",
+      "topic": "taste",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "amaro",
+      "article": "",
+      "pos": "adjective",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "bitter",
+      "topic": "taste",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "piccante",
+      "article": "",
+      "pos": "adjective",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "spicy, hot",
+      "topic": "taste",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "aspro",
+      "article": "",
+      "pos": "adjective",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "sour",
+      "topic": "taste",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "cameriere",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i camerieri",
+      "gloss_en": "waiter",
+      "topic": "restaurant",
+      "pages": [
+        19,
+        20
+      ]
+    },
+    {
+      "it": "cliente",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i clienti",
+      "gloss_en": "customer",
+      "topic": "restaurant",
+      "pages": [
+        19,
+        20
+      ]
+    },
+    {
+      "it": "coperto",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i coperti",
+      "gloss_en": "cover charge",
+      "topic": "restaurant",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "conto",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i conti",
+      "gloss_en": "bill",
+      "topic": "restaurant",
+      "pages": [
+        20
+      ]
+    },
+    {
+      "it": "conti separati",
+      "article": "i",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i conti separati",
+      "gloss_en": "separate bills",
+      "topic": "restaurant",
+      "pages": [
+        20
+      ]
+    },
+    {
+      "it": "mancia",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le mance",
+      "gloss_en": "tip",
+      "topic": "restaurant",
+      "pages": [
+        20
+      ]
+    },
+    {
+      "it": "obbligatorio",
+      "article": "",
+      "pos": "adjective",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "compulsory",
+      "topic": "restaurant",
+      "pages": [
+        20
+      ]
+    },
+    {
+      "it": "gratis",
+      "article": "",
+      "pos": "adverb",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "free (of charge)",
+      "topic": "restaurant",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "occupato",
+      "article": "",
+      "pos": "adjective",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "occupied, taken",
+      "topic": "restaurant",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "portata",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le portate",
+      "gloss_en": "course (of a meal)",
+      "topic": "meals",
+      "pages": [
+        24
+      ]
+    },
+    {
+      "it": "contorno",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i contorni",
+      "gloss_en": "side dish",
+      "topic": "meals",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "piatto unico",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i piatti unici",
+      "gloss_en": "one-course meal",
+      "topic": "meals",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "spuntino",
+      "article": "lo",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli spuntini",
+      "gloss_en": "snack",
+      "topic": "meals",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "colazione",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le colazioni",
+      "gloss_en": "breakfast",
+      "topic": "meals",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "pranzo",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i pranzi",
+      "gloss_en": "lunch",
+      "topic": "meals",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "merenda",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le merende",
+      "gloss_en": "afternoon/mid-morning snack",
+      "topic": "meals",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "cena",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le cene",
+      "gloss_en": "dinner",
+      "topic": "meals",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "brioche",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le brioche",
+      "gloss_en": "brioche, sweet pastry",
+      "topic": "food",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "biscotto",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i biscotti",
+      "gloss_en": "biscuit",
+      "topic": "food",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "burro",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "",
+      "gloss_en": "butter",
+      "topic": "food",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "marmellata",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le marmellate",
+      "gloss_en": "jam",
+      "topic": "food",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "panino",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i panini",
+      "gloss_en": "sandwich, bread roll",
+      "topic": "food",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "it": "insalata",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le insalate",
+      "gloss_en": "salad",
+      "topic": "food",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "it": "pezzo di pizza",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i pezzi di pizza",
+      "gloss_en": "slice of pizza",
+      "topic": "food",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "it": "pasta al pomodoro",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "",
+      "gloss_en": "pasta with tomato sauce",
+      "topic": "food",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "it": "bigoli",
+      "article": "i",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i bigoli",
+      "gloss_en": "bigoli (thick Venetian spaghetti)",
+      "topic": "pasta types",
+      "pages": [
+        23,
+        24
+      ]
+    },
+    {
+      "it": "pappardelle",
+      "article": "le",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le pappardelle",
+      "gloss_en": "pappardelle (wide ribbon pasta)",
+      "topic": "pasta types",
+      "pages": [
+        23,
+        24
+      ]
+    },
+    {
+      "it": "rigatoni",
+      "article": "i",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i rigatoni",
+      "gloss_en": "rigatoni",
+      "topic": "pasta types",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "it": "bucatini",
+      "article": "i",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i bucatini",
+      "gloss_en": "bucatini (hollow spaghetti)",
+      "topic": "pasta types",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "it": "gnocchetti sardi",
+      "article": "gli",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli gnocchetti sardi",
+      "gloss_en": "Sardinian gnocchetti",
+      "topic": "pasta types",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "it": "orecchiette",
+      "article": "le",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le orecchiette",
+      "gloss_en": "orecchiette (ear-shaped pasta)",
+      "topic": "pasta types",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "it": "fusilli",
+      "article": "i",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i fusilli",
+      "gloss_en": "fusilli (spiral pasta)",
+      "topic": "pasta types",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "it": "maccheroni",
+      "article": "i",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i maccheroni",
+      "gloss_en": "macaroni",
+      "topic": "pasta types",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "it": "tiramisù",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i tiramisù",
+      "gloss_en": "tiramisu",
+      "topic": "food",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "it": "a destra (di)",
+      "article": "",
+      "pos": "preposition",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "to the right (of)",
+      "topic": "space",
+      "pages": [
+        28,
+        34
+      ]
+    },
+    {
+      "it": "a sinistra (di)",
+      "article": "",
+      "pos": "preposition",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "to the left (of)",
+      "topic": "space",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "davanti (a)",
+      "article": "",
+      "pos": "preposition",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "in front (of)",
+      "topic": "space",
+      "pages": [
+        26,
+        28,
+        33,
+        34,
+        37
+      ]
+    },
+    {
+      "it": "dietro (a)",
+      "article": "",
+      "pos": "preposition",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "behind",
+      "topic": "space",
+      "pages": [
+        26,
+        28,
+        33,
+        37
+      ]
+    },
+    {
+      "it": "accanto (a)",
+      "article": "",
+      "pos": "preposition",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "next to",
+      "topic": "space",
+      "pages": [
+        26,
+        28,
+        33,
+        34,
+        37
+      ]
+    },
+    {
+      "it": "sopra",
+      "article": "",
+      "pos": "preposition",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "on, above",
+      "topic": "space",
+      "pages": [
+        26,
+        28,
+        33,
+        34
+      ]
+    },
+    {
+      "it": "sotto",
+      "article": "",
+      "pos": "preposition",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "under, below",
+      "topic": "space",
+      "pages": [
+        26,
+        28,
+        33,
+        34
+      ]
+    },
+    {
+      "it": "vicino (a)",
+      "article": "",
+      "pos": "preposition",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "near (to)",
+      "topic": "space",
+      "pages": [
+        28,
+        30,
+        37
+      ]
+    },
+    {
+      "it": "lontano (da)",
+      "article": "",
+      "pos": "preposition",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "far (from)",
+      "topic": "space",
+      "pages": [
+        28,
+        30,
+        37
+      ]
+    },
+    {
+      "it": "dentro",
+      "article": "",
+      "pos": "preposition",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "inside",
+      "topic": "space",
+      "pages": [
+        26,
+        28,
+        31,
+        34
+      ]
+    },
+    {
+      "it": "fuori (da)",
+      "article": "",
+      "pos": "preposition",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "outside",
+      "topic": "space",
+      "pages": [
+        31,
+        32
+      ]
+    },
+    {
+      "it": "di fronte (a)",
+      "article": "",
+      "pos": "preposition",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "opposite, facing",
+      "topic": "space",
+      "pages": [
+        33,
+        37
+      ]
+    },
+    {
+      "it": "tra / fra",
+      "article": "",
+      "pos": "preposition",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "between",
+      "topic": "space",
+      "pages": [
+        26,
+        37
+      ]
+    },
+    {
+      "it": "al centro (di)",
+      "article": "",
+      "pos": "preposition",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "in the middle (of)",
+      "topic": "space",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "all'angolo",
+      "article": "",
+      "pos": "expression",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "on the corner",
+      "topic": "space",
+      "pages": [
+        37
+      ]
+    },
+    {
+      "it": "cinema",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i cinema",
+      "gloss_en": "cinema",
+      "topic": "town",
+      "pages": [
+        37
+      ]
+    },
+    {
+      "it": "edicola",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le edicole",
+      "gloss_en": "newsstand",
+      "topic": "town",
+      "pages": [
+        37
+      ]
+    },
+    {
+      "it": "distributore",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i distributori",
+      "gloss_en": "petrol station; vending machine",
+      "topic": "town",
+      "pages": [
+        37
+      ]
+    },
+    {
+      "it": "fermata dell'autobus",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le fermate dell'autobus",
+      "gloss_en": "bus stop",
+      "topic": "town",
+      "pages": [
+        34,
+        37
+      ]
+    },
+    {
+      "it": "farmacia",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le farmacie",
+      "gloss_en": "pharmacy",
+      "topic": "town",
+      "pages": [
+        37
+      ]
+    },
+    {
+      "it": "bar",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i bar",
+      "gloss_en": "café, bar",
+      "topic": "town",
+      "pages": [
+        36,
+        37
+      ]
+    },
+    {
+      "it": "banca",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le banche",
+      "gloss_en": "bank",
+      "topic": "town",
+      "pages": [
+        37
+      ]
+    },
+    {
+      "it": "angolo",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli angoli",
+      "gloss_en": "corner",
+      "topic": "town",
+      "pages": [
+        37
+      ]
+    },
+    {
+      "it": "lampione",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i lampioni",
+      "gloss_en": "street lamp",
+      "topic": "town",
+      "pages": [
+        30,
+        37
+      ]
+    },
+    {
+      "it": "fontana",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le fontane",
+      "gloss_en": "fountain",
+      "topic": "town",
+      "pages": [
+        37
+      ]
+    },
+    {
+      "it": "supermercato",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i supermercati",
+      "gloss_en": "supermarket",
+      "topic": "town",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "it": "ufficio postale",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli uffici postali",
+      "gloss_en": "post office",
+      "topic": "town",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "it": "posta",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le poste",
+      "gloss_en": "post office",
+      "topic": "town",
+      "pages": [
+        36
+      ]
+    },
+    {
+      "it": "stazione",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le stazioni",
+      "gloss_en": "station",
+      "topic": "town",
+      "pages": [
+        34,
+        36
+      ]
+    },
+    {
+      "it": "panificio",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i panifici",
+      "gloss_en": "bakery",
+      "topic": "town",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "it": "università",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le università",
+      "gloss_en": "university",
+      "topic": "town",
+      "pages": [
+        36
+      ]
+    },
+    {
+      "it": "letto",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i letti",
+      "gloss_en": "bed",
+      "topic": "home",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "it": "scrivania",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le scrivanie",
+      "gloss_en": "desk",
+      "topic": "home",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "it": "frigorifero",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i frigoriferi",
+      "gloss_en": "fridge",
+      "topic": "home",
+      "pages": [
+        36
+      ]
+    },
+    {
+      "it": "armadio",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli armadi",
+      "gloss_en": "wardrobe",
+      "topic": "home",
+      "pages": [
+        36
+      ]
+    },
+    {
+      "it": "poltrona",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le poltrone",
+      "gloss_en": "armchair",
+      "topic": "home",
+      "pages": [
+        36
+      ]
+    },
+    {
+      "it": "divano",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i divani",
+      "gloss_en": "sofa",
+      "topic": "home",
+      "pages": [
+        36
+      ]
+    },
+    {
+      "it": "comodino",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i comodini",
+      "gloss_en": "bedside table",
+      "topic": "home",
+      "pages": [
+        36
+      ]
+    },
+    {
+      "it": "televisore",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i televisori",
+      "gloss_en": "television set",
+      "topic": "home",
+      "pages": [
+        36
+      ]
+    },
+    {
+      "it": "giardino",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i giardini",
+      "gloss_en": "garden",
+      "topic": "home",
+      "pages": [
+        36
+      ]
+    },
+    {
+      "it": "occhiali",
+      "article": "gli",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli occhiali",
+      "gloss_en": "glasses",
+      "topic": "objects",
+      "pages": [
+        36
+      ]
+    },
+    {
+      "it": "borsa",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le borse",
+      "gloss_en": "bag",
+      "topic": "objects",
+      "pages": [
+        36
+      ]
+    },
+    {
+      "it": "tenda da campeggio",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le tende da campeggio",
+      "gloss_en": "tent",
+      "topic": "objects",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "zaino",
+      "article": "lo",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli zaini",
+      "gloss_en": "backpack",
+      "topic": "objects",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "locale",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i locali",
+      "gloss_en": "venue, bar/restaurant",
+      "topic": "going out",
+      "pages": [
+        39,
+        40,
+        41
+      ]
+    },
+    {
+      "it": "vineria",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le vinerie",
+      "gloss_en": "wine bar",
+      "topic": "going out",
+      "pages": [
+        40,
+        43
+      ]
+    },
+    {
+      "it": "aperitivo",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli aperitivi",
+      "gloss_en": "aperitif, pre-dinner drinks",
+      "topic": "going out",
+      "pages": [
+        40
+      ]
+    },
+    {
+      "it": "cucina tradizionale",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "",
+      "gloss_en": "traditional cooking",
+      "topic": "going out",
+      "pages": [
+        41
+      ]
+    },
+    {
+      "it": "etnico",
+      "article": "",
+      "pos": "adjective",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "ethnic (of food)",
+      "topic": "going out",
+      "pages": [
+        39
+      ]
+    },
+    {
+      "it": "prenotare",
+      "article": "",
+      "pos": "verb",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "to book",
+      "topic": "going out",
+      "pages": [
+        41
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "it": "Ti/Le piace la carne?",
+      "function_en": "asking whether someone likes something (informal/formal)",
+      "register": "neutral",
+      "pages": [
+        16,
+        17
+      ]
+    },
+    {
+      "it": "Sì, mi piace molto. E a te? / E a Lei?",
+      "function_en": "saying you like something and returning the question",
+      "register": "neutral",
+      "pages": [
+        16,
+        17
+      ]
+    },
+    {
+      "it": "Anche a me. / A me, invece, no.",
+      "function_en": "agreeing / disagreeing with a liking",
+      "register": "neutral",
+      "pages": [
+        16,
+        17
+      ]
+    },
+    {
+      "it": "Neanche a me. / A me, invece, sì.",
+      "function_en": "agreeing / disagreeing with a dislike",
+      "register": "neutral",
+      "pages": [
+        16,
+        17
+      ]
+    },
+    {
+      "it": "Ami/Ama la carne? Sì, e tu? / E Lei?",
+      "function_en": "asking about tastes with amare instead of piacere",
+      "register": "neutral",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "Anch'io. / Io, invece, no.",
+      "function_en": "agreeing / disagreeing with a positive statement (subject pronoun)",
+      "register": "neutral",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "Neanch'io. / Io, invece, sì.",
+      "function_en": "agreeing / disagreeing with a negative statement (subject pronoun)",
+      "register": "neutral",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "Bisogna chiedere i conti separati.",
+      "function_en": "explaining that you must ask for separate bills",
+      "register": "neutral",
+      "pages": [
+        20
+      ]
+    },
+    {
+      "it": "Dov'è il pepe?",
+      "function_en": "asking where something is",
+      "register": "neutral",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "Conosci qualche posto?",
+      "function_en": "asking for a recommendation of a place",
+      "register": "informal",
+      "pages": [
+        39
+      ]
+    },
+    {
+      "it": "Puoi consigliarmi qualche posto?",
+      "function_en": "asking someone to recommend a place",
+      "register": "informal",
+      "pages": [
+        40
+      ]
+    },
+    {
+      "it": "Ti porto fuori a cena.",
+      "function_en": "inviting someone out to dinner",
+      "register": "informal",
+      "pages": [
+        41
+      ]
+    },
+    {
+      "it": "Mi sento bene quando...",
+      "function_en": "talking about what makes you feel good",
+      "register": "neutral",
+      "pages": [
+        3
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "topic_it": "ripasso: accordo e disaccordo con piacere e con i pronomi soggetto",
+      "explanation_en": "Review of agreeing and disagreeing. With piacere use the stressed indirect pronouns (anche a me / a me invece no; neanche a me / a me invece sì); with ordinary verbs such as amare use subject pronouns (anch'io / io invece no; neanch'io / io invece sì). The formal 'Lei' is practised alongside 'tu': Le piace...? E a Lei?",
+      "forms_or_table": "Ti/Le piace...? -> Anche a me / A me invece no. Non mi piace -> Neanche a me / A me invece sì. Ami/Ama...? -> Anch'io / Io invece no; Neanch'io / Io invece sì.",
+      "examples_it": [
+        "Le piace la carne? Sì, mi piace molto. E a Lei?",
+        "Non mi piacciono gli spinaci. Neanche a me."
+      ],
+      "pages": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "topic_it": "espressioni di spazio (preposizioni di luogo)",
+      "explanation_en": "Ten basic expressions of place: a destra (di), a sinistra (di), davanti (a), dietro (a), accanto (a), sopra, sotto, vicino (a), lontano (da), dentro. Many of them are followed by a preposition (di, a or da), which combines with the article of the following noun. Also used: di fronte a, tra/fra, al centro di, all'angolo, fuori da.",
+      "forms_or_table": "a destra/sinistra + di; davanti/dietro/accanto/vicino + a; lontano/fuori + da; sopra, sotto, dentro usually without preposition",
+      "examples_it": [
+        "L'olio è sopra il tavolo.",
+        "Il piatto è tra il coltello e la forchetta.",
+        "Il coltello è accanto al cucchiaio.",
+        "La fermata dell'autobus è a destra del supermercato."
+      ],
+      "pages": [
+        26,
+        28,
+        33,
+        34,
+        36,
+        37
+      ]
+    },
+    {
+      "topic_it": "vicino a / lontano da; dentro a / fuori da",
+      "explanation_en": "Pay attention to the preposition: vicino takes a, lontano takes da; dentro (when followed by a preposition) takes a, fuori takes da. The preposition merges with the article (a + il = al, da + il = dal, a + la = alla, da + la = dalla).",
+      "forms_or_table": "vicino al lampione (a+il) / lontano dal lampione (da+il); dentro alla tenda (a+la) / fuori dalla tenda (da+la)",
+      "examples_it": [
+        "Il gatto è vicino al lampione.",
+        "Il gatto è lontano dal lampione.",
+        "Lo zaino è dentro alla tenda.",
+        "Lo zaino è fuori dalla tenda."
+      ],
+      "pages": [
+        30,
+        31
+      ]
+    },
+    {
+      "topic_it": "preposizioni articolate",
+      "explanation_en": "The prepositions di, a, da, in, su combine with the definite article into a single word. In and di change form (ne-, de-).",
+      "forms_or_table": "di: del dello della dell' dei degli delle | a: al allo alla all' ai agli alle | da: dal dallo dalla dall' dai dagli dalle | in: nel nello nella nell' nei negli nelle | su: sul sullo sulla sull' sui sugli sulle",
+      "examples_it": [
+        "davanti al distributore",
+        "accanto all'edicola",
+        "lontano dalla fontana"
+      ],
+      "pages": [
+        29
+      ]
+    },
+    {
+      "topic_it": "verbi modali potere e volere",
+      "explanation_en": "Potere (can, to be able to) and volere (to want) are followed directly by an infinitive. Both are irregular in the present tense.",
+      "forms_or_table": "volere: voglio, vuoi, vuole, vogliamo, volete, vogliono | potere: posso, puoi, può, possiamo, potete, possono",
+      "examples_it": [
+        "Voglio fare una festa.",
+        "Possiamo anche ballare.",
+        "Puoi consigliarmi qualche posto?",
+        "Posso telefonare per prenotare, se vuoi."
+      ],
+      "pages": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ]
+    }
+  ],
+  "verbs_drilled": [
+    {
+      "infinitive": "volere",
+      "tense": "presente",
+      "evidence": "VERBI MODALI 'Completa con potere o volere' pp.39-44"
+    },
+    {
+      "infinitive": "potere",
+      "tense": "presente",
+      "evidence": "VERBI MODALI 'Completa con potere o volere' pp.39-44"
+    },
+    {
+      "infinitive": "piacere",
+      "tense": "presente",
+      "evidence": "ripasso objective 'E a te? A me no!'; Mi piace..., e a te? pp.16-17; solutions pp.10-11"
+    }
+  ],
+  "classroom_instructions_it": [
+    "Scegli un argomento e continua...",
+    "Segui il modello.",
+    "Indica le affermazioni corrette.",
+    "Leggi e rispondi.",
+    "Osserva e rispondi.",
+    "Abbina. Attenzione all'intruso!",
+    "Metti in ordine. Comincia dalla parola in blu.",
+    "Completa.",
+    "Abbina.",
+    "Completa con potere o volere e il locale.",
+    "Soluzioni."
+  ],
+  "exercise_patterns": [
+    {
+      "type": "q_and_a",
+      "instruction_it": "Rispondi. (soluzioni)",
+      "skill": "short answers with piacere and indirect pronouns (review of previous session)",
+      "pages": [
+        10,
+        11
+      ]
+    },
+    {
+      "type": "open_speaking",
+      "instruction_it": "Segui il modello.",
+      "skill": "asking about and reacting to food tastes, informal and formal",
+      "pages": [
+        16,
+        17
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "instruction_it": "Indica le affermazioni corrette.",
+      "skill": "reading: restaurant customs (table, bread, cover charge, bill, tip)",
+      "pages": [
+        19,
+        20
+      ]
+    },
+    {
+      "type": "q_and_a",
+      "instruction_it": "Leggi e rispondi.",
+      "skill": "reading comprehension about Italian eating habits",
+      "pages": [
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "type": "true_false",
+      "instruction_it": "Osserva e rispondi. Una delle seguenti affermazioni è sbagliata. Quale?",
+      "skill": "expressions of place with a table setting",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "type": "other",
+      "instruction_it": "Dov'è la scimmietta? (gioco online)",
+      "skill": "recognising expressions of place from pictures",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "type": "match",
+      "instruction_it": "Abbina. Attenzione all'intruso!",
+      "skill": "matching place sentences to pictures",
+      "pages": [
+        33
+      ]
+    },
+    {
+      "type": "reorder",
+      "instruction_it": "Metti in ordine. Comincia dalla parola in blu.",
+      "skill": "word order in sentences with expressions of place",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Completa.",
+      "skill": "describing where objects are from position diagrams",
+      "pages": [
+        36
+      ]
+    },
+    {
+      "type": "match",
+      "instruction_it": "Abbina.",
+      "skill": "matching place expressions in town to pictures",
+      "pages": [
+        37,
+        38
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Completa con potere o volere e il locale.",
+      "skill": "present of potere/volere + choosing a venue from ads",
+      "pages": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ]
+    }
+  ],
+  "communicative_activities": [
+    {
+      "title_it": "A tavola",
+      "task_en": "Learners discuss eating habits and restaurant customs in their own country compared with Italy (courses, meal times, bill, tip, eating out).",
+      "roles_en": [],
+      "target_language_it": [
+        "Di quante portate è composto un pasto completo?",
+        "A che ora mangiano...?",
+        "E come funziona nel Paese dove vivi?"
+      ],
+      "pages": [
+        21,
+        24
+      ]
+    },
+    {
+      "title_it": "Mi piace..., e a te?",
+      "task_en": "In pairs learners ask each other about foods and tastes using piacere or amare, in informal and formal register, and agree or disagree.",
+      "roles_en": [
+        "asker",
+        "responder"
+      ],
+      "target_language_it": [
+        "Ti/Le piace...?",
+        "E a te? / E a Lei?",
+        "Anche a me.",
+        "Neanche a me.",
+        "A me, invece, sì/no."
+      ],
+      "pages": [
+        16,
+        17
+      ]
+    },
+    {
+      "title_it": "Scegli un argomento e continua",
+      "task_en": "Warm-up: a learner picks a sentence starter (e.g. 'Mi sento bene quando...') and continues it.",
+      "roles_en": [],
+      "target_language_it": [
+        "Mi sento bene quando..."
+      ],
+      "pages": [
+        3
+      ]
+    }
+  ],
+  "listening_reading": [
+    {
+      "title_it": "Al ristorante",
+      "kind": "reading",
+      "summary_en": "Short statements about restaurant etiquette in Italy (seating, bread, cover charge, bill, tip) where learners pick the correct ones.",
+      "characters": [],
+      "pages": [
+        19,
+        20
+      ]
+    },
+    {
+      "title_it": "Gli italiani a tavola",
+      "kind": "reading",
+      "summary_en": "Text and infographic on Italian meals and meal times, regional pasta shapes and food curiosities.",
+      "characters": [],
+      "pages": [
+        22,
+        23
+      ]
+    },
+    {
+      "title_it": "La grammatica del barbiere",
+      "kind": "video",
+      "summary_en": "Short video set in a barber shop, used to introduce expressions of place.",
+      "characters": [],
+      "pages": [
+        27
+      ]
+    }
+  ],
+  "pronunciation": [],
+  "culture_en": [
+    "In Italian restaurants you do not sit at a table already occupied by strangers.",
+    "Bread is brought automatically; the 'coperto' (cover charge for bread and table setting) is paid.",
+    "The waiter usually brings one bill for the whole table, which is then split equally; separate bills must be requested.",
+    "Tipping is not obligatory; when given, it is usually left on the table.",
+    "Italian breakfast is quick, light and sweet (coffee or cappuccino with a pastry, biscuits or bread with butter and jam).",
+    "A traditional lunch has a primo, a secondo with a side dish and fruit, though many people now prefer a single dish; dinner at home is often a secondo with a contorno.",
+    "Merenda is a mid-morning or mid-afternoon snack.",
+    "Lunch is usually between 12:30 and 14:30 and dinner between 19:30 and 21:30, varying from north to south.",
+    "A full multi-course meal is reserved for special occasions such as weddings.",
+    "Ordering a cappuccino after a meal marks you as a foreigner; meat and pasta are never served on the same plate.",
+    "There are more than 300 pasta shapes and each region has its own (e.g. bigoli, orecchiette, gnocchetti sardi); an Italian eats about 26 kg of pasta a year and the favourite is pasta al pomodoro.",
+    "Tiramisù is the best-known Italian dessert in the world.",
+    "In a hurry, Italians prefer a panino, a slice of pizza or a salad to classic fast food."
+  ],
+  "corrections_it": [
+    "uno scherzo, scherzare",
+    "è uno scherzo",
+    "sto scherzando"
+  ],
+  "uncertain": [
+    "The objective 'A tavola' has no slide with that title; mapped to the discussion slides pp.21 and 24 (and possibly p.26 'Dov'è il pepe?').",
+    "p.36 exercise items are small and shown only as diagrams; the target answers are not on the slides.",
+    "Venue names on the potere/volere ads (pp.39-44) are fictional names and were not taken as vocabulary.",
+    "pp.6-9 are homework corrections and were skipped; pp.10-11 repeat the previous session's piacere solutions.",
+    "Several 'l'italiano perfetto' slides (pp.12, 18, 25, 35, 45) are empty."
+  ]
+}

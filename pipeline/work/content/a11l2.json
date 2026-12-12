@@ -1,0 +1,2259 @@
+{
+  "lesson_info": {
+    "id": "A1-L11-2",
+    "title": "In giro per la città",
+    "level": "A1",
+    "unit": 11,
+    "session": 2,
+    "unit_title": {
+      "it": "In giro per la città",
+      "en": "Around the city",
+      "ru": "По городу",
+      "es": "Por la ciudad"
+    },
+    "objectives": {
+      "it": [
+        "Lessico: i mezzi di trasporto pubblici e privati",
+        "Comprensione orale: Una giornataccia",
+        "Grammatica: il passato prossimo",
+        "Attività comunicativa: Quiz del passato"
+      ],
+      "en": [
+        "Vocabulary: public and private means of transport",
+        "Listening: \"Una giornataccia\" (An awful day)",
+        "Grammar: the passato prossimo (past tense)",
+        "Speaking activity: \"Quiz del passato\" (Quiz about the past)"
+      ],
+      "ru": [
+        "Лексика: общественный и личный транспорт",
+        "Аудирование: «Una giornataccia» (Ужасный день)",
+        "Грамматика: passato prossimo (прошедшее время)",
+        "Коммуникативное задание: «Quiz del passato» (Викторина о прошлом)"
+      ],
+      "es": [
+        "Vocabulario: los medios de transporte públicos y privados",
+        "Comprensión auditiva: «Una giornataccia» (Un día horrible)",
+        "Gramática: el passato prossimo (pretérito perfecto)",
+        "Actividad comunicativa: «Quiz del passato» (Concurso sobre el pasado)"
+      ]
+    }
+  },
+  "language_rules": [
+    {
+      "id": "A1-L11-2-R01",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "The passato prossimo: how it is formed",
+        "ru": "Passato prossimo: как оно образуется",
+        "es": "El passato prossimo: cómo se forma"
+      },
+      "description": {
+        "en": "The passato prossimo talks about finished actions in the past: Ieri ho mangiato una pizza (Yesterday I ate a pizza). It has two parts: the present of avere or essere (the auxiliary) + the past participle. Regular participles: -are → -ato, -ere → -uto, -ire → -ito.",
+        "ru": "Passato prossimo описывает завершённые действия в прошлом: Ieri ho mangiato una pizza (Вчера я съел пиццу). Оно состоит из двух частей: настоящее время avere или essere (вспомогательный глагол) + причастие прошедшего времени (participio passato). Правильные причастия: -are → -ato, -ere → -uto, -ire → -ito.",
+        "es": "El passato prossimo expresa acciones terminadas en el pasado: Ieri ho mangiato una pizza (Ayer comí una pizza). Tiene dos partes: el presente de avere o essere (el auxiliar) + el participio pasado. Participios regulares: -are → -ato, -ere → -uto, -ire → -ito."
+      },
+      "table": {
+        "headers": [
+          "infinito",
+          "participio",
+          "passato prossimo"
+        ],
+        "rows": [
+          [
+            "parlare",
+            "parlato",
+            "ho parlato"
+          ],
+          [
+            "mangiare",
+            "mangiato",
+            "ho mangiato"
+          ],
+          [
+            "avere",
+            "avuto",
+            "ho avuto"
+          ],
+          [
+            "credere",
+            "creduto",
+            "ho creduto"
+          ],
+          [
+            "dormire",
+            "dormito",
+            "ho dormito"
+          ],
+          [
+            "capire",
+            "capito",
+            "ho capito"
+          ],
+          [
+            "andare",
+            "andato",
+            "sono andato/a"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Gianni ha parlato con il capo.",
+          "en": "Gianni spoke to the boss.",
+          "ru": "Джанни поговорил с начальником.",
+          "es": "Gianni ha hablado con el jefe."
+        },
+        {
+          "it": "Ieri sera abbiamo dormito poco.",
+          "en": "Last night we didn't sleep much.",
+          "ru": "Вчера ночью мы мало спали.",
+          "es": "Anoche dormimos poco."
+        },
+        {
+          "it": "Ho avuto un incidente con la bici.",
+          "en": "I had an accident on my bike.",
+          "ru": "Я попал в аварию на велосипеде.",
+          "es": "He tenido un accidente con la bici."
+        },
+        {
+          "it": "Hai capito la domanda?",
+          "en": "Did you understand the question?",
+          "ru": "Ты понял вопрос?",
+          "es": "¿Has entendido la pregunta?"
+        },
+        {
+          "it": "Stamattina ho aspettato l'autobus per mezz'ora.",
+          "en": "This morning I waited for the bus for half an hour.",
+          "ru": "Сегодня утром я полчаса ждал автобус.",
+          "es": "Esta mañana he esperado el autobús media hora."
+        }
+      ]
+    },
+    {
+      "id": "A1-L11-2-R02",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Avere or essere?",
+        "ru": "Avere или essere?",
+        "es": "¿Avere o essere?"
+      },
+      "description": {
+        "en": "Most verbs use avere: ho mangiato, hai dormito, abbiamo visitato. Verbs of movement or change such as andare, venire, arrivare, partire, tornare, uscire, scappare, rimanere and riuscire use essere, and so do essere itself, piacere and succedere. First learn the present of the two auxiliaries well: ho, hai, ha, abbiamo, avete, hanno and sono, sei, è, siamo, siete, sono.",
+        "ru": "Большинство глаголов образуют passato prossimo с avere: ho mangiato, hai dormito, abbiamo visitato. Глаголы движения и изменения состояния — andare, venire, arrivare, partire, tornare, uscire, scappare, rimanere, riuscire — употребляются с essere; так же сам глагол essere, piacere и succedere. Сначала хорошо выучите настоящее время двух вспомогательных глаголов: ho, hai, ha, abbiamo, avete, hanno и sono, sei, è, siamo, siete, sono.",
+        "es": "La mayoría de los verbos usan avere: ho mangiato, hai dormito, abbiamo visitato. Los verbos de movimiento o de cambio, como andare, venire, arrivare, partire, tornare, uscire, scappare, rimanere y riuscire, usan essere, igual que el propio essere, piacere y succedere. Primero aprende bien el presente de los dos auxiliares: ho, hai, ha, abbiamo, avete, hanno y sono, sei, è, siamo, siete, sono."
+      },
+      "table": {
+        "headers": [
+          "",
+          "avere",
+          "essere"
+        ],
+        "rows": [
+          [
+            "io",
+            "ho mangiato",
+            "sono andato/a"
+          ],
+          [
+            "tu",
+            "hai mangiato",
+            "sei andato/a"
+          ],
+          [
+            "lui / lei / Lei",
+            "ha mangiato",
+            "è andato/a"
+          ],
+          [
+            "noi",
+            "abbiamo mangiato",
+            "siamo andati/e"
+          ],
+          [
+            "voi",
+            "avete mangiato",
+            "siete andati/e"
+          ],
+          [
+            "loro",
+            "hanno mangiato",
+            "sono andati/e"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Avete conosciuto la nuova collega?",
+          "en": "Have you met the new colleague?",
+          "ru": "Вы познакомились с новой коллегой?",
+          "es": "¿Habéis conocido a la nueva compañera?"
+        },
+        {
+          "it": "Paola è uscita con le amiche.",
+          "en": "Paola went out with her friends.",
+          "ru": "Паола ушла гулять с подругами.",
+          "es": "Paola ha salido con sus amigas."
+        },
+        {
+          "it": "Sei riuscita a prendere il treno?",
+          "en": "Did you manage to catch the train?",
+          "ru": "Ты успела на поезд?",
+          "es": "¿Has conseguido coger el tren?"
+        },
+        {
+          "it": "Vi è piaciuto il concerto?",
+          "en": "Did you (all) enjoy the concert?",
+          "ru": "Вам понравился концерт?",
+          "es": "¿Os ha gustado el concierto?"
+        },
+        {
+          "it": "Che cosa è successo?",
+          "en": "What happened?",
+          "ru": "Что случилось?",
+          "es": "¿Qué ha pasado?"
+        }
+      ]
+    },
+    {
+      "id": "A1-L11-2-R03",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Agreement of the participle with essere",
+        "ru": "Согласование причастия с essere",
+        "es": "Concordancia del participio con essere"
+      },
+      "description": {
+        "en": "With essere the participle agrees with the subject like an adjective: -o (masculine singular), -a (feminine singular), -i (masculine plural), -e (feminine plural). So Marco è andato, Anna è andata, Marco e Gianni sono andati, Anna e Carla sono andate. With avere the participle normally stays in -o: Anna ha mangiato, le ragazze hanno dormito. With piacere it agrees with the thing you like: mi è piaciuta la città.",
+        "ru": "С essere причастие согласуется с подлежащим, как прилагательное: -o (м. р., ед. ч.), -a (ж. р., ед. ч.), -i (м. р., мн. ч.), -e (ж. р., мн. ч.). Поэтому: Marco è andato, Anna è andata, Marco e Gianni sono andati, Anna e Carla sono andate. С avere причастие обычно остаётся на -o: Anna ha mangiato, le ragazze hanno dormito. С piacere причастие согласуется с тем, что нравится: mi è piaciuta la città.",
+        "es": "Con essere el participio concuerda con el sujeto como un adjetivo: -o (masculino singular), -a (femenino singular), -i (masculino plural), -e (femenino plural). Así: Marco è andato, Anna è andata, Marco e Gianni sono andati, Anna e Carla sono andate. Con avere el participio normalmente queda en -o: Anna ha mangiato, le ragazze hanno dormito. Con piacere concuerda con lo que gusta: mi è piaciuta la città."
+      },
+      "table": {
+        "headers": [
+          "",
+          "maschile",
+          "femminile"
+        ],
+        "rows": [
+          [
+            "singolare",
+            "è andato",
+            "è andata"
+          ],
+          [
+            "plurale",
+            "sono andati",
+            "sono andate"
+          ],
+          [
+            "con avere",
+            "ha / hanno mangiato",
+            "ha / hanno mangiato"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Carlo è partito per la montagna.",
+          "en": "Carlo has left for the mountains.",
+          "ru": "Карло уехал в горы.",
+          "es": "Carlo se ha ido a la montaña."
+        },
+        {
+          "it": "Lucia è tornata dalle vacanze.",
+          "en": "Lucia has come back from her holidays.",
+          "ru": "Лючия вернулась из отпуска.",
+          "es": "Lucia ha vuelto de las vacaciones."
+        },
+        {
+          "it": "I miei amici sono arrivati tardi.",
+          "en": "My friends arrived late.",
+          "ru": "Мои друзья пришли поздно.",
+          "es": "Mis amigos han llegado tarde."
+        },
+        {
+          "it": "Lucia e Giulia sono andate al mare.",
+          "en": "Lucia and Giulia went to the seaside.",
+          "ru": "Лючия и Джулия поехали на море.",
+          "es": "Lucia y Giulia se han ido a la playa."
+        },
+        {
+          "it": "I signori Bianchi hanno visitato Firenze.",
+          "en": "Mr and Mrs Bianchi visited Florence.",
+          "ru": "Супруги Бьянки побывали во Флоренции.",
+          "es": "Los señores Bianchi han visitado Florencia."
+        },
+        {
+          "it": "Mi è piaciuta molto la città.",
+          "en": "I really liked the city.",
+          "ru": "Мне очень понравился город.",
+          "es": "Me ha gustado mucho la ciudad."
+        }
+      ]
+    },
+    {
+      "id": "A1-L11-2-R04",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Irregular past participles",
+        "ru": "Неправильные причастия прошедшего времени",
+        "es": "Participios pasados irregulares"
+      },
+      "description": {
+        "en": "Some very common verbs have irregular participles: you simply learn them by heart. Most of them use avere (ho fatto, ho visto), but essere, rimanere, venire and scendere use essere and agree: sono stato/a, sono rimasto/a, sono venuto/a, sono sceso/a. Stato is the participle of both essere and stare.",
+        "ru": "У некоторых очень частых глаголов причастия неправильные — их нужно просто выучить. Большинство из них употребляется с avere (ho fatto, ho visto), но essere, rimanere, venire и scendere — с essere и согласуются: sono stato/a, sono rimasto/a, sono venuto/a, sono sceso/a. Stato — причастие и от essere, и от stare.",
+        "es": "Algunos verbos muy frecuentes tienen participios irregulares: hay que aprenderlos de memoria. La mayoría usan avere (ho fatto, ho visto), pero essere, rimanere, venire y scendere usan essere y concuerdan: sono stato/a, sono rimasto/a, sono venuto/a, sono sceso/a. Stato es el participio tanto de essere como de stare."
+      },
+      "table": {
+        "headers": [
+          "infinito",
+          "participio",
+          "esempio"
+        ],
+        "rows": [
+          [
+            "dire",
+            "detto",
+            "Che cosa hai detto?"
+          ],
+          [
+            "bere",
+            "bevuto",
+            "Ho bevuto un cappuccino."
+          ],
+          [
+            "essere / stare",
+            "stato/a",
+            "Sei mai stato a Venezia?"
+          ],
+          [
+            "fare",
+            "fatto",
+            "Abbiamo fatto una gita."
+          ],
+          [
+            "leggere",
+            "letto",
+            "Hai letto il giornale?"
+          ],
+          [
+            "prendere",
+            "preso",
+            "Ho preso il treno delle otto."
+          ],
+          [
+            "rimanere",
+            "rimasto/a",
+            "Siamo rimasti a casa."
+          ],
+          [
+            "scrivere",
+            "scritto",
+            "Ho scritto una mail a Carla."
+          ],
+          [
+            "vedere",
+            "visto",
+            "Avete visto la partita?"
+          ],
+          [
+            "venire",
+            "venuto/a",
+            "Anna è venuta in bici."
+          ],
+          [
+            "aprire",
+            "aperto",
+            "Chi ha aperto la finestra?"
+          ],
+          [
+            "scendere",
+            "sceso/a",
+            "Sono scesa dal tram."
+          ],
+          [
+            "succedere",
+            "successo",
+            "Che cosa è successo?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Ieri sera ho visto un bel film.",
+          "en": "Last night I saw a good film.",
+          "ru": "Вчера вечером я посмотрел хороший фильм.",
+          "es": "Anoche vi una buena película."
+        },
+        {
+          "it": "Sabato siamo stati al mare.",
+          "en": "On Saturday we were at the seaside.",
+          "ru": "В субботу мы были на море.",
+          "es": "El sábado estuvimos en la playa."
+        },
+        {
+          "it": "Carla è rimasta a casa tutto il giorno.",
+          "en": "Carla stayed at home all day.",
+          "ru": "Карла весь день просидела дома.",
+          "es": "Carla se ha quedado en casa todo el día."
+        },
+        {
+          "it": "Che cosa avete fatto domenica?",
+          "en": "What did you (all) do on Sunday?",
+          "ru": "Что вы делали в воскресенье?",
+          "es": "¿Qué hicisteis el domingo?"
+        },
+        {
+          "it": "Hai letto il messaggio di Gianni?",
+          "en": "Have you read Gianni's message?",
+          "ru": "Ты прочитал сообщение от Джанни?",
+          "es": "¿Has leído el mensaje de Gianni?"
+        }
+      ]
+    },
+    {
+      "id": "A1-L11-2-R05",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Telling news and reacting with surprise",
+        "ru": "Как сообщить новость и выразить удивление",
+        "es": "Contar una noticia y reaccionar con sorpresa"
+      },
+      "description": {
+        "en": "To announce news, start with Sai, ... or Sai che...? To react with surprise, say Davvero?!, Veramente?! or Incredibile! (neutral), or Sul serio?!, Ma dai!, Ma va! and Caspita! (informal). Ma sei matto?! is very informal: use it only with friends, when the news sounds crazy.",
+        "ru": "Новость начинают словами Sai, ... или Sai che...? (Знаешь, ...?). Удивление выражают так: Davvero?!, Veramente?! или Incredibile! (нейтрально), а также Sul serio?!, Ma dai!, Ma va! и Caspita! (неформально). Ma sei matto?! («Ты с ума сошёл?!») — очень разговорное выражение: его говорят только друзьям, когда новость кажется безумной.",
+        "es": "Para dar una noticia se empieza con Sai, ... o Sai che...? (¿Sabes...?). Para reaccionar con sorpresa se dice Davvero?!, Veramente?! o Incredibile! (neutro), o Sul serio?!, Ma dai!, Ma va! y Caspita! (informal). Ma sei matto?! («¿Estás loco?») es muy coloquial: úsalo solo con amigos, cuando la noticia parece una locura."
+      },
+      "examples": [
+        {
+          "it": "– Sai che Paolo ha comprato una Vespa? – Sul serio?!",
+          "en": "– Did you know Paolo has bought a Vespa? – Seriously?!",
+          "ru": "– Знаешь, Паоло купил «Веспу»! – Серьёзно?!",
+          "es": "– ¿Sabes que Paolo se ha comprado una Vespa? – ¿En serio?"
+        },
+        {
+          "it": "– Stamattina sono venuto al lavoro a piedi: dieci chilometri! – Caspita!",
+          "en": "– This morning I walked to work: ten kilometres! – Wow!",
+          "ru": "– Сегодня утром я пришёл на работу пешком: десять километров! – Ничего себе!",
+          "es": "– Esta mañana he venido al trabajo a pie: ¡diez kilómetros! – ¡Caramba!"
+        },
+        {
+          "it": "– Questo weekend vado a Parigi in moto. – Ma sei matto?!",
+          "en": "– This weekend I'm going to Paris by motorbike. – Are you crazy?!",
+          "ru": "– В эти выходные я еду в Париж на мотоцикле. – Ты с ума сошёл?!",
+          "es": "– Este fin de semana voy a París en moto. – ¿Estás loco?"
+        },
+        {
+          "it": "– Oggi il museo è gratis. – Davvero? Incredibile!",
+          "en": "– The museum is free today. – Really? Incredible!",
+          "ru": "– Сегодня в музей вход бесплатный. – Правда? Невероятно!",
+          "es": "– Hoy el museo es gratis. – ¿De verdad? ¡Increíble!"
+        },
+        {
+          "it": "– Gianni è andato a Venezia in elicottero! – Ma va!",
+          "en": "– Gianni went to Venice by helicopter! – Come off it!",
+          "ru": "– Джанни полетел в Венецию на вертолёте! – Да ладно!",
+          "es": "– ¡Gianni ha ido a Venecia en helicóptero! – ¡Anda ya!"
+        }
+      ]
+    },
+    {
+      "id": "A1-L11-2-R06",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Talking about the past: what happened?",
+        "ru": "Говорим о прошлом: что случилось?",
+        "es": "Hablar del pasado: ¿qué ha pasado?"
+      },
+      "description": {
+        "en": "Ask about past events with Cos'è successo?, Che cosa hai fatto ieri? or Dove sei andato/a? Place the action in time with ieri, ieri sera, stamattina, sabato scorso, la settimana scorsa, l'anno scorso or due giorni fa. To complain about a bad day, say Che giornataccia!: the ending -accia gives a word a negative meaning.",
+        "ru": "О прошедших событиях спрашивают так: Cos'è successo? (Что случилось?), Che cosa hai fatto ieri? (Что ты делал вчера?), Dove sei andato/a? (Куда ты ходил/ездил?). Время действия указывают словами ieri (вчера), ieri sera (вчера вечером), stamattina (сегодня утром), sabato scorso (в прошлую субботу), la settimana scorsa (на прошлой неделе), l'anno scorso (в прошлом году), due giorni fa (два дня назад). Чтобы пожаловаться на плохой день, скажите Che giornataccia!: суффикс -accia придаёт слову отрицательный оттенок.",
+        "es": "Para preguntar por hechos pasados se usa Cos'è successo?, Che cosa hai fatto ieri? o Dove sei andato/a? Para situar la acción en el tiempo: ieri (ayer), ieri sera (anoche), stamattina (esta mañana), sabato scorso (el sábado pasado), la settimana scorsa (la semana pasada), l'anno scorso (el año pasado), due giorni fa (hace dos días). Para quejarte de un mal día di Che giornataccia!: la terminación -accia da a la palabra un sentido negativo."
+      },
+      "examples": [
+        {
+          "it": "– Che c'è, non ti senti bene? – Ho avuto una giornataccia!",
+          "en": "– What's up, aren't you feeling well? – I've had an awful day!",
+          "ru": "– Что с тобой, тебе нехорошо? – У меня был ужасный день!",
+          "es": "– ¿Qué pasa, no te encuentras bien? – ¡He tenido un día horrible!"
+        },
+        {
+          "it": "– Cos'è successo? – Ho avuto un incidente con la macchina.",
+          "en": "– What happened? – I had an accident with the car.",
+          "ru": "– Что случилось? – Я попал в аварию на машине.",
+          "es": "– ¿Qué ha pasado? – He tenido un accidente con el coche."
+        },
+        {
+          "it": "Sabato scorso siamo andati a sciare.",
+          "en": "Last Saturday we went skiing.",
+          "ru": "В прошлую субботу мы ездили кататься на лыжах.",
+          "es": "El sábado pasado fuimos a esquiar."
+        },
+        {
+          "it": "Due giorni fa ho portato la macchina dal meccanico.",
+          "en": "Two days ago I took the car to the mechanic.",
+          "ru": "Два дня назад я отвёз машину к механику.",
+          "es": "Hace dos días llevé el coche al mecánico."
+        },
+        {
+          "it": "Che cosa hai fatto la settimana scorsa?",
+          "en": "What did you do last week?",
+          "ru": "Что ты делал на прошлой неделе?",
+          "es": "¿Qué hiciste la semana pasada?"
+        }
+      ]
+    },
+    {
+      "id": "A1-L11-2-R07",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "More means of transport and useful words",
+        "ru": "Ещё о транспорте: полезные слова",
+        "es": "Más medios de transporte y palabras útiles"
+      },
+      "description": {
+        "en": "On water you travel in nave (ship), in traghetto (ferry) or, in Venice, in vaporetto; in the air, in aereo or in elicottero. The metro runs sottoterra (underground), while trams and buses run in superficie (above ground). Don't mix up a piedi (on foot) and in piedi (standing). Two useful expressions: portare la macchina dal meccanico (take the car to the mechanic) and è gratis (it's free).",
+        "ru": "По воде путешествуют in nave (на корабле), in traghetto (на пароме) или, в Венеции, in vaporetto; по воздуху — in aereo или in elicottero (на вертолёте). Метро ходит sottoterra (под землёй), а трамваи и автобусы — in superficie (по поверхности). Не путайте a piedi (пешком) и in piedi (стоя). Два полезных выражения: portare la macchina dal meccanico (отвезти машину к механику) и è gratis (это бесплатно).",
+        "es": "Por el agua se viaja in nave (en barco), in traghetto (en ferri) o, en Venecia, in vaporetto; por el aire, in aereo o in elicottero. El metro va sottoterra (bajo tierra), mientras que el tranvía y el autobús van in superficie (en superficie). No confundas a piedi (a pie) con in piedi (de pie). Dos expresiones útiles: portare la macchina dal meccanico (llevar el coche al mecánico) y è gratis (es gratis)."
+      },
+      "examples": [
+        {
+          "it": "Per andare in Sardegna prendiamo il traghetto.",
+          "en": "To go to Sardinia we take the ferry.",
+          "ru": "Чтобы попасть на Сардинию, мы садимся на паром.",
+          "es": "Para ir a Cerdeña cogemos el ferri."
+        },
+        {
+          "it": "La metro va sottoterra, il tram in superficie.",
+          "en": "The metro runs underground, the tram above ground.",
+          "ru": "Метро ходит под землёй, а трамвай — по поверхности.",
+          "es": "El metro va bajo tierra; el tranvía, en superficie."
+        },
+        {
+          "it": "Vado al lavoro a piedi, ma in metro sto sempre in piedi.",
+          "en": "I walk to work, but on the metro I'm always standing.",
+          "ru": "На работу я хожу пешком, а в метро всегда стою.",
+          "es": "Voy al trabajo a pie, pero en el metro siempre voy de pie."
+        },
+        {
+          "it": "Domani porto la macchina dal meccanico.",
+          "en": "Tomorrow I'm taking the car to the mechanic.",
+          "ru": "Завтра я отвезу машину к механику.",
+          "es": "Mañana llevo el coche al mecánico."
+        },
+        {
+          "it": "Per i bambini il biglietto è gratis.",
+          "en": "The ticket is free for children.",
+          "ru": "Для детей билет бесплатный.",
+          "es": "Para los niños el billete es gratis."
+        },
+        {
+          "it": "Le macchine inquinano molto.",
+          "en": "Cars pollute a lot.",
+          "ru": "Машины сильно загрязняют воздух.",
+          "es": "Los coches contaminan mucho."
+        }
+      ]
+    },
+    {
+      "id": "A1-L11-2-R08",
+      "category": {
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
+      },
+      "rule": {
+        "en": "Travelling in Italy: stations, islands and Venice",
+        "ru": "Путешествия по Италии: вокзалы, острова и Венеция",
+        "es": "Viajar por Italia: estaciones, islas y Venecia"
+      },
+      "description": {
+        "en": "In Italian cities the railway station is usually in the centre, so the train is a practical way to go from one city to another; Roma Termini is Rome's main station. To reach Sardinia you take a plane or a ferry. In Venice there are no buses on roads: the vaporetti, water buses, carry people along the canals.",
+        "ru": "В итальянских городах железнодорожный вокзал обычно находится в центре, поэтому между городами удобно ездить на поезде; главный вокзал Рима — Рома Термини. На Сардинию добираются самолётом или паромом. В Венеции нет автобусов на улицах: людей по каналам возят вапоретто — водные автобусы.",
+        "es": "En las ciudades italianas la estación de tren suele estar en el centro, por eso el tren es una forma práctica de ir de una ciudad a otra; Roma Termini es la estación principal de Roma. Para llegar a Cerdeña se coge el avión o el ferri. En Venecia no hay autobuses por las calles: los vaporetti, autobuses acuáticos, llevan a la gente por los canales."
+      },
+      "examples": [
+        {
+          "it": "Siamo arrivati a Roma Termini e siamo andati in albergo a piedi.",
+          "en": "We arrived at Roma Termini and walked to the hotel.",
+          "ru": "Мы приехали на вокзал Рома Термини и пешком дошли до гостиницы.",
+          "es": "Llegamos a Roma Termini y fuimos al hotel a pie."
+        },
+        {
+          "it": "Per andare in Sardegna abbiamo preso il traghetto da Livorno.",
+          "en": "To go to Sardinia we took the ferry from Livorno.",
+          "ru": "На Сардинию мы плыли на пароме из Ливорно.",
+          "es": "Para ir a Cerdeña cogimos el ferri en Livorno."
+        },
+        {
+          "it": "A Venezia ho preso il vaporetto sul Canal Grande.",
+          "en": "In Venice I took the vaporetto on the Grand Canal.",
+          "ru": "В Венеции я прокатился на вапоретто по Большому каналу.",
+          "es": "En Venecia cogí el vaporetto en el Gran Canal."
+        },
+        {
+          "it": "Il treno è comodo: la stazione è in centro.",
+          "en": "The train is convenient: the station is in the centre.",
+          "ru": "Поезд — это удобно: вокзал в центре.",
+          "es": "El tren es cómodo: la estación está en el centro."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L11-2-P01",
+      "it": "Ma va!",
+      "en": "Come off it! / No way!",
+      "ru": "Да ладно!",
+      "es": "¡Anda ya!",
+      "function": {
+        "en": "expressing surprise or disbelief",
+        "ru": "выразить удивление или недоверие",
+        "es": "expresar sorpresa o incredulidad"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L11-2-P02",
+      "it": "Ma sei matto?!",
+      "en": "Are you crazy?!",
+      "ru": "Ты с ума сошёл?!",
+      "es": "¿Estás loco?",
+      "function": {
+        "en": "expressing surprise at something crazy",
+        "ru": "удивиться чему-то безумному",
+        "es": "sorprenderse ante una locura"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L11-2-P03",
+      "it": "Davvero?!",
+      "en": "Really?!",
+      "ru": "Правда?!",
+      "es": "¿De verdad?",
+      "function": {
+        "en": "expressing surprise",
+        "ru": "выразить удивление",
+        "es": "expresar sorpresa"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L11-2-P04",
+      "it": "Ma dai!",
+      "en": "No way! / You're kidding!",
+      "ru": "Да ты что!",
+      "es": "¡No me digas!",
+      "function": {
+        "en": "expressing surprise",
+        "ru": "выразить удивление",
+        "es": "expresar sorpresa"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L11-2-P05",
+      "it": "Caspita!",
+      "en": "Wow!",
+      "ru": "Ничего себе!",
+      "es": "¡Caramba!",
+      "function": {
+        "en": "expressing amazement",
+        "ru": "выразить восхищение или изумление",
+        "es": "expresar asombro"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L11-2-P06",
+      "it": "Sul serio?!",
+      "en": "Seriously?!",
+      "ru": "Серьёзно?!",
+      "es": "¿En serio?",
+      "function": {
+        "en": "expressing surprise",
+        "ru": "выразить удивление",
+        "es": "expresar sorpresa"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L11-2-P07",
+      "it": "Veramente?!",
+      "en": "Really?!",
+      "ru": "В самом деле?!",
+      "es": "¿De veras?",
+      "function": {
+        "en": "expressing surprise",
+        "ru": "выразить удивление",
+        "es": "expresar sorpresa"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L11-2-P08",
+      "it": "Incredibile!",
+      "en": "Incredible!",
+      "ru": "Невероятно!",
+      "es": "¡Increíble!",
+      "function": {
+        "en": "expressing surprise",
+        "ru": "выразить удивление",
+        "es": "expresar sorpresa"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L11-2-P09",
+      "it": "Sai, a settembre c'è un concerto all'Arena di Verona!",
+      "en": "You know, there's a concert at the Verona Arena in September!",
+      "ru": "Знаешь, в сентябре на Арене в Вероне будет концерт!",
+      "es": "¿Sabes? ¡En septiembre hay un concierto en la Arena de Verona!",
+      "function": {
+        "en": "announcing news",
+        "ru": "сообщить новость",
+        "es": "dar una noticia"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L11-2-P10",
+      "it": "Cos'è successo?",
+      "en": "What happened?",
+      "ru": "Что случилось?",
+      "es": "¿Qué ha pasado?",
+      "function": {
+        "en": "asking what happened",
+        "ru": "спросить, что случилось",
+        "es": "preguntar qué ha pasado"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L11-2-P11",
+      "it": "Ho avuto un incidente.",
+      "en": "I had an accident.",
+      "ru": "Я попал в аварию.",
+      "es": "He tenido un accidente.",
+      "function": {
+        "en": "reporting an accident",
+        "ru": "сообщить об аварии",
+        "es": "contar que has tenido un accidente"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L11-2-P12",
+      "it": "Che c'è, non ti senti bene?",
+      "en": "What's up, aren't you feeling well?",
+      "ru": "Что с тобой, тебе нехорошо?",
+      "es": "¿Qué pasa, no te encuentras bien?",
+      "function": {
+        "en": "asking if someone is unwell",
+        "ru": "спросить, хорошо ли человек себя чувствует",
+        "es": "preguntar si alguien se encuentra mal"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L11-2-P13",
+      "it": "Che giornataccia!",
+      "en": "What an awful day!",
+      "ru": "Ну и денёк!",
+      "es": "¡Qué día más horrible!",
+      "function": {
+        "en": "complaining about a bad day",
+        "ru": "пожаловаться на плохой день",
+        "es": "quejarse de un mal día"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L11-2-P14",
+      "it": "Che cosa hai fatto ieri sera?",
+      "en": "What did you do last night?",
+      "ru": "Что ты делал вчера вечером?",
+      "es": "¿Qué hiciste anoche?",
+      "function": {
+        "en": "asking about the past",
+        "ru": "спросить о прошлом",
+        "es": "preguntar por el pasado"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L11-2-P15",
+      "it": "Dove sei andata in vacanza?",
+      "en": "Where did you go on holiday?",
+      "ru": "Куда ты ездила в отпуск?",
+      "es": "¿Adónde fuiste de vacaciones?",
+      "function": {
+        "en": "asking about a past holiday (to a woman)",
+        "ru": "спросить об отпуске (женщину)",
+        "es": "preguntar por unas vacaciones pasadas (a una mujer)"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L11-2-P16",
+      "it": "Ieri ho portato la macchina dal meccanico.",
+      "en": "Yesterday I took the car to the mechanic.",
+      "ru": "Вчера я отвёз машину к механику.",
+      "es": "Ayer llevé el coche al mecánico.",
+      "function": {
+        "en": "talking about a past errand",
+        "ru": "рассказать о деле, сделанном в прошлом",
+        "es": "contar un recado del pasado"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L11-2-P17",
+      "it": "Il controllo è gratis.",
+      "en": "The check-up is free.",
+      "ru": "Проверка бесплатная.",
+      "es": "La revisión es gratis.",
+      "function": {
+        "en": "saying something costs nothing",
+        "ru": "сказать, что что-то бесплатно",
+        "es": "decir que algo no cuesta nada"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L11-2-P18",
+      "it": "Come passa il tempo!",
+      "en": "How time flies!",
+      "ru": "Как летит время!",
+      "es": "¡Cómo pasa el tiempo!",
+      "function": {
+        "en": "remarking how time flies",
+        "ru": "заметить, как быстро летит время",
+        "es": "comentar lo rápido que pasa el tiempo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L11-2-P19",
+      "it": "Può ripetere, per favore?",
+      "en": "Could you repeat that, please?",
+      "ru": "Повторите, пожалуйста.",
+      "es": "¿Puede repetir, por favor?",
+      "function": {
+        "en": "asking someone to repeat (formal)",
+        "ru": "попросить повторить (на «вы»)",
+        "es": "pedir que alguien repita (formal)"
+      },
+      "register": "formal"
+    }
+  ],
+  "classroom_instructions": [
+    {
+      "it": "Indovina le parole.",
+      "en": "Guess the words.",
+      "ru": "Угадайте слова.",
+      "es": "Adivinad las palabras."
+    },
+    {
+      "it": "Ascolta e rispondi.",
+      "en": "Listen and answer.",
+      "ru": "Послушайте и ответьте.",
+      "es": "Escuchad y responded."
+    },
+    {
+      "it": "Riascolta e metti in ordine le vignette.",
+      "en": "Listen again and put the pictures in order.",
+      "ru": "Послушайте ещё раз и расставьте картинки по порядку.",
+      "es": "Volved a escuchar y ordenad las viñetas."
+    },
+    {
+      "it": "Completa.",
+      "en": "Complete.",
+      "ru": "Дополните.",
+      "es": "Completad."
+    },
+    {
+      "it": "Lavorate in coppia.",
+      "en": "Work in pairs.",
+      "ru": "Работайте в парах.",
+      "es": "Trabajad en parejas."
+    },
+    {
+      "it": "Poi i ruoli cambiano.",
+      "en": "Then swap roles.",
+      "ru": "Потом поменяйтесь ролями.",
+      "es": "Después, cambiad los papeles."
+    },
+    {
+      "it": "Abbina.",
+      "en": "Match.",
+      "ru": "Соотнесите.",
+      "es": "Relacionad."
+    },
+    {
+      "it": "Ordina i verbi della lista.",
+      "en": "Sort the verbs in the list.",
+      "ru": "Распределите глаголы из списка.",
+      "es": "Clasificad los verbos de la lista."
+    },
+    {
+      "it": "Completa i dialoghi con i verbi. Abbina alle immagini.",
+      "en": "Complete the dialogues with the verbs. Match them to the pictures.",
+      "ru": "Дополните диалоги глаголами. Соотнесите их с картинками.",
+      "es": "Completad los diálogos con los verbos. Relacionadlos con las imágenes."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "D-A1L11-2-01",
+      "title": "Che giornataccia!",
+      "register": "informal",
+      "context": {
+        "en": "In the evening Massimo phones his friend Alice. She tells him about her awful day: her car broke down and she got lost on the bus.",
+        "ru": "Вечером Массимо звонит подруге Аличе. Она рассказывает ему о своём ужасном дне: сломалась машина, а потом она заблудилась на автобусе.",
+        "es": "Por la tarde Massimo llama a su amiga Alice. Ella le cuenta su día horrible: se le estropeó el coche y luego se equivocó de autobús."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Alice",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Massimo",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "B",
+          "it": "Pronto, Alice? Che c'è, non ti senti bene? Hai una voce strana.",
+          "en": "Hello, Alice? What's up, aren't you feeling well? Your voice sounds strange.",
+          "ru": "Алло, Аличе? Что с тобой, тебе нехорошо? У тебя странный голос.",
+          "es": "¿Hola, Alice? ¿Qué pasa, no te encuentras bien? Tienes una voz rara."
+        },
+        {
+          "speaker": "A",
+          "it": "Sto bene, sono solo stanca. Ho avuto una giornataccia!",
+          "en": "I'm fine, I'm just tired. I've had an awful day!",
+          "ru": "Всё нормально, я просто устала. У меня был ужасный день!",
+          "es": "Estoy bien, solo cansada. ¡He tenido un día horrible!"
+        },
+        {
+          "speaker": "B",
+          "it": "Davvero? Cos'è successo?",
+          "en": "Really? What happened?",
+          "ru": "Правда? Что случилось?",
+          "es": "¿De verdad? ¿Qué ha pasado?"
+        },
+        {
+          "speaker": "A",
+          "it": "Stamattina la mia macchina non è partita. Allora ho chiamato il meccanico.",
+          "en": "This morning my car didn't start. So I called the mechanic.",
+          "ru": "Сегодня утром у меня не завелась машина. Тогда я позвонила механику.",
+          "es": "Esta mañana mi coche no ha arrancado. Así que he llamado al mecánico."
+        },
+        {
+          "speaker": "B",
+          "it": "E poi?",
+          "en": "And then?",
+          "ru": "И что дальше?",
+          "es": "¿Y luego?"
+        },
+        {
+          "speaker": "A",
+          "it": "Il meccanico è venuto e ha portato la macchina in officina. Io ho preso l'autobus, ma ho sbagliato autobus!",
+          "en": "The mechanic came and took the car to the garage. I took the bus, but I got the wrong bus!",
+          "ru": "Механик приехал и забрал машину в мастерскую. А я поехала на автобусе, но села не на тот!",
+          "es": "El mecánico ha venido y se ha llevado el coche al taller. Yo he cogido el autobús, ¡pero me he equivocado de autobús!"
+        },
+        {
+          "speaker": "B",
+          "it": "Ma dai! E dove sei arrivata?",
+          "en": "No way! And where did you end up?",
+          "ru": "Да ты что! И куда ты приехала?",
+          "es": "¡No me digas! ¿Y adónde has llegado?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sono scesa al capolinea, in periferia, lontano dall'ufficio. Ho preso un taxi: trenta euro!",
+          "en": "I got off at the terminus, in the suburbs, far from the office. I took a taxi: thirty euros!",
+          "ru": "Вышла на конечной, на окраине, далеко от офиса. Взяла такси: тридцать евро!",
+          "es": "Me he bajado en la última parada, en las afueras, lejos de la oficina. He cogido un taxi: ¡treinta euros!"
+        },
+        {
+          "speaker": "B",
+          "it": "Caspita! E sei arrivata in tempo?",
+          "en": "Wow! And did you get there on time?",
+          "ru": "Ничего себе! И ты успела вовремя?",
+          "es": "¡Caramba! ¿Y has llegado a tiempo?"
+        },
+        {
+          "speaker": "A",
+          "it": "No, sono arrivata alle dieci e mezza. Il capo non ha detto niente, ma che faccia!",
+          "en": "No, I got there at half past ten. The boss didn't say anything, but what a look!",
+          "ru": "Нет, я пришла в половине одиннадцатого. Начальник ничего не сказал, но с каким лицом!",
+          "es": "No, he llegado a las diez y media. El jefe no ha dicho nada, ¡pero qué cara ha puesto!"
+        },
+        {
+          "speaker": "B",
+          "it": "Povera Alice! E la macchina?",
+          "en": "Poor Alice! And the car?",
+          "ru": "Бедная Аличе! А машина?",
+          "es": "¡Pobre Alice! ¿Y el coche?"
+        },
+        {
+          "speaker": "A",
+          "it": "Stasera il meccanico ha telefonato: è tutto a posto. E il controllo è gratis!",
+          "en": "This evening the mechanic phoned: everything's fine. And the check-up is free!",
+          "ru": "Сегодня вечером звонил механик: всё в порядке. И проверка бесплатная!",
+          "es": "Esta tarde ha llamado el mecánico: todo está bien. ¡Y la revisión es gratis!"
+        },
+        {
+          "speaker": "B",
+          "it": "Meno male! Senti, domani sera ti porto a mangiare una pizza. Così dimentichi la giornataccia!",
+          "en": "Thank goodness! Listen, tomorrow evening I'll take you out for a pizza. That way you'll forget your awful day!",
+          "ru": "Слава богу! Слушай, завтра вечером я веду тебя есть пиццу. Забудешь этот ужасный день!",
+          "es": "¡Menos mal! Oye, mañana por la noche te llevo a comer una pizza. ¡Así te olvidas del día horrible!"
+        },
+        {
+          "speaker": "A",
+          "it": "Grazie, Massimo, sei un vero amico!",
+          "en": "Thanks, Massimo, you're a true friend!",
+          "ru": "Спасибо, Массимо, ты настоящий друг!",
+          "es": "¡Gracias, Massimo, eres un verdadero amigo!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask your friend what happened.",
+            "ru": "Спросите друга, что случилось.",
+            "es": "Pregunta a tu amigo qué ha pasado."
+          },
+          "expected_it": "Cos'è successo?",
+          "accepted_it": [
+            "Cos'è successo?",
+            "Che cosa è successo?",
+            "Che cos'è successo?",
+            "Ma cos'è successo?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that you've had an awful day.",
+            "ru": "Скажите, что у вас был ужасный день.",
+            "es": "Di que has tenido un día horrible."
+          },
+          "expected_it": "Ho avuto una giornataccia!",
+          "accepted_it": [
+            "Ho avuto una giornataccia!",
+            "Ho avuto una giornataccia.",
+            "Oggi ho avuto una giornataccia!"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say (as a woman) that you got off at the terminus.",
+            "ru": "Скажите (от лица женщины), что вышли на конечной.",
+            "es": "Di (como mujer) que te has bajado en la última parada."
+          },
+          "expected_it": "Sono scesa al capolinea.",
+          "accepted_it": [
+            "Sono scesa al capolinea.",
+            "Io sono scesa al capolinea."
+          ]
+        },
+        {
+          "cue": {
+            "en": "React with surprise to your friend's news.",
+            "ru": "Удивитесь новости друга.",
+            "es": "Reacciona con sorpresa a la noticia de tu amigo."
+          },
+          "expected_it": "Ma dai!",
+          "accepted_it": [
+            "Ma dai!",
+            "Davvero?!",
+            "Caspita!",
+            "Sul serio?!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L11-2-02",
+      "title": "Sul serio?!",
+      "register": "informal",
+      "context": {
+        "en": "On Monday morning Anna and Gianni meet in a café and tell each other about their weekends. Each piece of news is more surprising than the last.",
+        "ru": "В понедельник утром Анна и Джанни встречаются в кафе и рассказывают друг другу о выходных. Каждая новость удивительнее предыдущей.",
+        "es": "El lunes por la mañana Anna y Gianni se encuentran en un bar y se cuentan su fin de semana. Cada noticia es más sorprendente que la anterior."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Anna",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Gianni",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "B",
+          "it": "Ciao, Anna! Com'è andato il weekend?",
+          "en": "Hi, Anna! How did the weekend go?",
+          "ru": "Привет, Анна! Как прошли выходные?",
+          "es": "¡Hola, Anna! ¿Qué tal el fin de semana?"
+        },
+        {
+          "speaker": "A",
+          "it": "Benissimo! Sai, sabato sono andata a Verona in moto.",
+          "en": "Great! You know, on Saturday I went to Verona by motorbike.",
+          "ru": "Отлично! Знаешь, в субботу я ездила в Верону на мотоцикле.",
+          "es": "¡Genial! ¿Sabes? El sábado fui a Verona en moto."
+        },
+        {
+          "speaker": "B",
+          "it": "In moto?! Sul serio?",
+          "en": "By motorbike?! Seriously?",
+          "ru": "На мотоцикле?! Серьёзно?",
+          "es": "¿En moto? ¿En serio?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, con mio fratello. Abbiamo visto l'Arena e abbiamo mangiato in una trattoria buonissima.",
+          "en": "Yes, with my brother. We saw the Arena and ate at a really good trattoria.",
+          "ru": "Да, с братом. Мы посмотрели Арену и поели в очень хорошей траттории.",
+          "es": "Sí, con mi hermano. Vimos la Arena y comimos en una trattoria buenísima."
+        },
+        {
+          "speaker": "B",
+          "it": "Caspita! E il viaggio?",
+          "en": "Wow! And the journey?",
+          "ru": "Ничего себе! А как дорога?",
+          "es": "¡Caramba! ¿Y el viaje?"
+        },
+        {
+          "speaker": "A",
+          "it": "Un po' scomodo, ma veloce. E tu, che cosa hai fatto?",
+          "en": "A bit uncomfortable, but fast. And you, what did you do?",
+          "ru": "Немного неудобно, зато быстро. А ты что делал?",
+          "es": "Un poco incómodo, pero rápido. ¿Y tú qué hiciste?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sabato sono rimasto a casa. Ho letto un libro e ho dormito tanto.",
+          "en": "On Saturday I stayed at home. I read a book and slept a lot.",
+          "ru": "В субботу я сидел дома. Читал книгу и много спал.",
+          "es": "El sábado me quedé en casa. Leí un libro y dormí mucho."
+        },
+        {
+          "speaker": "A",
+          "it": "Che noia!",
+          "en": "How boring!",
+          "ru": "Скукотища!",
+          "es": "¡Qué aburrimiento!"
+        },
+        {
+          "speaker": "B",
+          "it": "Aspetta... Domenica ho fatto una cosa incredibile: sono andato a Venezia in elicottero!",
+          "en": "Wait... On Sunday I did something incredible: I went to Venice by helicopter!",
+          "ru": "Подожди... В воскресенье я сделал кое-что невероятное: слетал в Венецию на вертолёте!",
+          "es": "Espera... El domingo hice algo increíble: ¡fui a Venecia en helicóptero!"
+        },
+        {
+          "speaker": "A",
+          "it": "Ma va! In elicottero?! Ma sei matto?",
+          "en": "Come off it! By helicopter?! Are you crazy?",
+          "ru": "Да ладно! На вертолёте?! Ты с ума сошёл?",
+          "es": "¡Anda ya! ¿En helicóptero? ¿Estás loco?"
+        },
+        {
+          "speaker": "B",
+          "it": "È stato un regalo di compleanno di mia moglie: venti minuti sopra la laguna.",
+          "en": "It was a birthday present from my wife: twenty minutes over the lagoon.",
+          "ru": "Это был подарок жены на день рождения: двадцать минут над лагуной.",
+          "es": "Fue un regalo de cumpleaños de mi mujer: veinte minutos sobre la laguna."
+        },
+        {
+          "speaker": "A",
+          "it": "Incredibile! E ti è piaciuto?",
+          "en": "Incredible! And did you like it?",
+          "ru": "Невероятно! И тебе понравилось?",
+          "es": "¡Increíble! ¿Y te gustó?"
+        },
+        {
+          "speaker": "B",
+          "it": "Moltissimo! Ma poi siamo tornati a casa in treno, come tutti.",
+          "en": "Very much! But then we came home by train, like everyone else.",
+          "ru": "Очень! Но домой мы потом вернулись на поезде, как все.",
+          "es": "¡Muchísimo! Pero luego volvimos a casa en tren, como todo el mundo."
+        },
+        {
+          "speaker": "A",
+          "it": "Ah ah! Il weekend più strano dell'anno!",
+          "en": "Ha ha! The strangest weekend of the year!",
+          "ru": "Ха-ха! Самые странные выходные года!",
+          "es": "¡Ja, ja! ¡El fin de semana más raro del año!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask a friend how the weekend went.",
+            "ru": "Спросите друга, как прошли выходные.",
+            "es": "Pregunta a un amigo qué tal el fin de semana."
+          },
+          "expected_it": "Com'è andato il weekend?",
+          "accepted_it": [
+            "Com'è andato il weekend?",
+            "Come è andato il weekend?",
+            "Com'è andato il fine settimana?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say (as a man) that you stayed at home and read a book.",
+            "ru": "Скажите (от лица мужчины), что сидели дома и читали книгу.",
+            "es": "Di (como hombre) que te quedaste en casa y leíste un libro."
+          },
+          "expected_it": "Sono rimasto a casa e ho letto un libro.",
+          "accepted_it": [
+            "Sono rimasto a casa e ho letto un libro.",
+            "Io sono rimasto a casa e ho letto un libro.",
+            "Sono rimasto a casa, ho letto un libro."
+          ]
+        },
+        {
+          "cue": {
+            "en": "React informally to some surprising news.",
+            "ru": "Неформально отреагируйте на удивительную новость.",
+            "es": "Reacciona de manera informal a una noticia sorprendente."
+          },
+          "expected_it": "Sul serio?!",
+          "accepted_it": [
+            "Sul serio?!",
+            "Ma dai!",
+            "Ma va!",
+            "Davvero?!",
+            "Incredibile!"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask your friend if he liked it.",
+            "ru": "Спросите друга, понравилось ли ему.",
+            "es": "Pregunta a tu amigo si le gustó."
+          },
+          "expected_it": "Ti è piaciuto?",
+          "accepted_it": [
+            "Ti è piaciuto?",
+            "E ti è piaciuto?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L11-2-03",
+      "title": "Bentornata dalla Sardegna!",
+      "register": "informal",
+      "context": {
+        "en": "Carla has just come back from a holiday in Sardinia. Her friend Bruno asks her how she travelled and what she did, and tells her about his August.",
+        "ru": "Карла только что вернулась из отпуска на Сардинии. Её друг Бруно расспрашивает, как она добиралась и что делала, и рассказывает о своём августе.",
+        "es": "Carla acaba de volver de unas vacaciones en Cerdeña. Su amigo Bruno le pregunta cómo viajó y qué hizo, y le cuenta su agosto."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Carla",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Bruno",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "B",
+          "it": "Carla, bentornata! Quando sei tornata dalla Sardegna?",
+          "en": "Carla, welcome back! When did you get back from Sardinia?",
+          "ru": "Карла, с возвращением! Когда ты вернулась с Сардинии?",
+          "es": "¡Carla, bienvenida! ¿Cuándo volviste de Cerdeña?"
+        },
+        {
+          "speaker": "A",
+          "it": "Ieri mattina. Siamo arrivati a Livorno con il traghetto alle sette.",
+          "en": "Yesterday morning. We arrived in Livorno on the ferry at seven.",
+          "ru": "Вчера утром. Мы прибыли в Ливорно на пароме в семь часов.",
+          "es": "Ayer por la mañana. Llegamos a Livorno en ferri a las siete."
+        },
+        {
+          "speaker": "B",
+          "it": "Con il traghetto? Non avete preso l'aereo?",
+          "en": "By ferry? Didn't you take the plane?",
+          "ru": "На пароме? Вы не полетели на самолёте?",
+          "es": "¿En ferri? ¿No cogisteis el avión?"
+        },
+        {
+          "speaker": "A",
+          "it": "No, abbiamo portato la macchina. Siamo partiti la sera e abbiamo dormito sul traghetto.",
+          "en": "No, we took the car. We left in the evening and slept on the ferry.",
+          "ru": "Нет, мы взяли с собой машину. Отправились вечером и спали на пароме.",
+          "es": "No, nos llevamos el coche. Salimos por la noche y dormimos en el ferri."
+        },
+        {
+          "speaker": "B",
+          "it": "E in Sardegna dove siete stati?",
+          "en": "And where did you stay in Sardinia?",
+          "ru": "А где вы были на Сардинии?",
+          "es": "¿Y dónde estuvisteis en Cerdeña?"
+        },
+        {
+          "speaker": "A",
+          "it": "Siamo stati una settimana in campeggio vicino a Cagliari. Abbiamo fatto il bagno ogni giorno!",
+          "en": "We spent a week at a campsite near Cagliari. We went swimming every day!",
+          "ru": "Мы провели неделю в кемпинге недалеко от Кальяри. Купались каждый день!",
+          "es": "Estuvimos una semana en un camping cerca de Cagliari. ¡Nos bañamos todos los días!"
+        },
+        {
+          "speaker": "B",
+          "it": "Che bello! Ti è piaciuta la Sardegna?",
+          "en": "How lovely! Did you like Sardinia?",
+          "ru": "Как здорово! Тебе понравилась Сардиния?",
+          "es": "¡Qué bonito! ¿Te gustó Cerdeña?"
+        },
+        {
+          "speaker": "A",
+          "it": "Moltissimo! Il mare è incredibile. E tu, che cosa hai fatto ad agosto?",
+          "en": "Very much! The sea is incredible. And you, what did you do in August?",
+          "ru": "Очень! Море там невероятное. А ты что делал в августе?",
+          "es": "¡Muchísimo! El mar es increíble. ¿Y tú qué hiciste en agosto?"
+        },
+        {
+          "speaker": "B",
+          "it": "Io sono rimasto in città. Ho lavorato, ho visto tanti film e ho letto due libri.",
+          "en": "I stayed in town. I worked, watched lots of films and read two books.",
+          "ru": "Я остался в городе. Работал, посмотрел кучу фильмов и прочитал две книги.",
+          "es": "Yo me quedé en la ciudad. Trabajé, vi muchas películas y leí dos libros."
+        },
+        {
+          "speaker": "A",
+          "it": "E non sei andato via neanche un weekend?",
+          "en": "And you didn't go away even for one weekend?",
+          "ru": "И ни на одни выходные никуда не уехал?",
+          "es": "¿Y no te fuiste ni un fin de semana?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, a Ferragosto sono andato in montagna con mio fratello. Abbiamo dormito in un ostello.",
+          "en": "Yes, at Ferragosto I went to the mountains with my brother. We slept in a hostel.",
+          "ru": "Уехал: на Феррагосто съездил с братом в горы. Мы ночевали в хостеле.",
+          "es": "Sí, en Ferragosto fui a la montaña con mi hermano. Dormimos en un albergue."
+        },
+        {
+          "speaker": "A",
+          "it": "E vi è piaciuto?",
+          "en": "And did you like it?",
+          "ru": "И вам понравилось?",
+          "es": "¿Y os gustó?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, ma abbiamo dormito poco: in dieci nella stessa camera!",
+          "en": "Yes, but we didn't sleep much: ten of us in the same room!",
+          "ru": "Да, но спали мы мало: десять человек в одной комнате!",
+          "es": "Sí, pero dormimos poco: ¡diez personas en la misma habitación!"
+        },
+        {
+          "speaker": "A",
+          "it": "Ah ah! Allora la prossima volta venite in campeggio con noi!",
+          "en": "Ha ha! Then next time come camping with us!",
+          "ru": "Ха-ха! Тогда в следующий раз поезжайте с нами в кемпинг!",
+          "es": "¡Ja, ja! ¡Pues la próxima vez venid de camping con nosotros!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask your friend Carla when she came back from Sardinia.",
+            "ru": "Спросите подругу Карлу, когда она вернулась с Сардинии.",
+            "es": "Pregunta a tu amiga Carla cuándo volvió de Cerdeña."
+          },
+          "expected_it": "Quando sei tornata dalla Sardegna?",
+          "accepted_it": [
+            "Quando sei tornata dalla Sardegna?",
+            "Carla, quando sei tornata dalla Sardegna?",
+            "Quando sei tornata?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that you and your family left in the evening and slept on the ferry.",
+            "ru": "Скажите, что вы с семьёй отправились вечером и спали на пароме.",
+            "es": "Di que tú y tu familia salisteis por la noche y dormisteis en el ferri."
+          },
+          "expected_it": "Siamo partiti la sera e abbiamo dormito sul traghetto.",
+          "accepted_it": [
+            "Siamo partiti la sera e abbiamo dormito sul traghetto.",
+            "Siamo partiti di sera e abbiamo dormito sul traghetto.",
+            "Siamo partiti la sera e abbiamo dormito in traghetto."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask her if she liked Sardinia.",
+            "ru": "Спросите её, понравилась ли ей Сардиния.",
+            "es": "Pregúntale si le gustó Cerdeña."
+          },
+          "expected_it": "Ti è piaciuta la Sardegna?",
+          "accepted_it": [
+            "Ti è piaciuta la Sardegna?",
+            "La Sardegna ti è piaciuta?",
+            "Ti è piaciuta?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say (as a man) that you stayed in town and worked.",
+            "ru": "Скажите (от лица мужчины), что остались в городе и работали.",
+            "es": "Di (como hombre) que te quedaste en la ciudad y trabajaste."
+          },
+          "expected_it": "Sono rimasto in città e ho lavorato.",
+          "accepted_it": [
+            "Sono rimasto in città e ho lavorato.",
+            "Io sono rimasto in città e ho lavorato.",
+            "Sono rimasto in città, ho lavorato."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L11-2-01",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completa con il passato prossimo.",
+        "en": "Complete with the passato prossimo.",
+        "ru": "Поставьте глаголы в passato prossimo.",
+        "es": "Completad con el passato prossimo."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Ieri io ___ (mangiare) una pizza con gli amici.",
+          "answer_it": "ho mangiato",
+          "accepted_it": [
+            "ho mangiato"
+          ]
+        },
+        {
+          "prompt_it": "Anna ___ (andare) al mare in treno.",
+          "answer_it": "è andata",
+          "accepted_it": [
+            "è andata"
+          ]
+        },
+        {
+          "prompt_it": "Noi ___ (dormire) in campeggio.",
+          "answer_it": "abbiamo dormito",
+          "accepted_it": [
+            "abbiamo dormito"
+          ]
+        },
+        {
+          "prompt_it": "I ragazzi ___ (partire) alle otto.",
+          "answer_it": "sono partiti",
+          "accepted_it": [
+            "sono partiti"
+          ]
+        },
+        {
+          "prompt_it": "Tu ___ (capire) la lezione?",
+          "answer_it": "hai capito",
+          "accepted_it": [
+            "hai capito"
+          ]
+        },
+        {
+          "prompt_it": "Lucia e Giulia ___ (tornare) ieri sera.",
+          "answer_it": "sono tornate",
+          "accepted_it": [
+            "sono tornate"
+          ]
+        },
+        {
+          "prompt_it": "Voi ___ (conoscere) la nuova insegnante?",
+          "answer_it": "avete conosciuto",
+          "accepted_it": [
+            "avete conosciuto"
+          ]
+        },
+        {
+          "prompt_it": "Marco ___ (uscire) con Paola sabato sera.",
+          "answer_it": "è uscito",
+          "accepted_it": [
+            "è uscito"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L11-2-02",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completa con il participio passato irregolare.",
+        "en": "Complete with the irregular past participle.",
+        "ru": "Вставьте неправильное причастие прошедшего времени.",
+        "es": "Completad con el participio pasado irregular."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Sabato abbiamo ___ (fare) una gita in montagna.",
+          "answer_it": "fatto",
+          "accepted_it": [
+            "fatto"
+          ]
+        },
+        {
+          "prompt_it": "Hai ___ (leggere) il messaggio di Gianni?",
+          "answer_it": "letto",
+          "accepted_it": [
+            "letto"
+          ]
+        },
+        {
+          "prompt_it": "Stamattina ho ___ (prendere) la metro.",
+          "answer_it": "preso",
+          "accepted_it": [
+            "preso"
+          ]
+        },
+        {
+          "prompt_it": "Carla è ___ (rimanere) a casa tutto il giorno.",
+          "answer_it": "rimasta",
+          "accepted_it": [
+            "rimasta"
+          ]
+        },
+        {
+          "prompt_it": "Avete ___ (vedere) la partita ieri sera?",
+          "answer_it": "visto",
+          "accepted_it": [
+            "visto"
+          ]
+        },
+        {
+          "prompt_it": "Ho ___ (bere) due caffè.",
+          "answer_it": "bevuto",
+          "accepted_it": [
+            "bevuto"
+          ]
+        },
+        {
+          "prompt_it": "Che cosa hai ___ (dire)?",
+          "answer_it": "detto",
+          "accepted_it": [
+            "detto"
+          ]
+        },
+        {
+          "prompt_it": "Le mie amiche sono ___ (venire) in bici.",
+          "answer_it": "venute",
+          "accepted_it": [
+            "venute"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L11-2-03",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Scegli la forma giusta.",
+        "en": "Choose the right form.",
+        "ru": "Выберите правильную форму.",
+        "es": "Elegid la forma correcta."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Anna è ___ a Roma in aereo.",
+          "options": [
+            "andato",
+            "andata",
+            "andate"
+          ],
+          "answer_it": "andata"
+        },
+        {
+          "prompt_it": "Ieri sera ___ visto un bel film.",
+          "options": [
+            "ho",
+            "sono",
+            "è"
+          ],
+          "answer_it": "ho"
+        },
+        {
+          "prompt_it": "Le ragazze sono ___ tardi.",
+          "options": [
+            "arrivati",
+            "arrivate",
+            "arrivata"
+          ],
+          "answer_it": "arrivate"
+        },
+        {
+          "prompt_it": "Ti ___ piaciuto il concerto?",
+          "options": [
+            "è",
+            "ha",
+            "hai"
+          ],
+          "answer_it": "è"
+        },
+        {
+          "prompt_it": "Paolo e Marco ___ partiti per la montagna.",
+          "options": [
+            "sono",
+            "hanno",
+            "siamo"
+          ],
+          "answer_it": "sono"
+        },
+        {
+          "prompt_it": "I signori Bianchi hanno ___ Firenze.",
+          "options": [
+            "visitato",
+            "visitati",
+            "visitate"
+          ],
+          "answer_it": "visitato"
+        },
+        {
+          "prompt_it": "Domenica noi ___ rimasti a casa.",
+          "options": [
+            "siamo",
+            "abbiamo",
+            "sono"
+          ],
+          "answer_it": "siamo"
+        },
+        {
+          "prompt_it": "Che cosa è ___?",
+          "options": [
+            "successo",
+            "succeduto",
+            "succeso"
+          ],
+          "answer_it": "successo"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L11-2-04",
+      "type": "match",
+      "instruction": {
+        "it": "Abbina l'infinito al participio passato.",
+        "en": "Match the infinitive to its past participle.",
+        "ru": "Соотнесите инфинитив и причастие прошедшего времени.",
+        "es": "Relacionad el infinitivo con su participio pasado."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "left": "dire",
+          "right": "detto"
+        },
+        {
+          "left": "bere",
+          "right": "bevuto"
+        },
+        {
+          "left": "essere",
+          "right": "stato"
+        },
+        {
+          "left": "fare",
+          "right": "fatto"
+        },
+        {
+          "left": "leggere",
+          "right": "letto"
+        },
+        {
+          "left": "prendere",
+          "right": "preso"
+        },
+        {
+          "left": "vedere",
+          "right": "visto"
+        },
+        {
+          "left": "scrivere",
+          "right": "scritto"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L11-2-05",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traduci in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведите на итальянский.",
+        "es": "Traducid al italiano."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt": {
+            "en": "Yesterday I took the train to Rome.",
+            "ru": "Вчера я поехал на поезде в Рим.",
+            "es": "Ayer cogí el tren para Roma."
+          },
+          "answer_it": "Ieri ho preso il treno per Roma.",
+          "accepted_it": [
+            "Ieri ho preso il treno per Roma.",
+            "Ieri ho preso il treno per andare a Roma.",
+            "Ieri sono andato a Roma in treno.",
+            "Ieri sono andata a Roma in treno."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What happened?",
+            "ru": "Что случилось?",
+            "es": "¿Qué ha pasado?"
+          },
+          "answer_it": "Cos'è successo?",
+          "accepted_it": [
+            "Cos'è successo?",
+            "Che cosa è successo?",
+            "Che cos'è successo?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I had an accident on my bike.",
+            "ru": "Я попал в аварию на велосипеде.",
+            "es": "He tenido un accidente con la bici."
+          },
+          "answer_it": "Ho avuto un incidente con la bici.",
+          "accepted_it": [
+            "Ho avuto un incidente con la bici.",
+            "Ho avuto un incidente in bici.",
+            "Ho avuto un incidente con la bicicletta."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Anna and Carla went to Venice by train.",
+            "ru": "Анна и Карла поехали в Венецию на поезде.",
+            "es": "Anna y Carla fueron a Venecia en tren."
+          },
+          "answer_it": "Anna e Carla sono andate a Venezia in treno.",
+          "accepted_it": [
+            "Anna e Carla sono andate a Venezia in treno.",
+            "Anna e Carla sono andate in treno a Venezia."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Did you like the concert? (informal)",
+            "ru": "Тебе понравился концерт?",
+            "es": "¿Te ha gustado el concierto?"
+          },
+          "answer_it": "Ti è piaciuto il concerto?",
+          "accepted_it": [
+            "Ti è piaciuto il concerto?",
+            "Il concerto ti è piaciuto?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "On Saturday we stayed at home.",
+            "ru": "В субботу мы остались дома.",
+            "es": "El sábado nos quedamos en casa."
+          },
+          "answer_it": "Sabato siamo rimasti a casa.",
+          "accepted_it": [
+            "Sabato siamo rimasti a casa.",
+            "Sabato siamo rimaste a casa.",
+            "Sabato noi siamo rimasti a casa."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I took the car to the mechanic.",
+            "ru": "Я отвёз машину к механику.",
+            "es": "He llevado el coche al mecánico."
+          },
+          "answer_it": "Ho portato la macchina dal meccanico.",
+          "accepted_it": [
+            "Ho portato la macchina dal meccanico.",
+            "Ho portato l'auto dal meccanico."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L11-2-06",
+      "type": "reorder",
+      "instruction": {
+        "it": "Metti in ordine le parole.",
+        "en": "Put the words in order.",
+        "ru": "Расставьте слова по порядку.",
+        "es": "Ordenad las palabras."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "words": [
+            "è",
+            "andata",
+            "Anna",
+            "al",
+            "mare"
+          ],
+          "answer_it": "Anna è andata al mare."
+        },
+        {
+          "words": [
+            "abbiamo",
+            "un",
+            "viaggio",
+            "fatto",
+            "in",
+            "treno"
+          ],
+          "answer_it": "Abbiamo fatto un viaggio in treno."
+        },
+        {
+          "words": [
+            "ieri",
+            "ho",
+            "una",
+            "avuto",
+            "giornataccia"
+          ],
+          "answer_it": "Ieri ho avuto una giornataccia."
+        },
+        {
+          "words": [
+            "ti",
+            "piaciuto",
+            "è",
+            "il",
+            "film"
+          ],
+          "answer_it": "Ti è piaciuto il film?"
+        },
+        {
+          "words": [
+            "sono",
+            "scesi",
+            "dal",
+            "tram",
+            "i",
+            "ragazzi"
+          ],
+          "answer_it": "I ragazzi sono scesi dal tram."
+        },
+        {
+          "words": [
+            "la",
+            "settimana",
+            "scorsa",
+            "siamo",
+            "stati",
+            "a",
+            "Napoli"
+          ],
+          "answer_it": "La settimana scorsa siamo stati a Napoli."
+        }
+      ]
+    },
+    {
+      "id": "E-A1L11-2-07",
+      "type": "answer_question",
+      "instruction": {
+        "it": "Quiz del passato: rispondi alle domande.",
+        "en": "Quiz about the past: answer the questions.",
+        "ru": "Викторина о прошлом: ответьте на вопросы.",
+        "es": "Concurso sobre el pasado: responded a las preguntas."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "Che cosa hai fatto ieri sera?",
+          "answer_it": "Ieri sera ho visto un film a casa.",
+          "accepted_it": [
+            "Ieri sera ho visto un film a casa.",
+            "Sono uscito con gli amici.",
+            "Ho letto un libro.",
+            "Sono rimasta a casa."
+          ]
+        },
+        {
+          "prompt_it": "Dove sei andato in vacanza l'anno scorso?",
+          "answer_it": "L'anno scorso sono andato in Sardegna.",
+          "accepted_it": [
+            "L'anno scorso sono andato in Sardegna.",
+            "Sono andata al mare.",
+            "Sono rimasto a casa."
+          ]
+        },
+        {
+          "prompt_it": "Come sei venuta a lezione oggi?",
+          "answer_it": "Oggi sono venuta a lezione in autobus.",
+          "accepted_it": [
+            "Oggi sono venuta a lezione in autobus.",
+            "Sono venuta a piedi.",
+            "Sono venuto in bici."
+          ]
+        },
+        {
+          "prompt_it": "Che cosa hai mangiato a pranzo?",
+          "answer_it": "A pranzo ho mangiato una pizza.",
+          "accepted_it": [
+            "A pranzo ho mangiato una pizza.",
+            "Ho mangiato un'insalata.",
+            "Ho mangiato la pasta."
+          ]
+        },
+        {
+          "prompt_it": "Hai mai avuto un incidente?",
+          "answer_it": "No, non ho mai avuto un incidente.",
+          "accepted_it": [
+            "No, non ho mai avuto un incidente.",
+            "Sì, ho avuto un incidente in bici.",
+            "No, mai."
+          ]
+        },
+        {
+          "prompt_it": "Che cosa hai fatto lo scorso weekend?",
+          "answer_it": "Lo scorso weekend ho fatto una gita in montagna.",
+          "accepted_it": [
+            "Lo scorso weekend ho fatto una gita in montagna.",
+            "Sono stato al mare.",
+            "Ho dormito molto."
+          ]
+        },
+        {
+          "prompt_it": "Hai mai preso il traghetto?",
+          "answer_it": "Sì, ho preso il traghetto per andare in Sardegna.",
+          "accepted_it": [
+            "Sì, ho preso il traghetto per andare in Sardegna.",
+            "No, non ho mai preso il traghetto.",
+            "Sì, a Venezia ho preso il vaporetto."
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L11-2-01",
+      "title": {
+        "it": "Una giornataccia",
+        "en": "An awful day",
+        "ru": "Ужасный день",
+        "es": "Un día horrible"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A phone call in the evening. Your Italian friend Gianni calls and notices that you sound tired: today you had a terrible day getting around the city.",
+        "ru": "Телефонный звонок вечером. Вам звонит друг-итальянец Джанни и замечает, что у вас усталый голос: сегодня у вас был ужасный день в городе, всё пошло не так с транспортом.",
+        "es": "Una llamada por la tarde. Tu amigo italiano Gianni te llama y nota que tienes la voz cansada: hoy has tenido un día horrible moviéndote por la ciudad."
+      },
+      "ai_role": {
+        "name": "Gianni",
+        "gender": "male",
+        "description": {
+          "en": "A caring friend who asks what happened, reacts with surprise (Ma dai!, Davvero?!) and asks for more details.",
+          "ru": "Заботливый друг: спрашивает, что случилось, удивляется (Ma dai!, Davvero?!) и расспрашивает о подробностях.",
+          "es": "Un amigo atento que pregunta qué ha pasado, reacciona con sorpresa (Ma dai!, Davvero?!) y pide más detalles."
+        }
+      },
+      "learner_role": {
+        "en": "A friend telling the story of an awful day in the passato prossimo.",
+        "ru": "Друг, который рассказывает об ужасном дне в passato prossimo.",
+        "es": "Un amigo que cuenta en passato prossimo la historia de un día horrible."
+      },
+      "goals": [
+        {
+          "en": "Say that you've had an awful day",
+          "ru": "Сказать, что у вас был ужасный день",
+          "es": "Decir que has tenido un día horrible"
+        },
+        {
+          "en": "Tell at least four things that happened, using the passato prossimo",
+          "ru": "Рассказать как минимум о четырёх событиях, используя passato prossimo",
+          "es": "Contar al menos cuatro cosas que pasaron usando el passato prossimo"
+        },
+        {
+          "en": "Use transport words: bus, metro, taxi, stop, terminus",
+          "ru": "Использовать слова о транспорте: автобус, метро, такси, остановка, конечная",
+          "es": "Usar palabras de transporte: autobús, metro, taxi, parada, última parada"
+        },
+        {
+          "en": "Answer Gianni's questions and thank him",
+          "ru": "Ответить на вопросы Джанни и поблагодарить его",
+          "es": "Responder a las preguntas de Gianni y darle las gracias"
+        }
+      ],
+      "target_vocabulary": [
+        "la giornataccia",
+        "l'incidente",
+        "il meccanico",
+        "l'autobus",
+        "la metro",
+        "il taxi",
+        "la fermata",
+        "il capolinea",
+        "la pioggia",
+        "succedere"
+      ],
+      "target_structures": [
+        "Ho avuto...",
+        "Sono andato/a... / Sono arrivato/a...",
+        "Ho preso l'autobus / la metro / un taxi",
+        "avere / essere + participio passato"
+      ],
+      "opening_it": "Pronto? Ciao! Che c'è, non ti senti bene? Hai una voce stanca...",
+      "hints_it": [
+        "Ho avuto una giornataccia!",
+        "Stamattina la macchina non è partita.",
+        "Ho preso l'autobus, ma...",
+        "Sono arrivato/a tardi.",
+        "Ho preso un taxi."
+      ]
+    },
+    {
+      "id": "S-A1L11-2-02",
+      "title": {
+        "it": "Quiz del passato",
+        "en": "Quiz about the past",
+        "ru": "Викторина о прошлом",
+        "es": "Concurso sobre el pasado"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "An Italian conversation evening at a café. You and an Italian student play a game: you take turns asking each other what you did yesterday, last weekend and on your last holiday.",
+        "ru": "Вечер итальянского языка в кафе. Вы играете с итальянской студенткой: по очереди спрашиваете друг друга, что вы делали вчера, в прошлые выходные и в последнем отпуске.",
+        "es": "Una tarde de intercambio de idiomas en un bar. Tú y una estudiante italiana jugáis a un juego: por turnos os preguntáis qué hicisteis ayer, el fin de semana pasado y en las últimas vacaciones."
+      },
+      "ai_role": {
+        "name": "Carla",
+        "gender": "female",
+        "description": {
+          "en": "A cheerful student who asks one question at a time, answers your questions too and reacts with surprise to your answers.",
+          "ru": "Весёлая студентка: задаёт по одному вопросу, сама отвечает на ваши и удивляется вашим ответам.",
+          "es": "Una estudiante alegre que hace una pregunta cada vez, también responde a las tuyas y reacciona con sorpresa a tus respuestas."
+        }
+      },
+      "learner_role": {
+        "en": "A player who answers and asks questions about the past.",
+        "ru": "Игрок, который отвечает на вопросы о прошлом и задаёт их сам.",
+        "es": "Un jugador que responde y hace preguntas sobre el pasado."
+      },
+      "goals": [
+        {
+          "en": "Answer questions about yesterday, last weekend and your last holiday",
+          "ru": "Ответить на вопросы о вчерашнем дне, прошлых выходных и последнем отпуске",
+          "es": "Responder a preguntas sobre ayer, el fin de semana pasado y tus últimas vacaciones"
+        },
+        {
+          "en": "Ask Carla at least three questions in the passato prossimo",
+          "ru": "Задать Карле не меньше трёх вопросов в passato prossimo",
+          "es": "Hacer a Carla al menos tres preguntas en passato prossimo"
+        },
+        {
+          "en": "Choose avere or essere correctly",
+          "ru": "Правильно выбирать avere или essere",
+          "es": "Elegir correctamente avere o essere"
+        },
+        {
+          "en": "React to her answers with an expression of surprise",
+          "ru": "Реагировать на её ответы выражениями удивления",
+          "es": "Reaccionar a sus respuestas con una expresión de sorpresa"
+        }
+      ],
+      "target_vocabulary": [
+        "ieri",
+        "scorso",
+        "il weekend",
+        "la vacanza",
+        "il treno",
+        "l'aereo",
+        "il traghetto",
+        "il campeggio",
+        "l'ostello"
+      ],
+      "target_structures": [
+        "Che cosa hai fatto...?",
+        "Dove sei andato/a...?",
+        "Ho fatto / Ho visto / Sono stato/a...",
+        "Davvero?! / Ma dai! / Sul serio?!"
+      ],
+      "opening_it": "Allora, giochiamo! Prima domanda: che cosa hai fatto ieri sera?",
+      "hints_it": [
+        "Ieri sera ho...",
+        "Sono andato/a...",
+        "E tu, che cosa hai fatto?",
+        "Dove sei andata in vacanza?",
+        "Davvero?!"
+      ]
+    },
+    {
+      "id": "S-A1L11-2-03",
+      "title": {
+        "it": "Sul serio?!",
+        "en": "Seriously?!",
+        "ru": "Серьёзно?!",
+        "es": "¿En serio?"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "Monday morning at the coffee machine at work. Your colleague Paolo has some surprising news from his weekend and wants to hear yours.",
+        "ru": "Утро понедельника у кофейного автомата на работе. У вашего коллеги Паоло удивительные новости с выходных, и он хочет услышать ваши.",
+        "es": "Lunes por la mañana junto a la máquina de café del trabajo. Tu compañero Paolo tiene noticias sorprendentes de su fin de semana y quiere oír las tuyas."
+      },
+      "ai_role": {
+        "name": "Paolo",
+        "gender": "male",
+        "description": {
+          "en": "A talkative colleague who tells his surprising news one piece at a time and waits for you to react before going on.",
+          "ru": "Разговорчивый коллега: рассказывает удивительные новости по одной и ждёт вашей реакции, прежде чем продолжить.",
+          "es": "Un compañero hablador que cuenta sus noticias sorprendentes una a una y espera tu reacción antes de seguir."
+        }
+      },
+      "learner_role": {
+        "en": "A colleague who reacts to news and shares some news of their own.",
+        "ru": "Коллега, который реагирует на новости и делится своими.",
+        "es": "Un compañero que reacciona a las noticias y cuenta las suyas."
+      },
+      "goals": [
+        {
+          "en": "React to each piece of news with a different expression of surprise",
+          "ru": "Реагировать на каждую новость новым выражением удивления",
+          "es": "Reaccionar a cada noticia con una expresión de sorpresa distinta"
+        },
+        {
+          "en": "Ask follow-up questions in the passato prossimo",
+          "ru": "Задавать уточняющие вопросы в passato prossimo",
+          "es": "Hacer preguntas en passato prossimo para saber más"
+        },
+        {
+          "en": "Tell Paolo one piece of surprising news about your weekend",
+          "ru": "Рассказать Паоло одну удивительную новость о своих выходных",
+          "es": "Contar a Paolo una noticia sorprendente sobre tu fin de semana"
+        }
+      ],
+      "target_vocabulary": [
+        "incredibile",
+        "matto",
+        "il weekend",
+        "il viaggio",
+        "la bici",
+        "il concerto"
+      ],
+      "target_structures": [
+        "Sai, ...",
+        "Davvero?! / Ma dai! / Ma va! / Caspita!",
+        "Ma sei matto?!",
+        "Com'è andato?",
+        "Ti è piaciuto?"
+      ],
+      "opening_it": "Ciao! Sai che cosa ho fatto sabato? Sono andato a Roma... in bici!",
+      "hints_it": [
+        "Ma dai! In bici?!",
+        "Sul serio?!",
+        "E com'è andato il viaggio?",
+        "Sai, anch'io sabato...",
+        "Caspita!"
+      ]
+    }
+  ],
+  "verbs": [
+    "avere",
+    "essere",
+    "parlare",
+    "andare",
+    "capire",
+    "mangiare",
+    "credere",
+    "dormire",
+    "visitare",
+    "passare",
+    "pranzare",
+    "preferire",
+    "ricevere",
+    "sentire",
+    "uscire",
+    "tornare",
+    "partire",
+    "lavorare",
+    "dire",
+    "bere",
+    "fare",
+    "leggere",
+    "prendere",
+    "rimanere",
+    "scrivere",
+    "vedere",
+    "venire",
+    "conoscere",
+    "comprare",
+    "finire",
+    "riuscire",
+    "piacere",
+    "aprire",
+    "arrivare",
+    "salire",
+    "sbattere",
+    "scappare",
+    "litigare",
+    "regalare",
+    "ordinare"
+  ]
+}

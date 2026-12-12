@@ -1,0 +1,1222 @@
+{
+  "deck": "L9-8",
+  "unit": 9,
+  "unit_title_it": "Al ristorante",
+  "session": 8,
+  "page_count": 41,
+  "objectives_it": [
+    "Ripasso: E a te? A me no!",
+    "Comprensione orale: Italia&italiani",
+    "Grammatica: sapere vs conoscere",
+    "Attività comunicativa: Che buon odorino!"
+  ],
+  "vocabulary": [
+    {
+      "it": "frutti di bosco",
+      "article": "i",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i frutti di bosco",
+      "gloss_en": "berries (wild/forest fruits)",
+      "topic": "food",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "mirtillo",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i mirtilli",
+      "gloss_en": "blueberry",
+      "topic": "food",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "lampone",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i lamponi",
+      "gloss_en": "raspberry",
+      "topic": "food",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "fragola",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le fragole",
+      "gloss_en": "strawberry",
+      "topic": "food",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "mora",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le more",
+      "gloss_en": "blackberry",
+      "topic": "food",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "banana",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le banane",
+      "gloss_en": "banana",
+      "topic": "food",
+      "pages": [
+        20
+      ]
+    },
+    {
+      "it": "cestino",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i cestini",
+      "gloss_en": "basket",
+      "topic": "objects",
+      "pages": [
+        20
+      ]
+    },
+    {
+      "it": "cappuccino",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i cappuccini",
+      "gloss_en": "cappuccino",
+      "topic": "drinks",
+      "pages": [
+        24,
+        26
+      ]
+    },
+    {
+      "it": "succo di frutta",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i succhi di frutta",
+      "gloss_en": "fruit juice",
+      "topic": "drinks",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "pasto principale",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i pasti principali",
+      "gloss_en": "main meal",
+      "topic": "meals",
+      "pages": [
+        24
+      ]
+    },
+    {
+      "it": "colazione",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le colazioni",
+      "gloss_en": "breakfast",
+      "topic": "meals",
+      "pages": [
+        24,
+        26
+      ]
+    },
+    {
+      "it": "pranzo",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i pranzi",
+      "gloss_en": "lunch",
+      "topic": "meals",
+      "pages": [
+        24,
+        27
+      ]
+    },
+    {
+      "it": "merenda",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le merende",
+      "gloss_en": "snack",
+      "topic": "meals",
+      "pages": [
+        24,
+        26
+      ]
+    },
+    {
+      "it": "cena",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le cene",
+      "gloss_en": "dinner",
+      "topic": "meals",
+      "pages": [
+        24,
+        27
+      ]
+    },
+    {
+      "it": "antipasto",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli antipasti",
+      "gloss_en": "starter, appetiser",
+      "topic": "restaurant",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "primo",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i primi",
+      "gloss_en": "first course",
+      "topic": "restaurant",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "contorno",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i contorni",
+      "gloss_en": "side dish",
+      "topic": "restaurant",
+      "pages": [
+        24,
+        27
+      ]
+    },
+    {
+      "it": "bistecca",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le bistecche",
+      "gloss_en": "steak",
+      "topic": "food",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "pesce",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i pesci",
+      "gloss_en": "fish",
+      "topic": "food",
+      "pages": [
+        22,
+        27
+      ]
+    },
+    {
+      "it": "verdura",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le verdure",
+      "gloss_en": "vegetables",
+      "topic": "food",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "rigatoni",
+      "article": "i",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i rigatoni",
+      "gloss_en": "rigatoni",
+      "topic": "pasta types",
+      "pages": [
+        24
+      ]
+    },
+    {
+      "it": "fusilli",
+      "article": "i",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i fusilli",
+      "gloss_en": "fusilli",
+      "topic": "pasta types",
+      "pages": [
+        24
+      ]
+    },
+    {
+      "it": "leggero",
+      "article": "",
+      "pos": "adjective",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "light",
+      "topic": "food",
+      "pages": [
+        24,
+        27
+      ]
+    },
+    {
+      "it": "pesante",
+      "article": "",
+      "pos": "adjective",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "heavy",
+      "topic": "food",
+      "pages": [
+        24,
+        27
+      ]
+    },
+    {
+      "it": "salato",
+      "article": "",
+      "pos": "adjective",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "savoury, salty",
+      "topic": "food",
+      "pages": [
+        24
+      ]
+    },
+    {
+      "it": "veloce",
+      "article": "",
+      "pos": "adjective",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "quick",
+      "topic": "food",
+      "pages": [
+        24
+      ]
+    },
+    {
+      "it": "crudo",
+      "article": "",
+      "pos": "adjective",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "raw",
+      "topic": "cooking",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "cotto",
+      "article": "",
+      "pos": "adjective",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "cooked",
+      "topic": "cooking",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "fritto",
+      "article": "",
+      "pos": "adjective",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "fried",
+      "topic": "cooking",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "alla griglia",
+      "article": "",
+      "pos": "expression",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "grilled",
+      "topic": "cooking",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "al forno",
+      "article": "",
+      "pos": "expression",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "baked, roasted",
+      "topic": "cooking",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "saltare il primo",
+      "article": "",
+      "pos": "expression",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "to skip the first course",
+      "topic": "restaurant",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "prenotare un tavolo",
+      "article": "",
+      "pos": "expression",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "to book a table",
+      "topic": "restaurant",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "cenare fuori",
+      "article": "",
+      "pos": "expression",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "to eat out for dinner",
+      "topic": "restaurant",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "fast food",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i fast food",
+      "gloss_en": "fast food",
+      "topic": "food",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "abitudine",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le abitudini",
+      "gloss_en": "habit",
+      "topic": "general",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "fare yoga",
+      "article": "",
+      "pos": "expression",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "to do yoga",
+      "topic": "free time",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "it": "cucina italiana",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "",
+      "gloss_en": "Italian cuisine",
+      "topic": "food",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "montagna",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le montagne",
+      "gloss_en": "mountains",
+      "topic": "free time",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "piscina",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le piscine",
+      "gloss_en": "swimming pool",
+      "topic": "free time",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "giocare a scacchi",
+      "article": "",
+      "pos": "expression",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "to play chess",
+      "topic": "free time",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "clima",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i climi",
+      "gloss_en": "climate",
+      "topic": "general",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "macchina",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le macchine",
+      "gloss_en": "car",
+      "topic": "general",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "teatro",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i teatri",
+      "gloss_en": "theatre",
+      "topic": "free time",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "fare sport",
+      "article": "",
+      "pos": "expression",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "to do sport",
+      "topic": "free time",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "canzone",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le canzoni",
+      "gloss_en": "song",
+      "topic": "free time",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "poesia",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le poesie",
+      "gloss_en": "poem",
+      "topic": "free time",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "cantautore",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i cantautori",
+      "gloss_en": "singer-songwriter",
+      "topic": "free time",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "scarpe",
+      "article": "le",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le scarpe",
+      "gloss_en": "shoes",
+      "topic": "clothes",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "cioccolatino",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i cioccolatini",
+      "gloss_en": "chocolate (a single sweet)",
+      "topic": "food",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "film giallo",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i film gialli",
+      "gloss_en": "crime film",
+      "topic": "free time",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "romanzo rosa",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i romanzi rosa",
+      "gloss_en": "romance novel",
+      "topic": "free time",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "novella",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le novelle",
+      "gloss_en": "short story, novella",
+      "topic": "free time",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "opera d'arte",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le opere d'arte",
+      "gloss_en": "work of art",
+      "topic": "free time",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "suonare la chitarra",
+      "article": "",
+      "pos": "expression",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "to play the guitar",
+      "topic": "skills",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "sciare",
+      "article": "",
+      "pos": "verb",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "to ski",
+      "topic": "skills",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "nuotare",
+      "article": "",
+      "pos": "verb",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "to swim",
+      "topic": "skills",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "ballare il tango",
+      "article": "",
+      "pos": "expression",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "to dance the tango",
+      "topic": "skills",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "cucinare",
+      "article": "",
+      "pos": "verb",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "to cook",
+      "topic": "skills",
+      "pages": [
+        32,
+        33
+      ]
+    },
+    {
+      "it": "usare il computer",
+      "article": "",
+      "pos": "expression",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "to use the computer",
+      "topic": "skills",
+      "pages": [
+        33
+      ]
+    },
+    {
+      "it": "leggere e scrivere",
+      "article": "",
+      "pos": "expression",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "to read and write",
+      "topic": "skills",
+      "pages": [
+        33
+      ]
+    },
+    {
+      "it": "sciopero",
+      "article": "lo",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli scioperi",
+      "gloss_en": "strike",
+      "topic": "general",
+      "pages": [
+        33
+      ]
+    },
+    {
+      "it": "rettore",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i rettori",
+      "gloss_en": "university rector",
+      "topic": "people",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "lingua",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le lingue",
+      "gloss_en": "language",
+      "topic": "general",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "storia",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le storie",
+      "gloss_en": "history; story",
+      "topic": "general",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "sapere",
+      "article": "",
+      "pos": "verb",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "to know (a fact); to know how to",
+      "topic": "grammar",
+      "pages": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "it": "conoscere",
+      "article": "",
+      "pos": "verb",
+      "gender": "",
+      "plural": "",
+      "gloss_en": "to know (a person, place, thing); to be acquainted with",
+      "topic": "grammar",
+      "pages": [
+        29,
+        31,
+        32,
+        33
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "it": "Quali sono i tuoi frutti di bosco preferiti?",
+      "function_en": "asking about favourite berries",
+      "register": "informal",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "Quanto spesso li mangi?",
+      "function_en": "asking how often someone eats something",
+      "register": "informal",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "Sì, mi piace molto. / Sì, mi piacciono molto.",
+      "function_en": "answering a question with piacere using the right pronoun and form",
+      "register": "neutral",
+      "pages": [
+        16,
+        17
+      ]
+    },
+    {
+      "it": "Anche a me. / A me no.",
+      "function_en": "agreeing / disagreeing about a liking",
+      "register": "neutral",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "Neanche a me. / A me sì.",
+      "function_en": "agreeing / disagreeing about a dislike",
+      "register": "neutral",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "Anch'io. / Io no. / Neanch'io. / Io sì.",
+      "function_en": "agreeing / disagreeing with subject pronouns",
+      "register": "neutral",
+      "pages": [
+        13
+      ]
+    },
+    {
+      "it": "La tua cena è leggera o pesante?",
+      "function_en": "asking about one's eating habits",
+      "register": "informal",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "Come preferisci mangiare la bistecca?",
+      "function_en": "asking how someone likes food cooked",
+      "register": "informal",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "bistecca al sangue / di cottura media / ben cotta",
+      "function_en": "saying how you want your steak cooked (rare / medium / well done)",
+      "register": "neutral",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "Prenoti sempre un tavolo?",
+      "function_en": "asking about booking habits",
+      "register": "informal",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "Conosci la moglie di Enrico? No, non la conosco.",
+      "function_en": "asking if someone knows a person",
+      "register": "informal",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "Sai dove vive Angela?",
+      "function_en": "asking for information with sapere + question word",
+      "register": "informal",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "Che buon odorino!",
+      "function_en": "exclaiming that something smells good",
+      "register": "informal",
+      "pages": [
+        35
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "topic_it": "sapere vs conoscere",
+      "explanation_en": "Both translate 'to know'. Sapere is used with an infinitive for an acquired skill (so nuotare) and with question words or 'che' for information (sappiamo dove vive Angela, so che...). Conoscere is used with a noun: to know/be acquainted with a person or a place, or to have in-depth knowledge of something from study and experience.",
+      "forms_or_table": "sapere + infinito = abilità acquisita | sapere + interrogativo (chi, che cosa, dove, come, quando, perché, quanto, quale, se) = informazione | conoscere + sostantivo = persone | conoscere + sostantivo = conoscenza approfondita, frutto di studi e esperienza",
+      "examples_it": [
+        "So sciare e so anche nuotare molto bene.",
+        "Sappiamo dove vive Angela.",
+        "Conosci la moglie di Enrico? No, non la conosco.",
+        "Conosco la storia di Roma.",
+        "Ora conosciamo le abitudini degli italiani a tavola."
+      ],
+      "pages": [
+        28,
+        29,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "topic_it": "presente di sapere",
+      "explanation_en": "Sapere is irregular in the present tense. Conoscere is regular (-ere) but note the spelling/sound change: conosco, conosci.",
+      "forms_or_table": "sapere: so, sai, sa, sappiamo, sapete, sanno | conoscere: conosco, conosci, conosce, conosciamo, conoscete, conoscono",
+      "examples_it": [
+        "Marta, sai suonare la chitarra?",
+        "Loro sanno ballare il tango.",
+        "Ragazzi, conoscete mio fratello?"
+      ],
+      "pages": [
+        30,
+        32,
+        33
+      ]
+    },
+    {
+      "topic_it": "ripasso: piacere e i pronomi indiretti",
+      "explanation_en": "Review of piacere with unstressed indirect pronouns (mi, ti, gli, le, ci, vi, gli). Piace with singular nouns or infinitives, piacciono with plural nouns; answers must change the person (ti -> mi, vi -> ci, a Mario -> gli, a Claudia -> le).",
+      "forms_or_table": "atoni: mi, ti, gli, le, ci, vi, gli | tonici: a me, a te, a lui, a lei, a noi, a voi, a loro",
+      "examples_it": [
+        "Ti piace Firenze? Sì, mi piace molto.",
+        "Ti piacciono le canzoni di Sting? Sì, mi piacciono molto."
+      ],
+      "pages": [
+        12,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "topic_it": "ripasso: accordo e disaccordo",
+      "explanation_en": "Review: anch'io / io no and neanch'io (nemmeno io, neppure io) / io sì with subject pronouns; anche a me / a me no and neanche a me (nemmeno, neppure) / a me sì with piacere.",
+      "forms_or_table": "",
+      "examples_it": [
+        "Ho fame. Anch'io.",
+        "Non mi piace la maionese. Neanche a me."
+      ],
+      "pages": [
+        13,
+        14
+      ]
+    },
+    {
+      "topic_it": "ripasso: espressioni di spazio e preposizioni articolate",
+      "explanation_en": "Review of the ten expressions of place and how the preposition merges with the article of the noun that follows (e.g. dentro il / nel cestino, sopra il / sul cestino, davanti al, vicino al).",
+      "forms_or_table": "di/a/da/in/su + il, lo, la, l', i, gli, le -> del, al, dal, nel, sul...",
+      "examples_it": [
+        "Le banane sono nel cestino.",
+        "Le banane sono sotto il cestino.",
+        "Le banane sono davanti al cestino."
+      ],
+      "pages": [
+        10,
+        19,
+        20,
+        21
+      ]
+    }
+  ],
+  "verbs_drilled": [
+    {
+      "infinitive": "sapere",
+      "tense": "presente",
+      "evidence": "sapere conjugation p.30; (sapere) ____ blanks pp.32-33; objective 'sapere vs conoscere'"
+    },
+    {
+      "infinitive": "conoscere",
+      "tense": "presente",
+      "evidence": "(conoscere) ____ blanks pp.32-33; objective 'sapere vs conoscere'"
+    },
+    {
+      "infinitive": "piacere",
+      "tense": "presente",
+      "evidence": "ripasso 'E a te? A me no!'; Ti piace? dice game p.15; Rispondi secondo il modello pp.16-17"
+    }
+  ],
+  "classroom_instructions_it": [
+    "Completate.",
+    "Rispondi secondo il modello.",
+    "Guarda il disegno e completa.",
+    "Fai il quiz. Guarda il video e verifica.",
+    "Vero o falso?",
+    "Osserva.",
+    "Completa le frasi.",
+    "Completa con sapere o conoscere."
+  ],
+  "exercise_patterns": [
+    {
+      "type": "other",
+      "instruction_it": "Ti piace? Tira il dado (persona) e forma una frase con piacere.",
+      "skill": "piacere with indirect pronouns for all persons",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "type": "q_and_a",
+      "instruction_it": "Rispondi secondo il modello.",
+      "skill": "answering with mi/ci piace/piacciono",
+      "pages": [
+        16,
+        17
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Guarda il disegno e completa.",
+      "skill": "expressions of place + articulated prepositions",
+      "pages": [
+        20
+      ]
+    },
+    {
+      "type": "other",
+      "instruction_it": "A tavola (carte da girare, gioco online).",
+      "skill": "food and table vocabulary",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "instruction_it": "Fai il quiz. Guarda il video e verifica.",
+      "skill": "Italian eating habits (quiz before/after a video)",
+      "pages": [
+        24
+      ]
+    },
+    {
+      "type": "true_false",
+      "instruction_it": "Vero o falso?",
+      "skill": "video comprehension about Italian meals",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "type": "open_speaking",
+      "instruction_it": "E tu?",
+      "skill": "talking about one's own meals and preferences",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Completa le frasi.",
+      "skill": "conjugating sapere and conoscere",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Completa con sapere o conoscere.",
+      "skill": "choosing between sapere and conoscere",
+      "pages": [
+        33
+      ]
+    }
+  ],
+  "communicative_activities": [
+    {
+      "title_it": "Che buon odorino!",
+      "task_en": "Learners spin a wheel of question cards about Italian food and answer them (e.g. naming dishes or drinks they know), using sapere and conoscere.",
+      "roles_en": [],
+      "target_language_it": [
+        "Conosci i nomi di...?",
+        "Sai...?"
+      ],
+      "pages": [
+        35
+      ]
+    },
+    {
+      "title_it": "E tu?",
+      "task_en": "Learners interview each other about what they eat at lunch and dinner, how they like food cooked, whether they skip courses and book tables.",
+      "roles_en": [
+        "interviewer",
+        "interviewee"
+      ],
+      "target_language_it": [
+        "Che cosa mangi a pranzo e a cena?",
+        "La tua cena è leggera o pesante?",
+        "alla griglia",
+        "al forno",
+        "crudo",
+        "cotto",
+        "fritto"
+      ],
+      "pages": [
+        27
+      ]
+    },
+    {
+      "title_it": "I frutti di bosco",
+      "task_en": "Warm-up: learners say which berries they prefer and how often they eat them.",
+      "roles_en": [],
+      "target_language_it": [
+        "i mirtilli",
+        "i lamponi",
+        "le fragole",
+        "le more"
+      ],
+      "pages": [
+        3
+      ]
+    }
+  ],
+  "listening_reading": [
+    {
+      "title_it": "Italia&italiani: Gli italiani a tavola",
+      "kind": "video",
+      "summary_en": "Cultural video from the course with street interviews about Italian eating habits: breakfast, lunch, snacks, dinner, regional timing differences and what foreigners like about Italian food.",
+      "characters": [
+        {
+          "name": "Rosario",
+          "gender": "male"
+        }
+      ],
+      "pages": [
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "title_it": "Gli usi del verbo sapere",
+      "kind": "video",
+      "summary_en": "Online grammar video explaining the uses of the verb sapere.",
+      "characters": [],
+      "pages": [
+        34
+      ]
+    }
+  ],
+  "pronunciation": [],
+  "culture_en": [
+    "Italians usually drink cappuccino at breakfast, not after meals.",
+    "The typical Italian breakfast is sweet, light and quick rather than savoury.",
+    "Lunch is traditionally the main meal of the day.",
+    "Merenda (a snack) is typical for children and teenagers.",
+    "In the south of Italy people tend to eat a little later than in the north."
+  ],
+  "corrections_it": [
+    "l'insalata",
+    "un'insalatona",
+    "bistecca al sangue, di cottura media, ben cotta",
+    "conoscere"
+  ],
+  "uncertain": [
+    "Objective reads 'The buon odorino!' (typo); slide p.35 title is 'Che buon odorino!'. The wordwall question cards on p.35 are too small to read; their content is inferred.",
+    "pp.6-10 are homework corrections (modal verbs, pasta word search, positions) and were skipped except as review context.",
+    "p.22 'A tavola' is an online flip-card game; only a fish picture is visible.",
+    "Several 'l'italiano perfetto' slides (pp.11, 18, 23, 36) are empty."
+  ]
+}

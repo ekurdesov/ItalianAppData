@@ -1,3 +1,5 @@
+> **Historical.** This describes the original schema v7 process. The current pipeline is in `docs/` and `pipeline/`, and the schema is in `DATA_CONTRACT.md` (v8).
+
 # Agent Guide — ItalianDataA1
 
 This repo uses a merged lesson format.

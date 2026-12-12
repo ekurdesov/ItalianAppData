@@ -3,105 +3,209 @@
     "id": "A1-L3-8",
     "title": "I vicini di casa",
     "level": "A1",
+    "unit": 3,
+    "session": 8,
+    "unit_title": {
+      "it": "I vicini di casa",
+      "en": "The neighbours",
+      "ru": "Соседи",
+      "es": "Los vecinos"
+    },
     "objectives": {
       "it": [
         "Ripasso: Com'è?",
         "Comprensione orale: Nomi e cognomi italiani",
-        "Grammatica: essere VS esserci",
+        "Grammatica: essere vs esserci",
         "Attività comunicativa: Quante domande!"
       ],
       "en": [
-        "Review: what is he/she like?",
-        "Listening comprehension: Italian first and last names",
+        "Review: «Com'è?» (describing a person)",
+        "Listening: «Nomi e cognomi italiani» (Italian first names and surnames)",
         "Grammar: essere vs esserci",
-        "Communicative activity: So many questions!"
+        "Speaking activity: «Quante domande!» (So many questions!)"
       ],
       "ru": [
-        "Повторение: Com'è?",
-        "Аудирование: Nomi e cognomi italiani",
-        "Грамматика: essere vs esserci",
-        "Коммуникативное задание: Quante domande!"
+        "Повторение: «Com'è?» (описание человека)",
+        "Аудирование: «Nomi e cognomi italiani» (итальянские имена и фамилии)",
+        "Грамматика: essere и esserci",
+        "Коммуникативное задание: «Quante domande!» (Сколько вопросов!)"
       ],
       "es": [
-        "Reseña: ¿cómo es?",
-        "Comprensión auditiva: nombres y apellidos italianos",
-        "Gramática: essere vs esserci",
-        "Actividad comunicativa: ¡Tantas preguntas!"
+        "Repaso: «Com'è?» (describir a una persona)",
+        "Comprensión auditiva: «Nomi e cognomi italiani» (nombres y apellidos italianos)",
+        "Gramática: essere y esserci",
+        "Actividad comunicativa: «Quante domande!» (¡Cuántas preguntas!)"
       ]
+    },
+    "order": 21,
+    "source": {
+      "deck": "L3-8",
+      "note": null
     }
   },
   "language_rules": [
     {
+      "id": "A1-L3-8-R01",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "essere vs esserci — contrast",
-        "ru": "essere vs esserci — сравнение",
-        "es": "essere vs esserci - contraste"
+        "en": "Essere or esserci? (è / sono vs c'è / ci sono)",
+        "ru": "Essere или esserci? (è / sono и c'è / ci sono)",
+        "es": "¿Essere o esserci? (è / sono y c'è / ci sono)"
       },
       "description": {
-        "en": "'È/sono' locates or identifies something already known. 'C'è/ci sono' introduces or announces the existence of something.",
-        "ru": "«È/sono» указывает на местонахождение или идентифицирует уже известное. «C'è/ci sono» сообщает о существовании чего-либо.",
-        "es": "'È/sono' localiza o identifica algo ya conocido. 'C'è/ci sono' introduce o anuncia la existencia de algo."
+        "en": "C'è (ci + è) and ci sono present something new: they say that something exists or is in a place and answer the question «Che cosa c'è?». The place often comes first: «Nella borsa c'è il telefonino». È and sono say where a specific, already known thing is and answer «Dov'è?»: the thing comes first, the place after: «Il telefonino è nella borsa». Use c'è with one thing and ci sono with several.",
+        "ru": "C'è (ci + è) и ci sono вводят что-то новое: сообщают, что что-то есть или находится в каком-то месте, и отвечают на вопрос «Che cosa c'è?». Место часто стоит в начале: «Nella borsa c'è il telefonino» («В сумке есть телефон»). È и sono говорят, где находится конкретный, уже известный предмет, и отвечают на вопрос «Dov'è?»: сначала предмет, потом место: «Il telefonino è nella borsa» («Телефон в сумке»). C'è — с одним предметом, ci sono — с несколькими.",
+        "es": "C'è (ci + è) y ci sono presentan algo nuevo: dicen que algo existe o está en un lugar y responden a la pregunta «Che cosa c'è?» (como «hay» en español). El lugar suele ir primero: «Nella borsa c'è il telefonino» («En el bolso hay un móvil»). È y sono dicen dónde está algo concreto y ya conocido y responden a «Dov'è?»: primero la cosa y luego el lugar: «Il telefonino è nella borsa» («El móvil está en el bolso»). C'è va con una cosa y ci sono con varias."
+      },
+      "table": {
+        "headers": [
+          "",
+          "esserci: Che cosa c'è?",
+          "essere: Dov'è?"
+        ],
+        "rows": [
+          [
+            "una cosa",
+            "Nella borsa c'è il telefonino.",
+            "Il telefonino è nella borsa."
+          ],
+          [
+            "più cose",
+            "Nel vaso ci sono dei fiori.",
+            "I fiori sono nel vaso."
+          ],
+          [
+            "una cosa",
+            "Sulla gamba di Luca c'è un tatuaggio.",
+            "Il tatuaggio è sulla gamba di Luca."
+          ],
+          [
+            "più cose",
+            "Sul tavolo ci sono i biglietti.",
+            "I biglietti sono sul tavolo."
+          ]
+        ]
       },
       "examples": [
         {
-          "it": "L'orologio è nel cassetto.",
-          "en": "The watch is in the drawer.",
-          "ru": "Часы в ящике.",
-          "es": "El reloj está en el cajón."
+          "it": "Nella borsa c'è il telefonino.",
+          "en": "There's a mobile phone in the bag.",
+          "ru": "В сумке есть мобильный телефон.",
+          "es": "En el bolso está el móvil."
         },
         {
-          "it": "Nel cassetto c'è l'orologio.",
-          "en": "There is a watch in the drawer.",
-          "ru": "В ящике есть часы.",
-          "es": "Hay un reloj en el cajón."
+          "it": "Il telefonino è nella borsa.",
+          "en": "The mobile phone is in the bag.",
+          "ru": "Мобильный телефон в сумке.",
+          "es": "El móvil está en el bolso."
         },
         {
-          "it": "Gli amici sono al bar.",
-          "en": "The friends are at the bar.",
-          "ru": "Друзья в баре.",
-          "es": "Los amigos están en el bar."
+          "it": "Al centro della piazza c'è una fontana.",
+          "en": "In the middle of the square there's a fountain.",
+          "ru": "В центре площади есть фонтан.",
+          "es": "En el centro de la plaza hay una fuente."
         },
         {
-          "it": "Al bar ci sono gli amici.",
-          "en": "There are friends at the bar.",
-          "ru": "Друзья в баре.",
-          "es": "Hay amigos en el bar."
+          "it": "La fontana è al centro della piazza.",
+          "en": "The fountain is in the middle of the square.",
+          "ru": "Фонтан находится в центре площади.",
+          "es": "La fuente está en el centro de la plaza."
+        },
+        {
+          "it": "Sul tavolo ci sono i biglietti.",
+          "en": "The tickets are there on the table.",
+          "ru": "На столе лежат билеты.",
+          "es": "Sobre la mesa están los billetes."
+        },
+        {
+          "it": "Vicino al naso di Silvia c'è un piccolo neo.",
+          "en": "Near Silvia's nose there's a small mole.",
+          "ru": "Рядом с носом у Сильвии есть маленькая родинка.",
+          "es": "Cerca de la nariz de Silvia hay un pequeño lunar."
         }
       ]
     },
     {
+      "id": "A1-L3-8-R02",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "Question words (interrogativi)",
-        "ru": "Вопросительные слова (interrogativi)",
-        "es": "Palabras interrogativas (interrogativi)"
+        "en": "Question words (gli interrogativi)",
+        "ru": "Вопросительные слова (gli interrogativi)",
+        "es": "Las palabras interrogativas (gli interrogativi)"
       },
       "description": {
-        "en": "Italian question words used to ask about people, things, places, time, and reasons.",
-        "ru": "Итальянские вопросительные слова для вопросов о людях, предметах, местах, времени и причинах.",
-        "es": "Palabras interrogativas italianas utilizadas para preguntar sobre personas, cosas, lugares, tiempo y razones."
+        "en": "Italian questions start with a question word and keep normal word order; the voice rises at the end. Che, che cosa and cosa all mean «what»; che + noun asks «what / which»: «Che lavoro fai?». Quale becomes qual before è, and quanto agrees with the noun: quanti anni, quante lingue. Di dove asks where someone is from.",
+        "ru": "Итальянский вопрос начинается с вопросительного слова, порядок слов обычный, а голос повышается в конце. Che, che cosa и cosa значат «что»; che + существительное — «какой»: «Che lavoro fai?» («Кем ты работаешь?»). Quale перед è превращается в qual, а quanto согласуется с существительным: quanti anni, quante lingue. Di dove — «откуда».",
+        "es": "Las preguntas italianas empiezan con la palabra interrogativa y mantienen el orden normal; la voz sube al final. Che, che cosa y cosa significan «qué»; che + sustantivo pregunta «qué / cuál»: «Che lavoro fai?» («¿En qué trabajas?»). Quale se convierte en qual delante de è, y quanto concuerda con el sustantivo: quanti anni, quante lingue. Di dove pregunta «de dónde»."
+      },
+      "table": {
+        "headers": [
+          "interrogativo",
+          "esempio"
+        ],
+        "rows": [
+          [
+            "chi",
+            "Chi è lui?"
+          ],
+          [
+            "che cosa / cosa / che",
+            "Che cosa studi?"
+          ],
+          [
+            "che + nome",
+            "Che lavoro fai?"
+          ],
+          [
+            "come",
+            "Come ti chiami?"
+          ],
+          [
+            "dove",
+            "Dove abiti?"
+          ],
+          [
+            "di dove",
+            "Di dove sei?"
+          ],
+          [
+            "quando",
+            "Quando parti per le vacanze?"
+          ],
+          [
+            "perché",
+            "Perché studi l'italiano?"
+          ],
+          [
+            "quale / qual",
+            "Qual è il tuo numero di telefono?"
+          ],
+          [
+            "quanto / quanti / quante",
+            "Quanti anni hai?"
+          ]
+        ]
       },
       "examples": [
         {
-          "it": "Come ti chiami?",
-          "en": "What is your name?",
-          "ru": "Как тебя зовут?",
-          "es": "¿Cómo te llamas?"
+          "it": "Chi è lui?",
+          "en": "Who is he?",
+          "ru": "Кто он?",
+          "es": "¿Quién es él?"
         },
         {
-          "it": "Chi è il nuovo professore?",
-          "en": "Who is the new professor?",
-          "ru": "Кто новый преподаватель?",
-          "es": "¿Quién es el nuevo profesor?"
+          "it": "Come ti chiami?",
+          "en": "What's your name?",
+          "ru": "Как тебя зовут?",
+          "es": "¿Cómo te llamas?"
         },
         {
           "it": "Di dove sei?",
@@ -110,401 +214,1599 @@
           "es": "¿De dónde eres?"
         },
         {
+          "it": "Qual è il tuo indirizzo?",
+          "en": "What's your address?",
+          "ru": "Какой у тебя адрес?",
+          "es": "¿Cuál es tu dirección?"
+        },
+        {
           "it": "Quanti anni hai?",
           "en": "How old are you?",
           "ru": "Сколько тебе лет?",
-          "es": "¿Cuántos años tiene?"
+          "es": "¿Cuántos años tienes?"
         },
         {
-          "it": "Dove vivi?",
-          "en": "Where do you live?",
-          "ru": "Где ты живёшь?",
-          "es": "¿Dónde vive?"
+          "it": "Perché studi l'italiano?",
+          "en": "Why do you study Italian?",
+          "ru": "Почему ты изучаешь итальянский?",
+          "es": "¿Por qué estudias italiano?"
+        }
+      ]
+    },
+    {
+      "id": "A1-L3-8-R03",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Com'è, dov'è, quant'è — but qual è",
+        "ru": "Com'è, dov'è, quant'è — но qual è",
+        "es": "Com'è, dov'è, quant'è — pero qual è"
+      },
+      "description": {
+        "en": "Come, dove and quanto drop their last vowel before è, and you write an apostrophe: com'è, dov'è, quant'è. Qual è is different: qual is a complete word, so there is no apostrophe. «Qual'è» is a very common spelling mistake.",
+        "ru": "Come, dove и quanto теряют последнюю гласную перед è, и на письме ставится апостроф: com'è, dov'è, quant'è. С qual è всё иначе: qual — самостоятельное слово, поэтому апострофа нет. Написание «qual'è» — очень частая ошибка.",
+        "es": "Come, dove y quanto pierden la última vocal delante de è y se escribe un apóstrofo: com'è, dov'è, quant'è. Qual è es distinto: qual es una palabra completa, así que no lleva apóstrofo. Escribir «qual'è» es un error muy frecuente."
+      },
+      "table": {
+        "headers": [
+          "",
+          "+ è",
+          "scrivo"
+        ],
+        "rows": [
+          [
+            "come",
+            "come + è",
+            "com'è"
+          ],
+          [
+            "dove",
+            "dove + è",
+            "dov'è"
+          ],
+          [
+            "quanto",
+            "quanto + è",
+            "quant'è"
+          ],
+          [
+            "quale",
+            "qual + è",
+            "qual è"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Com'è Luca?",
+          "en": "What is Luca like?",
+          "ru": "Какой Лука (по внешности и характеру)?",
+          "es": "¿Cómo es Luca?"
         },
         {
-          "it": "Che cosa studi?",
-          "en": "What do you study?",
-          "ru": "Что ты изучаешь?",
-          "es": "¿Qué estudias?"
+          "it": "Dov'è la stazione?",
+          "en": "Where is the station?",
+          "ru": "Где вокзал?",
+          "es": "¿Dónde está la estación?"
+        },
+        {
+          "it": "Quant'è?",
+          "en": "How much is it?",
+          "ru": "Сколько с меня?",
+          "es": "¿Cuánto es?"
         },
         {
           "it": "Qual è il tuo numero di telefono?",
-          "en": "What is your phone number?",
+          "en": "What's your phone number?",
           "ru": "Какой у тебя номер телефона?",
           "es": "¿Cuál es tu número de teléfono?"
         }
       ]
     },
     {
+      "id": "A1-L3-8-R04",
       "category": {
         "en": "Vocabulary",
         "ru": "Лексика",
         "es": "Vocabulario"
       },
       "rule": {
-        "en": "Italian names and surnames",
-        "ru": "Итальянские имена и фамилии",
-        "es": "nombres y apellidos italianos"
+        "en": "Describing a person: the profile card",
+        "ru": "Описание человека: анкета",
+        "es": "Describir a una persona: la ficha"
       },
       "description": {
-        "en": "Common Italian first names and the most widespread Italian surnames.",
-        "ru": "Распространённые итальянские имена и самые частые итальянские фамилии.",
-        "es": "Nombres italianos comunes y apellidos italianos más extendidos."
+        "en": "A profile card (scheda) lists nome, età, altezza, peso, capelli, occhi, carattere and segni particolari. Height uses essere + alto: «È alta un metro e sessantacinque». Weight uses pesare: «Pesa sessanta chili». Hair and eyes use avere: «Ha i capelli lisci». Castano scuro (dark brown) does not change: i capelli castano scuro.",
+        "ru": "В анкете (scheda) указывают nome (имя), età (возраст), altezza (рост), peso (вес), capelli (волосы), occhi (глаза), carattere (характер) и segni particolari (особые приметы). Рост — essere + alto: «È alta un metro e sessantacinque» («Её рост метр шестьдесят пять»). Вес — глагол pesare: «Pesa sessanta chili» («Весит шестьдесят килограммов»). Волосы и глаза — с avere: «Ha i capelli lisci» («У неё прямые волосы»). Castano scuro (тёмно-каштановый) не изменяется: i capelli castano scuro.",
+        "es": "Una ficha (scheda) indica nome, età (edad), altezza (estatura), peso, capelli (pelo), occhi (ojos), carattere y segni particolari (señas particulares). La estatura se dice con essere + alto: «È alta un metro e sessantacinque» («Mide un metro sesenta y cinco»). El peso, con pesare: «Pesa sessanta chili». El pelo y los ojos, con avere: «Ha i capelli lisci» («Tiene el pelo liso»). Castano scuro (castaño oscuro) no cambia: i capelli castano scuro."
       },
       "examples": [
         {
-          "it": "Luca, Marco, Francesco, Alessandro",
-          "en": "Common Italian male names",
-          "ru": "Распространённые мужские имена",
-          "es": "Nombres masculinos italianos comunes"
+          "it": "Silvia ha diciassette anni.",
+          "en": "Silvia is seventeen.",
+          "ru": "Сильвии семнадцать лет.",
+          "es": "Silvia tiene diecisiete años."
         },
         {
-          "it": "Sofia, Giulia, Martina, Sara",
-          "en": "Common Italian female names",
-          "ru": "Распространённые женские имена",
-          "es": "Nombres femeninos italianos comunes"
+          "it": "È alta un metro e sessantacinque.",
+          "en": "She is one metre sixty-five tall.",
+          "ru": "Её рост — метр шестьдесят пять.",
+          "es": "Mide un metro sesenta y cinco."
         },
         {
-          "it": "Rossi, Ferrari, Esposito, Bianchi",
-          "en": "Most common Italian surnames",
-          "ru": "Самые распространённые итальянские фамилии",
-          "es": "Apellidos italianos más comunes"
+          "it": "Luca pesa settantacinque chili.",
+          "en": "Luca weighs seventy-five kilos.",
+          "ru": "Лука весит семьдесят пять килограммов.",
+          "es": "Luca pesa setenta y cinco kilos."
+        },
+        {
+          "it": "Ha i capelli castano scuro e ricci.",
+          "en": "He has curly dark brown hair.",
+          "ru": "У него тёмно-каштановые кудрявые волосы.",
+          "es": "Tiene el pelo castaño oscuro y rizado."
+        },
+        {
+          "it": "È allegra, gentile e un po' chiacchierona.",
+          "en": "She is cheerful, kind and a bit chatty.",
+          "ru": "Она весёлая, добрая и немного болтливая.",
+          "es": "Es alegre, amable y un poco habladora."
+        },
+        {
+          "it": "Sulla gamba destra ha un tatuaggio.",
+          "en": "He has a tattoo on his right leg.",
+          "ru": "На правой ноге у него татуировка.",
+          "es": "Tiene un tatuaje en la pierna derecha."
         }
       ]
     },
     {
+      "id": "A1-L3-8-R05",
       "category": {
-        "en": "Pragmatics",
-        "ru": "Прагматика",
-        "es": "Pragmática"
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
       },
       "rule": {
-        "en": "Describing body features with c'è",
-        "ru": "Описание черт тела с помощью c'è",
-        "es": "Describir las características del cuerpo con c'è"
+        "en": "What's in your wallet or bag?",
+        "ru": "Что у тебя в кошельке или в сумке?",
+        "es": "¿Qué llevas en la cartera o en el bolso?"
       },
       "description": {
-        "en": "Use 'c'è' to point out a specific feature on a person's body.",
-        "ru": "«C'è» используется для указания на конкретную особенность на теле человека.",
-        "es": "Utilice 'c'è' para señalar una característica específica del cuerpo de una persona."
+        "en": "Everyday objects and documents: il portafoglio (wallet), la borsa (bag), i soldi (money, always plural), la moneta (coin), la banconota (banknote), la patente (driving licence), la carta di credito / di debito, la tessera sanitaria (health card), la foto (plural le foto). Combine them with c'è / ci sono to say what you carry.",
+        "ru": "Повседневные предметы и документы: il portafoglio (кошелёк, бумажник), la borsa (сумка), i soldi (деньги, всегда во множественном числе), la moneta (монета), la banconota (банкнота), la patente (водительские права), la carta di credito / di debito (кредитная / дебетовая карта), la tessera sanitaria (медицинская карта), la foto (мн. ч. le foto). С c'è / ci sono можно сказать, что у тебя с собой.",
+        "es": "Objetos y documentos de cada día: il portafoglio (la cartera, el monedero), la borsa (el bolso), i soldi (el dinero, siempre en plural), la moneta (la moneda), la banconota (el billete), la patente (el carné de conducir), la carta di credito / di debito (la tarjeta de crédito / de débito), la tessera sanitaria (la tarjeta sanitaria), la foto (plural le foto). Con c'è / ci sono dices lo que llevas."
       },
       "examples": [
         {
-          "it": "Vicino al naso di Silvia c'è un piccolo neo.",
-          "en": "Near Silvia's nose there is a small mole.",
-          "ru": "Рядом с носом Сильвии есть маленькая родинка.",
-          "es": "Cerca de la nariz de Silvia hay un pequeño lunar."
+          "it": "Nel mio portafoglio c'è la patente.",
+          "en": "My driving licence is in my wallet.",
+          "ru": "В моём кошельке лежат водительские права.",
+          "es": "En mi cartera está el carné de conducir."
         },
         {
-          "it": "Sulla gamba destra di Luca c'è un piccolo tatuaggio.",
-          "en": "On Luca's right leg there is a small tattoo.",
-          "ru": "На правой ноге Луки есть маленькая татуировка.",
-          "es": "En la pierna derecha de Luca hay un pequeño tatuaje."
+          "it": "Ci sono tre carte di credito.",
+          "en": "There are three credit cards.",
+          "ru": "Там три кредитные карты.",
+          "es": "Hay tres tarjetas de crédito."
         },
         {
-          "it": "Il neo è vicino al naso di Silvia.",
-          "en": "The mole is near Silvia's nose.",
-          "ru": "Родинка находится рядом с носом Сильвии.",
-          "es": "El lunar está cerca de la nariz de Silvia."
+          "it": "Nella borsa ci sono i soldi e la tessera sanitaria.",
+          "en": "The money and the health card are in the bag.",
+          "ru": "В сумке лежат деньги и медицинская карта.",
+          "es": "En el bolso están el dinero y la tarjeta sanitaria."
+        },
+        {
+          "it": "Nel portafoglio non ci sono monete.",
+          "en": "There are no coins in the wallet.",
+          "ru": "В кошельке нет монет.",
+          "es": "En la cartera no hay monedas."
         }
       ]
     },
     {
+      "id": "A1-L3-8-R06",
       "category": {
-        "en": "Pragmatics",
-        "ru": "Прагматика",
-        "es": "Pragmática"
+        "en": "Pronunciation",
+        "ru": "Произношение",
+        "es": "Pronunciación"
       },
       "rule": {
-        "en": "Quante domande! — asking personal questions",
-        "ru": "Quante domande! — личные вопросы",
-        "es": "¡Cuántas preguntas! - hacer preguntas personales"
+        "en": "Word stress (accento tonico)",
+        "ru": "Ударение (accento tonico)",
+        "es": "El acento tónico (accento tonico)"
       },
       "description": {
-        "en": "A communicative activity where students ask and answer a range of personal questions using all the question words learned.",
-        "ru": "Коммуникативное упражнение: студенты задают и отвечают на разнообразные личные вопросы, используя все изученные вопросительные слова.",
-        "es": "Una actividad comunicativa en la que los estudiantes hacen y responden una variedad de preguntas personales utilizando todas las palabras interrogativas aprendidas."
+        "en": "Most Italian words are stressed on the second-to-last syllable (ca-SA, ra-GAZ-zo), but many are not. Words in -ìa often stress the i: psicologia, economia. Others stress the third-to-last syllable: telefono, Vigevano. A written accent appears only when the stress falls on the last vowel (città, perché); otherwise you have to learn the stress with the word.",
+        "ru": "В большинстве итальянских слов ударение падает на предпоследний слог (ca-SA, ra-GAZ-zo), но далеко не во всех. В словах на -ìa ударение часто падает на i: psicologia, economia. В других словах — на третий слог от конца: telefono, Vigevano. На письме ударение обозначается только тогда, когда оно падает на последнюю гласную (città, perché); в остальных случаях ударение нужно запоминать вместе со словом.",
+        "es": "La mayoría de las palabras italianas llevan el acento en la penúltima sílaba (ca-SA, ra-GAZ-zo), pero muchas no. Las palabras en -ìa suelen acentuar la i: psicologia, economia. Otras acentúan la antepenúltima: telefono, Vigevano. La tilde solo se escribe cuando el acento cae en la última vocal (città, perché); en los demás casos hay que aprender el acento con la palabra."
       },
       "examples": [
         {
-          "it": "Perché studi l'italiano?",
-          "en": "Why do you study Italian?",
-          "ru": "Почему ты изучаешь итальянский?",
-          "es": "¿Por qué estudias italiano?"
+          "it": "psicologia",
+          "en": "psychology — stress: psi-co-lo-GI-a",
+          "ru": "психология — ударение: psi-co-lo-GI-a",
+          "es": "psicología — acento: psi-co-lo-GI-a"
         },
         {
-          "it": "Quando parti per le vacanze?",
-          "en": "When do you leave for the holidays?",
-          "ru": "Когда ты уезжаешь в отпуск?",
-          "es": "¿Cuándo te vas de vacaciones?"
+          "it": "economia",
+          "en": "economics — stress: e-co-no-MI-a",
+          "ru": "экономика — ударение: e-co-no-MI-a",
+          "es": "economía — acento: e-co-no-MI-a"
         },
         {
-          "it": "Dove vai in vacanza quest'anno?",
-          "en": "Where are you going on holiday this year?",
-          "ru": "Куда ты едешь в отпуск в этом году?",
-          "es": "¿A dónde irás de vacaciones este año?"
+          "it": "telefono",
+          "en": "telephone — stress: te-LE-fo-no",
+          "ru": "телефон — ударение: te-LE-fo-no",
+          "es": "teléfono — acento: te-LE-fo-no"
         },
         {
-          "it": "Qual è il tuo indirizzo?",
-          "en": "What is your address?",
-          "ru": "Какой у тебя адрес?",
-          "es": "¿Cuál es su dirección?"
+          "it": "Vigevano",
+          "en": "Vigevano (a town near Milan) — stress: Vi-GE-va-no",
+          "ru": "Виджевано (город под Миланом) — ударение: Vi-GE-va-no",
+          "es": "Vigevano (ciudad cerca de Milán) — acento: Vi-GE-va-no"
+        },
+        {
+          "it": "città",
+          "en": "city — the stress is on the last vowel, so it is written",
+          "ru": "город — ударение на последней гласной, поэтому оно пишется",
+          "es": "ciudad — el acento cae en la última vocal, por eso se escribe"
+        }
+      ]
+    },
+    {
+      "id": "A1-L3-8-R07",
+      "category": {
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
+      },
+      "rule": {
+        "en": "Italian surnames",
+        "ru": "Итальянские фамилии",
+        "es": "Los apellidos italianos"
+      },
+      "description": {
+        "en": "Rossi is the most common Italian surname. Several surnames come from colours: Rossi, Bianchi, Neri, Viola, Rosa. Many Italian surnames are famous around the world as brands of fashion or cars: Armani, Gucci, Prada, Versace, Ferrari, Lamborghini. In Italy you are often asked for nome e cognome, and the health card (tessera sanitaria) with your name is something many people carry in their wallet.",
+        "ru": "Росси — самая распространённая итальянская фамилия. Многие фамилии происходят от названий цветов: Rossi, Bianchi, Neri, Viola, Rosa. Немало итальянских фамилий известны во всём мире как бренды одежды или автомобилей: Armani, Gucci, Prada, Versace, Ferrari, Lamborghini. В Италии часто спрашивают nome e cognome (имя и фамилию), а медицинскую карту (tessera sanitaria) с именем многие носят в кошельке.",
+        "es": "Rossi es el apellido italiano más común. Varios apellidos vienen de colores: Rossi, Bianchi, Neri, Viola, Rosa. Muchos apellidos italianos son famosos en todo el mundo como marcas de moda o de coches: Armani, Gucci, Prada, Versace, Ferrari, Lamborghini. En Italia a menudo te piden nome e cognome (nombre y apellido), y mucha gente lleva en la cartera la tarjeta sanitaria (tessera sanitaria) con su nombre."
+      },
+      "examples": [
+        {
+          "it": "Rossi è un cognome molto diffuso.",
+          "en": "Rossi is a very common surname.",
+          "ru": "Росси — очень распространённая фамилия.",
+          "es": "Rossi es un apellido muy común."
+        },
+        {
+          "it": "Bianchi e Neri sono cognomi di colori.",
+          "en": "Bianchi and Neri are colour surnames.",
+          "ru": "Бьянки и Нери — фамилии от названий цветов.",
+          "es": "Bianchi y Neri son apellidos de colores."
+        },
+        {
+          "it": "Armani è un cognome italiano famoso.",
+          "en": "Armani is a famous Italian surname.",
+          "ru": "Армани — известная итальянская фамилия.",
+          "es": "Armani es un apellido italiano famoso."
+        },
+        {
+          "it": "Nome e cognome, per favore.",
+          "en": "First name and surname, please.",
+          "ru": "Имя и фамилию, пожалуйста.",
+          "es": "Nombre y apellido, por favor."
         }
       ]
     }
   ],
   "flashcards": [
     {
-      "term": "Come?",
-      "en": "How? / What (name)?",
-      "ru": "Как? / Как (зовут)?",
-      "type": {
-        "en": "question word",
-        "ru": "вопросительное слово",
-        "es": "palabra interrogativa"
-      },
-      "es": "¿Cómo? / ¿Qué (nombre)?"
-    },
-    {
-      "term": "Chi?",
-      "en": "Who?",
-      "ru": "Кто?",
-      "type": {
-        "en": "question word",
-        "ru": "вопросительное слово",
-        "es": "palabra interrogativa"
-      },
-      "es": "¿OMS?"
-    },
-    {
-      "term": "Di dove?",
-      "en": "Where from?",
-      "ru": "Откуда?",
-      "type": {
-        "en": "question word",
-        "ru": "вопросительное слово",
-        "es": "palabra interrogativa"
-      },
-      "es": "¿De dónde?"
-    },
-    {
-      "term": "Quanti?",
-      "en": "How many?",
-      "ru": "Сколько?",
-      "type": {
-        "en": "question word",
-        "ru": "вопросительное слово",
-        "es": "palabra interrogativa"
-      },
-      "es": "¿Cuántos?"
-    },
-    {
-      "term": "Dove?",
-      "en": "Where?",
-      "ru": "Где?",
-      "type": {
-        "en": "question word",
-        "ru": "вопросительное слово",
-        "es": "palabra interrogativa"
-      },
-      "es": "¿Dónde?"
-    },
-    {
-      "term": "Che cosa?",
-      "en": "What?",
-      "ru": "Что?",
-      "type": {
-        "en": "question word",
-        "ru": "вопросительное слово",
-        "es": "palabra interrogativa"
-      },
-      "es": "¿Qué?"
-    },
-    {
-      "term": "Qual è?",
-      "en": "Which is? / What is?",
-      "ru": "Какой? / Что это?",
-      "type": {
-        "en": "question word",
-        "ru": "вопросительное слово",
-        "es": "palabra interrogativa"
-      },
-      "es": "¿Cuál es? / ¿Qué es?"
-    },
-    {
-      "term": "Perché?",
-      "en": "Why?",
-      "ru": "Почему?",
-      "type": {
-        "en": "question word",
-        "ru": "вопросительное слово",
-        "es": "palabra interrogativa"
-      },
-      "es": "¿Por qué?"
-    },
-    {
-      "term": "Quando?",
-      "en": "When?",
-      "ru": "Когда?",
-      "type": {
-        "en": "question word",
-        "ru": "вопросительное слово",
-        "es": "palabra interrogativa"
-      },
-      "es": "¿Cuando?"
-    },
-    {
-      "term": "il neo",
-      "en": "mole (on skin)",
-      "ru": "родинка",
+      "id": "w_portafoglio",
+      "term": "il portafoglio",
+      "en": "wallet",
+      "ru": "кошелёк, бумажник",
+      "es": "cartera, billetera",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "lunar (en la piel)"
+      "lemma": "portafoglio",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "portafogli",
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Ho perso il portafoglio!",
+        "en": "I've lost my wallet!",
+        "ru": "Я потерял кошелёк!",
+        "es": "¡Perdí la cartera!"
+      }
     },
     {
-      "term": "il tatuaggio",
-      "en": "tattoo",
-      "ru": "татуировка",
+      "id": "w_soldi",
+      "term": "i soldi",
+      "en": "money",
+      "ru": "деньги",
+      "es": "dinero, plata",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "tatuaje"
+      "lemma": "soldi",
+      "pos": "noun",
+      "article": "i",
+      "gender": "m",
+      "plural": "soldi",
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Non ho soldi per il cinema.",
+        "en": "I don't have money for the cinema.",
+        "ru": "У меня нет денег на кино.",
+        "es": "No tengo dinero para el cine."
+      }
     },
     {
+      "id": "w_moneta",
+      "term": "la moneta",
+      "en": "coin",
+      "ru": "монета",
+      "es": "moneda",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "moneta",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "monete",
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Hai una moneta da un euro?",
+        "en": "Do you have a one-euro coin?",
+        "ru": "У тебя есть монета в один евро?",
+        "es": "¿Tienes una moneda de un euro?"
+      }
+    },
+    {
+      "id": "w_banconota",
+      "term": "la banconota",
+      "en": "banknote, bill",
+      "ru": "банкнота, купюра",
+      "es": "billete",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "banconota",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "banconote",
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Ho solo una banconota da cinquanta euro.",
+        "en": "I only have a fifty-euro note.",
+        "ru": "У меня только купюра в пятьдесят евро.",
+        "es": "Solo tengo un billete de cincuenta euros."
+      }
+    },
+    {
+      "id": "w_dollaro",
+      "term": "il dollaro",
+      "en": "dollar",
+      "ru": "доллар",
+      "es": "dólar",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "dollaro",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "dollari",
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Costa dieci dollari.",
+        "en": "It costs ten dollars.",
+        "ru": "Это стоит десять долларов.",
+        "es": "Cuesta diez dólares."
+      }
+    },
+    {
+      "id": "w_carta_di_credito",
+      "term": "la carta di credito",
+      "en": "credit card",
+      "ru": "кредитная карта",
+      "es": "tarjeta de crédito",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "carta di credito",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "carte di credito",
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Pago con la carta di credito.",
+        "en": "I pay by credit card.",
+        "ru": "Я плачу кредитной картой.",
+        "es": "Pago con tarjeta de crédito."
+      }
+    },
+    {
+      "id": "w_carta_di_debito",
+      "term": "la carta di debito",
+      "en": "debit card",
+      "ru": "дебетовая карта",
+      "es": "tarjeta de débito",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "carta di debito",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "carte di debito",
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Accettate la carta di debito?",
+        "en": "Do you accept debit cards?",
+        "ru": "Вы принимаете дебетовые карты?",
+        "es": "¿Aceptan tarjeta de débito?"
+      }
+    },
+    {
+      "id": "w_tessera_sanitaria",
+      "term": "la tessera sanitaria",
+      "en": "health insurance card",
+      "ru": "карта медицинского страхования",
+      "es": "tarjeta sanitaria",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "tessera sanitaria",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "tessere sanitarie",
+      "category": "other",
+      "example": {
+        "it": "Dal medico porto la tessera sanitaria.",
+        "en": "I take my health card to the doctor's.",
+        "ru": "К врачу я беру карту медицинского страхования.",
+        "es": "Llevo la tarjeta sanitaria al médico."
+      }
+    },
+    {
+      "id": "w_avere_molto_da_fare",
+      "term": "avere molto da fare",
+      "en": "to have a lot to do, to be busy",
+      "ru": "иметь много дел",
+      "es": "tener mucho que hacer",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "avere molto da fare",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "daily_routine",
+      "example": {
+        "it": "Oggi ho molto da fare.",
+        "en": "Today I have a lot to do.",
+        "ru": "Сегодня у меня много дел.",
+        "es": "Hoy tengo mucho que hacer."
+      }
+    },
+    {
+      "id": "w_carattere",
+      "term": "il carattere",
+      "en": "character, personality",
+      "ru": "характер",
+      "es": "carácter",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "carattere",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "caratteri",
+      "category": "character",
+      "example": {
+        "it": "Mia madre ha un carattere forte.",
+        "en": "My mother has a strong personality.",
+        "ru": "У моей мамы сильный характер.",
+        "es": "Mi madre tiene un carácter fuerte."
+      }
+    },
+    {
+      "id": "w_segni_particolari",
+      "term": "i segni particolari",
+      "en": "distinguishing marks",
+      "ru": "особые приметы",
+      "es": "señas particulares",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "segni particolari",
+      "pos": "noun",
+      "article": "i",
+      "gender": "m",
+      "plural": "segni particolari",
+      "category": "body_appearance",
+      "example": {
+        "it": "Segni particolari: un neo sulla guancia.",
+        "en": "Distinguishing marks: a mole on the cheek.",
+        "ru": "Особые приметы: родинка на щеке.",
+        "es": "Señas particulares: un lunar en la mejilla."
+      }
+    },
+    {
+      "id": "w_metro",
+      "term": "il metro",
+      "en": "metre",
+      "ru": "метр",
+      "es": "metro",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "metro",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "metri",
+      "category": "numbers",
+      "example": {
+        "it": "Sono alto un metro e ottanta.",
+        "en": "I'm one metre eighty tall.",
+        "ru": "Мой рост — метр восемьдесят.",
+        "es": "Mido un metro ochenta."
+      },
+      "note": "other sense: la metro (f, invariable) = underground, subway"
+    },
+    {
+      "id": "w_centimetro",
+      "term": "il centimetro",
+      "en": "centimetre",
+      "ru": "сантиметр",
+      "es": "centímetro",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "centimetro",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "centimetri",
+      "category": "numbers",
+      "example": {
+        "it": "Il tavolo è lungo novanta centimetri.",
+        "en": "The table is ninety centimetres long.",
+        "ru": "Длина стола — девяносто сантиметров.",
+        "es": "La mesa mide noventa centímetros de largo."
+      }
+    },
+    {
+      "id": "w_chilo",
+      "term": "il chilo",
+      "en": "kilo",
+      "ru": "килограмм, кило",
+      "es": "kilo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "chilo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "chili",
+      "category": "numbers",
+      "example": {
+        "it": "Peso sessanta chili.",
+        "en": "I weigh sixty kilos.",
+        "ru": "Я вешу шестьдесят килограммов.",
+        "es": "Peso sesenta kilos."
+      }
+    },
+    {
+      "id": "w_pesare",
+      "term": "pesare",
+      "en": "to weigh",
+      "ru": "весить, взвешивать",
+      "es": "pesar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "pesare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Quanto pesa la valigia?",
+        "en": "How much does the suitcase weigh?",
+        "ru": "Сколько весит чемодан?",
+        "es": "¿Cuánto pesa la maleta?"
+      }
+    },
+    {
+      "id": "w_naso",
       "term": "il naso",
       "en": "nose",
       "ru": "нос",
+      "es": "nariz",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "nariz"
+      "lemma": "naso",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "nasi",
+      "category": "body_appearance",
+      "example": {
+        "it": "Ho il naso piccolo.",
+        "en": "I have a small nose.",
+        "ru": "У меня маленький нос.",
+        "es": "Tengo la nariz pequeña."
+      }
     },
     {
+      "id": "w_gamba",
       "term": "la gamba",
       "en": "leg",
       "ru": "нога",
+      "es": "pierna",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "pierna"
+      "lemma": "gamba",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "gambe",
+      "category": "body_appearance",
+      "example": {
+        "it": "Mi fa male la gamba.",
+        "en": "My leg hurts.",
+        "ru": "У меня болит нога.",
+        "es": "Me duele la pierna."
+      }
     },
     {
-      "term": "destra / sinistra",
-      "en": "right / left",
-      "ru": "правый / левый",
+      "id": "w_orecchio",
+      "term": "l'orecchio",
+      "en": "ear",
+      "ru": "ухо",
+      "es": "oreja",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "orecchio",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "orecchie",
+      "category": "body_appearance",
+      "example": {
+        "it": "Ho un orecchino all'orecchio destro.",
+        "en": "I have an earring in my right ear.",
+        "ru": "У меня серёжка в правом ухе.",
+        "es": "Tengo un arete en la oreja derecha."
+      },
+      "note": "plural usually le orecchie (f); gli orecchi also exists"
+    },
+    {
+      "id": "w_pelle_chiara",
+      "term": "la pelle chiara",
+      "en": "fair skin",
+      "ru": "светлая кожа",
+      "es": "piel clara",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "pelle chiara",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": null,
+      "category": "body_appearance",
+      "example": {
+        "it": "Ho la pelle chiara e gli occhi azzurri.",
+        "en": "I have fair skin and blue eyes.",
+        "ru": "У меня светлая кожа и голубые глаза.",
+        "es": "Tengo la piel clara y los ojos celestes."
+      }
+    },
+    {
+      "id": "w_destro",
+      "term": "destro",
+      "en": "right (side)",
+      "ru": "правый",
+      "es": "derecho",
       "type": {
         "en": "adjective",
         "ru": "прилагательное",
         "es": "adjetivo"
       },
-      "es": "derecha / izquierda"
+      "lemma": "destro",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Scrivo con la mano destra.",
+        "en": "I write with my right hand.",
+        "ru": "Я пишу правой рукой.",
+        "es": "Escribo con la mano derecha."
+      }
     },
     {
+      "id": "w_regolare",
+      "term": "regolare",
+      "en": "regular",
+      "ru": "правильный, регулярный",
+      "es": "regular",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "regolare",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Faccio una vita regolare.",
+        "en": "I lead a regular life.",
+        "ru": "Я веду размеренную жизнь.",
+        "es": "Llevo una vida regular."
+      }
+    },
+    {
+      "id": "w_castano_scuro",
+      "term": "castano scuro",
+      "en": "dark brown (hair)",
+      "ru": "тёмно-каштановый",
+      "es": "castaño oscuro",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "castano scuro",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "body_appearance",
+      "example": {
+        "it": "Ho i capelli castano scuro.",
+        "en": "I have dark brown hair.",
+        "ru": "У меня тёмно-каштановые волосы.",
+        "es": "Tengo el pelo castaño oscuro."
+      }
+    },
+    {
+      "id": "w_chiacchierone",
+      "term": "chiacchierone",
+      "en": "chatty, talkative",
+      "ru": "болтливый",
+      "es": "charlatán, parlanchín",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "chiacchierone",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "character",
+      "example": {
+        "it": "Il mio compagno di banco è molto chiacchierone.",
+        "en": "My deskmate is very chatty.",
+        "ru": "Мой сосед по парте очень болтливый.",
+        "es": "Mi compañero de pupitre es muy charlatán."
+      }
+    },
+    {
+      "id": "w_gentile",
+      "term": "gentile",
+      "en": "kind, polite",
+      "ru": "любезный, вежливый, добрый",
+      "es": "amable",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "gentile",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "character",
+      "example": {
+        "it": "Grazie, sei molto gentile!",
+        "en": "Thanks, you're very kind!",
+        "ru": "Спасибо, очень мило с твоей стороны!",
+        "es": "¡Gracias, eres muy amable!"
+      }
+    },
+    {
+      "id": "w_studioso",
+      "term": "studioso",
+      "en": "studious",
+      "ru": "прилежный, старательный",
+      "es": "estudioso",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "studioso",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "character",
+      "example": {
+        "it": "Mia figlia è molto studiosa.",
+        "en": "My daughter is very studious.",
+        "ru": "Моя дочь очень прилежная.",
+        "es": "Mi hija es muy estudiosa."
+      }
+    },
+    {
+      "id": "w_neo",
+      "term": "il neo",
+      "en": "mole, beauty spot",
+      "ru": "родинка",
+      "es": "lunar",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "neo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "nei",
+      "category": "body_appearance",
+      "example": {
+        "it": "Ho un neo sul naso.",
+        "en": "I have a mole on my nose.",
+        "ru": "У меня родинка на носу.",
+        "es": "Tengo un lunar en la nariz."
+      }
+    },
+    {
+      "id": "w_tatuaggio",
+      "term": "il tatuaggio",
+      "en": "tattoo",
+      "ru": "татуировка",
+      "es": "tatuaje",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "tatuaggio",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "tatuaggi",
+      "category": "body_appearance",
+      "example": {
+        "it": "Marco ha un tatuaggio sul braccio.",
+        "en": "Marco has a tattoo on one arm.",
+        "ru": "У Марко татуировка на руке.",
+        "es": "Marco tiene un tatuaje en el brazo."
+      }
+    },
+    {
+      "id": "w_telefonino",
+      "term": "il telefonino",
+      "en": "mobile phone, cell phone",
+      "ru": "мобильный телефон",
+      "es": "celular, móvil",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "telefonino",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "telefonini",
+      "category": "communication",
+      "example": {
+        "it": "Dov'è il mio telefonino?",
+        "en": "Where's my mobile?",
+        "ru": "Где мой мобильный?",
+        "es": "¿Dónde está mi celular?"
+      }
+    },
+    {
+      "id": "w_vaso",
+      "term": "il vaso",
+      "en": "vase, pot",
+      "ru": "ваза, горшок",
+      "es": "florero, jarrón, maceta",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "vaso",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "vasi",
+      "category": "home",
+      "example": {
+        "it": "Metto i fiori nel vaso.",
+        "en": "I put the flowers in the vase.",
+        "ru": "Я ставлю цветы в вазу.",
+        "es": "Pongo las flores en el florero."
+      }
+    },
+    {
+      "id": "w_cassetto",
       "term": "il cassetto",
       "en": "drawer",
-      "ru": "ящик (стола)",
+      "ru": "ящик (стола, комода)",
+      "es": "cajón",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "cajón"
+      "lemma": "cassetto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "cassetti",
+      "category": "home",
+      "example": {
+        "it": "Le chiavi sono nel cassetto.",
+        "en": "The keys are in the drawer.",
+        "ru": "Ключи в ящике.",
+        "es": "Las llaves están en el cajón."
+      }
     },
     {
-      "term": "il cognome",
-      "en": "surname",
-      "ru": "фамилия",
+      "id": "w_mensa",
+      "term": "la mensa",
+      "en": "canteen, cafeteria",
+      "ru": "столовая",
+      "es": "comedor, cafetería",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "apellido"
+      "lemma": "mensa",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "mense",
+      "category": "restaurant",
+      "example": {
+        "it": "A pranzo mangio alla mensa.",
+        "en": "At lunchtime I eat in the canteen.",
+        "ru": "В обед я ем в столовой.",
+        "es": "Al mediodía como en el comedor."
+      }
     },
     {
-      "term": "il nome",
-      "en": "first name",
-      "ru": "имя",
+      "id": "w_cuccia",
+      "term": "la cuccia",
+      "en": "dog bed, kennel",
+      "ru": "лежанка (для собаки), будка",
+      "es": "cama del perro, caseta",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "nombre de pila"
+      "lemma": "cuccia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "cucce",
+      "category": "home",
+      "example": {
+        "it": "Il cane dorme nella cuccia.",
+        "en": "The dog sleeps in its bed.",
+        "ru": "Собака спит на своей лежанке.",
+        "es": "El perro duerme en su cama."
+      }
     },
     {
+      "id": "w_parete",
+      "term": "la parete",
+      "en": "wall (inside)",
+      "ru": "стена",
+      "es": "pared",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "parete",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "pareti",
+      "category": "home",
+      "example": {
+        "it": "Sulla parete c'è un quadro.",
+        "en": "There's a painting on the wall.",
+        "ru": "На стене висит картина.",
+        "es": "En la pared hay un cuadro."
+      }
+    },
+    {
+      "id": "w_diffuso",
       "term": "diffuso",
       "en": "widespread, common",
       "ru": "распространённый",
+      "es": "extendido, común",
       "type": {
         "en": "adjective",
         "ru": "прилагательное",
         "es": "adjetivo"
       },
-      "es": "generalizado, común"
+      "lemma": "diffuso",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Il calcio è molto diffuso in Italia.",
+        "en": "Football is very widespread in Italy.",
+        "ru": "Футбол очень распространён в Италии.",
+        "es": "El fútbol está muy extendido en Italia."
+      }
     },
     {
-      "term": "straniero",
-      "en": "foreign",
-      "ru": "иностранный",
+      "id": "w_conosciuto",
+      "term": "conosciuto",
+      "en": "well-known, known",
+      "ru": "известный",
+      "es": "conocido",
       "type": {
         "en": "adjective",
         "ru": "прилагательное",
         "es": "adjetivo"
       },
-      "es": "extranjero"
+      "lemma": "conosciuto",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "È un ristorante molto conosciuto.",
+        "en": "It's a very well-known restaurant.",
+        "ru": "Это очень известный ресторан.",
+        "es": "Es un restaurante muy conocido."
+      }
     },
     {
-      "term": "Quante domande!",
-      "en": "So many questions!",
-      "ru": "Сколько вопросов!",
+      "id": "w_colore",
+      "term": "il colore",
+      "en": "colour",
+      "ru": "цвет",
+      "es": "color",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "colore",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "colori",
+      "category": "colors",
+      "example": {
+        "it": "Qual è il tuo colore preferito?",
+        "en": "What's your favourite colour?",
+        "ru": "Какой твой любимый цвет?",
+        "es": "¿Cuál es tu color favorito?"
+      }
+    },
+    {
+      "id": "w_numero_di_telefono_noun",
+      "term": "il numero di telefono",
+      "en": "phone number",
+      "ru": "номер телефона",
+      "es": "número de teléfono",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "numero di telefono",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "numeri di telefono",
+      "category": "communication",
+      "example": {
+        "it": "Mi dai il tuo numero di telefono?",
+        "en": "Will you give me your phone number?",
+        "ru": "Дашь мне свой номер телефона?",
+        "es": "¿Me das tu número de teléfono?"
+      }
+    },
+    {
+      "id": "w_compiti",
+      "term": "i compiti",
+      "en": "homework",
+      "ru": "домашнее задание",
+      "es": "tarea, deberes",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "compiti",
+      "pos": "noun",
+      "article": "i",
+      "gender": "m",
+      "plural": "compiti",
+      "category": "school_classroom",
+      "example": {
+        "it": "Dopo cena faccio i compiti.",
+        "en": "After dinner I do my homework.",
+        "ru": "После ужина я делаю домашнее задание.",
+        "es": "Después de cenar hago la tarea."
+      }
+    },
+    {
+      "id": "w_partire",
+      "term": "partire",
+      "en": "to leave, to depart",
+      "ru": "уезжать, отправляться",
+      "es": "salir, partir, irse",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "partire",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "travel_holidays",
+      "example": {
+        "it": "Il treno parte alle otto.",
+        "en": "The train leaves at eight.",
+        "ru": "Поезд отправляется в восемь.",
+        "es": "El tren sale a las ocho."
+      }
+    },
+    {
+      "id": "w_tornare",
+      "term": "tornare",
+      "en": "to return, to come back, to go back",
+      "ru": "возвращаться",
+      "es": "volver, regresar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "tornare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Torno a casa alle sei.",
+        "en": "I get home at six.",
+        "ru": "Я возвращаюсь домой в шесть.",
+        "es": "Vuelvo a casa a las seis."
+      }
+    },
+    {
+      "id": "w_andare_in_vacanza",
+      "term": "andare in vacanza",
+      "en": "to go on holiday",
+      "ru": "ехать в отпуск",
+      "es": "irse de vacaciones",
       "type": {
         "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
+        "ru": "выражение",
+        "es": "expresión"
       },
-      "es": "¡Tantas preguntas!"
+      "lemma": "andare in vacanza",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "travel_holidays",
+      "example": {
+        "it": "Quest'anno andiamo in vacanza in Sicilia.",
+        "en": "This year we're going on holiday to Sicily.",
+        "ru": "В этом году мы едем в отпуск на Сицилию.",
+        "es": "Este año nos vamos de vacaciones a Sicilia."
+      }
+    },
+    {
+      "id": "w_luglio",
+      "term": "il luglio",
+      "en": "July",
+      "ru": "июль",
+      "es": "julio",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "luglio",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "A luglio fa molto caldo.",
+        "en": "In July it's very hot.",
+        "ru": "В июле очень жарко.",
+        "es": "En julio hace mucho calor."
+      }
+    },
+    {
+      "id": "w_agosto",
+      "term": "l'agosto",
+      "en": "August",
+      "ru": "август",
+      "es": "agosto",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "agosto",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Ad agosto molti negozi sono chiusi.",
+        "en": "In August many shops are closed.",
+        "ru": "В августе многие магазины закрыты.",
+        "es": "En agosto muchas tiendas están cerradas."
+      }
+    },
+    {
+      "id": "w_settembre",
+      "term": "il settembre",
+      "en": "September",
+      "ru": "сентябрь",
+      "es": "septiembre",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "settembre",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "La scuola comincia a settembre.",
+        "en": "School starts in September.",
+        "ru": "Школа начинается в сентябре.",
+        "es": "La escuela empieza en septiembre."
+      }
+    },
+    {
+      "id": "w_fra_poco",
+      "term": "fra poco",
+      "en": "soon, shortly, in a little while",
+      "ru": "скоро, вскоре",
+      "es": "dentro de poco, pronto",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "fra poco",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Il film comincia fra poco.",
+        "en": "The film starts soon.",
+        "ru": "Фильм скоро начнётся.",
+        "es": "La película empieza dentro de poco."
+      }
+    },
+    {
+      "id": "w_fra_unora",
+      "term": "fra un'ora",
+      "en": "in an hour",
+      "ru": "через час",
+      "es": "dentro de una hora",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "fra un'ora",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Ci vediamo fra un'ora.",
+        "en": "See you in an hour.",
+        "ru": "Увидимся через час.",
+        "es": "Nos vemos dentro de una hora."
+      }
+    },
+    {
+      "id": "w_la_sera",
+      "term": "la sera",
+      "en": "in the evening, in the evenings",
+      "ru": "вечером",
+      "es": "por la noche, por la tarde",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "la sera",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "La sera leggo un libro.",
+        "en": "In the evening I read a book.",
+        "ru": "Вечером я читаю книгу.",
+        "es": "Por la noche leo un libro."
+      }
+    },
+    {
+      "id": "w_per_amore",
+      "term": "per amore",
+      "en": "for love",
+      "ru": "из-за любви, ради любви",
+      "es": "por amor",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "per amore",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "emotions",
+      "example": {
+        "it": "Sono in Italia per amore.",
+        "en": "I'm in Italy for love.",
+        "ru": "Я в Италии из-за любви.",
+        "es": "Estoy en Italia por amor."
+      }
+    },
+    {
+      "id": "w_per_lavoro",
+      "term": "per lavoro",
+      "en": "for work, on business",
+      "ru": "по работе",
+      "es": "por trabajo",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "per lavoro",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "work_professions",
+      "example": {
+        "it": "Vado a Milano per lavoro.",
+        "en": "I'm going to Milan for work.",
+        "ru": "Я еду в Милан по работе.",
+        "es": "Voy a Milán por trabajo."
+      }
+    },
+    {
+      "id": "w_domani_mattina",
+      "term": "domani mattina",
+      "en": "tomorrow morning",
+      "ru": "завтра утром",
+      "es": "mañana por la mañana",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "domani mattina",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Parto domani mattina presto.",
+        "en": "I'm leaving early tomorrow morning.",
+        "ru": "Я уезжаю завтра рано утром.",
+        "es": "Salgo mañana por la mañana temprano."
+      }
+    },
+    {
+      "id": "w_stasera",
+      "term": "stasera",
+      "en": "this evening, tonight",
+      "ru": "сегодня вечером",
+      "es": "esta noche",
+      "type": {
+        "en": "adverb",
+        "ru": "наречие",
+        "es": "adverbio"
+      },
+      "lemma": "stasera",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Stasera mangiamo fuori.",
+        "en": "Tonight we're eating out.",
+        "ru": "Сегодня вечером мы ужинаем вне дома.",
+        "es": "Esta noche cenamos fuera."
+      }
+    },
+    {
+      "id": "w_otto_e_mezzo",
+      "term": "otto e mezzo",
+      "en": "half past eight",
+      "ru": "половина девятого",
+      "es": "las ocho y media",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "otto e mezzo",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "La lezione comincia alle otto e mezzo.",
+        "en": "The lesson starts at half past eight.",
+        "ru": "Урок начинается в половине девятого.",
+        "es": "La clase empieza a las ocho y media."
+      }
     }
   ],
   "classroom_instructions": [
     {
-      "it": "Completate.",
-      "en": "Complete.",
-      "ru": "Дополните.",
-      "es": "Completo."
+      "it": "Descrivete.",
+      "en": "Describe.",
+      "ru": "Опишите.",
+      "es": "Describid."
     },
     {
-      "it": "Guardate e rispondete.",
-      "en": "Look and answer.",
-      "ru": "Посмотрите и ответьте.",
-      "es": "Mira y responde."
-    },
-    {
-      "it": "Scegliete.",
-      "en": "Choose.",
-      "ru": "Выберите.",
-      "es": "Elegir."
+      "it": "Osservate.",
+      "en": "Look carefully.",
+      "ru": "Посмотрите внимательно.",
+      "es": "Observad."
     },
     {
       "it": "Trasformate.",
-      "en": "Transform.",
-      "ru": "Преобразуйте.",
-      "es": "Transformar."
+      "en": "Transform the sentences.",
+      "ru": "Преобразуйте предложения.",
+      "es": "Transformad las frases."
     },
     {
       "it": "Rispondete.",
       "en": "Answer.",
       "ru": "Ответьте.",
-      "es": "Respuesta."
+      "es": "Responded."
+    },
+    {
+      "it": "Guardate e rispondete.",
+      "en": "Watch and answer.",
+      "ru": "Посмотрите и ответьте.",
+      "es": "Mirad y responded."
+    },
+    {
+      "it": "Guardate e scegliete.",
+      "en": "Watch and choose.",
+      "ru": "Посмотрите и выберите.",
+      "es": "Mirad y elegid."
+    },
+    {
+      "it": "Completate.",
+      "en": "Complete.",
+      "ru": "Дополните.",
+      "es": "Completad."
+    },
+    {
+      "it": "Scegliete.",
+      "en": "Choose.",
+      "ru": "Выберите.",
+      "es": "Elegid."
+    },
+    {
+      "it": "Soluzioni.",
+      "en": "Answers.",
+      "ru": "Ответы.",
+      "es": "Soluciones."
     }
   ],
   "dialogues": [
@@ -513,85 +1815,189 @@
       "title": "Quante domande!",
       "register": "informal",
       "context": {
-        "en": "Two students ask each other personal questions using all the question words from the lesson.",
-        "ru": "Два студента задают друг другу личные вопросы, используя все вопросительные слова урока.",
-        "es": "Dos estudiantes se hacen preguntas personales utilizando todas las palabras interrogativas de la lección."
+        "en": "Sara and Marco meet on the first day of an Italian course and ask each other lots of questions.",
+        "ru": "Сара и Марко знакомятся в первый день курса итальянского и задают друг другу много вопросов.",
+        "es": "Sara y Marco se conocen el primer día de un curso de italiano y se hacen muchas preguntas."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Sara",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Marco",
+          "gender": "male"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Come ti chiami?",
-          "en": "What is your name?",
-          "ru": "Как тебя зовут?",
-          "es": "¿Cómo te llamas?"
+          "it": "Ciao! Come ti chiami?",
+          "en": "Hi! What's your name?",
+          "ru": "Привет! Как тебя зовут?",
+          "es": "¡Hola! ¿Cómo te llamas?"
         },
         {
           "speaker": "B",
-          "it": "Mi chiamo Marco.",
-          "en": "My name is Marco.",
-          "ru": "Меня зовут Марко.",
-          "es": "Mi nombre es marco."
+          "it": "Mi chiamo Marco. E tu?",
+          "en": "My name is Marco. And you?",
+          "ru": "Меня зовут Марко. А тебя?",
+          "es": "Me llamo Marco. ¿Y tú?"
         },
         {
           "speaker": "A",
-          "it": "Di dove sei?",
-          "en": "Where are you from?",
-          "ru": "Откуда ты?",
-          "es": "¿De dónde eres?"
+          "it": "Io sono Sara. Di dove sei, Marco?",
+          "en": "I'm Sara. Where are you from, Marco?",
+          "ru": "Я Сара. Откуда ты, Марко?",
+          "es": "Yo soy Sara. ¿De dónde eres, Marco?"
         },
         {
           "speaker": "B",
           "it": "Di Milano. E tu dove vivi?",
           "en": "From Milan. And where do you live?",
           "ru": "Из Милана. А ты где живёшь?",
-          "es": "De Milán. ¿Y dónde vives?"
+          "es": "De Milán. ¿Y tú dónde vives?"
         },
         {
           "speaker": "A",
           "it": "Vivo a Vigevano. Quanti anni hai?",
           "en": "I live in Vigevano. How old are you?",
           "ru": "Я живу в Виджевано. Сколько тебе лет?",
-          "es": "Vivo en Vigevano. ¿Cuántos años tiene?"
+          "es": "Vivo en Vigevano. ¿Cuántos años tienes?"
         },
         {
           "speaker": "B",
-          "it": "Ho 23 anni. Che cosa studi?",
-          "en": "I am 23. What do you study?",
-          "ru": "Мне 23 года. Что ты изучаешь?",
-          "es": "Tengo 23. ¿Qué estudias?"
+          "it": "Ho ventitré anni. Che cosa studi?",
+          "en": "I'm twenty-three. What do you study?",
+          "ru": "Мне двадцать три. Что ты изучаешь?",
+          "es": "Tengo veintitrés años. ¿Qué estudias?"
         },
         {
           "speaker": "A",
-          "it": "Studio Economia e commercio.",
-          "en": "I study Economics and Business.",
-          "ru": "Я изучаю экономику и коммерцию.",
-          "es": "Estudio Economía y Empresa."
+          "it": "Studio Psicologia. E tu?",
+          "en": "I study Psychology. And you?",
+          "ru": "Я изучаю психологию. А ты?",
+          "es": "Estudio Psicología. ¿Y tú?"
+        },
+        {
+          "speaker": "B",
+          "it": "Io studio Economia. Che lingue parli?",
+          "en": "I study Economics. What languages do you speak?",
+          "ru": "Я изучаю экономику. На каких языках ты говоришь?",
+          "es": "Yo estudio Economía. ¿Qué idiomas hablas?"
+        },
+        {
+          "speaker": "A",
+          "it": "Parlo italiano, inglese e un po' di spagnolo.",
+          "en": "I speak Italian, English and a bit of Spanish.",
+          "ru": "Я говорю по-итальянски, по-английски и немного по-испански.",
+          "es": "Hablo italiano, inglés y un poco de español."
+        },
+        {
+          "speaker": "B",
+          "it": "Perché studi lo spagnolo?",
+          "en": "Why do you study Spanish?",
+          "ru": "А зачем ты учишь испанский?",
+          "es": "¿Por qué estudias español?"
+        },
+        {
+          "speaker": "A",
+          "it": "Per lavoro e... per amore! Il mio ragazzo è di Siviglia.",
+          "en": "For work and... for love! My boyfriend is from Seville.",
+          "ru": "Для работы и... по любви! Мой парень из Севильи.",
+          "es": "¡Por trabajo y... por amor! Mi novio es de Sevilla."
+        },
+        {
+          "speaker": "B",
+          "it": "Che bello! Quando parti per le vacanze?",
+          "en": "How lovely! When do you leave for your holidays?",
+          "ru": "Как здорово! Когда ты уезжаешь в отпуск?",
+          "es": "¡Qué bonito! ¿Cuándo te vas de vacaciones?"
+        },
+        {
+          "speaker": "A",
+          "it": "Ad agosto. Vado al mare in Spagna, naturalmente. E tu?",
+          "en": "In August. I'm going to the seaside in Spain, of course. And you?",
+          "ru": "В августе. Еду на море в Испанию, конечно. А ты?",
+          "es": "En agosto. Voy a la playa en España, claro. ¿Y tú?"
+        },
+        {
+          "speaker": "B",
+          "it": "Io parto a settembre e torno a Milano. Qual è il tuo numero di telefono?",
+          "en": "I leave in September and go back to Milan. What's your phone number?",
+          "ru": "Я уезжаю в сентябре и возвращаюсь в Милан. Какой у тебя номер телефона?",
+          "es": "Yo me voy en septiembre y vuelvo a Milán. ¿Cuál es tu número de teléfono?"
+        },
+        {
+          "speaker": "A",
+          "it": "Tre quattro sette, due uno otto, cinque sei nove zero.",
+          "en": "Three four seven, two one eight, five six nine zero.",
+          "ru": "Три четыре семь, два один восемь, пять шесть девять ноль.",
+          "es": "Tres cuatro siete, dos uno ocho, cinco seis nueve cero."
+        },
+        {
+          "speaker": "B",
+          "it": "Grazie, Sara. A domani!",
+          "en": "Thanks, Sara. See you tomorrow!",
+          "ru": "Спасибо, Сара. До завтра!",
+          "es": "Gracias, Sara. ¡Hasta mañana!"
         }
       ],
       "practice_prompts": [
         {
           "cue": {
             "en": "Ask where someone is from",
-            "ru": "Спросить, откуда человек",
-            "es": "Preguntar de dónde es alguien"
+            "ru": "Спросите, откуда человек",
+            "es": "Pregunta de dónde es alguien"
           },
-          "expected_it": "Di dove sei?"
+          "expected_it": "Di dove sei?",
+          "accepted_it": [
+            "Di dove sei?",
+            "E tu di dove sei?",
+            "Tu di dove sei?"
+          ]
         },
         {
           "cue": {
             "en": "Ask why someone studies Italian",
-            "ru": "Спросить, почему изучают итальянский",
-            "es": "Preguntar por qué alguien estudia italiano."
+            "ru": "Спросите, почему человек изучает итальянский",
+            "es": "Pregunta por qué alguien estudia italiano"
           },
-          "expected_it": "Perché studi l'italiano?"
+          "expected_it": "Perché studi l'italiano?",
+          "accepted_it": [
+            "Perché studi l'italiano?",
+            "Perché studi italiano?",
+            "Tu perché studi l'italiano?"
+          ]
         },
         {
           "cue": {
-            "en": "Ask for a phone number",
-            "ru": "Спросить номер телефона",
-            "es": "Pide un numero de telefono"
+            "en": "Ask which languages your friend speaks",
+            "ru": "Спросите друга, на каких языках он говорит",
+            "es": "Pregunta a tu amigo qué idiomas habla"
           },
-          "expected_it": "Qual è il tuo numero di telefono?"
+          "expected_it": "Che lingue parli?",
+          "accepted_it": [
+            "Che lingue parli?",
+            "Quali lingue parli?",
+            "Che lingue parli tu?",
+            "Tu che lingue parli?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask for your friend's phone number",
+            "ru": "Попросите у друга номер телефона",
+            "es": "Pide a tu amigo su número de teléfono"
+          },
+          "expected_it": "Qual è il tuo numero di telefono?",
+          "accepted_it": [
+            "Qual è il tuo numero di telefono?",
+            "Qual è il tuo numero?",
+            "Mi dai il tuo numero di telefono?"
+          ]
         }
       ]
     },
@@ -600,10 +2006,22 @@
       "title": "Nomi e cognomi italiani",
       "register": "informal",
       "context": {
-        "en": "Two students talk about names, surnames, spelling, and confusion in class.",
-        "ru": "Два студента говорят об именах, фамилиях, правописании и путанице в классе.",
-        "es": "Dos estudiantes hablan sobre nombres, apellidos, ortografía y confusión en clase."
+        "en": "Elena and Paolo, two classmates, talk about surnames, spelling and two students with the same surname.",
+        "ru": "Елена и Паоло, однокурсники, говорят о фамилиях, о том, как они пишутся, и о двух студентах с одинаковой фамилией.",
+        "es": "Elena y Paolo, dos compañeros de clase, hablan de apellidos, de cómo se escriben y de dos estudiantes con el mismo apellido."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Elena",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Paolo",
+          "gender": "male"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
@@ -617,7 +2035,7 @@
           "it": "Bianchi: bi, i, a, enne, ci, acca, i.",
           "en": "Bianchi: B, I, A, N, C, H, I.",
           "ru": "Бьянки: би, и, а, энне, чи, акка, и.",
-          "es": "Bianchi: B, I, A, N, C, H, I."
+          "es": "Bianchi: be, i, a, ene, ce, hache, i."
         },
         {
           "speaker": "A",
@@ -628,136 +2046,310 @@
         },
         {
           "speaker": "B",
-          "it": "Rossi è un cognome italiano molto comune.",
+          "it": "Rossi è un cognome italiano molto diffuso.",
           "en": "Rossi is a very common Italian surname.",
           "ru": "Росси — очень распространённая итальянская фамилия.",
           "es": "Rossi es un apellido italiano muy común."
         },
         {
           "speaker": "A",
-          "it": "Sì, e anche Bianchi è comune.",
+          "it": "Sì, e anche Bianchi è diffuso.",
           "en": "Yes, and Bianchi is common too.",
           "ru": "Да, и Бьянки тоже распространённая.",
           "es": "Sí, y Bianchi también es común."
         },
         {
           "speaker": "B",
-          "it": "In classe ci sono due Rossi?",
-          "en": "Are there two Rossis in the class?",
-          "ru": "В классе два Росси?",
-          "es": "¿Hay dos Rossis en la clase?"
+          "it": "In classe ci sono altri due Rossi, vero?",
+          "en": "There are two other Rossis in our class, aren't there?",
+          "ru": "В нашей группе есть ещё два Росси, да?",
+          "es": "En clase hay otros dos Rossi, ¿verdad?"
         },
         {
           "speaker": "A",
           "it": "Sì, ci sono Marco Rossi e Laura Rossi.",
           "en": "Yes, there are Marco Rossi and Laura Rossi.",
-          "ru": "Да, есть Марко Росси и Лаура Росси.",
+          "ru": "Да, Марко Росси и Лаура Росси.",
           "es": "Sí, están Marco Rossi y Laura Rossi."
         },
         {
           "speaker": "B",
-          "it": "Allora c'è un po' di confusione.",
-          "en": "Then there's a bit of confusion.",
-          "ru": "Тогда есть небольшая путаница.",
-          "es": "Entonces hay un poco de confusión."
+          "it": "Allora c'è un po' di confusione!",
+          "en": "So there's a bit of confusion!",
+          "ru": "Тогда немного путаницы!",
+          "es": "¡Entonces hay un poco de lío!"
         },
         {
           "speaker": "A",
           "it": "Esatto. La professoressa usa anche i nomi.",
-          "en": "Exactly. The professor uses first names too.",
-          "ru": "Точно. Преподавательница использует и имена.",
-          "es": "Exactamente. El profesor también usa nombres de pila."
+          "en": "Exactly. The teacher uses first names too.",
+          "ru": "Точно. Преподавательница называет и имена.",
+          "es": "Exacto. La profesora usa también los nombres."
         },
         {
           "speaker": "B",
-          "it": "Marco Rossi è alto?",
-          "en": "Is Marco Rossi tall?",
-          "ru": "Марко Росси высокий?",
-          "es": "¿Marco Rossi es alto?"
+          "it": "Com'è Marco Rossi?",
+          "en": "What is Marco Rossi like?",
+          "ru": "Как выглядит Марко Росси?",
+          "es": "¿Cómo es Marco Rossi?"
         },
         {
           "speaker": "A",
-          "it": "Sì, è alto e moro.",
-          "en": "Yes, he's tall and dark-haired.",
-          "ru": "Да, высокий и тёмноволосый.",
-          "es": "Sí, es alto y de cabello oscuro."
+          "it": "È alto e moro. Ha gli occhiali.",
+          "en": "He's tall and dark-haired. He wears glasses.",
+          "ru": "Он высокий брюнет. Носит очки.",
+          "es": "Es alto y moreno. Lleva gafas."
         },
         {
           "speaker": "B",
-          "it": "Laura Rossi è bionda?",
-          "en": "Is Laura Rossi blonde?",
-          "ru": "Лаура Росси блондинка?",
-          "es": "¿Laura Rossi es rubia?"
+          "it": "E Laura Rossi è bionda?",
+          "en": "And is Laura Rossi blonde?",
+          "ru": "А Лаура Росси блондинка?",
+          "es": "¿Y Laura Rossi es rubia?"
         },
         {
           "speaker": "A",
           "it": "No, è mora e ha gli occhi verdi.",
           "en": "No, she's dark-haired and has green eyes.",
-          "ru": "Нет, она тёмноволосая и у неё зелёные глаза.",
-          "es": "No, ella es morena y tiene ojos verdes."
+          "ru": "Нет, она брюнетка, и у неё зелёные глаза.",
+          "es": "No, es morena y tiene los ojos verdes."
         },
         {
           "speaker": "B",
-          "it": "Ora capisco.",
-          "en": "Now I understand.",
-          "ru": "Теперь понимаю.",
-          "es": "Ahora lo entiendo."
+          "it": "Ah, ecco. E come si chiama il ragazzo nuovo?",
+          "en": "Ah, I see. And what's the new guy's name?",
+          "ru": "А, понятно. А как зовут нового парня?",
+          "es": "Ah, vale. ¿Y cómo se llama el chico nuevo?"
         },
         {
           "speaker": "A",
-          "it": "Come si chiama il ragazzo nuovo?",
-          "en": "What's the new guy's name?",
-          "ru": "Как зовут нового парня?",
-          "es": "¿Cómo se llama el chico nuevo?"
-        },
-        {
-          "speaker": "B",
           "it": "Si chiama Andrea Conti.",
           "en": "His name is Andrea Conti.",
           "ru": "Его зовут Андреа Конти.",
-          "es": "Su nombre es Andrea Conti."
+          "es": "Se llama Andrea Conti."
         },
         {
-          "speaker": "A",
+          "speaker": "B",
           "it": "Conti con la ci?",
           "en": "Conti with a C?",
-          "ru": "Конти с «чи»?",
-          "es": "Conti con una C?"
-        },
-        {
-          "speaker": "B",
-          "it": "Sì, ci, o, enne, ti, i.",
-          "en": "Yes, C, O, N, T, I.",
-          "ru": "Да, чи, о, энне, ти, и.",
-          "es": "Sí, C, O, N, T, I."
+          "ru": "Конти через «чи»?",
+          "es": "¿Conti con ce?"
         },
         {
           "speaker": "A",
-          "it": "Grazie. Scrivo tutto nel quaderno.",
-          "en": "Thanks. I'll write everything in my notebook.",
-          "ru": "Спасибо. Запишу всё в тетрадь.",
-          "es": "Gracias. Escribiré todo en mi cuaderno."
+          "it": "Sì: ci, o, enne, ti, i.",
+          "en": "Yes: C, O, N, T, I.",
+          "ru": "Да: чи, о, энне, ти, и.",
+          "es": "Sí: ce, o, ene, te, i."
         },
         {
           "speaker": "B",
-          "it": "Ottima idea.",
-          "en": "Great idea.",
-          "ru": "Отличная идея.",
-          "es": "Gran idea."
+          "it": "Rossi, Bianchi, Conti... I cognomi italiani non sono difficili!",
+          "en": "Rossi, Bianchi, Conti... Italian surnames aren't difficult!",
+          "ru": "Росси, Бьянки, Конти... Итальянские фамилии не такие уж сложные!",
+          "es": "Rossi, Bianchi, Conti... ¡Los apellidos italianos no son difíciles!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask how to spell your friend's surname",
+            "ru": "Спросите, как пишется фамилия друга",
+            "es": "Pregunta cómo se escribe el apellido de tu amigo"
+          },
+          "expected_it": "Come si scrive il tuo cognome?",
+          "accepted_it": [
+            "Come si scrive il tuo cognome?",
+            "Come scrivi il tuo cognome?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask what Marco is like",
+            "ru": "Спросите, какой Марко",
+            "es": "Pregunta cómo es Marco"
+          },
+          "expected_it": "Com'è Marco?",
+          "accepted_it": [
+            "Com'è Marco?",
+            "Marco com'è?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask what the new guy's name is",
+            "ru": "Спросите, как зовут нового парня",
+            "es": "Pregunta cómo se llama el chico nuevo"
+          },
+          "expected_it": "Come si chiama il ragazzo nuovo?",
+          "accepted_it": [
+            "Come si chiama il ragazzo nuovo?",
+            "Il ragazzo nuovo come si chiama?",
+            "Come si chiama il nuovo ragazzo?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L3-8-03",
+      "title": "Dov'è il portafoglio?",
+      "register": "informal",
+      "context": {
+        "en": "Anna can't find her wallet before going out, and her husband Bruno helps her look for it at home.",
+        "ru": "Перед выходом из дома Анна не может найти кошелёк, и её муж Бруно помогает его искать.",
+        "es": "Anna no encuentra su cartera antes de salir, y su marido Bruno la ayuda a buscarla en casa."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Anna",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Bruno",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Bruno, dov'è il mio portafoglio?",
+          "en": "Bruno, where's my wallet?",
+          "ru": "Бруно, где мой кошелёк?",
+          "es": "Bruno, ¿dónde está mi cartera?"
+        },
+        {
+          "speaker": "B",
+          "it": "Non è nella borsa?",
+          "en": "Isn't it in your bag?",
+          "ru": "Разве он не в сумке?",
+          "es": "¿No está en el bolso?"
         },
         {
           "speaker": "A",
-          "it": "I nomi italiani sono interessanti.",
-          "en": "Italian names are interesting.",
-          "ru": "Итальянские имена интересные.",
-          "es": "Los nombres italianos son interesantes."
+          "it": "No. Nella borsa c'è il telefonino, ma il portafoglio non c'è.",
+          "en": "No. My phone is in the bag, but the wallet isn't there.",
+          "ru": "Нет. В сумке телефон, а кошелька нет.",
+          "es": "No. En el bolso está el móvil, pero la cartera no está."
         },
         {
           "speaker": "B",
-          "it": "Sì, e aiutano a fare pratica con l'alfabeto.",
-          "en": "Yes, and they help practice the alphabet.",
-          "ru": "Да, и помогают практиковать алфавит.",
-          "es": "Sí, y ayudan a practicar el alfabeto."
+          "it": "E sul tavolo? Sul tavolo c'è un portafoglio nero.",
+          "en": "What about on the table? There's a black wallet on the table.",
+          "ru": "А на столе? На столе лежит чёрный кошелёк.",
+          "es": "¿Y en la mesa? En la mesa hay una cartera negra."
+        },
+        {
+          "speaker": "A",
+          "it": "No, il portafoglio nero è il tuo. Il mio è rosso.",
+          "en": "No, the black wallet is yours. Mine is red.",
+          "ru": "Нет, чёрный кошелёк — твой. Мой красный.",
+          "es": "No, la cartera negra es la tuya. La mía es roja."
+        },
+        {
+          "speaker": "B",
+          "it": "Allora è nel cassetto?",
+          "en": "Is it in the drawer, then?",
+          "ru": "Тогда, может, в ящике?",
+          "es": "¿Entonces está en el cajón?"
+        },
+        {
+          "speaker": "A",
+          "it": "No, nel cassetto ci sono solo i biglietti del treno.",
+          "en": "No, there are only the train tickets in the drawer.",
+          "ru": "Нет, в ящике только билеты на поезд.",
+          "es": "No, en el cajón solo están los billetes de tren."
+        },
+        {
+          "speaker": "B",
+          "it": "Che cosa c'è nel tuo portafoglio?",
+          "en": "What's in your wallet?",
+          "ru": "А что у тебя в кошельке?",
+          "es": "¿Qué llevas en la cartera?"
+        },
+        {
+          "speaker": "A",
+          "it": "Ci sono la patente, la carta di credito, la tessera sanitaria e cinquanta euro.",
+          "en": "My driving licence, my credit card, my health card and fifty euros.",
+          "ru": "Права, кредитная карта, медицинская карта и пятьдесят евро.",
+          "es": "El carné de conducir, la tarjeta de crédito, la tarjeta sanitaria y cincuenta euros."
+        },
+        {
+          "speaker": "B",
+          "it": "Mamma mia! C'è anche la foto di Fido, vero?",
+          "en": "Oh my goodness! There's also the photo of Fido, isn't there?",
+          "ru": "Ничего себе! И фотография Фидо там тоже, да?",
+          "es": "¡Madre mía! También está la foto de Fido, ¿verdad?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì... Ma dov'è Fido?",
+          "en": "Yes... But where's Fido?",
+          "ru": "Да... А где Фидо?",
+          "es": "Sí... Pero ¿dónde está Fido?"
+        },
+        {
+          "speaker": "B",
+          "it": "Fido è nella cuccia. E vicino alla cuccia... c'è un portafoglio rosso!",
+          "en": "Fido is in his dog bed. And next to the dog bed... there's a red wallet!",
+          "ru": "Фидо в своей лежанке. А рядом с лежанкой... лежит красный кошелёк!",
+          "es": "Fido está en su cama. Y al lado de la cama... ¡hay una cartera roja!"
+        },
+        {
+          "speaker": "A",
+          "it": "Il mio portafoglio! Fido, sei terribile!",
+          "en": "My wallet! Fido, you're terrible!",
+          "ru": "Мой кошелёк! Фидо, ты ужасный пёс!",
+          "es": "¡Mi cartera! ¡Fido, eres terrible!"
+        },
+        {
+          "speaker": "B",
+          "it": "Ma no, è un cane intelligente: ama i soldi!",
+          "en": "Oh no, he's a clever dog: he loves money!",
+          "ru": "Да нет, он умный пёс: любит деньги!",
+          "es": "Qué va, es un perro listo: ¡le encanta el dinero!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask where your wallet is",
+            "ru": "Спросите, где ваш кошелёк",
+            "es": "Pregunta dónde está tu cartera"
+          },
+          "expected_it": "Dov'è il mio portafoglio?",
+          "accepted_it": [
+            "Dov'è il mio portafoglio?",
+            "Dov'è il portafoglio?",
+            "Il mio portafoglio dov'è?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that your phone is in the bag but your wallet isn't",
+            "ru": "Скажите, что телефон в сумке, а кошелька нет",
+            "es": "Di que el móvil está en el bolso pero la cartera no"
+          },
+          "expected_it": "Nella borsa c'è il telefonino, ma il portafoglio non c'è.",
+          "accepted_it": [
+            "Nella borsa c'è il telefonino, ma il portafoglio non c'è.",
+            "Il telefonino è nella borsa, ma il portafoglio non c'è.",
+            "Nella borsa c'è il telefonino ma non c'è il portafoglio."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that there's a red wallet next to the dog bed",
+            "ru": "Скажите, что рядом с лежанкой лежит красный кошелёк",
+            "es": "Di que al lado de la cama del perro hay una cartera roja"
+          },
+          "expected_it": "Vicino alla cuccia c'è un portafoglio rosso.",
+          "accepted_it": [
+            "Vicino alla cuccia c'è un portafoglio rosso.",
+            "C'è un portafoglio rosso vicino alla cuccia.",
+            "Vicino alla cuccia c'è un portafoglio rosso!"
+          ]
         }
       ]
     }
@@ -768,7 +2360,7 @@
       "translation": {
         "en": "to be",
         "ru": "быть",
-        "es": "ser"
+        "es": "ser, estar"
       },
       "forms": {
         "io": "sono",
@@ -777,87 +2369,934 @@
         "noi": "siamo",
         "voi": "siete",
         "loro": "sono"
-      }
+      },
+      "reflexive": false,
+      "irregular": true
     },
     {
-      "infinitive": "avere",
+      "infinitive": "esserci",
       "translation": {
-        "en": "to have",
-        "ru": "иметь",
-        "es": "tener"
+        "en": "to be there, to exist",
+        "ru": "быть, иметься",
+        "es": "haber, estar"
       },
       "forms": {
-        "io": "ho",
-        "tu": "hai",
-        "lui/lei/Lei": "ha",
-        "noi": "abbiamo",
-        "voi": "avete",
-        "loro": "hanno"
-      }
+        "io": "",
+        "tu": "",
+        "lui/lei/Lei": "c'è",
+        "noi": "",
+        "voi": "",
+        "loro": "ci sono"
+      },
+      "reflexive": false,
+      "irregular": true,
+      "note": "c'è = there is, ci sono = there are."
     },
     {
-      "infinitive": "stare",
+      "infinitive": "pesare",
       "translation": {
-        "en": "to stay / to be (health)",
-        "ru": "находиться / чувствовать себя",
-        "es": "quedarse / estar (salud)"
+        "en": "to weigh",
+        "ru": "весить, взвешивать",
+        "es": "pesar"
       },
       "forms": {
-        "io": "sto",
-        "tu": "stai",
-        "lui/lei/Lei": "sta",
-        "noi": "stiamo",
-        "voi": "state",
-        "loro": "stanno"
-      }
-    },
-    {
-      "infinitive": "chiamarsi",
-      "translation": {
-        "en": "to be called",
-        "ru": "называться / зваться",
-        "es": "ser llamado"
+        "io": "peso",
+        "tu": "pesi",
+        "lui/lei/Lei": "pesa",
+        "noi": "pesiamo",
+        "voi": "pesate",
+        "loro": "pesano"
       },
-      "forms": {
-        "io": "mi chiamo",
-        "tu": "ti chiami",
-        "lui/lei/Lei": "si chiama",
-        "noi": "ci chiamiamo",
-        "voi": "vi chiamate",
-        "loro": "si chiamano"
-      }
-    },
-    {
-      "infinitive": "abitare",
-      "translation": {
-        "en": "to live / to reside",
-        "ru": "жить / проживать",
-        "es": "vivir / residir"
-      },
-      "forms": {
-        "io": "abito",
-        "tu": "abiti",
-        "lui/lei/Lei": "abita",
-        "noi": "abitiamo",
-        "voi": "abitate",
-        "loro": "abitano"
-      }
-    },
-    {
-      "infinitive": "andare",
-      "translation": {
-        "en": "to go",
-        "ru": "идти / ехать",
-        "es": "ir"
-      },
-      "forms": {
-        "io": "vado",
-        "tu": "vai",
-        "lui/lei/Lei": "va",
-        "noi": "andiamo",
-        "voi": "andate",
-        "loro": "vanno"
-      }
+      "reflexive": false,
+      "irregular": false,
+      "note": "intransitive 'to weigh (x kg)' can also take essere (è pesato)"
     }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L3-8-P01",
+      "it": "Che cosa c'è nel tuo portafoglio?",
+      "en": "What's in your wallet?",
+      "ru": "Что у тебя в кошельке?",
+      "es": "¿Qué llevas en la cartera?",
+      "function": {
+        "en": "asking what is in someone's wallet",
+        "ru": "спросить, что лежит у человека в кошельке",
+        "es": "preguntar qué lleva alguien en la cartera"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-8-P02",
+      "it": "Nel mio portafoglio ci sono due carte di credito e un po' di soldi.",
+      "en": "In my wallet there are two credit cards and a bit of money.",
+      "ru": "В моём кошельке две кредитные карты и немного денег.",
+      "es": "En mi cartera hay dos tarjetas de crédito y un poco de dinero.",
+      "function": {
+        "en": "saying what is in your wallet",
+        "ru": "сказать, что лежит в твоём кошельке",
+        "es": "decir qué llevas en la cartera"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-8-P03",
+      "it": "Dov'è la stazione?",
+      "en": "Where is the station?",
+      "ru": "Где вокзал?",
+      "es": "¿Dónde está la estación?",
+      "function": {
+        "en": "asking where a place is",
+        "ru": "спросить, где находится место",
+        "es": "preguntar dónde está un lugar"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-8-P04",
+      "it": "Lui pesa settanta chili.",
+      "en": "He weighs seventy kilos.",
+      "ru": "Он весит семьдесят килограммов.",
+      "es": "Él pesa setenta kilos.",
+      "function": {
+        "en": "saying someone's weight",
+        "ru": "сказать, сколько весит человек",
+        "es": "decir cuánto pesa alguien"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-8-P05",
+      "it": "Com'è?",
+      "en": "What is he / she like?",
+      "ru": "Какой он / какая она?",
+      "es": "¿Cómo es?",
+      "function": {
+        "en": "asking what someone or something is like",
+        "ru": "спросить, какой человек или предмет",
+        "es": "preguntar cómo es alguien o algo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-8-P06",
+      "it": "Come si chiamano?",
+      "en": "What are their names?",
+      "ru": "Как их зовут?",
+      "es": "¿Cómo se llaman?",
+      "function": {
+        "en": "asking people's names",
+        "ru": "спросить, как зовут людей",
+        "es": "preguntar cómo se llaman unas personas"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-8-P07",
+      "it": "Chi è lui?",
+      "en": "Who is he?",
+      "ru": "Кто он?",
+      "es": "¿Quién es él?",
+      "function": {
+        "en": "asking who someone is",
+        "ru": "спросить, кто это",
+        "es": "preguntar quién es alguien"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-8-P08",
+      "it": "Qual è il tuo numero di telefono?",
+      "en": "What's your phone number?",
+      "ru": "Какой у тебя номер телефона?",
+      "es": "¿Cuál es tu número de teléfono?",
+      "function": {
+        "en": "asking for a phone number",
+        "ru": "спросить номер телефона",
+        "es": "pedir un número de teléfono"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-8-P09",
+      "it": "Qual è il Suo indirizzo?",
+      "en": "What is your address?",
+      "ru": "Какой у вас адрес?",
+      "es": "¿Cuál es su dirección?",
+      "function": {
+        "en": "asking for an address politely",
+        "ru": "вежливо спросить адрес",
+        "es": "preguntar una dirección de forma cortés"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L3-8-P10",
+      "it": "Quanti anni ha?",
+      "en": "How old are you?",
+      "ru": "Сколько вам лет?",
+      "es": "¿Cuántos años tiene usted?",
+      "function": {
+        "en": "asking someone's age politely",
+        "ru": "вежливо спросить возраст",
+        "es": "preguntar la edad de forma cortés"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L3-8-P11",
+      "it": "Come si dice ... in italiano?",
+      "en": "How do you say ... in Italian?",
+      "ru": "Как сказать ... по-итальянски?",
+      "es": "¿Cómo se dice ... en italiano?",
+      "function": {
+        "en": "asking for an Italian word",
+        "ru": "спросить, как сказать что-то по-итальянски",
+        "es": "preguntar cómo se dice algo en italiano"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-8-P12",
+      "it": "Come si scrive?",
+      "en": "How do you spell it?",
+      "ru": "Как это пишется?",
+      "es": "¿Cómo se escribe?",
+      "function": {
+        "en": "asking how to spell something",
+        "ru": "спросить, как пишется слово",
+        "es": "preguntar cómo se escribe algo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-8-P13",
+      "it": "Che cosa significa?",
+      "en": "What does it mean?",
+      "ru": "Что это значит?",
+      "es": "¿Qué significa?",
+      "function": {
+        "en": "asking what a word means",
+        "ru": "спросить значение слова",
+        "es": "preguntar qué significa una palabra"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-8-P14",
+      "it": "Quanto costa?",
+      "en": "How much does it cost?",
+      "ru": "Сколько это стоит?",
+      "es": "¿Cuánto cuesta?",
+      "function": {
+        "en": "asking the price",
+        "ru": "спросить цену",
+        "es": "preguntar el precio"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-8-P15",
+      "it": "Perché studi l'italiano?",
+      "en": "Why do you study Italian?",
+      "ru": "Почему ты изучаешь итальянский?",
+      "es": "¿Por qué estudias italiano?",
+      "function": {
+        "en": "asking someone's reason for learning Italian",
+        "ru": "спросить, зачем человек учит итальянский",
+        "es": "preguntar por qué alguien aprende italiano"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-8-P16",
+      "it": "Che lingue parli?",
+      "en": "What languages do you speak?",
+      "ru": "На каких языках ты говоришь?",
+      "es": "¿Qué idiomas hablas?",
+      "function": {
+        "en": "asking which languages someone speaks",
+        "ru": "спросить, на каких языках говорит человек",
+        "es": "preguntar qué idiomas habla alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-8-P17",
+      "it": "Dove vai in vacanza quest'anno?",
+      "en": "Where are you going on holiday this year?",
+      "ru": "Куда ты едешь в отпуск в этом году?",
+      "es": "¿Adónde vas de vacaciones este año?",
+      "function": {
+        "en": "asking about holiday plans",
+        "ru": "спросить о планах на отпуск",
+        "es": "preguntar por los planes de vacaciones"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-8-P18",
+      "it": "Che fai stasera?",
+      "en": "What are you doing this evening?",
+      "ru": "Что ты делаешь сегодня вечером?",
+      "es": "¿Qué haces esta noche?",
+      "function": {
+        "en": "asking about evening plans",
+        "ru": "спросить о планах на вечер",
+        "es": "preguntar por los planes para la noche"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-8-P19",
+      "it": "Non ho fame.",
+      "en": "I'm not hungry.",
+      "ru": "Я не голоден / не голодна.",
+      "es": "No tengo hambre.",
+      "function": {
+        "en": "saying you are not hungry",
+        "ru": "сказать, что не хочешь есть",
+        "es": "decir que no tienes hambre"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-8-P20",
+      "it": "Ho molto da fare.",
+      "en": "I have a lot to do.",
+      "ru": "У меня много дел.",
+      "es": "Tengo mucho que hacer.",
+      "function": {
+        "en": "saying you are busy",
+        "ru": "сказать, что ты занят",
+        "es": "decir que estás muy ocupado"
+      },
+      "register": "neutral"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L3-8-01",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Scegliete: c'è, ci sono, è o sono?",
+        "en": "Choose: c'è, ci sono, è or sono?",
+        "ru": "Выберите: c'è, ci sono, è или sono?",
+        "es": "Elegid: ¿c'è, ci sono, è o sono?"
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Nella borsa ___ il telefonino.",
+          "options": [
+            "c'è",
+            "ci sono",
+            "è"
+          ],
+          "answer_it": "c'è"
+        },
+        {
+          "prompt_it": "Il telefonino ___ nella borsa.",
+          "options": [
+            "c'è",
+            "è",
+            "sono"
+          ],
+          "answer_it": "è"
+        },
+        {
+          "prompt_it": "Sul tavolo ___ due biglietti.",
+          "options": [
+            "c'è",
+            "ci sono",
+            "sono"
+          ],
+          "answer_it": "ci sono"
+        },
+        {
+          "prompt_it": "I biglietti ___ sul tavolo.",
+          "options": [
+            "ci sono",
+            "sono",
+            "è"
+          ],
+          "answer_it": "sono"
+        },
+        {
+          "prompt_it": "Al centro della piazza ___ una fontana.",
+          "options": [
+            "c'è",
+            "è",
+            "sono"
+          ],
+          "answer_it": "c'è"
+        },
+        {
+          "prompt_it": "La fontana ___ al centro della piazza.",
+          "options": [
+            "c'è",
+            "è",
+            "ci sono"
+          ],
+          "answer_it": "è"
+        },
+        {
+          "prompt_it": "Nel vaso ___ dei fiori.",
+          "options": [
+            "c'è",
+            "sono",
+            "ci sono"
+          ],
+          "answer_it": "ci sono"
+        },
+        {
+          "prompt_it": "Dov'è Marco? – ___ in mensa.",
+          "options": [
+            "C'è",
+            "È",
+            "Ci sono"
+          ],
+          "answer_it": "È"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-8-02",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con l'interrogativo giusto.",
+        "en": "Complete with the right question word.",
+        "ru": "Дополните подходящим вопросительным словом.",
+        "es": "Completad con la palabra interrogativa adecuada."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "___ ti chiami? – Mi chiamo Luca.",
+          "answer_it": "Come",
+          "accepted_it": [
+            "Come",
+            "come"
+          ]
+        },
+        {
+          "prompt_it": "___ sei? – Sono di Napoli.",
+          "answer_it": "Di dove",
+          "accepted_it": [
+            "Di dove",
+            "di dove"
+          ]
+        },
+        {
+          "prompt_it": "___ anni hai? – Ho diciotto anni.",
+          "answer_it": "Quanti",
+          "accepted_it": [
+            "Quanti",
+            "quanti"
+          ]
+        },
+        {
+          "prompt_it": "___ è il tuo indirizzo? – Via Roma 12.",
+          "answer_it": "Qual",
+          "accepted_it": [
+            "Qual",
+            "qual"
+          ]
+        },
+        {
+          "prompt_it": "___ studi l'italiano? – Per lavoro.",
+          "answer_it": "Perché",
+          "accepted_it": [
+            "Perché",
+            "perché"
+          ]
+        },
+        {
+          "prompt_it": "___ parti per le vacanze? – Ad agosto.",
+          "answer_it": "Quando",
+          "accepted_it": [
+            "Quando",
+            "quando"
+          ]
+        },
+        {
+          "prompt_it": "___ è lui? – È Massimo, un amico.",
+          "answer_it": "Chi",
+          "accepted_it": [
+            "Chi",
+            "chi"
+          ]
+        },
+        {
+          "prompt_it": "___ lavoro fai? – Sono insegnante.",
+          "answer_it": "Che",
+          "accepted_it": [
+            "Che",
+            "che"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-8-03",
+      "type": "match",
+      "instruction": {
+        "it": "Abbinate le domande e le risposte.",
+        "en": "Match the questions and the answers.",
+        "ru": "Соедините вопросы и ответы.",
+        "es": "Relacionad las preguntas con las respuestas."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "left": "Di dove sei?",
+          "right": "Sono di Torino."
+        },
+        {
+          "left": "Dov'è la stazione?",
+          "right": "È vicino al centro."
+        },
+        {
+          "left": "Che cosa c'è nella borsa?",
+          "right": "Ci sono le chiavi e il portafoglio."
+        },
+        {
+          "left": "Com'è Silvia?",
+          "right": "È allegra e gentile."
+        },
+        {
+          "left": "Come si scrive?",
+          "right": "Ci, o, enne, ti, i."
+        },
+        {
+          "left": "Quanto pesa Luca?",
+          "right": "Pesa settantacinque chili."
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-8-04",
+      "type": "reorder",
+      "instruction": {
+        "it": "Riordinate le parole.",
+        "en": "Put the words in order.",
+        "ru": "Расставьте слова в правильном порядке.",
+        "es": "Ordenad las palabras."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "words": [
+            "c'è",
+            "nella",
+            "patente",
+            "la",
+            "borsa"
+          ],
+          "answer_it": "Nella borsa c'è la patente."
+        },
+        {
+          "words": [
+            "sono",
+            "le",
+            "nel",
+            "monete",
+            "portafoglio"
+          ],
+          "answer_it": "Le monete sono nel portafoglio."
+        },
+        {
+          "words": [
+            "ci",
+            "nel",
+            "sono",
+            "tre",
+            "cassetto",
+            "matite"
+          ],
+          "answer_it": "Nel cassetto ci sono tre matite."
+        },
+        {
+          "words": [
+            "il",
+            "qual",
+            "tuo",
+            "è",
+            "cognome"
+          ],
+          "answer_it": "Qual è il tuo cognome?"
+        },
+        {
+          "words": [
+            "studi",
+            "perché",
+            "l'italiano"
+          ],
+          "answer_it": "Perché studi l'italiano?"
+        },
+        {
+          "words": [
+            "gamba",
+            "un",
+            "c'è",
+            "sulla",
+            "tatuaggio",
+            "destra"
+          ],
+          "answer_it": "Sulla gamba destra c'è un tatuaggio."
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-8-05",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traducete in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведите на итальянский.",
+        "es": "Traducid al italiano."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt": {
+            "en": "My wallet is in the bag.",
+            "ru": "Мой кошелёк в сумке.",
+            "es": "Mi cartera está en el bolso."
+          },
+          "answer_it": "Il mio portafoglio è nella borsa.",
+          "accepted_it": [
+            "Il mio portafoglio è nella borsa."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "There are two coins and a banknote in the wallet.",
+            "ru": "В кошельке две монеты и одна банкнота.",
+            "es": "En la cartera hay dos monedas y un billete."
+          },
+          "answer_it": "Nel portafoglio ci sono due monete e una banconota.",
+          "accepted_it": [
+            "Nel portafoglio ci sono due monete e una banconota.",
+            "Ci sono due monete e una banconota nel portafoglio."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "On Luca's right leg there's a tattoo.",
+            "ru": "На правой ноге у Луки есть татуировка.",
+            "es": "En la pierna derecha de Luca hay un tatuaje."
+          },
+          "answer_it": "Sulla gamba destra di Luca c'è un tatuaggio.",
+          "accepted_it": [
+            "Sulla gamba destra di Luca c'è un tatuaggio.",
+            "C'è un tatuaggio sulla gamba destra di Luca."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "He weighs seventy kilos.",
+            "ru": "Он весит семьдесят килограммов.",
+            "es": "Pesa setenta kilos."
+          },
+          "answer_it": "Pesa settanta chili.",
+          "accepted_it": [
+            "Pesa settanta chili.",
+            "Lui pesa settanta chili.",
+            "Pesa 70 chili.",
+            "Lui pesa 70 chili."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "She has straight dark brown hair.",
+            "ru": "У неё прямые тёмно-каштановые волосы.",
+            "es": "Tiene el pelo liso y castaño oscuro."
+          },
+          "answer_it": "Ha i capelli castano scuro e lisci.",
+          "accepted_it": [
+            "Ha i capelli castano scuro e lisci.",
+            "Ha i capelli lisci e castano scuro.",
+            "Lei ha i capelli castano scuro e lisci.",
+            "Ha i capelli lisci castano scuro."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "How do you spell it?",
+            "ru": "Как это пишется?",
+            "es": "¿Cómo se escribe?"
+          },
+          "answer_it": "Come si scrive?",
+          "accepted_it": [
+            "Come si scrive?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What's your address? (informal)",
+            "ru": "Какой у тебя адрес?",
+            "es": "¿Cuál es tu dirección?"
+          },
+          "answer_it": "Qual è il tuo indirizzo?",
+          "accepted_it": [
+            "Qual è il tuo indirizzo?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-8-06",
+      "type": "answer_question",
+      "instruction": {
+        "it": "Rispondete alle domande.",
+        "en": "Answer the questions.",
+        "ru": "Ответьте на вопросы.",
+        "es": "Responded a las preguntas."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "Che cosa c'è nella tua borsa?",
+          "answer_it": "Nella mia borsa ci sono il telefonino, il portafoglio e le chiavi.",
+          "accepted_it": [
+            "Ci sono il portafoglio e il telefonino.",
+            "Nella mia borsa c'è il portafoglio."
+          ]
+        },
+        {
+          "prompt_it": "Com'è la tua vicina di casa?",
+          "answer_it": "È alta, bionda e molto gentile.",
+          "accepted_it": [
+            "È simpatica e allegra.",
+            "È bassa e ha i capelli ricci."
+          ]
+        },
+        {
+          "prompt_it": "Perché studi l'italiano?",
+          "answer_it": "Studio l'italiano per lavoro.",
+          "accepted_it": [
+            "Per amore.",
+            "Perché amo l'Italia."
+          ]
+        },
+        {
+          "prompt_it": "Che lingue parli?",
+          "answer_it": "Parlo inglese, spagnolo e un po' di italiano.",
+          "accepted_it": [
+            "Parlo russo e inglese.",
+            "Parlo spagnolo e italiano."
+          ]
+        },
+        {
+          "prompt_it": "Dove vai in vacanza quest'anno?",
+          "answer_it": "Quest'anno vado al mare in Sicilia.",
+          "accepted_it": [
+            "Vado in Italia.",
+            "Vado al mare."
+          ]
+        },
+        {
+          "prompt_it": "Qual è un cognome italiano molto diffuso?",
+          "answer_it": "Rossi è un cognome italiano molto diffuso.",
+          "accepted_it": [
+            "Rossi.",
+            "Bianchi è un cognome molto diffuso."
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L3-8-01",
+      "title": {
+        "it": "Quante domande!",
+        "en": "So many questions!",
+        "ru": "Сколько вопросов!",
+        "es": "¡Cuántas preguntas!"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "The first evening of an Italian course in Rome. During the break you chat with a classmate you don't know yet.",
+        "ru": "Первый вечер курса итальянского в Риме. На перерыве вы болтаете с ещё незнакомой однокурсницей.",
+        "es": "La primera tarde de un curso de italiano en Roma. En la pausa charlas con una compañera que todavía no conoces."
+      },
+      "ai_role": {
+        "name": "Giulia",
+        "gender": "female",
+        "description": {
+          "en": "A friendly, curious classmate from Naples who loves asking questions and answers yours with short, simple sentences.",
+          "ru": "Дружелюбная и любопытная однокурсница из Неаполя: любит задавать вопросы и отвечает на ваши короткими простыми фразами.",
+          "es": "Una compañera simpática y curiosa de Nápoles a la que le encanta hacer preguntas y que responde a las tuyas con frases cortas y sencillas."
+        }
+      },
+      "learner_role": {
+        "en": "A new student who introduces themselves and asks Giulia questions too.",
+        "ru": "Новый студент, который рассказывает о себе и тоже задаёт Джулии вопросы.",
+        "es": "Un estudiante nuevo que se presenta y también le hace preguntas a Giulia."
+      },
+      "goals": [
+        {
+          "en": "Say your name, where you are from and how old you are",
+          "ru": "Назвать своё имя, откуда вы и сколько вам лет",
+          "es": "Decir tu nombre, de dónde eres y cuántos años tienes"
+        },
+        {
+          "en": "Ask Giulia at least four questions with different question words",
+          "ru": "Задать Джулии хотя бы четыре вопроса с разными вопросительными словами",
+          "es": "Hacer a Giulia al menos cuatro preguntas con palabras interrogativas distintas"
+        },
+        {
+          "en": "Say why you study Italian and which languages you speak",
+          "ru": "Сказать, зачем вы учите итальянский и на каких языках говорите",
+          "es": "Decir por qué estudias italiano y qué idiomas hablas"
+        },
+        {
+          "en": "Exchange phone numbers",
+          "ru": "Обменяться номерами телефонов",
+          "es": "Intercambiar los números de teléfono"
+        }
+      ],
+      "target_vocabulary": [
+        "nome",
+        "cognome",
+        "età",
+        "lingua",
+        "indirizzo",
+        "numero di telefono",
+        "vacanze",
+        "partire",
+        "tornare"
+      ],
+      "target_structures": [
+        "Di dove sei?",
+        "Perché studi l'italiano?",
+        "Che lingue parli?",
+        "Qual è il tuo numero di telefono?",
+        "Quando parti per le vacanze?"
+      ],
+      "opening_it": "Ciao! Io mi chiamo Giulia, sono nel corso di italiano anch'io. E tu, come ti chiami?",
+      "hints_it": [
+        "Mi chiamo...",
+        "Sono di...",
+        "Ho ... anni.",
+        "Studio l'italiano per...",
+        "E tu?"
+      ]
+    },
+    {
+      "id": "S-A1L3-8-02",
+      "title": {
+        "it": "All'ufficio oggetti smarriti",
+        "en": "At the lost property office",
+        "ru": "В бюро находок",
+        "es": "En la oficina de objetos perdidos"
+      },
+      "register": "formal",
+      "setting": {
+        "en": "The lost property office at Roma Termini station. You have lost your bag with your wallet inside and want to get it back.",
+        "ru": "Бюро находок на вокзале Рома Термини. Вы потеряли сумку, в которой был кошелёк, и хотите её вернуть.",
+        "es": "La oficina de objetos perdidos de la estación Roma Termini. Has perdido tu bolso con la cartera dentro y quieres recuperarlo."
+      },
+      "ai_role": {
+        "name": "Signor Ferri",
+        "gender": "male",
+        "description": {
+          "en": "A patient office clerk who uses Lei, speaks slowly and asks precise questions about the lost item.",
+          "ru": "Терпеливый служащий: обращается на Lei, говорит медленно и задаёт точные вопросы о пропаже.",
+          "es": "Un empleado paciente que trata de usted, habla despacio y hace preguntas precisas sobre el objeto perdido."
+        }
+      },
+      "learner_role": {
+        "en": "A traveller who has lost a bag and describes it and its contents.",
+        "ru": "Путешественник, потерявший сумку; описывает её и её содержимое.",
+        "es": "Un viajero que ha perdido un bolso y lo describe con su contenido."
+      },
+      "goals": [
+        {
+          "en": "Say what you have lost and what colour it is",
+          "ru": "Сказать, что вы потеряли и какого это цвета",
+          "es": "Decir qué has perdido y de qué color es"
+        },
+        {
+          "en": "Describe what is in the bag and in the wallet with c'è / ci sono",
+          "ru": "Описать с помощью c'è / ci sono, что лежит в сумке и в кошельке",
+          "es": "Describir con c'è / ci sono qué hay en el bolso y en la cartera"
+        },
+        {
+          "en": "Give and spell your name and surname",
+          "ru": "Назвать имя и фамилию и продиктовать их по буквам",
+          "es": "Dar tu nombre y apellido y deletrearlos"
+        },
+        {
+          "en": "Leave your phone number",
+          "ru": "Оставить свой номер телефона",
+          "es": "Dejar tu número de teléfono"
+        }
+      ],
+      "target_vocabulary": [
+        "borsa",
+        "portafoglio",
+        "soldi",
+        "patente",
+        "carta di credito",
+        "tessera sanitaria",
+        "foto",
+        "cognome",
+        "numero di telefono"
+      ],
+      "target_structures": [
+        "Nella borsa c'è / ci sono...",
+        "Il portafoglio è...",
+        "Mi chiamo... Il mio cognome è...",
+        "Come si scrive?"
+      ],
+      "opening_it": "Buongiorno! Questo è l'ufficio oggetti smarriti. Che cosa cerca?",
+      "hints_it": [
+        "Cerco una borsa.",
+        "La borsa è nera.",
+        "Nella borsa c'è il portafoglio.",
+        "Nel portafoglio ci sono la patente e la carta di credito.",
+        "Il mio cognome è..."
+      ]
+    }
+  ],
+  "review_vocabulary": [
+    "w_mare",
+    "w_vacanze",
+    "w_famiglia",
+    "w_lingua",
+    "w_professore",
+    "w_lavagna",
+    "w_pacchetto",
+    "w_nome",
+    "w_cognome",
+    "w_simpatico",
+    "w_centro",
+    "w_patente",
+    "w_cinema",
+    "w_compagno_di_gruppo",
+    "w_fontana",
+    "w_borsa",
+    "w_straniero_adje",
+    "w_allegro",
+    "w_valigia",
+    "w_famoso",
+    "w_eta",
+    "w_avere_fame",
+    "w_sigaretta",
+    "w_vicino_a",
+    "w_autobus",
+    "w_capelli",
+    "w_indirizzo",
+    "w_foto",
+    "w_biglietto",
+    "w_generoso",
+    "w_nervoso",
+    "w_aspetto_fisico",
+    "w_occhi",
+    "w_riccio",
+    "w_liscio"
   ]
 }

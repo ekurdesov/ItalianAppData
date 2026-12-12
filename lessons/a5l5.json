@@ -1,0 +1,2103 @@
+{
+  "lesson_info": {
+    "id": "A1-L5-5",
+    "title": "Un invito",
+    "level": "A1",
+    "unit": 5,
+    "session": 5,
+    "unit_title": {
+      "it": "Un invito",
+      "en": "An invitation",
+      "ru": "Приглашение",
+      "es": "Una invitación"
+    },
+    "objectives": {
+      "it": [
+        "Ripasso: Quanto spesso?",
+        "Comprensione scritta: Vieni...?",
+        "Grammatica: venire o andare?",
+        "Attività comunicativa: Hai voglia di...?"
+      ],
+      "en": [
+        "Review: \"Quanto spesso?\" (How often?)",
+        "Reading: \"Vieni...?\"",
+        "Grammar: venire or andare?",
+        "Speaking activity: \"Hai voglia di...?\" (Do you feel like...?)"
+      ],
+      "ru": [
+        "Повторение: «Quanto spesso?» (Как часто?)",
+        "Чтение: «Vieni...?»",
+        "Грамматика: venire или andare?",
+        "Коммуникативное задание: «Hai voglia di...?» (Хочешь...?)"
+      ],
+      "es": [
+        "Repaso: «Quanto spesso?» (¿Con qué frecuencia?)",
+        "Comprensión lectora: «Vieni...?»",
+        "Gramática: ¿venire o andare?",
+        "Actividad comunicativa: «Hai voglia di...?» (¿Te apetece...?)"
+      ]
+    },
+    "order": 37,
+    "source": {
+      "deck": "L5-5",
+      "note": null
+    }
+  },
+  "language_rules": [
+    {
+      "id": "A1-L5-5-R01",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "The frequency scale (review)",
+        "ru": "Шкала частоты (повторение)",
+        "es": "La escala de frecuencia (repaso)"
+      },
+      "description": {
+        "en": "From most to least often: sempre, quasi sempre, di solito, spesso, qualche volta, raramente, quasi mai, mai. A volte, qualche volta and ogni tanto all mean 'sometimes'. Remember the position: sempre after the verb, di solito and raramente at the start, non + verb + mai.",
+        "ru": "От самого частого к самому редкому: sempre, quasi sempre, di solito, spesso, qualche volta, raramente, quasi mai, mai. A volte, qualche volta и ogni tanto значат «иногда». Помните о порядке слов: sempre после глагола, di solito и raramente в начале, non + глагол + mai.",
+        "es": "De más a menos frecuente: sempre, quasi sempre, di solito, spesso, qualche volta, raramente, quasi mai, mai. A volte, qualche volta y ogni tanto significan «a veces». Recuerda la posición: sempre después del verbo, di solito y raramente al principio, non + verbo + mai."
+      },
+      "table": {
+        "headers": [
+          "%",
+          "avverbio"
+        ],
+        "rows": [
+          [
+            "100%",
+            "sempre"
+          ],
+          [
+            "90%",
+            "quasi sempre"
+          ],
+          [
+            "75%",
+            "di solito"
+          ],
+          [
+            "60%",
+            "spesso"
+          ],
+          [
+            "35%",
+            "qualche volta / a volte / ogni tanto"
+          ],
+          [
+            "15%",
+            "raramente"
+          ],
+          [
+            "5%",
+            "quasi mai"
+          ],
+          [
+            "0%",
+            "mai"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Prendo sempre il caffè amaro.",
+          "en": "I always have my coffee without sugar.",
+          "ru": "Я всегда пью кофе без сахара.",
+          "es": "Siempre tomo el café sin azúcar."
+        },
+        {
+          "it": "Di solito prendo il caffè amaro.",
+          "en": "I usually have my coffee without sugar.",
+          "ru": "Обычно я пью кофе без сахара.",
+          "es": "Normalmente tomo el café sin azúcar."
+        },
+        {
+          "it": "Ogni tanto vado a teatro.",
+          "en": "Every now and then I go to the theatre.",
+          "ru": "Время от времени я хожу в театр.",
+          "es": "De vez en cuando voy al teatro."
+        },
+        {
+          "it": "Raramente guardo la TV.",
+          "en": "I rarely watch TV.",
+          "ru": "Я редко смотрю телевизор.",
+          "es": "Raramente veo la tele."
+        },
+        {
+          "it": "Non prendo mai il caffè amaro.",
+          "en": "I never have my coffee without sugar.",
+          "ru": "Я никогда не пью кофе без сахара.",
+          "es": "Nunca tomo el café sin azúcar."
+        }
+      ]
+    },
+    {
+      "id": "A1-L5-5-R02",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Questions about frequency",
+        "ru": "Вопросы о частоте",
+        "es": "Preguntas sobre la frecuencia"
+      },
+      "description": {
+        "en": "Use Con quale frequenza...?, Con che frequenza...? or Quanto spesso...? before the verb. In everyday speech you can also just add spesso: Fai spesso la spesa? With voi, the verb is in the voi form: Quanto spesso fate la spesa?",
+        "ru": "Используйте Con quale frequenza...?, Con che frequenza...? или Quanto spesso...? перед глаголом. В разговоре можно просто добавить spesso: Fai spesso la spesa? Если спрашиваете нескольких людей, глагол в форме voi: Quanto spesso fate la spesa?",
+        "es": "Usa Con quale frequenza...?, Con che frequenza...? o Quanto spesso...? delante del verbo. En la conversación también puedes añadir spesso: Fai spesso la spesa? Con voi, el verbo va en la forma de voi: Quanto spesso fate la spesa?"
+      },
+      "examples": [
+        {
+          "it": "Con quale frequenza Laura va a teatro?",
+          "en": "How often does Laura go to the theatre?",
+          "ru": "Как часто Лаура ходит в театр?",
+          "es": "¿Con qué frecuencia va Laura al teatro?"
+        },
+        {
+          "it": "Quanto spesso fate la spesa?",
+          "en": "How often do you (all) do the food shopping?",
+          "ru": "Как часто вы ходите за продуктами?",
+          "es": "¿Con qué frecuencia hacéis la compra?"
+        },
+        {
+          "it": "Esci spesso con gli amici? – Sì, quasi ogni sera.",
+          "en": "Do you often go out with friends? – Yes, almost every evening.",
+          "ru": "Ты часто гуляешь с друзьями? – Да, почти каждый вечер.",
+          "es": "¿Sales a menudo con los amigos? – Sí, casi todas las noches."
+        },
+        {
+          "it": "Con che frequenza vai a cena fuori? – Ogni tanto.",
+          "en": "How often do you eat out? – Every now and then.",
+          "ru": "Как часто ты ужинаешь вне дома? – Время от времени.",
+          "es": "¿Con qué frecuencia cenas fuera? – De vez en cuando."
+        }
+      ]
+    },
+    {
+      "id": "A1-L5-5-R03",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Venire or andare?",
+        "ru": "Venire или andare?",
+        "es": "¿Venire o andare?"
+      },
+      "description": {
+        "en": "Both verbs are irregular in the present. Andare is for going to a place. Venire is for coming towards the person you are talking to, or going with them or to their home: Vieni con noi?, Vengo anch'io!, Vieni da me! Venire da + city also says where someone is from.",
+        "ru": "Оба глагола в настоящем времени неправильные. Andare — идти/ехать куда-то. Venire — двигаться к собеседнику, идти вместе с ним или к нему домой: Vieni con noi?, Vengo anch'io!, Vieni da me! Venire da + город также говорит о происхождении.",
+        "es": "Los dos verbos son irregulares en presente. Andare es ir a un lugar. Venire es ir hacia la persona con quien hablas, ir con ella o a su casa: Vieni con noi?, Vengo anch'io!, Vieni da me! Venire da + ciudad también indica de dónde es alguien."
+      },
+      "table": {
+        "headers": [
+          "",
+          "andare",
+          "venire"
+        ],
+        "rows": [
+          [
+            "io",
+            "vado",
+            "vengo"
+          ],
+          [
+            "tu",
+            "vai",
+            "vieni"
+          ],
+          [
+            "lui / lei / Lei",
+            "va",
+            "viene"
+          ],
+          [
+            "noi",
+            "andiamo",
+            "veniamo"
+          ],
+          [
+            "voi",
+            "andate",
+            "venite"
+          ],
+          [
+            "loro",
+            "vanno",
+            "vengono"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Andrea, vieni al cinema con noi?",
+          "en": "Andrea, are you coming to the cinema with us?",
+          "ru": "Андреа, пойдёшь с нами в кино?",
+          "es": "Andrea, ¿vienes al cine con nosotros?",
+          "context": "informal"
+        },
+        {
+          "it": "Domani vado alla festa di Marco. E tu? – Vengo anch'io!",
+          "en": "Tomorrow I'm going to Marco's party. And you? – I'm coming too!",
+          "ru": "Завтра я иду на вечеринку к Марко. А ты? – Я тоже иду!",
+          "es": "Mañana voy a la fiesta de Marco. ¿Y tú? – ¡Yo también voy!"
+        },
+        {
+          "it": "Ciao Francesca, dove vai? – Vado a casa.",
+          "en": "Hi Francesca, where are you going? – I'm going home.",
+          "ru": "Привет, Франческа, куда идёшь? – Домой.",
+          "es": "Hola, Francesca, ¿adónde vas? – Voy a casa."
+        },
+        {
+          "it": "Che fai stasera? Vieni da me!",
+          "en": "What are you doing tonight? Come over to my place!",
+          "ru": "Что делаешь вечером? Приходи ко мне!",
+          "es": "¿Qué haces esta noche? ¡Vente a mi casa!"
+        },
+        {
+          "it": "Federico viene da Milano.",
+          "en": "Federico is from Milan.",
+          "ru": "Федерико из Милана.",
+          "es": "Federico es de Milán."
+        }
+      ],
+      "conjugations": {
+        "io": "vado",
+        "tu": "vai",
+        "lui/lei/Lei": "va",
+        "noi": "andiamo",
+        "voi": "andate",
+        "loro": "vanno"
+      }
+    },
+    {
+      "id": "A1-L5-5-R04",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Andare and venire with places and people",
+        "ru": "Andare и venire с местами и людьми",
+        "es": "Andare y venire con lugares y personas"
+      },
+      "description": {
+        "en": "Typical combinations: andare al cinema, al mare, al ristorante, alla festa; a teatro, a casa, a scuola; in discoteca, in pizzeria. With people use da: vado da Carla, dai nonni, vieni da me. How you go: a piedi, in macchina. Andare a + infinitive says what you are going to do: andiamo a bere un caffè.",
+        "ru": "Типичные сочетания: andare al cinema, al mare, al ristorante, alla festa; a teatro, a casa, a scuola; in discoteca, in pizzeria. С людьми используется da: vado da Carla, dai nonni, vieni da me. Способ передвижения: a piedi (пешком), in macchina (на машине). Andare a + инфинитив — с какой целью идёте: andiamo a bere un caffè.",
+        "es": "Combinaciones típicas: andare al cinema, al mare, al ristorante, alla festa; a teatro, a casa, a scuola; in discoteca, in pizzeria. Con personas se usa da: vado da Carla, dai nonni, vieni da me. Cómo vas: a piedi (a pie), in macchina (en coche). Andare a + infinitivo dice qué vas a hacer: andiamo a bere un caffè."
+      },
+      "table": {
+        "headers": [
+          "preposizione",
+          "esempi"
+        ],
+        "rows": [
+          [
+            "a",
+            "a teatro, a casa, a scuola, a piedi, a bere un caffè"
+          ],
+          [
+            "al / alla",
+            "al cinema, al mare, al ristorante, alla festa"
+          ],
+          [
+            "in",
+            "in discoteca, in pizzeria, in macchina"
+          ],
+          [
+            "da / dai / dalla",
+            "da me, da te, dai nonni, dalla mia amica"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Vado dalla mia amica Carla.",
+          "en": "I'm going to my friend Carla's.",
+          "ru": "Я иду к своей подруге Карле.",
+          "es": "Voy a casa de mi amiga Carla."
+        },
+        {
+          "it": "Sabato devo andare dai nonni con mia sorella.",
+          "en": "On Saturday I have to go to my grandparents' with my sister.",
+          "ru": "В субботу мне нужно поехать к бабушке с дедушкой с сестрой.",
+          "es": "El sábado tengo que ir a casa de mis abuelos con mi hermana."
+        },
+        {
+          "it": "Ragazzi, andiamo a giocare a pallavolo?",
+          "en": "Guys, shall we go and play volleyball?",
+          "ru": "Ребята, пойдём играть в волейбол?",
+          "es": "Chicos, ¿vamos a jugar al voleibol?"
+        },
+        {
+          "it": "Vai a scuola a piedi o in macchina?",
+          "en": "Do you go to school on foot or by car?",
+          "ru": "Ты ходишь в школу пешком или ездишь на машине?",
+          "es": "¿Vas al colegio a pie o en coche?"
+        },
+        {
+          "it": "Andiamo a bere un caffè. Venite con noi?",
+          "en": "We're going for a coffee. Are you (all) coming with us?",
+          "ru": "Мы идём выпить кофе. Пойдёте с нами?",
+          "es": "Vamos a tomar un café. ¿Venís con nosotros?"
+        }
+      ]
+    },
+    {
+      "id": "A1-L5-5-R05",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Inviting with venire",
+        "ru": "Приглашение с глаголом venire",
+        "es": "Invitar con venire"
+      },
+      "description": {
+        "en": "Venire is the key verb for invitations: Vieni al cinema con noi? (Are you coming?), Vieni da me! (Come to my place!). To say yes: Vengo anch'io! or Sì, vengo volentieri. To say no: Non posso venire con te, and give a reason, or Peccato! Domani ho da fare.",
+        "ru": "Venire — главный глагол приглашений: Vieni al cinema con noi? (Пойдёшь с нами?), Vieni da me! (Приходи ко мне!). Согласие: Vengo anch'io! или Sì, vengo volentieri. Отказ: Non posso venire con te и причина, или Peccato! Domani ho da fare.",
+        "es": "Venire es el verbo clave de las invitaciones: Vieni al cinema con noi? (¿Vienes?), Vieni da me! (¡Vente a mi casa!). Para decir que sí: Vengo anch'io! o Sì, vengo volentieri. Para decir que no: Non posso venire con te y un motivo, o Peccato! Domani ho da fare."
+      },
+      "examples": [
+        {
+          "it": "Che fai stasera? Vieni da me?",
+          "en": "What are you doing tonight? Do you want to come over?",
+          "ru": "Что делаешь вечером? Придёшь ко мне?",
+          "es": "¿Qué haces esta noche? ¿Te vienes a mi casa?",
+          "context": "informal"
+        },
+        {
+          "it": "Vengo anch'io!",
+          "en": "I'm coming too!",
+          "ru": "Я тоже пойду!",
+          "es": "¡Yo también voy!",
+          "context": "informal"
+        },
+        {
+          "it": "Mi dispiace, non posso venire con te.",
+          "en": "Sorry, I can't come with you.",
+          "ru": "Извини, я не могу пойти с тобой.",
+          "es": "Lo siento, no puedo ir contigo.",
+          "context": "informal"
+        },
+        {
+          "it": "Perché non andiamo al mare? – Bella idea!",
+          "en": "Why don't we go to the seaside? – Great idea!",
+          "ru": "Может, поедем на море? – Отличная идея!",
+          "es": "¿Por qué no vamos a la playa? – ¡Buena idea!",
+          "context": "informal"
+        }
+      ]
+    },
+    {
+      "id": "A1-L5-5-R06",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "Talking about your day and your weekend",
+        "ru": "Рассказ о своём дне и выходных",
+        "es": "Hablar de tu día y de tu fin de semana"
+      },
+      "description": {
+        "en": "Cominciare la giornata (to start the day) and finire la giornata (to finish the day) go well with presto (early) and tardi (late). Pensare di + infinitive means to plan to do something: Che cosa pensi di fare sabato? Note that pulire is an -isc- verb: pulisco, pulisci, pulisce... pulite, puliscono.",
+        "ru": "Cominciare la giornata (начинать день) и finire la giornata (заканчивать день) часто сочетаются с presto (рано) и tardi (поздно). Pensare di + инфинитив — собираться что-то сделать: Che cosa pensi di fare sabato? Глагол pulire спрягается с -isc-: pulisco, pulisci, pulisce... pulite, puliscono.",
+        "es": "Cominciare la giornata (empezar el día) y finire la giornata (terminar el día) van bien con presto (temprano) y tardi (tarde). Pensare di + infinitivo significa pensar hacer algo: Che cosa pensi di fare sabato? Pulire es un verbo en -isc-: pulisco, pulisci, pulisce... pulite, puliscono."
+      },
+      "examples": [
+        {
+          "it": "Cominci la giornata presto? – Sì, alle sei.",
+          "en": "Do you start your day early? – Yes, at six.",
+          "ru": "Ты рано начинаешь день? – Да, в шесть.",
+          "es": "¿Empiezas el día temprano? – Sí, a las seis."
+        },
+        {
+          "it": "Finisco la giornata tardi, verso mezzanotte.",
+          "en": "I finish my day late, around midnight.",
+          "ru": "Я заканчиваю день поздно, около полуночи.",
+          "es": "Termino el día tarde, hacia medianoche."
+        },
+        {
+          "it": "Che cosa pensi di fare sabato e domenica?",
+          "en": "What are you planning to do on Saturday and Sunday?",
+          "ru": "Что ты собираешься делать в субботу и воскресенье?",
+          "es": "¿Qué piensas hacer el sábado y el domingo?"
+        },
+        {
+          "it": "Sabato pulisco la casa e domenica cucino per gli amici.",
+          "en": "On Saturday I'm cleaning the house and on Sunday I'm cooking for my friends.",
+          "ru": "В субботу я убираю дом, а в воскресенье готовлю для друзей.",
+          "es": "El sábado limpio la casa y el domingo cocino para mis amigos."
+        },
+        {
+          "it": "Domenica penso di uscire con gli amici.",
+          "en": "On Sunday I'm planning to go out with friends.",
+          "ru": "В воскресенье я собираюсь встретиться с друзьями.",
+          "es": "El domingo pienso salir con los amigos."
+        }
+      ]
+    },
+    {
+      "id": "A1-L5-5-R07",
+      "category": {
+        "en": "Pronunciation",
+        "ru": "Произношение",
+        "es": "Pronunciación"
+      },
+      "rule": {
+        "en": "Word stress: sàbato",
+        "ru": "Ударение: sàbato",
+        "es": "Acento tónico: sàbato"
+      },
+      "description": {
+        "en": "Sabato is stressed on the first syllable: SA-ba-to. Many Italian words are stressed on the third-to-last syllable, so do not move the stress to -ba-. The accent mark is not written; it is shown here only to help you.",
+        "ru": "В слове sabato ударение падает на первый слог: SA-ba-to. Во многих итальянских словах ударение на третьем слоге от конца, поэтому не переносите его на -ba-. На письме ударение не ставится, здесь оно показано только для помощи.",
+        "es": "Sabato lleva el acento en la primera sílaba: SA-ba-to. Muchas palabras italianas son esdrújulas, así que no muevas el acento a -ba-. La tilde no se escribe; aquí solo se marca como ayuda."
+      },
+      "examples": [
+        {
+          "it": "Sàbato vado al mare.",
+          "en": "On Saturday I'm going to the seaside.",
+          "ru": "В субботу я еду на море.",
+          "es": "El sábado voy a la playa."
+        },
+        {
+          "it": "Il sàbato sera esco con gli amici.",
+          "en": "On Saturday evenings I go out with friends.",
+          "ru": "По субботам вечером я гуляю с друзьями.",
+          "es": "Los sábados por la noche salgo con los amigos."
+        },
+        {
+          "it": "Ci vediamo sàbato?",
+          "en": "Shall we meet on Saturday?",
+          "ru": "Увидимся в субботу?",
+          "es": "¿Nos vemos el sábado?"
+        },
+        {
+          "it": "Che cosa fai sàbato pomeriggio?",
+          "en": "What are you doing on Saturday afternoon?",
+          "ru": "Что ты делаешь в субботу днём?",
+          "es": "¿Qué haces el sábado por la tarde?"
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "w_cominciare_la_giornata",
+      "term": "cominciare la giornata",
+      "en": "to start the day",
+      "ru": "начинать день",
+      "es": "empezar el día",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "cominciare la giornata",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "daily_routine",
+      "example": {
+        "it": "Comincio la giornata con un caffè.",
+        "en": "I start the day with a coffee.",
+        "ru": "Я начинаю день с чашки кофе.",
+        "es": "Empiezo el día con un café."
+      }
+    },
+    {
+      "id": "w_finire_la_giornata",
+      "term": "finire la giornata",
+      "en": "to end the day",
+      "ru": "заканчивать день",
+      "es": "terminar el día",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "finire la giornata",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "daily_routine",
+      "example": {
+        "it": "Finisco la giornata con un libro.",
+        "en": "I end the day with a book.",
+        "ru": "Я заканчиваю день с книгой.",
+        "es": "Termino el día con un libro."
+      }
+    },
+    {
+      "id": "w_pensare_di_fare",
+      "term": "pensare di fare",
+      "en": "to plan to do, to intend to do",
+      "ru": "собираться (что-то сделать)",
+      "es": "pensar hacer",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "pensare di fare",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Penso di andare al mare domenica.",
+        "en": "I'm planning to go to the seaside on Sunday.",
+        "ru": "В воскресенье я собираюсь на море.",
+        "es": "Pienso ir a la playa el domingo."
+      },
+      "note": "pattern: pensare di + infinitive"
+    },
+    {
+      "id": "w_andare_a_cena_fuori",
+      "term": "andare a cena fuori",
+      "en": "to go out for dinner, to eat out",
+      "ru": "поужинать в ресторане, ужинать вне дома",
+      "es": "salir a cenar",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "andare a cena fuori",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "restaurant",
+      "example": {
+        "it": "Stasera andiamo a cena fuori.",
+        "en": "Tonight we're going out for dinner.",
+        "ru": "Сегодня вечером мы идём ужинать в ресторан.",
+        "es": "Esta noche salimos a cenar."
+      }
+    },
+    {
+      "id": "w_recarsi",
+      "term": "recarsi",
+      "en": "to go, to make one's way (formal)",
+      "ru": "направляться, отправляться",
+      "es": "dirigirse, acudir",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "recarsi",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Si prega di recarsi al binario tre.",
+        "en": "Please proceed to platform three.",
+        "ru": "Просим пройти к третьему пути.",
+        "es": "Se ruega dirigirse al andén tres."
+      }
+    },
+    {
+      "id": "w_cena",
+      "term": "la cena",
+      "en": "dinner",
+      "ru": "ужин",
+      "es": "cena",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "cena",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "cene",
+      "category": "food",
+      "example": {
+        "it": "La cena è alle otto.",
+        "en": "Dinner is at eight.",
+        "ru": "Ужин в восемь.",
+        "es": "La cena es a las ocho."
+      }
+    },
+    {
+      "id": "w_bere_un_caffe",
+      "term": "bere un caffè",
+      "en": "to have a coffee",
+      "ru": "выпить кофе",
+      "es": "tomar un café",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "bere un caffè",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "drinks_bar",
+      "example": {
+        "it": "Andiamo a bere un caffè?",
+        "en": "Shall we go for a coffee?",
+        "ru": "Пойдём выпьем кофе?",
+        "es": "¿Vamos a tomar un café?"
+      }
+    },
+    {
+      "id": "w_giocare_a_pallavolo",
+      "term": "giocare a pallavolo",
+      "en": "to play volleyball",
+      "ru": "играть в волейбол",
+      "es": "jugar al voleibol",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "giocare a pallavolo",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Giochiamo a pallavolo in spiaggia.",
+        "en": "We play volleyball on the beach.",
+        "ru": "Мы играем в волейбол на пляже.",
+        "es": "Jugamos al voleibol en la playa."
+      }
+    },
+    {
+      "id": "w_in_macchina_expr",
+      "term": "in macchina",
+      "en": "by car",
+      "ru": "на машине",
+      "es": "en coche, en auto",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "in macchina",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "city_transport",
+      "example": {
+        "it": "Vado al lavoro in macchina.",
+        "en": "I go to work by car.",
+        "ru": "Я езжу на работу на машине.",
+        "es": "Voy al trabajo en coche."
+      }
+    },
+    {
+      "id": "w_nonni",
+      "term": "i nonni",
+      "en": "grandparents",
+      "ru": "бабушка и дедушка",
+      "es": "abuelos",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "nonni",
+      "pos": "noun",
+      "article": "i",
+      "gender": "m",
+      "plural": "nonni",
+      "category": "family",
+      "example": {
+        "it": "La domenica pranzo dai nonni.",
+        "en": "On Sundays I have lunch at my grandparents'.",
+        "ru": "По воскресеньям я обедаю у бабушки с дедушкой.",
+        "es": "Los domingos como en casa de mis abuelos."
+      },
+      "note": "plural form; singular il nonno / la nonna"
+    },
+    {
+      "id": "w_se_non_sbaglio",
+      "term": "se non sbaglio",
+      "en": "if I'm not mistaken",
+      "ru": "если я не ошибаюсь",
+      "es": "si no me equivoco",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "se non sbaglio",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Se non sbaglio, il museo chiude alle sei.",
+        "en": "If I'm not mistaken, the museum closes at six.",
+        "ru": "Если я не ошибаюсь, музей закрывается в шесть.",
+        "es": "Si no me equivoco, el museo cierra a las seis."
+      }
+    },
+    {
+      "id": "w_scusami",
+      "term": "scusami",
+      "en": "sorry, excuse me (informal)",
+      "ru": "извини меня",
+      "es": "perdóname, disculpa",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "scusami",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "greetings",
+      "example": {
+        "it": "Scusami, sono in ritardo.",
+        "en": "Sorry, I'm late.",
+        "ru": "Извини, я опаздываю.",
+        "es": "Perdóname, llego tarde."
+      }
+    }
+  ],
+  "classroom_instructions": [
+    {
+      "it": "Ascoltate e rispondete.",
+      "en": "Listen and answer.",
+      "ru": "Послушайте и ответьте.",
+      "es": "Escuchad y responded."
+    },
+    {
+      "it": "Fate e rispondete alle domande.",
+      "en": "Ask and answer the questions.",
+      "ru": "Задавайте вопросы и отвечайте на них.",
+      "es": "Haced las preguntas y responded."
+    },
+    {
+      "it": "Completate con venire o andare.",
+      "en": "Complete with venire or andare.",
+      "ru": "Дополните глаголом venire или andare.",
+      "es": "Completad con venire o andare."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "D-A1L5-5-01",
+      "title": "Vieni a teatro?",
+      "register": "informal",
+      "context": {
+        "en": "Federica phones her friend Tommaso to invite him to the theatre on Friday evening.",
+        "ru": "Федерика звонит своему другу Томмазо, чтобы пригласить его в театр в пятницу вечером.",
+        "es": "Federica llama a su amigo Tommaso para invitarlo al teatro el viernes por la noche."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Federica",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Tommaso",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Ciao Tommaso! Che fai venerdì sera?",
+          "en": "Hi Tommaso! What are you doing on Friday evening?",
+          "ru": "Привет, Томмазо! Что делаешь в пятницу вечером?",
+          "es": "¡Hola, Tommaso! ¿Qué haces el viernes por la noche?"
+        },
+        {
+          "speaker": "B",
+          "it": "Ciao Federica! Niente di speciale. Perché?",
+          "en": "Hi Federica! Nothing special. Why?",
+          "ru": "Привет, Федерика! Ничего особенного. А что?",
+          "es": "¡Hola, Federica! Nada especial. ¿Por qué?"
+        },
+        {
+          "speaker": "A",
+          "it": "Io e Lucia andiamo a teatro. C'è una commedia nuova. Vieni con noi?",
+          "en": "Lucia and I are going to the theatre. There's a new comedy. Are you coming with us?",
+          "ru": "Мы с Лючией идём в театр. Там новая комедия. Пойдёшь с нами?",
+          "es": "Lucia y yo vamos al teatro. Hay una comedia nueva. ¿Vienes con nosotras?"
+        },
+        {
+          "speaker": "B",
+          "it": "Volentieri! Quanto spesso andate a teatro?",
+          "en": "Gladly! How often do you go to the theatre?",
+          "ru": "С удовольствием! Как часто вы ходите в театр?",
+          "es": "¡Con mucho gusto! ¿Con qué frecuencia vais al teatro?"
+        },
+        {
+          "speaker": "A",
+          "it": "Ogni tanto, una volta al mese. E tu?",
+          "en": "Every now and then, once a month. And you?",
+          "ru": "Время от времени, раз в месяц. А ты?",
+          "es": "De vez en cuando, una vez al mes. ¿Y tú?"
+        },
+        {
+          "speaker": "B",
+          "it": "Io quasi mai! Ah, no, aspetta... venerdì sera devo andare con mia sorella dai nonni.",
+          "en": "Me, hardly ever! Oh no, wait... on Friday evening I have to go to my grandparents' with my sister.",
+          "ru": "А я почти никогда! Ой, нет, подожди... в пятницу вечером мне нужно поехать с сестрой к бабушке и дедушке.",
+          "es": "¡Yo casi nunca! Ah, no, espera... el viernes por la noche tengo que ir con mi hermana a casa de mis abuelos."
+        },
+        {
+          "speaker": "A",
+          "it": "Peccato! Mi dispiace.",
+          "en": "Too bad! I'm sorry.",
+          "ru": "Жаль! Очень жаль.",
+          "es": "¡Qué pena! Lo siento."
+        },
+        {
+          "speaker": "B",
+          "it": "Anche a me. Ma sabato sono libero. Perché non andiamo al mare?",
+          "en": "Me too. But I'm free on Saturday. Why don't we go to the seaside?",
+          "ru": "Мне тоже. Но в субботу я свободен. Может, поедем на море?",
+          "es": "A mí también. Pero el sábado estoy libre. ¿Por qué no vamos a la playa?"
+        },
+        {
+          "speaker": "A",
+          "it": "Bella idea! Viene anche Lucia, se non sbaglio è libera.",
+          "en": "Great idea! Lucia will come too; if I'm not mistaken, she's free.",
+          "ru": "Отличная идея! Лючия тоже поедет, если я не ошибаюсь, она свободна.",
+          "es": "¡Buena idea! Lucia también viene; si no me equivoco, está libre."
+        },
+        {
+          "speaker": "B",
+          "it": "Perfetto. Andiamo in macchina? Vengo da te alle nove.",
+          "en": "Perfect. Shall we go by car? I'll come to your place at nine.",
+          "ru": "Отлично. Поедем на машине? Я заеду к тебе в девять.",
+          "es": "Perfecto. ¿Vamos en coche? Paso por tu casa a las nueve."
+        },
+        {
+          "speaker": "A",
+          "it": "Alle nove? È presto! Il sabato comincio la giornata tardi.",
+          "en": "At nine? That's early! On Saturdays I start my day late.",
+          "ru": "В девять? Это рано! По субботам я начинаю день поздно.",
+          "es": "¿A las nueve? ¡Es temprano! Los sábados empiezo el día tarde."
+        },
+        {
+          "speaker": "B",
+          "it": "Va bene, alle dieci. A sabato!",
+          "en": "All right, at ten. See you on Saturday!",
+          "ru": "Ладно, в десять. До субботы!",
+          "es": "Vale, a las diez. ¡Hasta el sábado!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask your friend what they are doing on Friday evening.",
+            "ru": "Спросите друга, что он делает в пятницу вечером.",
+            "es": "Pregunta a tu amigo qué hace el viernes por la noche."
+          },
+          "expected_it": "Che fai venerdì sera?",
+          "accepted_it": [
+            "Che fai venerdì sera?",
+            "Che cosa fai venerdì sera?",
+            "Cosa fai venerdì sera?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Invite your friend to come to the theatre with you (plural: with us).",
+            "ru": "Пригласите друга пойти с вами в театр (с нами).",
+            "es": "Invita a tu amigo a venir al teatro con vosotros (con nosotros)."
+          },
+          "expected_it": "Vieni a teatro con noi?",
+          "accepted_it": [
+            "Vieni a teatro con noi?",
+            "Vieni con noi a teatro?",
+            "Vuoi venire a teatro con noi?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you have to go to your grandparents' with your sister.",
+            "ru": "Скажите, что вам нужно поехать к бабушке и дедушке с сестрой.",
+            "es": "Di que tienes que ir a casa de tus abuelos con tu hermana."
+          },
+          "expected_it": "Devo andare dai nonni con mia sorella.",
+          "accepted_it": [
+            "Devo andare dai nonni con mia sorella.",
+            "Devo andare con mia sorella dai nonni."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Suggest going to the seaside.",
+            "ru": "Предложите поехать на море.",
+            "es": "Propón ir a la playa."
+          },
+          "expected_it": "Perché non andiamo al mare?",
+          "accepted_it": [
+            "Perché non andiamo al mare?",
+            "Andiamo al mare?",
+            "Che ne dici di andare al mare?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L5-5-02",
+      "title": "In pausa caffè",
+      "register": "informal",
+      "context": {
+        "en": "Two colleagues, Paolo and Gianni, chat at the coffee machine on a Friday morning about their habits and the weekend.",
+        "ru": "Двое коллег, Паоло и Джанни, болтают у кофейного автомата в пятницу утром о своих привычках и выходных.",
+        "es": "Dos compañeros de trabajo, Paolo y Gianni, charlan junto a la máquina de café un viernes por la mañana sobre sus costumbres y el fin de semana."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Paolo",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Gianni",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Ciao Gianni! Prendi un caffè? Amaro o con lo zucchero?",
+          "en": "Hi Gianni! Will you have a coffee? Without sugar or with sugar?",
+          "ru": "Привет, Джанни! Будешь кофе? Без сахара или с сахаром?",
+          "es": "¡Hola, Gianni! ¿Tomas un café? ¿Sin azúcar o con azúcar?"
+        },
+        {
+          "speaker": "B",
+          "it": "Amaro, grazie. Prendo sempre il caffè amaro.",
+          "en": "Without sugar, thanks. I always have my coffee without sugar.",
+          "ru": "Без сахара, спасибо. Я всегда пью кофе без сахара.",
+          "es": "Sin azúcar, gracias. Siempre tomo el café sin azúcar."
+        },
+        {
+          "speaker": "A",
+          "it": "Sei stanco? Cominci la giornata presto?",
+          "en": "Are you tired? Do you start your day early?",
+          "ru": "Устал? Ты рано начинаешь день?",
+          "es": "¿Estás cansado? ¿Empiezas el día temprano?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, troppo presto! Alle sei. E finisco la giornata tardi.",
+          "en": "Yes, too early! At six. And I finish my day late.",
+          "ru": "Да, слишком рано! В шесть. И заканчиваю день поздно.",
+          "es": "¡Sí, demasiado temprano! A las seis. Y termino el día tarde."
+        },
+        {
+          "speaker": "A",
+          "it": "E che cosa pensi di fare sabato e domenica?",
+          "en": "And what are you planning to do on Saturday and Sunday?",
+          "ru": "А что ты собираешься делать в субботу и воскресенье?",
+          "es": "¿Y qué piensas hacer el sábado y el domingo?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sabato faccio la spesa e pulisco la casa. Domenica dormo!",
+          "en": "On Saturday I'm doing the shopping and cleaning the house. On Sunday I'm sleeping!",
+          "ru": "В субботу я хожу за продуктами и убираю дом. В воскресенье сплю!",
+          "es": "El sábado hago la compra y limpio la casa. ¡El domingo duermo!"
+        },
+        {
+          "speaker": "A",
+          "it": "Esci spesso con gli amici il fine settimana?",
+          "en": "Do you often go out with friends at the weekend?",
+          "ru": "Ты часто встречаешься с друзьями по выходным?",
+          "es": "¿Sales a menudo con los amigos el fin de semana?"
+        },
+        {
+          "speaker": "B",
+          "it": "Raramente. Di solito guardo la TV a casa.",
+          "en": "Rarely. I usually watch TV at home.",
+          "ru": "Редко. Обычно я смотрю телевизор дома.",
+          "es": "Raramente. Normalmente veo la tele en casa."
+        },
+        {
+          "speaker": "A",
+          "it": "Allora domenica sera vieni da me! Cucino la pasta per tutti.",
+          "en": "Then come over to my place on Sunday evening! I'm cooking pasta for everyone.",
+          "ru": "Тогда приходи ко мне в воскресенье вечером! Я готовлю пасту на всех.",
+          "es": "¡Entonces el domingo por la noche vente a mi casa! Cocino pasta para todos."
+        },
+        {
+          "speaker": "B",
+          "it": "Volentieri! Chi viene?",
+          "en": "Gladly! Who's coming?",
+          "ru": "С удовольствием! А кто придёт?",
+          "es": "¡Con mucho gusto! ¿Quién viene?"
+        },
+        {
+          "speaker": "A",
+          "it": "Vengono Anna e Bruno. Anna viene da Napoli e porta il dolce!",
+          "en": "Anna and Bruno are coming. Anna is from Naples and she's bringing dessert!",
+          "ru": "Придут Анна и Бруно. Анна из Неаполя, она принесёт десерт!",
+          "es": "Vienen Anna y Bruno. ¡Anna es de Nápoles y trae el postre!"
+        },
+        {
+          "speaker": "B",
+          "it": "Perfetto, allora vengo anch'io!",
+          "en": "Perfect, then I'm coming too!",
+          "ru": "Отлично, тогда я тоже приду!",
+          "es": "¡Perfecto, entonces yo también voy!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask your colleague if they start their day early.",
+            "ru": "Спросите коллегу, рано ли он начинает день.",
+            "es": "Pregunta a tu compañero si empieza el día temprano."
+          },
+          "expected_it": "Cominci la giornata presto?",
+          "accepted_it": [
+            "Cominci la giornata presto?",
+            "Cominci presto la giornata?",
+            "Tu cominci la giornata presto?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask what they are planning to do on Saturday and Sunday.",
+            "ru": "Спросите, что он собирается делать в субботу и воскресенье.",
+            "es": "Pregunta qué piensa hacer el sábado y el domingo."
+          },
+          "expected_it": "Che cosa pensi di fare sabato e domenica?",
+          "accepted_it": [
+            "Che cosa pensi di fare sabato e domenica?",
+            "Cosa pensi di fare sabato e domenica?",
+            "Che pensi di fare sabato e domenica?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Invite your colleague to your place on Sunday evening.",
+            "ru": "Пригласите коллегу к себе в воскресенье вечером.",
+            "es": "Invita a tu compañero a tu casa el domingo por la noche."
+          },
+          "expected_it": "Domenica sera vieni da me!",
+          "accepted_it": [
+            "Domenica sera vieni da me!",
+            "Vieni da me domenica sera?",
+            "Domenica sera vieni da me?"
+          ]
+        }
+      ]
+    }
+  ],
+  "verb_tables": [
+    {
+      "infinitive": "venire",
+      "translation": {
+        "en": "to come",
+        "ru": "приходить, приезжать",
+        "es": "venir"
+      },
+      "forms": {
+        "io": "vengo",
+        "tu": "vieni",
+        "lui/lei/Lei": "viene",
+        "noi": "veniamo",
+        "voi": "venite",
+        "loro": "vengono"
+      },
+      "reflexive": false,
+      "irregular": true
+    },
+    {
+      "infinitive": "andare",
+      "translation": {
+        "en": "to go",
+        "ru": "идти, ехать",
+        "es": "ir"
+      },
+      "forms": {
+        "io": "vado",
+        "tu": "vai",
+        "lui/lei/Lei": "va",
+        "noi": "andiamo",
+        "voi": "andate",
+        "loro": "vanno"
+      },
+      "reflexive": false,
+      "irregular": true
+    },
+    {
+      "infinitive": "cominciare",
+      "translation": {
+        "en": "to begin, to start",
+        "ru": "начинать",
+        "es": "empezar, comenzar"
+      },
+      "forms": {
+        "io": "comincio",
+        "tu": "cominci",
+        "lui/lei/Lei": "comincia",
+        "noi": "cominciamo",
+        "voi": "cominciate",
+        "loro": "cominciano"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "Avere when transitive (ho cominciato il corso); essere when the subject is what begins (il film è cominciato)."
+    },
+    {
+      "infinitive": "finire",
+      "translation": {
+        "en": "to finish, to end",
+        "ru": "заканчивать, кончать",
+        "es": "terminar, acabar"
+      },
+      "forms": {
+        "io": "finisco",
+        "tu": "finisci",
+        "lui/lei/Lei": "finisce",
+        "noi": "finiamo",
+        "voi": "finite",
+        "loro": "finiscono"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "-isc- verb. Avere when it has an object (ho finito il lavoro); essere when intransitive (il film è finito)."
+    },
+    {
+      "infinitive": "pulire",
+      "translation": {
+        "en": "to clean",
+        "ru": "убирать, чистить",
+        "es": "limpiar"
+      },
+      "forms": {
+        "io": "pulisco",
+        "tu": "pulisci",
+        "lui/lei/Lei": "pulisce",
+        "noi": "puliamo",
+        "voi": "pulite",
+        "loro": "puliscono"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "-isc- verb (pulisco)"
+    },
+    {
+      "infinitive": "cucinare",
+      "translation": {
+        "en": "to cook",
+        "ru": "готовить",
+        "es": "cocinar"
+      },
+      "forms": {
+        "io": "cucino",
+        "tu": "cucini",
+        "lui/lei/Lei": "cucina",
+        "noi": "cuciniamo",
+        "voi": "cucinate",
+        "loro": "cucinano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "uscire",
+      "translation": {
+        "en": "to go out, to leave",
+        "ru": "выходить",
+        "es": "salir"
+      },
+      "forms": {
+        "io": "esco",
+        "tu": "esci",
+        "lui/lei/Lei": "esce",
+        "noi": "usciamo",
+        "voi": "uscite",
+        "loro": "escono"
+      },
+      "reflexive": false,
+      "irregular": true
+    },
+    {
+      "infinitive": "pensare",
+      "translation": {
+        "en": "to think",
+        "ru": "думать",
+        "es": "pensar"
+      },
+      "forms": {
+        "io": "penso",
+        "tu": "pensi",
+        "lui/lei/Lei": "pensa",
+        "noi": "pensiamo",
+        "voi": "pensate",
+        "loro": "pensano"
+      },
+      "reflexive": false,
+      "irregular": false
+    }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L5-5-P01",
+      "it": "Cominci la giornata presto? A che ora?",
+      "en": "Do you start your day early? At what time?",
+      "ru": "Ты рано начинаешь день? Во сколько?",
+      "es": "¿Empiezas el día temprano? ¿A qué hora?",
+      "function": {
+        "en": "asking about someone's morning routine",
+        "ru": "спросить об утреннем распорядке",
+        "es": "preguntar por la rutina de la mañana"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-5-P02",
+      "it": "Finisci la giornata tardi?",
+      "en": "Do you finish your day late?",
+      "ru": "Ты поздно заканчиваешь день?",
+      "es": "¿Terminas el día tarde?",
+      "function": {
+        "en": "asking about someone's evening routine",
+        "ru": "спросить о вечернем распорядке",
+        "es": "preguntar por la rutina de la noche"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-5-P03",
+      "it": "Che cosa pensi di fare sabato e domenica?",
+      "en": "What are you planning to do on Saturday and Sunday?",
+      "ru": "Что ты собираешься делать в субботу и воскресенье?",
+      "es": "¿Qué piensas hacer el sábado y el domingo?",
+      "function": {
+        "en": "asking about weekend plans",
+        "ru": "спросить о планах на выходные",
+        "es": "preguntar por los planes del fin de semana"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-5-P04",
+      "it": "Con quale frequenza vai a teatro?",
+      "en": "How often do you go to the theatre?",
+      "ru": "Как часто ты ходишь в театр?",
+      "es": "¿Con qué frecuencia vas al teatro?",
+      "function": {
+        "en": "asking how often",
+        "ru": "спросить, как часто",
+        "es": "preguntar con qué frecuencia"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-5-P05",
+      "it": "Quanto spesso fate la spesa?",
+      "en": "How often do you (all) do the food shopping?",
+      "ru": "Как часто вы ходите за продуктами?",
+      "es": "¿Con qué frecuencia hacéis la compra?",
+      "function": {
+        "en": "asking a group how often",
+        "ru": "спросить группу, как часто",
+        "es": "preguntar a un grupo con qué frecuencia"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-5-P06",
+      "it": "Ogni tanto.",
+      "en": "Every now and then.",
+      "ru": "Время от времени.",
+      "es": "De vez en cuando.",
+      "function": {
+        "en": "saying how often",
+        "ru": "сказать, как часто",
+        "es": "decir con qué frecuencia"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L5-5-P07",
+      "it": "Vieni al cinema con noi?",
+      "en": "Are you coming to the cinema with us?",
+      "ru": "Пойдёшь с нами в кино?",
+      "es": "¿Vienes al cine con nosotros?",
+      "function": {
+        "en": "inviting someone to join",
+        "ru": "позвать с собой",
+        "es": "invitar a alguien a unirse"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-5-P08",
+      "it": "Andiamo a bere un caffè. Venite con noi?",
+      "en": "We're going for a coffee. Are you (all) coming with us?",
+      "ru": "Мы идём выпить кофе. Пойдёте с нами?",
+      "es": "Vamos a tomar un café. ¿Venís con nosotros?",
+      "function": {
+        "en": "inviting a group to join",
+        "ru": "позвать с собой нескольких человек",
+        "es": "invitar a un grupo a unirse"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-5-P09",
+      "it": "Vengo anch'io!",
+      "en": "I'm coming too!",
+      "ru": "Я тоже пойду!",
+      "es": "¡Yo también voy!",
+      "function": {
+        "en": "saying you will come too",
+        "ru": "сказать, что тоже пойдёте",
+        "es": "decir que tú también vas"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-5-P10",
+      "it": "Mi dispiace, non posso venire con te.",
+      "en": "I'm sorry, I can't come with you.",
+      "ru": "Извини, я не могу пойти с тобой.",
+      "es": "Lo siento, no puedo ir contigo.",
+      "function": {
+        "en": "declining an invitation",
+        "ru": "отказаться от приглашения",
+        "es": "rechazar una invitación"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-5-P11",
+      "it": "Che fai stasera?",
+      "en": "What are you doing tonight?",
+      "ru": "Что делаешь сегодня вечером?",
+      "es": "¿Qué haces esta noche?",
+      "function": {
+        "en": "asking about evening plans",
+        "ru": "спросить о планах на вечер",
+        "es": "preguntar por los planes de la noche"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-5-P12",
+      "it": "Vieni da me!",
+      "en": "Come over to my place!",
+      "ru": "Приходи ко мне!",
+      "es": "¡Vente a mi casa!",
+      "function": {
+        "en": "inviting someone to your home",
+        "ru": "пригласить к себе домой",
+        "es": "invitar a alguien a tu casa"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-5-P13",
+      "it": "Dove vai? – Vado a casa.",
+      "en": "Where are you going? – I'm going home.",
+      "ru": "Куда идёшь? – Домой.",
+      "es": "¿Adónde vas? – Voy a casa.",
+      "function": {
+        "en": "asking and saying where someone is going",
+        "ru": "спросить и сказать, кто куда идёт",
+        "es": "preguntar y decir adónde va alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-5-P14",
+      "it": "Da dove viene? – Viene da Milano.",
+      "en": "Where is he from? – He's from Milan.",
+      "ru": "Откуда он? – Он из Милана.",
+      "es": "¿De dónde es? – Es de Milán.",
+      "function": {
+        "en": "asking and saying where someone is from",
+        "ru": "спросить и сказать, откуда человек",
+        "es": "preguntar y decir de dónde es alguien"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L5-5-P15",
+      "it": "Ciao a tutti, mi chiamo Federico. Vengo da Milano.",
+      "en": "Hi everyone, my name is Federico. I'm from Milan.",
+      "ru": "Всем привет, меня зовут Федерико. Я из Милана.",
+      "es": "Hola a todos, me llamo Federico. Soy de Milán.",
+      "function": {
+        "en": "introducing yourself and your origin",
+        "ru": "представиться и сказать, откуда вы",
+        "es": "presentarte y decir de dónde eres"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-5-P16",
+      "it": "Perché non andiamo al mare? – Bella idea!",
+      "en": "Why don't we go to the seaside? – Great idea!",
+      "ru": "Может, поедем на море? – Отличная идея!",
+      "es": "¿Por qué no vamos a la playa? – ¡Buena idea!",
+      "function": {
+        "en": "suggesting and accepting",
+        "ru": "предложить и согласиться",
+        "es": "proponer y aceptar"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-5-P17",
+      "it": "Peccato! Domani ho da fare...",
+      "en": "Too bad! I'm busy tomorrow...",
+      "ru": "Жаль! Завтра я занят...",
+      "es": "¡Qué pena! Mañana tengo cosas que hacer...",
+      "function": {
+        "en": "declining",
+        "ru": "отказаться",
+        "es": "rechazar"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-5-P18",
+      "it": "Se non sbaglio, Marta viene da Napoli.",
+      "en": "If I'm not mistaken, Marta is from Naples.",
+      "ru": "Если я не ошибаюсь, Марта из Неаполя.",
+      "es": "Si no me equivoco, Marta es de Nápoles.",
+      "function": {
+        "en": "hedging what you say",
+        "ru": "сказать с оговоркой",
+        "es": "decir algo con cautela"
+      },
+      "register": "neutral"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L5-5-01",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con venire o andare al presente.",
+        "en": "Complete with venire or andare in the present tense.",
+        "ru": "Дополните глаголом venire или andare в настоящем времени.",
+        "es": "Completad con venire o andare en presente."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Ciao Marta, dove ___ (andare / venire)?",
+          "answer_it": "vai",
+          "accepted_it": [
+            "vai"
+          ]
+        },
+        {
+          "prompt_it": "Stasera andiamo al cinema. ___ (andare / venire) anche voi?",
+          "answer_it": "Venite",
+          "accepted_it": [
+            "Venite",
+            "venite"
+          ]
+        },
+        {
+          "prompt_it": "Domani vado alla festa di Luca. E tu? – ___ (andare / venire) anch'io!",
+          "answer_it": "Vengo",
+          "accepted_it": [
+            "Vengo",
+            "vengo"
+          ]
+        },
+        {
+          "prompt_it": "Federico ___ (andare / venire) da Milano.",
+          "answer_it": "viene",
+          "accepted_it": [
+            "viene"
+          ]
+        },
+        {
+          "prompt_it": "I miei amici ___ (andare / venire) in discoteca il sabato sera.",
+          "answer_it": "vanno",
+          "accepted_it": [
+            "vanno"
+          ]
+        },
+        {
+          "prompt_it": "Che fai stasera? ___ (andare / venire) da me!",
+          "answer_it": "Vieni",
+          "accepted_it": [
+            "Vieni",
+            "vieni"
+          ]
+        },
+        {
+          "prompt_it": "Ragazzi, ___ (andare / venire) a giocare a pallavolo?",
+          "answer_it": "andiamo",
+          "accepted_it": [
+            "andiamo"
+          ]
+        },
+        {
+          "prompt_it": "Mi dispiace, non posso ___ (andare / venire) con te.",
+          "answer_it": "venire",
+          "accepted_it": [
+            "venire"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L5-5-02",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Scegliete la preposizione giusta.",
+        "en": "Choose the right preposition.",
+        "ru": "Выберите правильный предлог.",
+        "es": "Elegid la preposición correcta."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Stasera vado ___ teatro.",
+          "options": [
+            "a",
+            "al",
+            "in"
+          ],
+          "answer_it": "a"
+        },
+        {
+          "prompt_it": "Domenica andiamo ___ mare.",
+          "options": [
+            "a",
+            "al",
+            "in"
+          ],
+          "answer_it": "al"
+        },
+        {
+          "prompt_it": "Il sabato sera Marco va ___ discoteca.",
+          "options": [
+            "a",
+            "al",
+            "in"
+          ],
+          "answer_it": "in"
+        },
+        {
+          "prompt_it": "Domani vado ___ nonni.",
+          "options": [
+            "ai",
+            "dai",
+            "in"
+          ],
+          "answer_it": "dai"
+        },
+        {
+          "prompt_it": "Vado in ufficio ___ piedi.",
+          "options": [
+            "a",
+            "in",
+            "da"
+          ],
+          "answer_it": "a"
+        },
+        {
+          "prompt_it": "Vieni ___ me stasera?",
+          "options": [
+            "a",
+            "in",
+            "da"
+          ],
+          "answer_it": "da"
+        },
+        {
+          "prompt_it": "Andiamo ___ bere un caffè?",
+          "options": [
+            "a",
+            "da",
+            "in"
+          ],
+          "answer_it": "a"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L5-5-03",
+      "type": "match",
+      "instruction": {
+        "it": "Abbinate la domanda alla risposta.",
+        "en": "Match the question to the answer.",
+        "ru": "Соотнесите вопрос и ответ.",
+        "es": "Relacionad la pregunta con la respuesta."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "left": "Dove vai?",
+          "right": "Vado a casa."
+        },
+        {
+          "left": "Da dove viene Federico?",
+          "right": "Viene da Milano."
+        },
+        {
+          "left": "Vieni al cinema con noi?",
+          "right": "Sì, vengo volentieri!"
+        },
+        {
+          "left": "Cominci la giornata presto?",
+          "right": "Sì, alle sei e mezza."
+        },
+        {
+          "left": "Quanto spesso vai a teatro?",
+          "right": "Ogni tanto, una volta al mese."
+        },
+        {
+          "left": "Che cosa pensi di fare domenica?",
+          "right": "Penso di dormire fino a tardi."
+        }
+      ]
+    },
+    {
+      "id": "E-A1L5-5-04",
+      "type": "reorder",
+      "instruction": {
+        "it": "Mettete le parole in ordine.",
+        "en": "Put the words in order.",
+        "ru": "Расставьте слова по порядку.",
+        "es": "Ordenad las palabras."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "words": [
+            "con",
+            "vieni",
+            "cinema",
+            "noi",
+            "al"
+          ],
+          "answer_it": "Vieni al cinema con noi?"
+        },
+        {
+          "words": [
+            "anch'io",
+            "vengo"
+          ],
+          "answer_it": "Vengo anch'io!"
+        },
+        {
+          "words": [
+            "tanto",
+            "ogni",
+            "teatro",
+            "vado",
+            "a"
+          ],
+          "answer_it": "Ogni tanto vado a teatro."
+        },
+        {
+          "words": [
+            "frequenza",
+            "che",
+            "fai",
+            "con",
+            "la spesa"
+          ],
+          "answer_it": "Con che frequenza fai la spesa?"
+        },
+        {
+          "words": [
+            "posso",
+            "con",
+            "non",
+            "venire",
+            "te"
+          ],
+          "answer_it": "Non posso venire con te."
+        },
+        {
+          "words": [
+            "giornata",
+            "la",
+            "comincio",
+            "presto"
+          ],
+          "answer_it": "Comincio la giornata presto."
+        }
+      ]
+    },
+    {
+      "id": "E-A1L5-5-05",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traducete in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведите на итальянский.",
+        "es": "Traducid al italiano."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt": {
+            "en": "Are you coming to the cinema with us?",
+            "ru": "Пойдёшь с нами в кино?",
+            "es": "¿Vienes al cine con nosotros?"
+          },
+          "answer_it": "Vieni al cinema con noi?",
+          "accepted_it": [
+            "Vieni al cinema con noi?",
+            "Vieni con noi al cinema?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I'm going home.",
+            "ru": "Я иду домой.",
+            "es": "Voy a casa."
+          },
+          "answer_it": "Vado a casa.",
+          "accepted_it": [
+            "Vado a casa.",
+            "Io vado a casa."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I'm coming too!",
+            "ru": "Я тоже иду!",
+            "es": "¡Yo también voy!"
+          },
+          "answer_it": "Vengo anch'io!",
+          "accepted_it": [
+            "Vengo anch'io!",
+            "Anch'io vengo!"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Every now and then I eat out.",
+            "ru": "Время от времени я ужинаю вне дома.",
+            "es": "De vez en cuando ceno fuera."
+          },
+          "answer_it": "Ogni tanto vado a cena fuori.",
+          "accepted_it": [
+            "Ogni tanto vado a cena fuori.",
+            "Ogni tanto ceno fuori.",
+            "A volte vado a cena fuori.",
+            "Qualche volta vado a cena fuori."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What are you planning to do on Sunday?",
+            "ru": "Что ты собираешься делать в воскресенье?",
+            "es": "¿Qué piensas hacer el domingo?"
+          },
+          "answer_it": "Che cosa pensi di fare domenica?",
+          "accepted_it": [
+            "Che cosa pensi di fare domenica?",
+            "Cosa pensi di fare domenica?",
+            "Che pensi di fare domenica?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I'm going to my friend Carla's.",
+            "ru": "Я иду к своей подруге Карле.",
+            "es": "Voy a casa de mi amiga Carla."
+          },
+          "answer_it": "Vado dalla mia amica Carla.",
+          "accepted_it": [
+            "Vado dalla mia amica Carla.",
+            "Vado da Carla.",
+            "Vado a casa della mia amica Carla."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L5-5-06",
+      "type": "answer_question",
+      "instruction": {
+        "it": "Rispondete alle domande.",
+        "en": "Answer the questions.",
+        "ru": "Ответьте на вопросы.",
+        "es": "Responded a las preguntas."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "Cominci la giornata presto o tardi? A che ora?",
+          "answer_it": "Comincio la giornata presto, alle sette.",
+          "accepted_it": [
+            "Comincio la giornata tardi, alle nove.",
+            "Presto, alle sei e mezza.",
+            "Comincio la giornata alle otto."
+          ]
+        },
+        {
+          "prompt_it": "Quanto spesso fai la spesa?",
+          "answer_it": "Faccio la spesa due volte alla settimana.",
+          "accepted_it": [
+            "Faccio spesso la spesa.",
+            "Di solito faccio la spesa il sabato.",
+            "Ogni tanto faccio la spesa."
+          ]
+        },
+        {
+          "prompt_it": "Esci spesso con gli amici?",
+          "answer_it": "Sì, esco spesso con gli amici.",
+          "accepted_it": [
+            "Sì, il sabato sera.",
+            "No, raramente.",
+            "Ogni tanto esco con gli amici."
+          ]
+        },
+        {
+          "prompt_it": "Che cosa pensi di fare sabato e domenica?",
+          "answer_it": "Sabato penso di pulire la casa e domenica di andare al mare.",
+          "accepted_it": [
+            "Penso di uscire con gli amici.",
+            "Sabato penso di cucinare e domenica di andare a teatro."
+          ]
+        },
+        {
+          "prompt_it": "Da dove vieni?",
+          "answer_it": "Vengo da Valencia.",
+          "accepted_it": [
+            "Vengo dalla Russia.",
+            "Vengo dagli Stati Uniti.",
+            "Vengo da Mosca."
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L5-5-01",
+      "title": {
+        "it": "Che fai questo fine settimana?",
+        "en": "What are you doing this weekend?",
+        "ru": "Что ты делаешь в эти выходные?",
+        "es": "¿Qué haces este fin de semana?"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "Friday afternoon, a chat with an Italian friend. She asks about your weekend; you invite her to do something with you.",
+        "ru": "Пятница, вторая половина дня, разговор с подругой-итальянкой. Она спрашивает о ваших выходных, а вы приглашаете её куда-нибудь вместе.",
+        "es": "Viernes por la tarde, una charla con una amiga italiana. Ella te pregunta por tu fin de semana; tú la invitas a hacer algo contigo."
+      },
+      "ai_role": {
+        "name": "Elena",
+        "gender": "female",
+        "description": {
+          "en": "A friendly Italian friend. She is busy on Saturday (she goes to her grandparents') but free on Sunday.",
+          "ru": "Приветливая подруга-итальянка. В субботу она занята (едет к бабушке с дедушкой), а в воскресенье свободна.",
+          "es": "Una amiga italiana simpática. El sábado está ocupada (va a casa de sus abuelos), pero el domingo está libre."
+        }
+      },
+      "learner_role": {
+        "en": "You want to spend some of the weekend with Elena.",
+        "ru": "Вы хотите провести часть выходных с Еленой.",
+        "es": "Quieres pasar parte del fin de semana con Elena."
+      },
+      "goals": [
+        {
+          "en": "Say what you plan to do on Saturday and Sunday",
+          "ru": "Рассказать, что вы собираетесь делать в субботу и воскресенье",
+          "es": "Decir qué piensas hacer el sábado y el domingo"
+        },
+        {
+          "en": "Invite Elena using venire (Vieni...?)",
+          "ru": "Пригласить Елену с глаголом venire (Vieni...?)",
+          "es": "Invitar a Elena con venire (Vieni...?)"
+        },
+        {
+          "en": "React when she can't come and find another day",
+          "ru": "Отреагировать, когда она не может, и найти другой день",
+          "es": "Reaccionar cuando no puede y buscar otro día"
+        },
+        {
+          "en": "Agree where and at what time to meet",
+          "ru": "Договориться, где и во сколько встретиться",
+          "es": "Acordar dónde y a qué hora quedáis"
+        }
+      ],
+      "target_vocabulary": [
+        "venire",
+        "andare",
+        "pensare di fare",
+        "sabato",
+        "domenica",
+        "mare",
+        "cinema",
+        "teatro",
+        "a piedi",
+        "in macchina"
+      ],
+      "target_structures": [
+        "Che cosa pensi di fare...?",
+        "Vieni con me...?",
+        "Vengo anch'io!",
+        "Non posso venire.",
+        "Perché non andiamo...?",
+        "Vieni da me!"
+      ],
+      "opening_it": "Ciao! Finalmente è venerdì! Che cosa pensi di fare sabato e domenica?",
+      "hints_it": [
+        "Sabato penso di andare al mare.",
+        "Vieni con me?",
+        "Peccato! E domenica?",
+        "Vengo da te alle dieci."
+      ]
+    },
+    {
+      "id": "S-A1L5-5-02",
+      "title": {
+        "it": "Presto o tardi?",
+        "en": "Early or late?",
+        "ru": "Рано или поздно?",
+        "es": "¿Temprano o tarde?"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A break during the Italian class. A classmate asks about your daily routine and your habits.",
+        "ru": "Перерыв на уроке итальянского. Одногруппник расспрашивает вас о распорядке дня и привычках.",
+        "es": "Un descanso en la clase de italiano. Un compañero te pregunta por tu rutina diaria y tus costumbres."
+      },
+      "ai_role": {
+        "name": "Mario",
+        "gender": "male",
+        "description": {
+          "en": "A curious classmate who starts his day very early and loves the theatre.",
+          "ru": "Любопытный одногруппник, который начинает день очень рано и обожает театр.",
+          "es": "Un compañero curioso que empieza el día muy temprano y al que le encanta el teatro."
+        }
+      },
+      "learner_role": {
+        "en": "A student talking about your day and how often you do things.",
+        "ru": "Студент, который рассказывает о своём дне и о том, как часто что-то делает.",
+        "es": "Un estudiante que habla de su día y de la frecuencia con que hace las cosas."
+      },
+      "goals": [
+        {
+          "en": "Say when you start and finish your day",
+          "ru": "Сказать, когда вы начинаете и заканчиваете день",
+          "es": "Decir cuándo empiezas y terminas el día"
+        },
+        {
+          "en": "Say how often you do three activities (theatre, shopping, TV...)",
+          "ru": "Сказать, как часто вы делаете три вещи (театр, покупки, телевизор...)",
+          "es": "Decir con qué frecuencia haces tres actividades (teatro, compra, tele...)"
+        },
+        {
+          "en": "Ask Mario at least two questions with Quanto spesso...?",
+          "ru": "Задать Марио хотя бы два вопроса с Quanto spesso...?",
+          "es": "Hacer a Mario al menos dos preguntas con Quanto spesso...?"
+        }
+      ],
+      "target_vocabulary": [
+        "cominciare la giornata",
+        "finire la giornata",
+        "presto",
+        "tardi",
+        "ogni tanto",
+        "raramente",
+        "fare la spesa",
+        "andare a teatro",
+        "guardare la TV",
+        "uscire con gli amici"
+      ],
+      "target_structures": [
+        "Comincio la giornata presto/tardi.",
+        "Quanto spesso...?",
+        "Con che frequenza...?",
+        "Ogni tanto...",
+        "Non... mai"
+      ],
+      "opening_it": "Ciao! Io sono molto stanco: comincio la giornata alle cinque! E tu? Cominci la giornata presto?",
+      "hints_it": [
+        "Comincio la giornata alle sette.",
+        "Finisco la giornata tardi.",
+        "Quanto spesso vai a teatro?",
+        "Ogni tanto guardo la TV."
+      ]
+    }
+  ],
+  "review_vocabulary": [
+    "w_mare",
+    "w_scuola",
+    "w_festa",
+    "w_cinema",
+    "w_teatro",
+    "w_meglio",
+    "w_casa",
+    "w_ristorante",
+    "w_a_piedi_expr",
+    "w_spesso",
+    "w_sempre",
+    "w_anchio",
+    "w_sorella",
+    "w_sabato",
+    "w_guardare_la_tv",
+    "w_cucinare",
+    "w_domenica",
+    "w_stasera",
+    "w_leggere_il_giornale",
+    "w_fare_la_spesa_expr",
+    "w_discoteca",
+    "w_da_solo",
+    "w_tardi",
+    "w_presto",
+    "w_andare",
+    "w_fra_una_settimana",
+    "w_quasi_mai_expr",
+    "w_pulire_la_casa",
+    "w_di_solito",
+    "w_amaro_adje",
+    "w_andare_a_teatro",
+    "w_uscire_con_gli_amici",
+    "w_raramente",
+    "w_mai",
+    "w_quasi_sempre_expr",
+    "w_qualche_volta_expr",
+    "w_a_volte",
+    "w_ogni_tanto",
+    "w_svegliarsi",
+    "w_frequenza",
+    "w_venire",
+    "w_domani_sera"
+  ]
+}

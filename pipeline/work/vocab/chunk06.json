@@ -1,0 +1,6542 @@
+[
+ {
+  "id": "w_centinaio",
+  "term": "centinaio",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "centinaia",
+  "en": "about a hundred, hundreds (pl.)",
+  "ru": "около сотни, сотни (мн.)",
+  "es": "centenar",
+  "example": {
+   "it": "Ci sono centinaia di persone in piazza.",
+   "en": "There are hundreds of people in the square.",
+   "ru": "На площади сотни людей.",
+   "es": "Hay cientos de personas en la plaza."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": "plural is feminine: le centinaia"
+ },
+ {
+  "id": "w_migliaio",
+  "term": "migliaio",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "migliaia",
+  "en": "about a thousand, thousands (pl.)",
+  "ru": "около тысячи, тысячи (мн.)",
+  "es": "millar",
+  "example": {
+   "it": "Migliaia di turisti visitano Roma.",
+   "en": "Thousands of tourists visit Rome.",
+   "ru": "Тысячи туристов посещают Рим.",
+   "es": "Miles de turistas visitan Roma."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": "plural is feminine: le migliaia"
+ },
+ {
+  "id": "w_centesimo_noun",
+  "term": "centesimo",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "centesimi",
+  "en": "cent",
+  "ru": "цент",
+  "es": "céntimo, centavo",
+  "example": {
+   "it": "Il caffè costa un euro e cinquanta centesimi.",
+   "en": "The coffee costs one euro fifty cents.",
+   "ru": "Кофе стоит один евро пятьдесят центов.",
+   "es": "El café cuesta un euro con cincuenta céntimos."
+  },
+  "category": "shopping_clothes",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_valore",
+  "term": "valore",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "valori",
+  "en": "value",
+  "ru": "ценность, стоимость",
+  "es": "valor",
+  "example": {
+   "it": "Questo anello ha un grande valore.",
+   "en": "This ring has great value.",
+   "ru": "Это кольцо имеет большую ценность.",
+   "es": "Este anillo tiene un gran valor."
+  },
+  "category": "other",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_sentirsi",
+  "term": "sentirsi",
+  "pos": "verb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to feel",
+  "ru": "чувствовать себя",
+  "es": "sentirse",
+  "example": {
+   "it": "Oggi mi sento molto stanco.",
+   "en": "Today I feel very tired.",
+   "ru": "Сегодня я чувствую себя очень усталым.",
+   "es": "Hoy me siento muy cansado."
+  },
+  "category": "emotions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_imbarazzato",
+  "term": "imbarazzato",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "embarrassed",
+  "ru": "смущённый",
+  "es": "avergonzado, apenado",
+  "example": {
+   "it": "Marco è imbarazzato davanti a tutti.",
+   "en": "Marco is embarrassed in front of everyone.",
+   "ru": "Марко смущён перед всеми.",
+   "es": "Marco está avergonzado delante de todos."
+  },
+  "category": "emotions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_spaventato",
+  "term": "spaventato",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "scared, frightened",
+  "ru": "испуганный",
+  "es": "asustado",
+  "example": {
+   "it": "Il gatto è spaventato dal temporale.",
+   "en": "The cat is scared of the storm.",
+   "ru": "Кошка напугана грозой.",
+   "es": "El gato está asustado por la tormenta."
+  },
+  "category": "emotions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_innamorato",
+  "term": "innamorato",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "in love",
+  "ru": "влюблённый",
+  "es": "enamorado",
+  "example": {
+   "it": "Luca è innamorato di Giulia.",
+   "en": "Luca is in love with Giulia.",
+   "ru": "Лука влюблён в Джулию.",
+   "es": "Luca está enamorado de Giulia."
+  },
+  "category": "emotions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_sorpreso",
+  "term": "sorpreso",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "surprised",
+  "ru": "удивлённый",
+  "es": "sorprendido",
+  "example": {
+   "it": "Sono sorpreso di vederti qui!",
+   "en": "I'm surprised to see you here!",
+   "ru": "Я удивлён тебя здесь видеть!",
+   "es": "¡Estoy sorprendido de verte aquí!"
+  },
+  "category": "emotions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_confuso",
+  "term": "confuso",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "confused",
+  "ru": "растерянный, сбитый с толку",
+  "es": "confundido",
+  "example": {
+   "it": "Dopo la lezione sono un po' confuso.",
+   "en": "After the lesson I'm a bit confused.",
+   "ru": "После урока я немного растерян.",
+   "es": "Después de la clase estoy un poco confundido."
+  },
+  "category": "emotions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_in_comune",
+  "term": "in comune",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "in common",
+  "ru": "общее, общий",
+  "es": "en común",
+  "example": {
+   "it": "Io e Anna abbiamo molto in comune.",
+   "en": "Anna and I have a lot in common.",
+   "ru": "У нас с Анной много общего.",
+   "es": "Anna y yo tenemos mucho en común."
+  },
+  "category": "other",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_giochi_dazzardo",
+  "term": "gioco d'azzardo",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "giochi d'azzardo",
+  "en": "gambling, game of chance",
+  "ru": "азартная игра",
+  "es": "juego de azar",
+  "example": {
+   "it": "Mio zio non ama i giochi d'azzardo.",
+   "en": "My uncle doesn't like gambling.",
+   "ru": "Мой дядя не любит азартные игры.",
+   "es": "A mi tío no le gustan los juegos de azar."
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": "lemma given in the singular; the course uses the plural giochi d'azzardo"
+ },
+ {
+  "id": "w_fare_il_bucato",
+  "term": "fare il bucato",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to do the laundry",
+  "ru": "стирать бельё",
+  "es": "lavar la ropa, hacer la colada",
+  "example": {
+   "it": "Il sabato faccio il bucato.",
+   "en": "On Saturdays I do the laundry.",
+   "ru": "По субботам я стираю бельё.",
+   "es": "Los sábados lavo la ropa."
+  },
+  "category": "home",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_lavare_i_vestiti",
+  "term": "lavare i vestiti",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to wash clothes",
+  "ru": "стирать одежду",
+  "es": "lavar la ropa",
+  "example": {
+   "it": "Lavo i vestiti in lavatrice.",
+   "en": "I wash my clothes in the washing machine.",
+   "ru": "Я стираю одежду в стиральной машине.",
+   "es": "Lavo la ropa en la lavadora."
+  },
+  "category": "home",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_responsabilita",
+  "term": "responsabilità",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "responsabilità",
+  "en": "responsibility",
+  "ru": "ответственность",
+  "es": "responsabilidad",
+  "example": {
+   "it": "Al lavoro ho molte responsabilità.",
+   "en": "At work I have a lot of responsibilities.",
+   "ru": "На работе у меня много обязанностей.",
+   "es": "En el trabajo tengo muchas responsabilidades."
+  },
+  "category": "other",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_veloce",
+  "term": "veloce",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "fast, quick",
+  "ru": "быстрый",
+  "es": "rápido",
+  "example": {
+   "it": "Il treno è molto veloce.",
+   "en": "The train is very fast.",
+   "ru": "Поезд очень быстрый.",
+   "es": "El tren es muy rápido."
+  },
+  "category": "adjectives_general",
+  "flashcard": true,
+  "note": "also used as an adverb: parlano veloce"
+ },
+ {
+  "id": "w_tipo",
+  "term": "tipo",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "tipi",
+  "en": "type, kind",
+  "ru": "тип",
+  "es": "tipo",
+  "example": {
+   "it": "Non è il mio tipo.",
+   "en": "He's not my type.",
+   "ru": "Он не в моём вкусе.",
+   "es": "No es mi tipo."
+  },
+  "category": "character",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_profilo",
+  "term": "profilo",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "profili",
+  "en": "profile",
+  "ru": "профиль",
+  "es": "perfil",
+  "example": {
+   "it": "Aggiorno il mio profilo online.",
+   "en": "I update my online profile.",
+   "ru": "Я обновляю свой профиль в интернете.",
+   "es": "Actualizo mi perfil en línea."
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_socievole",
+  "term": "socievole",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "sociable, outgoing",
+  "ru": "общительный",
+  "es": "sociable",
+  "example": {
+   "it": "Mia sorella è molto socievole.",
+   "en": "My sister is very sociable.",
+   "ru": "Моя сестра очень общительная.",
+   "es": "Mi hermana es muy sociable."
+  },
+  "category": "character",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_interesse",
+  "term": "interesse",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "m",
+  "plural": "interessi",
+  "en": "interest",
+  "ru": "интерес",
+  "es": "interés",
+  "example": {
+   "it": "Quali sono i tuoi interessi?",
+   "en": "What are your interests?",
+   "ru": "Какие у тебя интересы?",
+   "es": "¿Cuáles son tus intereses?"
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_consiglio",
+  "term": "consiglio",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "consigli",
+  "en": "piece of advice, tip",
+  "ru": "совет",
+  "es": "consejo",
+  "example": {
+   "it": "Posso darti un consiglio?",
+   "en": "Can I give you some advice?",
+   "ru": "Можно дать тебе совет?",
+   "es": "¿Puedo darte un consejo?"
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_tecnologia",
+  "term": "tecnologia",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "tecnologie",
+  "en": "technology",
+  "ru": "технология, техника",
+  "es": "tecnología",
+  "example": {
+   "it": "Mio nonno non ama la tecnologia.",
+   "en": "My grandfather doesn't like technology.",
+   "ru": "Мой дедушка не любит технику.",
+   "es": "A mi abuelo no le gusta la tecnología."
+  },
+  "category": "other",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_almeno",
+  "term": "almeno",
+  "pos": "adverb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "at least",
+  "ru": "по крайней мере, хотя бы",
+  "es": "al menos, por lo menos",
+  "example": {
+   "it": "Bevo almeno due litri d'acqua al giorno.",
+   "en": "I drink at least two litres of water a day.",
+   "ru": "Я пью хотя бы два литра воды в день.",
+   "es": "Bebo al menos dos litros de agua al día."
+  },
+  "category": "grammar_words",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_volta",
+  "term": "volta",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "volte",
+  "en": "time (occasion)",
+  "ru": "раз",
+  "es": "vez",
+  "example": {
+   "it": "Vado in palestra due volte alla settimana.",
+   "en": "I go to the gym twice a week.",
+   "ru": "Я хожу в спортзал два раза в неделю.",
+   "es": "Voy al gimnasio dos veces por semana."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_social_media",
+  "term": "social media",
+  "pos": "noun",
+  "article": "i",
+  "gender": "m",
+  "plural": "social media",
+  "en": "social media",
+  "ru": "социальные сети, соцсети",
+  "es": "redes sociales",
+  "example": {
+   "it": "Uso i social media ogni giorno.",
+   "en": "I use social media every day.",
+   "ru": "Я пользуюсь соцсетями каждый день.",
+   "es": "Uso las redes sociales todos los días."
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_guardare_lo_sport_in_tv",
+  "term": "guardare lo sport in tv",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to watch sport on TV",
+  "ru": "смотреть спорт по телевизору",
+  "es": "ver deportes en la tele",
+  "example": {
+   "it": "La domenica guardo lo sport in tv.",
+   "en": "On Sundays I watch sport on TV.",
+   "ru": "По воскресеньям я смотрю спорт по телевизору.",
+   "es": "Los domingos veo deportes en la tele."
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_leggere_libri",
+  "term": "leggere libri",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to read books",
+  "ru": "читать книги",
+  "es": "leer libros",
+  "example": {
+   "it": "La sera mi piace leggere libri.",
+   "en": "In the evening I like reading books.",
+   "ru": "Вечером я люблю читать книги.",
+   "es": "Por la noche me gusta leer libros."
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_rivista",
+  "term": "rivista",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "riviste",
+  "en": "magazine",
+  "ru": "журнал",
+  "es": "revista",
+  "example": {
+   "it": "Compro una rivista di moda.",
+   "en": "I buy a fashion magazine.",
+   "ru": "Я покупаю журнал мод.",
+   "es": "Compro una revista de moda."
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_giocare_ai_videogiochi",
+  "term": "giocare ai videogiochi",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to play video games",
+  "ru": "играть в видеоигры",
+  "es": "jugar a los videojuegos",
+  "example": {
+   "it": "Mio figlio gioca ai videogiochi tutto il giorno.",
+   "en": "My son plays video games all day.",
+   "ru": "Мой сын весь день играет в видеоигры.",
+   "es": "Mi hijo juega a los videojuegos todo el día."
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_giocare_a_calcetto",
+  "term": "giocare a calcetto",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to play five-a-side football",
+  "ru": "играть в мини-футбол",
+  "es": "jugar al fútbol sala",
+  "example": {
+   "it": "Il giovedì gioco a calcetto con i colleghi.",
+   "en": "On Thursdays I play five-a-side with my colleagues.",
+   "ru": "По четвергам я играю в мини-футбол с коллегами.",
+   "es": "Los jueves juego al fútbol sala con mis compañeros."
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_corso_di_ballo",
+  "term": "corso di ballo",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "corsi di ballo",
+  "en": "dance class",
+  "ru": "курсы танцев",
+  "es": "curso de baile, clase de baile",
+  "example": {
+   "it": "Faccio un corso di ballo il martedì.",
+   "en": "I take a dance class on Tuesdays.",
+   "ru": "По вторникам я хожу на курсы танцев.",
+   "es": "Hago un curso de baile los martes."
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_vedere_film_e_serie_tv",
+  "term": "vedere film e serie tv",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to watch films and TV series",
+  "ru": "смотреть фильмы и сериалы",
+  "es": "ver películas y series",
+  "example": {
+   "it": "Nel tempo libero vedo film e serie tv.",
+   "en": "In my free time I watch films and TV series.",
+   "ru": "В свободное время я смотрю фильмы и сериалы.",
+   "es": "En mi tiempo libre veo películas y series."
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_corso_di_cucina",
+  "term": "corso di cucina",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "corsi di cucina",
+  "en": "cooking class",
+  "ru": "кулинарные курсы",
+  "es": "curso de cocina, clase de cocina",
+  "example": {
+   "it": "Mio fratello fa un corso di cucina italiana.",
+   "en": "My brother is taking an Italian cooking class.",
+   "ru": "Мой брат ходит на курсы итальянской кухни.",
+   "es": "Mi hermano hace un curso de cocina italiana."
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_attivita_artistiche",
+  "term": "attività artistica",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "f",
+  "plural": "attività artistiche",
+  "en": "artistic activity",
+  "ru": "творческое занятие",
+  "es": "actividad artística",
+  "example": {
+   "it": "La pittura è un'attività artistica.",
+   "en": "Painting is an artistic activity.",
+   "ru": "Живопись — это творческое занятие.",
+   "es": "La pintura es una actividad artística."
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": "lemma given in the singular; the course uses the plural attività artistiche"
+ },
+ {
+  "id": "w_mondiali_di_calcio",
+  "term": "Mondiali di calcio",
+  "pos": "noun",
+  "article": "i",
+  "gender": "m",
+  "plural": "Mondiali di calcio",
+  "en": "the football World Cup",
+  "ru": "чемпионат мира по футболу",
+  "es": "el Mundial de fútbol",
+  "example": {
+   "it": "Guardo i Mondiali di calcio con gli amici.",
+   "en": "I watch the World Cup with my friends.",
+   "ru": "Я смотрю чемпионат мира по футболу с друзьями.",
+   "es": "Veo el Mundial de fútbol con mis amigos."
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_soprattutto",
+  "term": "soprattutto",
+  "pos": "adverb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "above all, especially",
+  "ru": "особенно, прежде всего",
+  "es": "sobre todo, especialmente",
+  "example": {
+   "it": "Mi piace la frutta, soprattutto le fragole.",
+   "en": "I like fruit, especially strawberries.",
+   "ru": "Я люблю фрукты, особенно клубнику.",
+   "es": "Me gusta la fruta, sobre todo las fresas."
+  },
+  "category": "grammar_words",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_attivita_fisica",
+  "term": "attività fisica",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "f",
+  "plural": "attività fisiche",
+  "en": "physical activity, exercise",
+  "ru": "физическая активность",
+  "es": "actividad física",
+  "example": {
+   "it": "Faccio attività fisica tre volte alla settimana.",
+   "en": "I exercise three times a week.",
+   "ru": "Я занимаюсь спортом три раза в неделю.",
+   "es": "Hago actividad física tres veces por semana."
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_prodotto_locale",
+  "term": "prodotto locale",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "prodotti locali",
+  "en": "local product",
+  "ru": "местный продукт",
+  "es": "producto local",
+  "example": {
+   "it": "Al mercato compro prodotti locali.",
+   "en": "At the market I buy local products.",
+   "ru": "На рынке я покупаю местные продукты.",
+   "es": "En el mercado compro productos locales."
+  },
+  "category": "food",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_luogo_dincontro",
+  "term": "luogo d'incontro",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "luoghi d'incontro",
+  "en": "meeting place",
+  "ru": "место встречи",
+  "es": "lugar de encuentro",
+  "example": {
+   "it": "La piazza è il luogo d'incontro dei ragazzi.",
+   "en": "The square is the young people's meeting place.",
+   "ru": "Площадь — место встречи молодёжи.",
+   "es": "La plaza es el lugar de encuentro de los jóvenes."
+  },
+  "category": "city_transport",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_passeggiare",
+  "term": "passeggiare",
+  "pos": "verb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to stroll, go for a walk",
+  "ru": "гулять, прогуливаться",
+  "es": "pasear",
+  "example": {
+   "it": "La sera passeggiamo in centro.",
+   "en": "In the evening we stroll around the centre.",
+   "ru": "Вечером мы гуляем по центру.",
+   "es": "Por la tarde paseamos por el centro."
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_chiacchierare",
+  "term": "chiacchierare",
+  "pos": "verb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to chat",
+  "ru": "болтать",
+  "es": "charlar, platicar",
+  "example": {
+   "it": "Chiacchieriamo al bar dopo il lavoro.",
+   "en": "We chat at the bar after work.",
+   "ru": "После работы мы болтаем в баре.",
+   "es": "Charlamos en el bar después del trabajo."
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_cinema_allaperto",
+  "term": "cinema all'aperto",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "cinema all'aperto",
+  "en": "open-air cinema",
+  "ru": "кинотеатр под открытым небом",
+  "es": "cine al aire libre",
+  "example": {
+   "it": "D'estate andiamo al cinema all'aperto.",
+   "en": "In summer we go to the open-air cinema.",
+   "ru": "Летом мы ходим в кинотеатр под открытым небом.",
+   "es": "En verano vamos al cine al aire libre."
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_spegnere",
+  "term": "spegnere",
+  "pos": "verb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to switch off, turn off",
+  "ru": "выключать",
+  "es": "apagar",
+  "example": {
+   "it": "Spegni la luce, per favore.",
+   "en": "Turn off the light, please.",
+   "ru": "Выключи свет, пожалуйста.",
+   "es": "Apaga la luz, por favor."
+  },
+  "category": "verbs_general",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_quattromila",
+  "term": "quattromila",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "four thousand",
+  "ru": "четыре тысячи",
+  "es": "cuatro mil",
+  "example": {
+   "it": "La moto costa quattromila euro.",
+   "en": "The motorbike costs four thousand euros.",
+   "ru": "Мотоцикл стоит четыре тысячи евро.",
+   "es": "La moto cuesta cuatro mil euros."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_cinquemila",
+  "term": "cinquemila",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "five thousand",
+  "ru": "пять тысяч",
+  "es": "cinco mil",
+  "example": {
+   "it": "In questo paese vivono cinquemila persone.",
+   "en": "Five thousand people live in this town.",
+   "ru": "В этом городке живут пять тысяч человек.",
+   "es": "En este pueblo viven cinco mil personas."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_seimila",
+  "term": "seimila",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "six thousand",
+  "ru": "шесть тысяч",
+  "es": "seis mil",
+  "example": {
+   "it": "Il viaggio costa seimila euro.",
+   "en": "The trip costs six thousand euros.",
+   "ru": "Поездка стоит шесть тысяч евро.",
+   "es": "El viaje cuesta seis mil euros."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_settemila",
+  "term": "settemila",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "seven thousand",
+  "ru": "семь тысяч",
+  "es": "siete mil",
+  "example": {
+   "it": "Lo stadio ha settemila posti.",
+   "en": "The stadium has seven thousand seats.",
+   "ru": "На стадионе семь тысяч мест.",
+   "es": "El estadio tiene siete mil asientos."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_ottomila",
+  "term": "ottomila",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "eight thousand",
+  "ru": "восемь тысяч",
+  "es": "ocho mil",
+  "example": {
+   "it": "La montagna è alta quasi ottomila metri.",
+   "en": "The mountain is almost eight thousand metres high.",
+   "ru": "Высота горы почти восемь тысяч метров.",
+   "es": "La montaña mide casi ocho mil metros."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_novemila",
+  "term": "novemila",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "nine thousand",
+  "ru": "девять тысяч",
+  "es": "nueve mil",
+  "example": {
+   "it": "Ho novemila foto sul telefono.",
+   "en": "I have nine thousand photos on my phone.",
+   "ru": "У меня в телефоне девять тысяч фотографий.",
+   "es": "Tengo nueve mil fotos en el móvil."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_posto_di_lavoro",
+  "term": "posto di lavoro",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "posti di lavoro",
+  "en": "job, position, workplace",
+  "ru": "рабочее место, должность",
+  "es": "puesto de trabajo",
+  "example": {
+   "it": "Cerco un nuovo posto di lavoro.",
+   "en": "I'm looking for a new job.",
+   "ru": "Я ищу новое место работы.",
+   "es": "Busco un nuevo puesto de trabajo."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_colloquio_di_lavoro",
+  "term": "colloquio di lavoro",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "colloqui di lavoro",
+  "en": "job interview",
+  "ru": "собеседование",
+  "es": "entrevista de trabajo",
+  "example": {
+   "it": "Domani ho un colloquio di lavoro.",
+   "en": "Tomorrow I have a job interview.",
+   "ru": "Завтра у меня собеседование.",
+   "es": "Mañana tengo una entrevista de trabajo."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_esperienza",
+  "term": "esperienza",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "f",
+  "plural": "esperienze",
+  "en": "experience",
+  "ru": "опыт",
+  "es": "experiencia",
+  "example": {
+   "it": "Ho tre anni di esperienza come cuoco.",
+   "en": "I have three years' experience as a cook.",
+   "ru": "У меня три года опыта работы поваром.",
+   "es": "Tengo tres años de experiencia como cocinero."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_laurea",
+  "term": "laurea",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "lauree",
+  "en": "university degree",
+  "ru": "высшее образование, диплом вуза",
+  "es": "título universitario, licenciatura",
+  "example": {
+   "it": "Ho una laurea in economia.",
+   "en": "I have a degree in economics.",
+   "ru": "У меня диплом по экономике.",
+   "es": "Tengo una licenciatura en economía."
+  },
+  "category": "school_classroom",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_bella_presenza",
+  "term": "bella presenza",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": null,
+  "en": "good appearance",
+  "ru": "приятная внешность",
+  "es": "buena presencia",
+  "example": {
+   "it": "Per questo lavoro serve una bella presenza.",
+   "en": "This job requires a good appearance.",
+   "ru": "Для этой работы нужна приятная внешность.",
+   "es": "Para este trabajo se necesita buena presencia."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_stipendio",
+  "term": "stipendio",
+  "pos": "noun",
+  "article": "lo",
+  "gender": "m",
+  "plural": "stipendi",
+  "en": "salary, wage",
+  "ru": "зарплата",
+  "es": "sueldo, salario",
+  "example": {
+   "it": "Il mio stipendio non è alto.",
+   "en": "My salary isn't high.",
+   "ru": "Моя зарплата невысокая.",
+   "es": "Mi sueldo no es alto."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_segretario",
+  "term": "segretario",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "segretari",
+  "en": "secretary (male)",
+  "ru": "секретарь",
+  "es": "secretario",
+  "example": {
+   "it": "Il segretario risponde al telefono.",
+   "en": "The secretary answers the phone.",
+   "ru": "Секретарь отвечает на звонки.",
+   "es": "El secretario contesta el teléfono."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_avvocato",
+  "term": "avvocato",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "m",
+  "plural": "avvocati",
+  "en": "lawyer",
+  "ru": "адвокат, юрист",
+  "es": "abogado",
+  "example": {
+   "it": "Mio padre fa l'avvocato.",
+   "en": "My father is a lawyer.",
+   "ru": "Мой отец — адвокат.",
+   "es": "Mi padre es abogado."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": "the course uses it for both men and women; l'avvocata is also used"
+ },
+ {
+  "id": "w_istruttore_di_palestra",
+  "term": "istruttore di palestra",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "m",
+  "plural": "istruttori di palestra",
+  "en": "gym instructor",
+  "ru": "инструктор в спортзале, фитнес-тренер",
+  "es": "instructor de gimnasio",
+  "example": {
+   "it": "L'istruttore di palestra è molto simpatico.",
+   "en": "The gym instructor is very nice.",
+   "ru": "Инструктор в спортзале очень приятный.",
+   "es": "El instructor de gimnasio es muy simpático."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_cuoca",
+  "term": "cuoca",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "cuoche",
+  "en": "cook (female)",
+  "ru": "повар, повариха",
+  "es": "cocinera",
+  "example": {
+   "it": "Mia zia è una cuoca bravissima.",
+   "en": "My aunt is a great cook.",
+   "ru": "Моя тётя — отличный повар.",
+   "es": "Mi tía es una cocinera buenísima."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": "masculine: il cuoco"
+ },
+ {
+  "id": "w_operaio",
+  "term": "operaio",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "m",
+  "plural": "operai",
+  "en": "factory worker, labourer",
+  "ru": "рабочий",
+  "es": "obrero",
+  "example": {
+   "it": "Mio fratello fa l'operaio in una fabbrica.",
+   "en": "My brother is a worker in a factory.",
+   "ru": "Мой брат работает рабочим на заводе.",
+   "es": "Mi hermano es obrero en una fábrica."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_operaia",
+  "term": "operaia",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "f",
+  "plural": "operaie",
+  "en": "factory worker (female)",
+  "ru": "работница",
+  "es": "obrera",
+  "example": {
+   "it": "Lucia è operaia in una fabbrica di scarpe.",
+   "en": "Lucia is a worker in a shoe factory.",
+   "ru": "Лючия — работница обувной фабрики.",
+   "es": "Lucia es obrera en una fábrica de zapatos."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_commesso",
+  "term": "commesso",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "commessi",
+  "en": "shop assistant, sales clerk",
+  "ru": "продавец",
+  "es": "dependiente, vendedor",
+  "example": {
+   "it": "Il commesso mi aiuta a scegliere.",
+   "en": "The shop assistant helps me choose.",
+   "ru": "Продавец помогает мне выбрать.",
+   "es": "El dependiente me ayuda a elegir."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": "feminine: la commessa"
+ },
+ {
+  "id": "w_dottoressa",
+  "term": "dottoressa",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "dottoresse",
+  "en": "doctor (female)",
+  "ru": "врач (женщина), доктор",
+  "es": "doctora",
+  "example": {
+   "it": "La dottoressa visita i pazienti.",
+   "en": "The doctor examines the patients.",
+   "ru": "Врач осматривает пациентов.",
+   "es": "La doctora atiende a los pacientes."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": "also a title for a woman with a university degree"
+ },
+ {
+  "id": "w_cameriera",
+  "term": "cameriera",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "cameriere",
+  "en": "waitress",
+  "ru": "официантка",
+  "es": "camarera, mesera",
+  "example": {
+   "it": "La cameriera porta il menù.",
+   "en": "The waitress brings the menu.",
+   "ru": "Официантка приносит меню.",
+   "es": "La camarera trae el menú."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_grafico",
+  "term": "grafico",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "grafici",
+  "en": "graphic designer",
+  "ru": "графический дизайнер",
+  "es": "diseñador gráfico",
+  "example": {
+   "it": "Mio cugino fa il grafico.",
+   "en": "My cousin is a graphic designer.",
+   "ru": "Мой двоюродный брат — графический дизайнер.",
+   "es": "Mi primo es diseñador gráfico."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_direttore",
+  "term": "direttore",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "direttori",
+  "en": "director, manager",
+  "ru": "директор",
+  "es": "director",
+  "example": {
+   "it": "Il direttore arriva alle nove.",
+   "en": "The manager arrives at nine.",
+   "ru": "Директор приходит в девять.",
+   "es": "El director llega a las nueve."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_impiegata",
+  "term": "impiegata",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "f",
+  "plural": "impiegate",
+  "en": "office worker, clerk (female)",
+  "ru": "служащая, сотрудница",
+  "es": "empleada, oficinista",
+  "example": {
+   "it": "Mia madre fa l'impiegata in banca.",
+   "en": "My mother is a bank clerk.",
+   "ru": "Моя мама работает служащей в банке.",
+   "es": "Mi madre es empleada de banco."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_cantante",
+  "term": "cantante",
+  "pos": "noun",
+  "article": "il/la",
+  "gender": "mf",
+  "plural": "cantanti",
+  "en": "singer",
+  "ru": "певец, певица",
+  "es": "cantante",
+  "example": {
+   "it": "La mia cantante preferita è italiana.",
+   "en": "My favourite singer is Italian.",
+   "ru": "Моя любимая певица — итальянка.",
+   "es": "Mi cantante favorita es italiana."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_traduttore",
+  "term": "traduttore",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "traduttori",
+  "en": "translator (male)",
+  "ru": "переводчик",
+  "es": "traductor",
+  "example": {
+   "it": "Il traduttore lavora con tre lingue.",
+   "en": "The translator works with three languages.",
+   "ru": "Переводчик работает с тремя языками.",
+   "es": "El traductor trabaja con tres idiomas."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_traduttrice",
+  "term": "traduttrice",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "traduttrici",
+  "en": "translator (female)",
+  "ru": "переводчица",
+  "es": "traductora",
+  "example": {
+   "it": "Sono traduttrice dal russo all'italiano.",
+   "en": "I'm a translator from Russian into Italian.",
+   "ru": "Я переводчица с русского на итальянский.",
+   "es": "Soy traductora del ruso al italiano."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_infermiere",
+  "term": "infermiere",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "m",
+  "plural": "infermieri",
+  "en": "nurse (male)",
+  "ru": "медбрат",
+  "es": "enfermero",
+  "example": {
+   "it": "L'infermiere lavora di notte.",
+   "en": "The nurse works at night.",
+   "ru": "Медбрат работает по ночам.",
+   "es": "El enfermero trabaja de noche."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_infermiera",
+  "term": "infermiera",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "f",
+  "plural": "infermiere",
+  "en": "nurse (female)",
+  "ru": "медсестра",
+  "es": "enfermera",
+  "example": {
+   "it": "L'infermiera è molto gentile.",
+   "en": "The nurse is very kind.",
+   "ru": "Медсестра очень добрая.",
+   "es": "La enfermera es muy amable."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_parrucchiere",
+  "term": "parrucchiere",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "parrucchieri",
+  "en": "hairdresser",
+  "ru": "парикмахер",
+  "es": "peluquero",
+  "example": {
+   "it": "Domani vado dal parrucchiere.",
+   "en": "Tomorrow I'm going to the hairdresser's.",
+   "ru": "Завтра я иду в парикмахерскую.",
+   "es": "Mañana voy a la peluquería."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_parrucchiera",
+  "term": "parrucchiera",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "parrucchiere",
+  "en": "hairdresser (female)",
+  "ru": "парикмахер (женщина)",
+  "es": "peluquera",
+  "example": {
+   "it": "La mia parrucchiera è bravissima.",
+   "en": "My hairdresser is excellent.",
+   "ru": "Мой парикмахер — настоящий мастер.",
+   "es": "Mi peluquera es buenísima."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_agricoltore",
+  "term": "agricoltore",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "m",
+  "plural": "agricoltori",
+  "en": "farmer",
+  "ru": "фермер",
+  "es": "agricultor",
+  "example": {
+   "it": "L'agricoltore lavora in campagna.",
+   "en": "The farmer works in the countryside.",
+   "ru": "Фермер работает в деревне.",
+   "es": "El agricultor trabaja en el campo."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_poliziotto",
+  "term": "poliziotto",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "poliziotti",
+  "en": "police officer (male)",
+  "ru": "полицейский",
+  "es": "policía",
+  "example": {
+   "it": "Il poliziotto aiuta i turisti.",
+   "en": "The police officer helps the tourists.",
+   "ru": "Полицейский помогает туристам.",
+   "es": "El policía ayuda a los turistas."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_poliziotta",
+  "term": "poliziotta",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "poliziotte",
+  "en": "police officer (female)",
+  "ru": "женщина-полицейский",
+  "es": "policía (mujer)",
+  "example": {
+   "it": "La poliziotta controlla i documenti.",
+   "en": "The police officer checks the documents.",
+   "ru": "Женщина-полицейский проверяет документы.",
+   "es": "La policía revisa los documentos."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_ballerina",
+  "term": "ballerina",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "ballerine",
+  "en": "dancer, ballerina",
+  "ru": "танцовщица, балерина",
+  "es": "bailarina",
+  "example": {
+   "it": "Mia figlia vuole fare la ballerina.",
+   "en": "My daughter wants to be a dancer.",
+   "ru": "Моя дочь хочет стать балериной.",
+   "es": "Mi hija quiere ser bailarina."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_fotografo",
+  "term": "fotografo",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "fotografi",
+  "en": "photographer (male)",
+  "ru": "фотограф",
+  "es": "fotógrafo",
+  "example": {
+   "it": "Il fotografo fa le foto al matrimonio.",
+   "en": "The photographer takes pictures at the wedding.",
+   "ru": "Фотограф снимает на свадьбе.",
+   "es": "El fotógrafo hace las fotos en la boda."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": "feminine: la fotografa"
+ },
+ {
+  "id": "w_fotografa",
+  "term": "fotografa",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "fotografe",
+  "en": "photographer (female)",
+  "ru": "фотограф (женщина)",
+  "es": "fotógrafa",
+  "example": {
+   "it": "Anna fa la fotografa per una rivista.",
+   "en": "Anna works as a photographer for a magazine.",
+   "ru": "Анна работает фотографом в журнале.",
+   "es": "Anna trabaja de fotógrafa para una revista."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_calciatore",
+  "term": "calciatore",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "calciatori",
+  "en": "footballer, soccer player",
+  "ru": "футболист",
+  "es": "futbolista",
+  "example": {
+   "it": "Il calciatore fa un bel goal.",
+   "en": "The player scores a great goal.",
+   "ru": "Футболист забивает красивый гол.",
+   "es": "El futbolista mete un gol precioso."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_baby_sitter",
+  "term": "baby sitter",
+  "pos": "noun",
+  "article": "il/la",
+  "gender": "mf",
+  "plural": "baby sitter",
+  "en": "babysitter",
+  "ru": "няня",
+  "es": "niñera, canguro",
+  "example": {
+   "it": "Stasera la baby sitter resta con i bambini.",
+   "en": "Tonight the babysitter is staying with the kids.",
+   "ru": "Сегодня вечером няня остаётся с детьми.",
+   "es": "Esta noche la niñera se queda con los niños."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": "invariable; usually feminine (la baby sitter); also spelled babysitter or baby-sitter"
+ },
+ {
+  "id": "w_comico",
+  "term": "comico",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "comici",
+  "en": "comedian",
+  "ru": "комик",
+  "es": "cómico, humorista",
+  "example": {
+   "it": "Questo comico è molto divertente.",
+   "en": "This comedian is very funny.",
+   "ru": "Этот комик очень смешной.",
+   "es": "Este cómico es muy divertido."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_modella",
+  "term": "modella",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "modelle",
+  "en": "model (female)",
+  "ru": "модель",
+  "es": "modelo",
+  "example": {
+   "it": "La modella lavora a Milano.",
+   "en": "The model works in Milan.",
+   "ru": "Модель работает в Милане.",
+   "es": "La modelo trabaja en Milán."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_farmacista",
+  "term": "farmacista",
+  "pos": "noun",
+  "article": "il/la",
+  "gender": "mf",
+  "plural": "farmacisti / farmaciste",
+  "en": "pharmacist",
+  "ru": "фармацевт",
+  "es": "farmacéutico",
+  "example": {
+   "it": "Il farmacista mi dà una medicina.",
+   "en": "The pharmacist gives me some medicine.",
+   "ru": "Фармацевт даёт мне лекарство.",
+   "es": "El farmacéutico me da una medicina."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_informatico",
+  "term": "informatico",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "m",
+  "plural": "informatici",
+  "en": "IT specialist, computer scientist",
+  "ru": "специалист по ИТ, программист",
+  "es": "informático",
+  "example": {
+   "it": "Mio fratello lavora come informatico.",
+   "en": "My brother works in IT.",
+   "ru": "Мой брат работает программистом.",
+   "es": "Mi hermano trabaja de informático."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_guida",
+  "term": "guida",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "guide",
+  "en": "guide, tour guide",
+  "ru": "гид, экскурсовод",
+  "es": "guía",
+  "example": {
+   "it": "La guida parla tre lingue.",
+   "en": "The guide speaks three languages.",
+   "ru": "Гид говорит на трёх языках.",
+   "es": "La guía habla tres idiomas."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": "feminine noun used for both men and women"
+ },
+ {
+  "id": "w_faticoso",
+  "term": "faticoso",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "tiring, strenuous",
+  "ru": "утомительный, тяжёлый",
+  "es": "cansado, agotador",
+  "example": {
+   "it": "Il mio lavoro è molto faticoso.",
+   "en": "My job is very tiring.",
+   "ru": "Моя работа очень утомительная.",
+   "es": "Mi trabajo es muy cansado."
+  },
+  "category": "adjectives_general",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_adatto",
+  "term": "adatto",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "suitable",
+  "ru": "подходящий",
+  "es": "adecuado, apropiado",
+  "example": {
+   "it": "Questo lavoro non è adatto a me.",
+   "en": "This job isn't suitable for me.",
+   "ru": "Эта работа мне не подходит.",
+   "es": "Este trabajo no es adecuado para mí."
+  },
+  "category": "adjectives_general",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_necessario",
+  "term": "necessario",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "necessary",
+  "ru": "необходимый, нужный",
+  "es": "necesario",
+  "example": {
+   "it": "Per questo lavoro è necessario l'inglese.",
+   "en": "English is necessary for this job.",
+   "ru": "Для этой работы необходим английский.",
+   "es": "Para este trabajo es necesario el inglés."
+  },
+  "category": "adjectives_general",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_chissa",
+  "term": "chissà",
+  "pos": "adverb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "who knows, I wonder",
+  "ru": "кто знает, интересно",
+  "es": "quién sabe",
+  "example": {
+   "it": "Chissà dove sono le mie chiavi!",
+   "en": "Who knows where my keys are!",
+   "ru": "Интересно, где мои ключи!",
+   "es": "¡Quién sabe dónde están mis llaves!"
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_certo",
+  "term": "certo",
+  "pos": "adverb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "certainly, of course, sure",
+  "ru": "конечно",
+  "es": "claro, por supuesto",
+  "example": {
+   "it": "Vieni stasera? Certo!",
+   "en": "Are you coming tonight? Of course!",
+   "ru": "Придёшь сегодня вечером? Конечно!",
+   "es": "¿Vienes esta noche? ¡Claro!"
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_cileno",
+  "term": "cileno",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "Chilean",
+  "ru": "чилийский",
+  "es": "chileno",
+  "example": {
+   "it": "Il mio amico Pablo è cileno.",
+   "en": "My friend Pablo is Chilean.",
+   "ru": "Мой друг Пабло — чилиец.",
+   "es": "Mi amigo Pablo es chileno."
+  },
+  "category": "nationalities_languages",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_turco",
+  "term": "turco",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "Turkish",
+  "ru": "турецкий",
+  "es": "turco",
+  "example": {
+   "it": "Mi piace molto il caffè turco.",
+   "en": "I really like Turkish coffee.",
+   "ru": "Мне очень нравится турецкий кофе.",
+   "es": "Me gusta mucho el café turco."
+  },
+  "category": "nationalities_languages",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_cubano",
+  "term": "cubano",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "Cuban",
+  "ru": "кубинский",
+  "es": "cubano",
+  "example": {
+   "it": "Ascoltiamo musica cubana.",
+   "en": "We're listening to Cuban music.",
+   "ru": "Мы слушаем кубинскую музыку.",
+   "es": "Escuchamos música cubana."
+  },
+  "category": "nationalities_languages",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_irlandese",
+  "term": "irlandese",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "Irish",
+  "ru": "ирландский",
+  "es": "irlandés",
+  "example": {
+   "it": "Stasera andiamo in un pub irlandese.",
+   "en": "Tonight we're going to an Irish pub.",
+   "ru": "Сегодня вечером мы идём в ирландский паб.",
+   "es": "Esta noche vamos a un pub irlandés."
+  },
+  "category": "nationalities_languages",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_al_mare",
+  "term": "al mare",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to/at the seaside",
+  "ru": "на море",
+  "es": "a la playa, al mar",
+  "example": {
+   "it": "D'estate andiamo al mare.",
+   "en": "In summer we go to the seaside.",
+   "ru": "Летом мы ездим на море.",
+   "es": "En verano vamos a la playa."
+  },
+  "category": "travel_holidays",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_in_montagna",
+  "term": "in montagna",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to/in the mountains",
+  "ru": "в горы, в горах",
+  "es": "a la montaña, en la montaña",
+  "example": {
+   "it": "A Natale vado in montagna.",
+   "en": "At Christmas I go to the mountains.",
+   "ru": "На Рождество я еду в горы.",
+   "es": "En Navidad voy a la montaña."
+  },
+  "category": "travel_holidays",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_in_citta",
+  "term": "in città",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to/in the city, in town",
+  "ru": "в город, в городе",
+  "es": "a la ciudad, en la ciudad",
+  "example": {
+   "it": "Il sabato resto in città.",
+   "en": "On Saturdays I stay in town.",
+   "ru": "По субботам я остаюсь в городе.",
+   "es": "Los sábados me quedo en la ciudad."
+  },
+  "category": "travel_holidays",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_in_aereo",
+  "term": "in aereo",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "by plane",
+  "ru": "на самолёте",
+  "es": "en avión",
+  "example": {
+   "it": "Vado a Parigi in aereo.",
+   "en": "I'm going to Paris by plane.",
+   "ru": "Я лечу в Париж на самолёте.",
+   "es": "Voy a París en avión."
+  },
+  "category": "travel_holidays",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_in_bici",
+  "term": "in bici",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "by bike",
+  "ru": "на велосипеде",
+  "es": "en bici",
+  "example": {
+   "it": "Vado al lavoro in bici.",
+   "en": "I go to work by bike.",
+   "ru": "Я езжу на работу на велосипеде.",
+   "es": "Voy al trabajo en bici."
+  },
+  "category": "city_transport",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_in_albergo",
+  "term": "in albergo",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "in/at a hotel",
+  "ru": "в гостинице",
+  "es": "en un hotel",
+  "example": {
+   "it": "Dormiamo in albergo vicino al centro.",
+   "en": "We're staying at a hotel near the centre.",
+   "ru": "Мы ночуем в гостинице рядом с центром.",
+   "es": "Dormimos en un hotel cerca del centro."
+  },
+  "category": "travel_holidays",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_in_tenda",
+  "term": "in tenda",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "in a tent",
+  "ru": "в палатке",
+  "es": "en una tienda de campaña, en carpa",
+  "example": {
+   "it": "In vacanza dormiamo in tenda.",
+   "en": "On holiday we sleep in a tent.",
+   "ru": "В отпуске мы спим в палатке.",
+   "es": "En vacaciones dormimos en una tienda de campaña."
+  },
+  "category": "travel_holidays",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_in_camper",
+  "term": "in camper",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "in a camper van",
+  "ru": "на автодоме",
+  "es": "en autocaravana, en casa rodante",
+  "example": {
+   "it": "Viaggiamo in camper per l'Italia.",
+   "en": "We travel around Italy in a camper van.",
+   "ru": "Мы путешествуем по Италии на автодоме.",
+   "es": "Viajamos por Italia en autocaravana."
+  },
+  "category": "travel_holidays",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_in_pensione",
+  "term": "in pensione",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "retired, in a guesthouse",
+  "ru": "на пенсии, в пансионе",
+  "es": "jubilado, en una pensión",
+  "example": {
+   "it": "Mio nonno è in pensione.",
+   "en": "My grandfather is retired.",
+   "ru": "Мой дедушка на пенсии.",
+   "es": "Mi abuelo está jubilado."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": "two senses in the course: retired (essere in pensione) and staying in a guesthouse"
+ },
+ {
+  "id": "w_meta",
+  "term": "meta",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "mete",
+  "en": "destination",
+  "ru": "место назначения, цель поездки",
+  "es": "destino",
+  "example": {
+   "it": "Roma è una meta molto amata.",
+   "en": "Rome is a very popular destination.",
+   "ru": "Рим — очень популярное направление.",
+   "es": "Roma es un destino muy popular."
+  },
+  "category": "travel_holidays",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_mezzo_di_trasporto",
+  "term": "mezzo di trasporto",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "mezzi di trasporto",
+  "en": "means of transport",
+  "ru": "вид транспорта, транспортное средство",
+  "es": "medio de transporte",
+  "example": {
+   "it": "Il treno è il mio mezzo di trasporto preferito.",
+   "en": "The train is my favourite means of transport.",
+   "ru": "Поезд — мой любимый вид транспорта.",
+   "es": "El tren es mi medio de transporte favorito."
+  },
+  "category": "city_transport",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_alloggio",
+  "term": "alloggio",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "m",
+  "plural": "alloggi",
+  "en": "accommodation",
+  "ru": "жильё",
+  "es": "alojamiento",
+  "example": {
+   "it": "Cerco un alloggio economico a Firenze.",
+   "en": "I'm looking for cheap accommodation in Florence.",
+   "ru": "Я ищу недорогое жильё во Флоренции.",
+   "es": "Busco un alojamiento barato en Florencia."
+  },
+  "category": "travel_holidays",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_lavori_domestici",
+  "term": "lavori domestici",
+  "pos": "noun",
+  "article": "i",
+  "gender": "m",
+  "plural": "lavori domestici",
+  "en": "household chores, housework",
+  "ru": "домашние дела",
+  "es": "tareas domésticas",
+  "example": {
+   "it": "Faccio i lavori domestici il sabato.",
+   "en": "I do the housework on Saturdays.",
+   "ru": "Я делаю домашние дела по субботам.",
+   "es": "Hago las tareas domésticas los sábados."
+  },
+  "category": "home",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_spolverare",
+  "term": "spolverare",
+  "pos": "verb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to dust",
+  "ru": "вытирать пыль",
+  "es": "quitar el polvo",
+  "example": {
+   "it": "Oggi spolvero i mobili.",
+   "en": "Today I'm dusting the furniture.",
+   "ru": "Сегодня я вытираю пыль с мебели.",
+   "es": "Hoy quito el polvo de los muebles."
+  },
+  "category": "home",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_passare_laspirapolvere",
+  "term": "passare l'aspirapolvere",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to vacuum",
+  "ru": "пылесосить",
+  "es": "pasar la aspiradora",
+  "example": {
+   "it": "Mio figlio passa l'aspirapolvere in camera.",
+   "en": "My son vacuums his room.",
+   "ru": "Мой сын пылесосит свою комнату.",
+   "es": "Mi hijo pasa la aspiradora en su cuarto."
+  },
+  "category": "home",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_spazzare",
+  "term": "spazzare",
+  "pos": "verb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to sweep",
+  "ru": "подметать",
+  "es": "barrer",
+  "example": {
+   "it": "Spazzo il pavimento della cucina.",
+   "en": "I sweep the kitchen floor.",
+   "ru": "Я подметаю пол на кухне.",
+   "es": "Barro el suelo de la cocina."
+  },
+  "category": "home",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_buttare_la_spazzatura",
+  "term": "buttare la spazzatura",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to take out the rubbish, take out the trash",
+  "ru": "выносить мусор",
+  "es": "sacar la basura",
+  "example": {
+   "it": "La sera butto la spazzatura.",
+   "en": "In the evening I take out the rubbish.",
+   "ru": "Вечером я выношу мусор.",
+   "es": "Por la noche saco la basura."
+  },
+  "category": "home",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_pulire_i_vetri",
+  "term": "pulire i vetri",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to clean the windows",
+  "ru": "мыть окна",
+  "es": "limpiar los cristales, limpiar las ventanas",
+  "example": {
+   "it": "Una volta al mese pulisco i vetri.",
+   "en": "Once a month I clean the windows.",
+   "ru": "Раз в месяц я мою окна.",
+   "es": "Una vez al mes limpio los cristales."
+  },
+  "category": "home",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_innaffiare_le_piante",
+  "term": "innaffiare le piante",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to water the plants",
+  "ru": "поливать растения",
+  "es": "regar las plantas",
+  "example": {
+   "it": "Ogni mattina innaffio le piante.",
+   "en": "Every morning I water the plants.",
+   "ru": "Каждое утро я поливаю растения.",
+   "es": "Cada mañana riego las plantas."
+  },
+  "category": "home",
+  "flashcard": true,
+  "note": "also spelled annaffiare"
+ },
+ {
+  "id": "w_organizzare_i_giocattoli",
+  "term": "organizzare i giocattoli",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to tidy up the toys",
+  "ru": "убирать игрушки",
+  "es": "ordenar los juguetes",
+  "example": {
+   "it": "Dopo il gioco i bambini organizzano i giocattoli.",
+   "en": "After playing, the children tidy up their toys.",
+   "ru": "После игры дети убирают игрушки.",
+   "es": "Después de jugar, los niños ordenan los juguetes."
+  },
+  "category": "home",
+  "flashcard": true,
+  "note": "riordinare i giocattoli is the more common phrasing"
+ },
+ {
+  "id": "w_fare_il_letto",
+  "term": "fare il letto",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to make the bed",
+  "ru": "заправлять кровать",
+  "es": "hacer la cama",
+  "example": {
+   "it": "Ogni mattina faccio il letto.",
+   "en": "Every morning I make the bed.",
+   "ru": "Каждое утро я заправляю кровать.",
+   "es": "Cada mañana hago la cama."
+  },
+  "category": "home",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_pilota",
+  "term": "pilota",
+  "pos": "noun",
+  "article": "il/la",
+  "gender": "mf",
+  "plural": "piloti / pilote",
+  "en": "pilot",
+  "ru": "пилот, лётчик",
+  "es": "piloto",
+  "example": {
+   "it": "Il pilota parla ai passeggeri.",
+   "en": "The pilot speaks to the passengers.",
+   "ru": "Пилот обращается к пассажирам.",
+   "es": "El piloto habla a los pasajeros."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": "masculine despite -a; also la pilota for women (corrected from il / m)"
+ },
+ {
+  "id": "w_falegname",
+  "term": "falegname",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "falegnami",
+  "en": "carpenter",
+  "ru": "столяр, плотник",
+  "es": "carpintero",
+  "example": {
+   "it": "Il falegname fa un tavolo di legno.",
+   "en": "The carpenter makes a wooden table.",
+   "ru": "Столяр делает деревянный стол.",
+   "es": "El carpintero hace una mesa de madera."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_idraulico",
+  "term": "idraulico",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "m",
+  "plural": "idraulici",
+  "en": "plumber",
+  "ru": "сантехник",
+  "es": "fontanero, plomero",
+  "example": {
+   "it": "Chiamo l'idraulico per il bagno.",
+   "en": "I'm calling the plumber about the bathroom.",
+   "ru": "Я вызываю сантехника в ванную.",
+   "es": "Llamo al fontanero para el baño."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_sarta",
+  "term": "sarta",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "sarte",
+  "en": "seamstress, dressmaker",
+  "ru": "портниха, швея",
+  "es": "costurera, modista",
+  "example": {
+   "it": "La sarta accorcia i miei pantaloni.",
+   "en": "The seamstress shortens my trousers.",
+   "ru": "Портниха укорачивает мои брюки.",
+   "es": "La costurera me acorta los pantalones."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_psicanalista",
+  "term": "psicanalista",
+  "pos": "noun",
+  "article": "lo/la",
+  "gender": "mf",
+  "plural": "psicanalisti / psicanaliste",
+  "en": "psychoanalyst",
+  "ru": "психоаналитик",
+  "es": "psicoanalista",
+  "example": {
+   "it": "Lo psicanalista ascolta il paziente.",
+   "en": "The psychoanalyst listens to the patient.",
+   "ru": "Психоаналитик слушает пациента.",
+   "es": "El psicoanalista escucha al paciente."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_biologa",
+  "term": "biologa",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "biologhe",
+  "en": "biologist (female)",
+  "ru": "биолог (женщина)",
+  "es": "bióloga",
+  "example": {
+   "it": "Mia sorella è biologa.",
+   "en": "My sister is a biologist.",
+   "ru": "Моя сестра — биолог.",
+   "es": "Mi hermana es bióloga."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_gelataio",
+  "term": "gelataio",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "gelatai",
+  "en": "ice-cream maker, ice-cream seller",
+  "ru": "мороженщик",
+  "es": "heladero",
+  "example": {
+   "it": "Il gelataio prepara un gelato al cioccolato.",
+   "en": "The ice-cream maker prepares a chocolate ice cream.",
+   "ru": "Мороженщик готовит шоколадное мороженое.",
+   "es": "El heladero prepara un helado de chocolate."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_maestra",
+  "term": "maestra",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "maestre",
+  "en": "primary-school teacher (female)",
+  "ru": "учительница начальных классов",
+  "es": "maestra",
+  "example": {
+   "it": "La maestra legge una storia ai bambini.",
+   "en": "The teacher reads a story to the children.",
+   "ru": "Учительница читает детям сказку.",
+   "es": "La maestra les lee un cuento a los niños."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_alla_settimana",
+  "term": "alla settimana",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "a week, per week",
+  "ru": "в неделю",
+  "es": "a la semana, por semana",
+  "example": {
+   "it": "Vado a nuotare due volte alla settimana.",
+   "en": "I go swimming twice a week.",
+   "ru": "Я хожу плавать два раза в неделю.",
+   "es": "Voy a nadar dos veces a la semana."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_al_mese",
+  "term": "al mese",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "a month, per month",
+  "ru": "в месяц",
+  "es": "al mes",
+  "example": {
+   "it": "Guadagno duemila euro al mese.",
+   "en": "I earn two thousand euros a month.",
+   "ru": "Я зарабатываю две тысячи евро в месяц.",
+   "es": "Gano dos mil euros al mes."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_allanno",
+  "term": "all'anno",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "a year, per year",
+  "ru": "в год",
+  "es": "al año",
+  "example": {
+   "it": "Vado in vacanza due volte all'anno.",
+   "en": "I go on holiday twice a year.",
+   "ru": "Я езжу в отпуск два раза в год.",
+   "es": "Me voy de vacaciones dos veces al año."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_vicina",
+  "term": "vicina",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "vicine",
+  "en": "neighbour (female)",
+  "ru": "соседка",
+  "es": "vecina",
+  "example": {
+   "it": "La mia vicina ha un gatto nero.",
+   "en": "My neighbour has a black cat.",
+   "ru": "У моей соседки чёрный кот.",
+   "es": "Mi vecina tiene un gato negro."
+  },
+  "category": "people",
+  "flashcard": true,
+  "note": "masculine: il vicino"
+ },
+ {
+  "id": "w_raffreddore",
+  "term": "raffreddore",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "raffreddori",
+  "en": "cold (illness)",
+  "ru": "простуда, насморк",
+  "es": "resfriado, catarro",
+  "example": {
+   "it": "Ho il raffreddore e resto a casa.",
+   "en": "I have a cold and I'm staying home.",
+   "ru": "У меня простуда, и я остаюсь дома.",
+   "es": "Tengo un resfriado y me quedo en casa."
+  },
+  "category": "body_appearance",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_sposi",
+  "term": "sposi",
+  "pos": "noun",
+  "article": "gli",
+  "gender": "m",
+  "plural": "sposi",
+  "en": "newlyweds, bride and groom",
+  "ru": "молодожёны",
+  "es": "los novios, recién casados",
+  "example": {
+   "it": "Gli sposi ballano insieme.",
+   "en": "The bride and groom dance together.",
+   "ru": "Молодожёны танцуют вместе.",
+   "es": "Los novios bailan juntos."
+  },
+  "category": "celebrations",
+  "flashcard": true,
+  "note": "plural; singular lo sposo / la sposa"
+ },
+ {
+  "id": "w_poltrona",
+  "term": "poltrona",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "poltrone",
+  "en": "armchair",
+  "ru": "кресло",
+  "es": "sillón",
+  "example": {
+   "it": "Il nonno dorme in poltrona.",
+   "en": "Grandpa is sleeping in the armchair.",
+   "ru": "Дедушка спит в кресле.",
+   "es": "El abuelo duerme en el sillón."
+  },
+  "category": "home",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_cappello",
+  "term": "cappello",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "cappelli",
+  "en": "hat",
+  "ru": "шляпа, шапка",
+  "es": "sombrero, gorro",
+  "example": {
+   "it": "Metto il cappello perché fa freddo.",
+   "en": "I put on my hat because it's cold.",
+   "ru": "Я надеваю шапку, потому что холодно.",
+   "es": "Me pongo el gorro porque hace frío."
+  },
+  "category": "shopping_clothes",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_bicicletta",
+  "term": "bicicletta",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "biciclette",
+  "en": "bicycle, bike",
+  "ru": "велосипед",
+  "es": "bicicleta",
+  "example": {
+   "it": "Vado a scuola in bicicletta.",
+   "en": "I go to school by bike.",
+   "ru": "Я езжу в школу на велосипеде.",
+   "es": "Voy a la escuela en bicicleta."
+  },
+  "category": "city_transport",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_dolore",
+  "term": "dolore",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "dolori",
+  "en": "pain, ache",
+  "ru": "боль",
+  "es": "dolor",
+  "example": {
+   "it": "Ho un forte dolore alla schiena.",
+   "en": "I have a bad backache.",
+   "ru": "У меня сильная боль в спине.",
+   "es": "Tengo un fuerte dolor de espalda."
+  },
+  "category": "body_appearance",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_trasferirsi",
+  "term": "trasferirsi",
+  "pos": "verb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to move (house, city)",
+  "ru": "переезжать",
+  "es": "mudarse, trasladarse",
+  "example": {
+   "it": "L'anno prossimo mi trasferisco a Milano.",
+   "en": "Next year I'm moving to Milan.",
+   "ru": "В следующем году я переезжаю в Милан.",
+   "es": "El año que viene me mudo a Milán."
+  },
+  "category": "verbs_general",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_urlare",
+  "term": "urlare",
+  "pos": "verb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to shout, scream",
+  "ru": "кричать",
+  "es": "gritar",
+  "example": {
+   "it": "Non urlare, il bambino dorme!",
+   "en": "Don't shout, the baby is sleeping!",
+   "ru": "Не кричи, ребёнок спит!",
+   "es": "¡No grites, el niño está durmiendo!"
+  },
+  "category": "verbs_general",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_mezzora",
+  "term": "mezz'ora",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": null,
+  "en": "half an hour",
+  "ru": "полчаса",
+  "es": "media hora",
+  "example": {
+   "it": "Il treno parte tra mezz'ora.",
+   "en": "The train leaves in half an hour.",
+   "ru": "Поезд отправляется через полчаса.",
+   "es": "El tren sale dentro de media hora."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_salumi",
+  "term": "salumi",
+  "pos": "noun",
+  "article": "i",
+  "gender": "m",
+  "plural": "salumi",
+  "en": "cured meats, cold cuts",
+  "ru": "мясная нарезка, колбасные изделия",
+  "es": "embutidos, fiambres",
+  "example": {
+   "it": "Per antipasto prendiamo salumi e formaggi.",
+   "en": "For starters we'll have cured meats and cheese.",
+   "ru": "На закуску мы возьмём мясную нарезку и сыры.",
+   "es": "De entrante pedimos embutidos y quesos."
+  },
+  "category": "food",
+  "flashcard": true,
+  "note": "usually plural; singular il salume"
+ },
+ {
+  "id": "w_scelta",
+  "term": "scelta",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "scelte",
+  "en": "choice",
+  "ru": "выбор",
+  "es": "elección, opción",
+  "example": {
+   "it": "È una scelta difficile.",
+   "en": "It's a difficult choice.",
+   "ru": "Это трудный выбор.",
+   "es": "Es una elección difícil."
+  },
+  "category": "other",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_attrice_di_teatro",
+  "term": "attrice di teatro",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "f",
+  "plural": "attrici di teatro",
+  "en": "stage actress",
+  "ru": "театральная актриса",
+  "es": "actriz de teatro",
+  "example": {
+   "it": "Mia zia è un'attrice di teatro.",
+   "en": "My aunt is a stage actress.",
+   "ru": "Моя тётя — театральная актриса.",
+   "es": "Mi tía es actriz de teatro."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_giornalista_free_lance",
+  "term": "giornalista free-lance",
+  "pos": "noun",
+  "article": "il/la",
+  "gender": "mf",
+  "plural": "giornalisti free-lance / giornaliste free-lance",
+  "en": "freelance journalist",
+  "ru": "внештатный журналист, журналист-фрилансер",
+  "es": "periodista freelance, periodista autónomo",
+  "example": {
+   "it": "Lavoro come giornalista free-lance.",
+   "en": "I work as a freelance journalist.",
+   "ru": "Я работаю внештатным журналистом.",
+   "es": "Trabajo como periodista freelance."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": "free-lance is invariable; also written freelance; plural added (was missing)"
+ },
+ {
+  "id": "w_impiegato_alla_posta",
+  "term": "impiegato alla Posta",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "m",
+  "plural": "impiegati alla Posta",
+  "en": "post-office clerk",
+  "ru": "служащий почты",
+  "es": "empleado de correos",
+  "example": {
+   "it": "L'impiegato alla Posta mi dà un modulo.",
+   "en": "The post-office clerk gives me a form.",
+   "ru": "Служащий почты даёт мне бланк.",
+   "es": "El empleado de correos me da un formulario."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_insegnante_di_storia_dellarte",
+  "term": "insegnante di storia dell'arte",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "mf",
+  "plural": "insegnanti di storia dell'arte",
+  "en": "art history teacher",
+  "ru": "учитель истории искусств",
+  "es": "profesor de historia del arte",
+  "example": {
+   "it": "L'insegnante di storia dell'arte ci porta al museo.",
+   "en": "The art history teacher takes us to the museum.",
+   "ru": "Учитель истории искусств ведёт нас в музей.",
+   "es": "El profesor de historia del arte nos lleva al museo."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": "plural added (was missing)"
+ },
+ {
+  "id": "w_liceo",
+  "term": "liceo",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "licei",
+  "en": "high school, upper secondary school",
+  "ru": "лицей, старшая школа",
+  "es": "instituto, bachillerato",
+  "example": {
+   "it": "Mio figlio va al liceo.",
+   "en": "My son goes to high school.",
+   "ru": "Мой сын учится в лицее.",
+   "es": "Mi hijo va al instituto."
+  },
+  "category": "school_classroom",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_cassiere",
+  "term": "cassiere",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "cassieri",
+  "en": "cashier",
+  "ru": "кассир",
+  "es": "cajero",
+  "example": {
+   "it": "Il cassiere mi dà lo scontrino.",
+   "en": "The cashier gives me the receipt.",
+   "ru": "Кассир даёт мне чек.",
+   "es": "El cajero me da el ticket."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": "feminine: la cassiera"
+ },
+ {
+  "id": "w_wedding_planner",
+  "term": "wedding planner",
+  "pos": "noun",
+  "article": "il/la",
+  "gender": "mf",
+  "plural": "wedding planner",
+  "en": "wedding planner",
+  "ru": "свадебный организатор",
+  "es": "organizador de bodas, wedding planner",
+  "example": {
+   "it": "La wedding planner organizza tutto il matrimonio.",
+   "en": "The wedding planner organises the whole wedding.",
+   "ru": "Свадебный организатор устраивает всю свадьбу.",
+   "es": "La organizadora de bodas organiza toda la boda."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": "English loanword used in Italian; invariable"
+ },
+ {
+  "id": "w_guida_turistica",
+  "term": "guida turistica",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "guide turistiche",
+  "en": "tour guide",
+  "ru": "гид, экскурсовод",
+  "es": "guía turístico",
+  "example": {
+   "it": "La guida turistica ci mostra il Colosseo.",
+   "en": "The tour guide shows us the Colosseum.",
+   "ru": "Гид показывает нам Колизей.",
+   "es": "La guía turística nos enseña el Coliseo."
+  },
+  "category": "travel_holidays",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_violinista",
+  "term": "violinista",
+  "pos": "noun",
+  "article": "il/la",
+  "gender": "mf",
+  "plural": "violinisti / violiniste",
+  "en": "violinist",
+  "ru": "скрипач",
+  "es": "violinista",
+  "example": {
+   "it": "Il violinista suona in un'orchestra.",
+   "en": "The violinist plays in an orchestra.",
+   "ru": "Скрипач играет в оркестре.",
+   "es": "El violinista toca en una orquesta."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_panettiere",
+  "term": "panettiere",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "panettieri",
+  "en": "baker",
+  "ru": "пекарь, булочник",
+  "es": "panadero",
+  "example": {
+   "it": "Il panettiere comincia a lavorare alle quattro.",
+   "en": "The baker starts work at four.",
+   "ru": "Пекарь начинает работать в четыре.",
+   "es": "El panadero empieza a trabajar a las cuatro."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_vita_quotidiana",
+  "term": "vita quotidiana",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": null,
+  "en": "daily life, everyday life",
+  "ru": "повседневная жизнь",
+  "es": "vida cotidiana",
+  "example": {
+   "it": "Parlo della mia vita quotidiana.",
+   "en": "I'm talking about my daily life.",
+   "ru": "Я рассказываю о своей повседневной жизни.",
+   "es": "Hablo de mi vida cotidiana."
+  },
+  "category": "daily_routine",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_di_giorno",
+  "term": "di giorno",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "by day, during the day",
+  "ru": "днём",
+  "es": "de día",
+  "example": {
+   "it": "Di giorno lavoro, di sera studio.",
+   "en": "By day I work, in the evening I study.",
+   "ru": "Днём я работаю, вечером учусь.",
+   "es": "De día trabajo y de noche estudio."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_molto_presto",
+  "term": "molto presto",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "very early",
+  "ru": "очень рано",
+  "es": "muy temprano",
+  "example": {
+   "it": "Mi alzo molto presto la mattina.",
+   "en": "I get up very early in the morning.",
+   "ru": "Утром я встаю очень рано.",
+   "es": "Me levanto muy temprano por la mañana."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": "can also mean 'very soon'"
+ },
+ {
+  "id": "w_solitamente",
+  "term": "solitamente",
+  "pos": "adverb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "usually",
+  "ru": "обычно",
+  "es": "normalmente, habitualmente",
+  "example": {
+   "it": "Solitamente pranzo alle due.",
+   "en": "I usually have lunch at two.",
+   "ru": "Обычно я обедаю в два.",
+   "es": "Normalmente almuerzo a las dos."
+  },
+  "category": "daily_routine",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_pausa_pranzo",
+  "term": "pausa pranzo",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "pause pranzo",
+  "en": "lunch break",
+  "ru": "обеденный перерыв",
+  "es": "pausa para comer, hora del almuerzo",
+  "example": {
+   "it": "Durante la pausa pranzo mangio un panino.",
+   "en": "During my lunch break I eat a sandwich.",
+   "ru": "Во время обеденного перерыва я ем бутерброд.",
+   "es": "Durante la pausa para comer me como un bocadillo."
+  },
+  "category": "daily_routine",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_alzarsi",
+  "term": "alzarsi",
+  "pos": "verb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to get up",
+  "ru": "вставать",
+  "es": "levantarse",
+  "example": {
+   "it": "Mi alzo alle sette ogni giorno.",
+   "en": "I get up at seven every day.",
+   "ru": "Я встаю в семь каждый день.",
+   "es": "Me levanto a las siete todos los días."
+  },
+  "category": "daily_routine",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_prepararsi",
+  "term": "prepararsi",
+  "pos": "verb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to get ready",
+  "ru": "собираться, готовиться",
+  "es": "prepararse, arreglarse",
+  "example": {
+   "it": "La mattina mi preparo in dieci minuti.",
+   "en": "In the morning I get ready in ten minutes.",
+   "ru": "Утром я собираюсь за десять минут.",
+   "es": "Por la mañana me arreglo en diez minutos."
+  },
+  "category": "daily_routine",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_riposarsi",
+  "term": "riposarsi",
+  "pos": "verb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to rest",
+  "ru": "отдыхать",
+  "es": "descansar",
+  "example": {
+   "it": "Dopo pranzo mi riposo un po'.",
+   "en": "After lunch I rest a little.",
+   "ru": "После обеда я немного отдыхаю.",
+   "es": "Después de comer descanso un poco."
+  },
+  "category": "daily_routine",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_stare_con_gli_amici",
+  "term": "stare con gli amici",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to spend time with friends, hang out with friends",
+  "ru": "проводить время с друзьями",
+  "es": "estar con los amigos, pasar tiempo con los amigos",
+  "example": {
+   "it": "Il sabato sera sto con gli amici.",
+   "en": "On Saturday evenings I hang out with friends.",
+   "ru": "В субботу вечером я провожу время с друзьями.",
+   "es": "Los sábados por la noche estoy con mis amigos."
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_self_service",
+  "term": "self-service",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "self-service",
+  "en": "self-service restaurant, cafeteria",
+  "ru": "столовая самообслуживания",
+  "es": "autoservicio, restaurante de autoservicio",
+  "example": {
+   "it": "A pranzo mangio al self-service.",
+   "en": "At lunch I eat at the self-service restaurant.",
+   "ru": "В обед я ем в столовой самообслуживания.",
+   "es": "Al mediodía como en el autoservicio."
+  },
+  "category": "restaurant",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_auditorium",
+  "term": "auditorium",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "m",
+  "plural": "auditorium",
+  "en": "auditorium, concert hall",
+  "ru": "концертный зал, аудитория",
+  "es": "auditorio",
+  "example": {
+   "it": "Stasera c'è un concerto all'auditorium.",
+   "en": "There's a concert at the auditorium tonight.",
+   "ru": "Сегодня вечером в концертном зале концерт.",
+   "es": "Esta noche hay un concierto en el auditorio."
+  },
+  "category": "city_transport",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_e_mezzo",
+  "term": "e mezzo",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "half past (time)",
+  "ru": "половина (о времени)",
+  "es": "y media",
+  "example": {
+   "it": "Il film comincia alle otto e mezzo.",
+   "en": "The film starts at half past eight.",
+   "ru": "Фильм начинается в половине девятого.",
+   "es": "La película empieza a las ocho y media."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": "also e mezza"
+ },
+ {
+  "id": "w_meno_un_quarto",
+  "term": "meno un quarto",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "a quarter to (time)",
+  "ru": "без четверти",
+  "es": "menos cuarto",
+  "example": {
+   "it": "Arrivo alle nove meno un quarto.",
+   "en": "I'll arrive at a quarter to nine.",
+   "ru": "Я приеду без четверти девять.",
+   "es": "Llego a las nueve menos cuarto."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_studio_medico",
+  "term": "studio medico",
+  "pos": "noun",
+  "article": "lo",
+  "gender": "m",
+  "plural": "studi medici",
+  "en": "doctor's office, doctor's surgery",
+  "ru": "врачебный кабинет",
+  "es": "consultorio médico",
+  "example": {
+   "it": "Lo studio medico apre alle nove.",
+   "en": "The doctor's office opens at nine.",
+   "ru": "Врачебный кабинет открывается в девять.",
+   "es": "El consultorio médico abre a las nueve."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_aperto",
+  "term": "aperto",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "open, open-minded, outgoing",
+  "ru": "открытый",
+  "es": "abierto",
+  "example": {
+   "it": "Il negozio è aperto fino alle otto.",
+   "en": "The shop is open until eight.",
+   "ru": "Магазин открыт до восьми.",
+   "es": "La tienda está abierta hasta las ocho."
+  },
+  "category": "adjectives_general",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_apertura",
+  "term": "apertura",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "f",
+  "plural": "aperture",
+  "en": "opening (time)",
+  "ru": "открытие",
+  "es": "apertura",
+  "example": {
+   "it": "L'orario di apertura è alle nove.",
+   "en": "Opening time is at nine.",
+   "ru": "Время открытия — девять часов.",
+   "es": "El horario de apertura es a las nueve."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_chiusura",
+  "term": "chiusura",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "chiusure",
+  "en": "closing (time), closure",
+  "ru": "закрытие",
+  "es": "cierre",
+  "example": {
+   "it": "Il giorno di chiusura è il lunedì.",
+   "en": "The closing day is Monday.",
+   "ru": "Выходной день — понедельник.",
+   "es": "El día de cierre es el lunes."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_grandi_magazzini",
+  "term": "grandi magazzini",
+  "pos": "noun",
+  "article": "i",
+  "gender": "m",
+  "plural": "grandi magazzini",
+  "en": "department store",
+  "ru": "универмаг",
+  "es": "grandes almacenes",
+  "example": {
+   "it": "Compro le scarpe ai grandi magazzini.",
+   "en": "I buy shoes at the department store.",
+   "ru": "Я покупаю обувь в универмаге.",
+   "es": "Compro los zapatos en los grandes almacenes."
+  },
+  "category": "shopping_clothes",
+  "flashcard": true,
+  "note": "plural form used for a single store"
+ },
+ {
+  "id": "w_museo_archeologico",
+  "term": "museo archeologico",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "musei archeologici",
+  "en": "archaeological museum",
+  "ru": "археологический музей",
+  "es": "museo arqueológico",
+  "example": {
+   "it": "Il museo archeologico è chiuso il lunedì.",
+   "en": "The archaeological museum is closed on Mondays.",
+   "ru": "Археологический музей закрыт по понедельникам.",
+   "es": "El museo arqueológico cierra los lunes."
+  },
+  "category": "city_transport",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_negozio_di_dischi",
+  "term": "negozio di dischi",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "negozi di dischi",
+  "en": "record shop",
+  "ru": "магазин пластинок",
+  "es": "tienda de discos",
+  "example": {
+   "it": "Nel mio quartiere c'è un negozio di dischi.",
+   "en": "There's a record shop in my neighbourhood.",
+   "ru": "В моём районе есть магазин пластинок.",
+   "es": "En mi barrio hay una tienda de discos."
+  },
+  "category": "shopping_clothes",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_tranne",
+  "term": "tranne",
+  "pos": "preposition",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "except",
+  "ru": "кроме",
+  "es": "excepto, menos",
+  "example": {
+   "it": "Lavoro tutti i giorni tranne la domenica.",
+   "en": "I work every day except Sunday.",
+   "ru": "Я работаю каждый день, кроме воскресенья.",
+   "es": "Trabajo todos los días excepto el domingo."
+  },
+  "category": "grammar_words",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_sveglia",
+  "term": "sveglia",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "sveglie",
+  "en": "alarm clock",
+  "ru": "будильник",
+  "es": "despertador",
+  "example": {
+   "it": "La sveglia suona alle sei.",
+   "en": "The alarm goes off at six.",
+   "ru": "Будильник звонит в шесть.",
+   "es": "El despertador suena a las seis."
+  },
+  "category": "daily_routine",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_antipasto",
+  "term": "antipasto",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "m",
+  "plural": "antipasti",
+  "en": "starter, appetizer",
+  "ru": "закуска",
+  "es": "entrante, entremés",
+  "example": {
+   "it": "Come antipasto prendo la bruschetta.",
+   "en": "As a starter I'll have bruschetta.",
+   "ru": "На закуску я возьму брускетту.",
+   "es": "De entrante tomo bruschetta."
+  },
+  "category": "restaurant",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_insalata_caprese",
+  "term": "insalata caprese",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "f",
+  "plural": "insalate capresi",
+  "en": "caprese salad (tomato, mozzarella, basil)",
+  "ru": "салат капрезе",
+  "es": "ensalada caprese",
+  "example": {
+   "it": "D'estate mangio spesso l'insalata caprese.",
+   "en": "In summer I often eat caprese salad.",
+   "ru": "Летом я часто ем салат капрезе.",
+   "es": "En verano como a menudo ensalada caprese."
+  },
+  "category": "food",
+  "flashcard": true,
+  "note": "plural corrected to insalate capresi"
+ },
+ {
+  "id": "w_prosciutto_e_melone",
+  "term": "prosciutto e melone",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": null,
+  "en": "cured ham with melon",
+  "ru": "прошутто с дыней",
+  "es": "jamón con melón",
+  "example": {
+   "it": "D'estate prendo sempre prosciutto e melone.",
+   "en": "In summer I always have ham and melon.",
+   "ru": "Летом я всегда беру прошутто с дыней.",
+   "es": "En verano siempre pido jamón con melón."
+  },
+  "category": "food",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_studio_darchitettura",
+  "term": "studio d'architettura",
+  "pos": "noun",
+  "article": "lo",
+  "gender": "m",
+  "plural": "studi d'architettura",
+  "en": "architecture firm",
+  "ru": "архитектурное бюро",
+  "es": "estudio de arquitectura",
+  "example": {
+   "it": "Lavoro in uno studio d'architettura.",
+   "en": "I work in an architecture firm.",
+   "ru": "Я работаю в архитектурном бюро.",
+   "es": "Trabajo en un estudio de arquitectura."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_ambulatorio_veterinario",
+  "term": "ambulatorio veterinario",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "m",
+  "plural": "ambulatori veterinari",
+  "en": "vet's clinic",
+  "ru": "ветеринарная клиника",
+  "es": "clínica veterinaria",
+  "example": {
+   "it": "Porto il cane all'ambulatorio veterinario.",
+   "en": "I'm taking the dog to the vet's clinic.",
+   "ru": "Я веду собаку в ветеринарную клинику.",
+   "es": "Llevo al perro a la clínica veterinaria."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_ambulatorio_medico",
+  "term": "ambulatorio medico",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "m",
+  "plural": "ambulatori medici",
+  "en": "doctor's surgery, outpatient clinic",
+  "ru": "медицинский кабинет, поликлиника",
+  "es": "consultorio médico, ambulatorio",
+  "example": {
+   "it": "L'ambulatorio medico è aperto la mattina.",
+   "en": "The doctor's surgery is open in the morning.",
+   "ru": "Медицинский кабинет открыт по утрам.",
+   "es": "El consultorio médico abre por la mañana."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_studio_legale",
+  "term": "studio legale",
+  "pos": "noun",
+  "article": "lo",
+  "gender": "m",
+  "plural": "studi legali",
+  "en": "law firm",
+  "ru": "юридическая фирма",
+  "es": "bufete de abogados",
+  "example": {
+   "it": "Mia sorella lavora in uno studio legale.",
+   "en": "My sister works at a law firm.",
+   "ru": "Моя сестра работает в юридической фирме.",
+   "es": "Mi hermana trabaja en un bufete de abogados."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_escluso",
+  "term": "escluso",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "excluded, except",
+  "ru": "исключённый, кроме",
+  "es": "excluido, excepto",
+  "example": {
+   "it": "Il museo è aperto tutti i giorni, escluso il lunedì.",
+   "en": "The museum is open every day except Monday.",
+   "ru": "Музей открыт каждый день, кроме понедельника.",
+   "es": "El museo abre todos los días, excepto el lunes."
+  },
+  "category": "grammar_words",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_problema",
+  "term": "problema",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "problemi",
+  "en": "problem",
+  "ru": "проблема",
+  "es": "problema",
+  "example": {
+   "it": "Non c'è problema!",
+   "en": "No problem!",
+   "ru": "Без проблем!",
+   "es": "¡No hay problema!"
+  },
+  "category": "other",
+  "flashcard": true,
+  "note": "masculine despite -a: il problema, i problemi"
+ },
+ {
+  "id": "w_colloquio",
+  "term": "colloquio",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "colloqui",
+  "en": "interview, talk",
+  "ru": "собеседование, беседа",
+  "es": "entrevista",
+  "example": {
+   "it": "Il colloquio è alle dieci.",
+   "en": "The interview is at ten.",
+   "ru": "Собеседование в десять.",
+   "es": "La entrevista es a las diez."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_essere_in_ritardo",
+  "term": "essere in ritardo",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to be late",
+  "ru": "опаздывать",
+  "es": "llegar tarde, ir con retraso",
+  "example": {
+   "it": "Scusa, sono in ritardo!",
+   "en": "Sorry, I'm late!",
+   "ru": "Извини, я опаздываю!",
+   "es": "¡Perdona, llego tarde!"
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_sbagliare",
+  "term": "sbagliare",
+  "pos": "verb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to make a mistake, get wrong",
+  "ru": "ошибаться",
+  "es": "equivocarse",
+  "example": {
+   "it": "Scusi, ho sbagliato numero.",
+   "en": "Sorry, I dialled the wrong number.",
+   "ru": "Извините, я ошибся номером.",
+   "es": "Perdone, me he equivocado de número."
+  },
+  "category": "verbs_general",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_fissare",
+  "term": "fissare",
+  "pos": "verb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to set, arrange (an appointment)",
+  "ru": "назначать (встречу)",
+  "es": "fijar, concertar (una cita)",
+  "example": {
+   "it": "Vorrei fissare un appuntamento con il dottore.",
+   "en": "I'd like to make an appointment with the doctor.",
+   "ru": "Я хотел бы записаться к врачу.",
+   "es": "Quisiera concertar una cita con el médico."
+  },
+  "category": "verbs_general",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_errore",
+  "term": "errore",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "m",
+  "plural": "errori",
+  "en": "mistake, error",
+  "ru": "ошибка",
+  "es": "error",
+  "example": {
+   "it": "Nel compito ci sono tre errori.",
+   "en": "There are three mistakes in the homework.",
+   "ru": "В домашнем задании три ошибки.",
+   "es": "En los deberes hay tres errores."
+  },
+  "category": "school_classroom",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_biglietteria",
+  "term": "biglietteria",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "biglietterie",
+  "en": "ticket office",
+  "ru": "билетная касса",
+  "es": "taquilla, boletería",
+  "example": {
+   "it": "La biglietteria è vicino all'ingresso.",
+   "en": "The ticket office is near the entrance.",
+   "ru": "Касса находится рядом со входом.",
+   "es": "La taquilla está cerca de la entrada."
+  },
+  "category": "city_transport",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_come_mai",
+  "term": "come mai",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "how come, why",
+  "ru": "почему, как так",
+  "es": "¿cómo es que?, ¿por qué?",
+  "example": {
+   "it": "Come mai sei qui?",
+   "en": "How come you're here?",
+   "ru": "Почему ты здесь?",
+   "es": "¿Cómo es que estás aquí?"
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_mi_dispiace",
+  "term": "mi dispiace",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "I'm sorry",
+  "ru": "мне жаль",
+  "es": "lo siento",
+  "example": {
+   "it": "Mi dispiace, non posso venire.",
+   "en": "I'm sorry, I can't come.",
+   "ru": "Мне жаль, я не могу прийти.",
+   "es": "Lo siento, no puedo ir."
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_guarito",
+  "term": "guarito",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "recovered, healed",
+  "ru": "выздоровевший",
+  "es": "curado, recuperado",
+  "example": {
+   "it": "Finalmente sono guarito dall'influenza.",
+   "en": "I've finally recovered from the flu.",
+   "ru": "Я наконец выздоровел после гриппа.",
+   "es": "Por fin me he curado de la gripe."
+  },
+  "category": "body_appearance",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_concerto_di_musica_rock",
+  "term": "concerto di musica rock",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "concerti di musica rock",
+  "en": "rock concert",
+  "ru": "рок-концерт",
+  "es": "concierto de rock",
+  "example": {
+   "it": "Sabato andiamo a un concerto di musica rock.",
+   "en": "On Saturday we're going to a rock concert.",
+   "ru": "В субботу мы идём на рок-концерт.",
+   "es": "El sábado vamos a un concierto de rock."
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_seminario_di_yoga",
+  "term": "seminario di yoga",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "seminari di yoga",
+  "en": "yoga workshop",
+  "ru": "семинар по йоге",
+  "es": "taller de yoga, seminario de yoga",
+  "example": {
+   "it": "Domenica faccio un seminario di yoga.",
+   "en": "On Sunday I'm doing a yoga workshop.",
+   "ru": "В воскресенье я иду на семинар по йоге.",
+   "es": "El domingo hago un taller de yoga."
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_escursione_in_bicicletta",
+  "term": "escursione in bicicletta",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "f",
+  "plural": "escursioni in bicicletta",
+  "en": "bike trip, cycling excursion",
+  "ru": "велосипедная прогулка",
+  "es": "excursión en bicicleta",
+  "example": {
+   "it": "Domani facciamo un'escursione in bicicletta.",
+   "en": "Tomorrow we're going on a bike trip.",
+   "ru": "Завтра у нас велосипедная прогулка.",
+   "es": "Mañana hacemos una excursión en bicicleta."
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_sciopero",
+  "term": "sciopero",
+  "pos": "noun",
+  "article": "lo",
+  "gender": "m",
+  "plural": "scioperi",
+  "en": "strike",
+  "ru": "забастовка",
+  "es": "huelga, paro",
+  "example": {
+   "it": "Oggi c'è sciopero dei treni.",
+   "en": "There's a train strike today.",
+   "ru": "Сегодня забастовка железнодорожников.",
+   "es": "Hoy hay huelga de trenes."
+  },
+  "category": "city_transport",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_mezzi",
+  "term": "mezzi",
+  "pos": "noun",
+  "article": "i",
+  "gender": "m",
+  "plural": "mezzi",
+  "en": "public transport",
+  "ru": "общественный транспорт",
+  "es": "transporte público",
+  "example": {
+   "it": "In città uso sempre i mezzi.",
+   "en": "In the city I always use public transport.",
+   "ru": "В городе я всегда езжу на общественном транспорте.",
+   "es": "En la ciudad siempre uso el transporte público."
+  },
+  "category": "city_transport",
+  "flashcard": true,
+  "note": "short for mezzi pubblici; singular il mezzo"
+ },
+ {
+  "id": "w_mercatino_dellusato",
+  "term": "mercatino dell'usato",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "mercatini dell'usato",
+  "en": "second-hand market, flea market",
+  "ru": "блошиный рынок, барахолка",
+  "es": "mercadillo de segunda mano",
+  "example": {
+   "it": "La domenica vado al mercatino dell'usato.",
+   "en": "On Sundays I go to the flea market.",
+   "ru": "По воскресеньям я хожу на барахолку.",
+   "es": "Los domingos voy al mercadillo de segunda mano."
+  },
+  "category": "shopping_clothes",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_circo",
+  "term": "circo",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "circhi",
+  "en": "circus",
+  "ru": "цирк",
+  "es": "circo",
+  "example": {
+   "it": "I bambini vogliono andare al circo.",
+   "en": "The children want to go to the circus.",
+   "ru": "Дети хотят пойти в цирк.",
+   "es": "Los niños quieren ir al circo."
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_pendolare",
+  "term": "pendolare",
+  "pos": "noun",
+  "article": "il/la",
+  "gender": "mf",
+  "plural": "pendolari",
+  "en": "commuter",
+  "ru": "человек, который ездит на работу из другого города",
+  "es": "persona que viaja a diario al trabajo",
+  "example": {
+   "it": "Sono pendolare: ogni giorno prendo il treno per Milano.",
+   "en": "I'm a commuter: every day I take the train to Milan.",
+   "ru": "Я каждый день езжу на работу на поезде в Милан.",
+   "es": "Viajo a diario al trabajo: cada día tomo el tren a Milán."
+  },
+  "category": "city_transport",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_stagione",
+  "term": "stagione",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "stagioni",
+  "en": "season",
+  "ru": "время года, сезон",
+  "es": "estación, temporada",
+  "example": {
+   "it": "La mia stagione preferita è la primavera.",
+   "en": "My favourite season is spring.",
+   "ru": "Моё любимое время года — весна.",
+   "es": "Mi estación favorita es la primavera."
+  },
+  "category": "weather_seasons",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_autunno",
+  "term": "autunno",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "m",
+  "plural": "autunni",
+  "en": "autumn, fall",
+  "ru": "осень",
+  "es": "otoño",
+  "example": {
+   "it": "In autunno cadono le foglie.",
+   "en": "In autumn the leaves fall.",
+   "ru": "Осенью опадают листья.",
+   "es": "En otoño caen las hojas."
+  },
+  "category": "weather_seasons",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_inverno",
+  "term": "inverno",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "m",
+  "plural": "inverni",
+  "en": "winter",
+  "ru": "зима",
+  "es": "invierno",
+  "example": {
+   "it": "In inverno fa molto freddo.",
+   "en": "In winter it's very cold.",
+   "ru": "Зимой очень холодно.",
+   "es": "En invierno hace mucho frío."
+  },
+  "category": "weather_seasons",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_mese",
+  "term": "mese",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "mesi",
+  "en": "month",
+  "ru": "месяц",
+  "es": "mes",
+  "example": {
+   "it": "Dicembre è il mio mese preferito.",
+   "en": "December is my favourite month.",
+   "ru": "Декабрь — мой любимый месяц.",
+   "es": "Diciembre es mi mes favorito."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_gennaio",
+  "term": "gennaio",
+  "pos": "noun",
+  "article": null,
+  "gender": "m",
+  "plural": null,
+  "en": "January",
+  "ru": "январь",
+  "es": "enero",
+  "example": {
+   "it": "A gennaio fa freddo.",
+   "en": "It's cold in January.",
+   "ru": "В январе холодно.",
+   "es": "En enero hace frío."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": "usually used without the article"
+ },
+ {
+  "id": "w_febbraio",
+  "term": "febbraio",
+  "pos": "noun",
+  "article": null,
+  "gender": "m",
+  "plural": null,
+  "en": "February",
+  "ru": "февраль",
+  "es": "febrero",
+  "example": {
+   "it": "Il mio compleanno è a febbraio.",
+   "en": "My birthday is in February.",
+   "ru": "Мой день рождения в феврале.",
+   "es": "Mi cumpleaños es en febrero."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": "usually used without the article"
+ },
+ {
+  "id": "w_marzo",
+  "term": "marzo",
+  "pos": "noun",
+  "article": null,
+  "gender": "m",
+  "plural": null,
+  "en": "March",
+  "ru": "март",
+  "es": "marzo",
+  "example": {
+   "it": "A marzo comincia la primavera.",
+   "en": "Spring begins in March.",
+   "ru": "В марте начинается весна.",
+   "es": "En marzo empieza la primavera."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": "usually used without the article"
+ },
+ {
+  "id": "w_aprile",
+  "term": "aprile",
+  "pos": "noun",
+  "article": null,
+  "gender": "m",
+  "plural": null,
+  "en": "April",
+  "ru": "апрель",
+  "es": "abril",
+  "example": {
+   "it": "Ad aprile piove spesso.",
+   "en": "It often rains in April.",
+   "ru": "В апреле часто идёт дождь.",
+   "es": "En abril llueve a menudo."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": "usually used without the article"
+ },
+ {
+  "id": "w_maggio",
+  "term": "maggio",
+  "pos": "noun",
+  "article": null,
+  "gender": "m",
+  "plural": null,
+  "en": "May",
+  "ru": "май",
+  "es": "mayo",
+  "example": {
+   "it": "A maggio andiamo al mare.",
+   "en": "In May we go to the seaside.",
+   "ru": "В мае мы едем на море.",
+   "es": "En mayo vamos a la playa."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": "usually used without the article"
+ },
+ {
+  "id": "w_giugno",
+  "term": "giugno",
+  "pos": "noun",
+  "article": null,
+  "gender": "m",
+  "plural": null,
+  "en": "June",
+  "ru": "июнь",
+  "es": "junio",
+  "example": {
+   "it": "La scuola finisce a giugno.",
+   "en": "School ends in June.",
+   "ru": "Учебный год заканчивается в июне.",
+   "es": "Las clases terminan en junio."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": "usually used without the article"
+ },
+ {
+  "id": "w_ottobre",
+  "term": "ottobre",
+  "pos": "noun",
+  "article": null,
+  "gender": "m",
+  "plural": null,
+  "en": "October",
+  "ru": "октябрь",
+  "es": "octubre",
+  "example": {
+   "it": "A ottobre le foglie diventano gialle.",
+   "en": "In October the leaves turn yellow.",
+   "ru": "В октябре листья желтеют.",
+   "es": "En octubre las hojas se vuelven amarillas."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": "usually used without the article"
+ },
+ {
+  "id": "w_novembre",
+  "term": "novembre",
+  "pos": "noun",
+  "article": null,
+  "gender": "m",
+  "plural": null,
+  "en": "November",
+  "ru": "ноябрь",
+  "es": "noviembre",
+  "example": {
+   "it": "Novembre è un mese piovoso.",
+   "en": "November is a rainy month.",
+   "ru": "Ноябрь — дождливый месяц.",
+   "es": "Noviembre es un mes lluvioso."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": "usually used without the article"
+ },
+ {
+  "id": "w_dicembre",
+  "term": "dicembre",
+  "pos": "noun",
+  "article": null,
+  "gender": "m",
+  "plural": null,
+  "en": "December",
+  "ru": "декабрь",
+  "es": "diciembre",
+  "example": {
+   "it": "A dicembre festeggiamo il Natale.",
+   "en": "In December we celebrate Christmas.",
+   "ru": "В декабре мы празднуем Рождество.",
+   "es": "En diciembre celebramos la Navidad."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": "usually used without the article"
+ },
+ {
+  "id": "w_sciarpa",
+  "term": "sciarpa",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "sciarpe",
+  "en": "scarf",
+  "ru": "шарф",
+  "es": "bufanda",
+  "example": {
+   "it": "In inverno porto sempre la sciarpa.",
+   "en": "In winter I always wear a scarf.",
+   "ru": "Зимой я всегда ношу шарф.",
+   "es": "En invierno siempre llevo bufanda."
+  },
+  "category": "shopping_clothes",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_castagna",
+  "term": "castagna",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "castagne",
+  "en": "chestnut",
+  "ru": "каштан",
+  "es": "castaña",
+  "example": {
+   "it": "In autunno mangiamo le castagne.",
+   "en": "In autumn we eat chestnuts.",
+   "ru": "Осенью мы едим каштаны.",
+   "es": "En otoño comemos castañas."
+  },
+  "category": "food",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_nevicare",
+  "term": "nevicare",
+  "pos": "verb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to snow",
+  "ru": "идти (о снеге)",
+  "es": "nevar",
+  "example": {
+   "it": "Oggi nevica in montagna.",
+   "en": "Today it's snowing in the mountains.",
+   "ru": "Сегодня в горах идёт снег.",
+   "es": "Hoy nieva en la montaña."
+  },
+  "category": "weather_seasons",
+  "flashcard": true,
+  "note": "impersonal: nevica = it's snowing"
+ },
+ {
+  "id": "w_foglia",
+  "term": "foglia",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "foglie",
+  "en": "leaf",
+  "ru": "лист",
+  "es": "hoja",
+  "example": {
+   "it": "Le foglie sono rosse e gialle.",
+   "en": "The leaves are red and yellow.",
+   "ru": "Листья красные и жёлтые.",
+   "es": "Las hojas son rojas y amarillas."
+  },
+  "category": "weather_seasons",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_natale",
+  "term": "Natale",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": null,
+  "en": "Christmas",
+  "ru": "Рождество",
+  "es": "Navidad",
+  "example": {
+   "it": "A Natale mangiamo il panettone.",
+   "en": "At Christmas we eat panettone.",
+   "ru": "На Рождество мы едим панеттоне.",
+   "es": "En Navidad comemos panettone."
+  },
+  "category": "celebrations",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_panettone",
+  "term": "panettone",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "panettoni",
+  "en": "panettone (Italian Christmas cake)",
+  "ru": "панеттоне (рождественский кекс)",
+  "es": "panettone, pan dulce",
+  "example": {
+   "it": "Il panettone è un dolce di Natale.",
+   "en": "Panettone is a Christmas cake.",
+   "ru": "Панеттоне — рождественский кекс.",
+   "es": "El panettone es un dulce navideño."
+  },
+  "category": "food",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_data",
+  "term": "data",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "date",
+  "en": "date",
+  "ru": "дата, число",
+  "es": "fecha",
+  "example": {
+   "it": "Qual è la data di oggi?",
+   "en": "What's today's date?",
+   "ru": "Какое сегодня число?",
+   "es": "¿Cuál es la fecha de hoy?"
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_primo_adje",
+  "term": "primo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "first",
+  "ru": "первый",
+  "es": "primero",
+  "example": {
+   "it": "Il primo maggio è festa.",
+   "en": "The first of May is a holiday.",
+   "ru": "Первое мая — праздник.",
+   "es": "El primero de mayo es festivo."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": "ordinal number (agrees like an adjective)"
+ },
+ {
+  "id": "w_festa_nazionale",
+  "term": "festa nazionale",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "feste nazionali",
+  "en": "national holiday",
+  "ru": "государственный праздник",
+  "es": "fiesta nacional",
+  "example": {
+   "it": "Il 2 giugno è festa nazionale in Italia.",
+   "en": "2 June is a national holiday in Italy.",
+   "ru": "2 июня — государственный праздник в Италии.",
+   "es": "El 2 de junio es fiesta nacional en Italia."
+  },
+  "category": "celebrations",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_dalla_mattina_alla_sera",
+  "term": "dalla mattina alla sera",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "from morning to night",
+  "ru": "с утра до вечера",
+  "es": "de la mañana a la noche",
+  "example": {
+   "it": "Lavoro dalla mattina alla sera.",
+   "en": "I work from morning to night.",
+   "ru": "Я работаю с утра до вечера.",
+   "es": "Trabajo de la mañana a la noche."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_da_mezzogiorno_alluna",
+  "term": "da mezzogiorno all'una",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "from noon to one o'clock",
+  "ru": "с полудня до часу",
+  "es": "de mediodía a la una",
+  "example": {
+   "it": "Il negozio chiude da mezzogiorno all'una.",
+   "en": "The shop is closed from noon to one.",
+   "ru": "Магазин закрыт с полудня до часу.",
+   "es": "La tienda cierra de mediodía a la una."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_non_mai",
+  "term": "non ... mai",
+  "pos": "adverb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "never",
+  "ru": "никогда (не)",
+  "es": "nunca",
+  "example": {
+   "it": "Non bevo mai il caffè la sera.",
+   "en": "I never drink coffee in the evening.",
+   "ru": "Я никогда не пью кофе вечером.",
+   "es": "Nunca tomo café por la noche."
+  },
+  "category": "grammar_words",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_non_fare_niente",
+  "term": "non fare niente",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to do nothing",
+  "ru": "ничего не делать",
+  "es": "no hacer nada",
+  "example": {
+   "it": "La domenica non faccio niente.",
+   "en": "On Sundays I do nothing.",
+   "ru": "По воскресеньям я ничего не делаю.",
+   "es": "Los domingos no hago nada."
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_andare_in_campeggio",
+  "term": "andare in campeggio",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to go camping",
+  "ru": "ездить в кемпинг, ходить в поход",
+  "es": "ir de camping, ir de acampada",
+  "example": {
+   "it": "D'estate andiamo in campeggio al lago.",
+   "en": "In summer we go camping by the lake.",
+   "ru": "Летом мы ездим в кемпинг на озеро.",
+   "es": "En verano vamos de camping al lago."
+  },
+  "category": "travel_holidays",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_festa_della_mamma",
+  "term": "festa della mamma",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": null,
+  "en": "Mother's Day",
+  "ru": "День матери",
+  "es": "Día de la Madre",
+  "example": {
+   "it": "Per la festa della mamma compro dei fiori.",
+   "en": "For Mother's Day I'm buying flowers.",
+   "ru": "На День матери я покупаю цветы.",
+   "es": "Para el Día de la Madre compro flores."
+  },
+  "category": "celebrations",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_pasqua",
+  "term": "Pasqua",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": null,
+  "en": "Easter",
+  "ru": "Пасха",
+  "es": "Pascua",
+  "example": {
+   "it": "A Pasqua andiamo dai nonni.",
+   "en": "At Easter we go to our grandparents'.",
+   "ru": "На Пасху мы ездим к бабушке и дедушке.",
+   "es": "En Pascua vamos a casa de los abuelos."
+  },
+  "category": "celebrations",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_festa_della_repubblica",
+  "term": "Festa della Repubblica",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": null,
+  "en": "Republic Day (2 June, Italy)",
+  "ru": "День Республики (2 июня, Италия)",
+  "es": "Día de la República (2 de junio, Italia)",
+  "example": {
+   "it": "La Festa della Repubblica è il 2 giugno.",
+   "en": "Republic Day is on 2 June.",
+   "ru": "День Республики отмечают 2 июня.",
+   "es": "El Día de la República es el 2 de junio."
+  },
+  "category": "celebrations",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_matrimonio",
+  "term": "matrimonio",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "matrimoni",
+  "en": "wedding, marriage",
+  "ru": "свадьба, брак",
+  "es": "boda, matrimonio",
+  "example": {
+   "it": "Sabato vado al matrimonio di mia cugina.",
+   "en": "On Saturday I'm going to my cousin's wedding.",
+   "ru": "В субботу я иду на свадьбу двоюродной сестры.",
+   "es": "El sábado voy a la boda de mi prima."
+  },
+  "category": "celebrations",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_numerale_ordinale",
+  "term": "numerale ordinale",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "numerali ordinali",
+  "en": "ordinal number",
+  "ru": "порядковое числительное",
+  "es": "número ordinal",
+  "example": {
+   "it": "\"Primo\" è un numerale ordinale.",
+   "en": "\"First\" is an ordinal number.",
+   "ru": "«Первый» — порядковое числительное.",
+   "es": "«Primero» es un número ordinal."
+  },
+  "category": "grammar_words",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_secondo_adje",
+  "term": "secondo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "second",
+  "ru": "второй",
+  "es": "segundo",
+  "example": {
+   "it": "È la seconda volta che vengo qui.",
+   "en": "It's the second time I've come here.",
+   "ru": "Я здесь во второй раз.",
+   "es": "Es la segunda vez que vengo aquí."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": "ordinal number (agrees like an adjective)"
+ },
+ {
+  "id": "w_terzo",
+  "term": "terzo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "third",
+  "ru": "третий",
+  "es": "tercero",
+  "example": {
+   "it": "Mio figlio fa la terza elementare.",
+   "en": "My son is in third grade.",
+   "ru": "Мой сын учится в третьем классе.",
+   "es": "Mi hijo está en tercero de primaria."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_quarto_adje",
+  "term": "quarto",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "fourth",
+  "ru": "четвёртый",
+  "es": "cuarto",
+  "example": {
+   "it": "Arrivo quarto nella gara.",
+   "en": "I come fourth in the race.",
+   "ru": "Я прихожу четвёртым в забеге.",
+   "es": "Llego cuarto en la carrera."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": "also a noun: un quarto = a quarter"
+ },
+ {
+  "id": "w_quinto",
+  "term": "quinto",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "fifth",
+  "ru": "пятый",
+  "es": "quinto",
+  "example": {
+   "it": "Questo è il mio quinto caffè!",
+   "en": "This is my fifth coffee!",
+   "ru": "Это мой пятый кофе!",
+   "es": "¡Este es mi quinto café!"
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_sesto",
+  "term": "sesto",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "sixth",
+  "ru": "шестой",
+  "es": "sexto",
+  "example": {
+   "it": "Il sesto giorno della settimana è sabato.",
+   "en": "The sixth day of the week is Saturday.",
+   "ru": "Шестой день недели — суббота.",
+   "es": "El sexto día de la semana es el sábado."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_settimo",
+  "term": "settimo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "seventh",
+  "ru": "седьмой",
+  "es": "séptimo",
+  "example": {
+   "it": "Sono al settimo cielo!",
+   "en": "I'm in seventh heaven!",
+   "ru": "Я на седьмом небе!",
+   "es": "¡Estoy en el séptimo cielo!"
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_ottavo",
+  "term": "ottavo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "eighth",
+  "ru": "восьмой",
+  "es": "octavo",
+  "example": {
+   "it": "Luca è ottavo in classifica.",
+   "en": "Luca is eighth in the rankings.",
+   "ru": "Лука на восьмом месте в рейтинге.",
+   "es": "Luca es octavo en la clasificación."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_nono",
+  "term": "nono",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "ninth",
+  "ru": "девятый",
+  "es": "noveno",
+  "example": {
+   "it": "Oggi è il nono giorno di vacanza.",
+   "en": "Today is the ninth day of the holiday.",
+   "ru": "Сегодня девятый день отпуска.",
+   "es": "Hoy es el noveno día de vacaciones."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_decimo",
+  "term": "decimo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "tenth",
+  "ru": "десятый",
+  "es": "décimo",
+  "example": {
+   "it": "Festeggiamo il decimo anniversario.",
+   "en": "We're celebrating the tenth anniversary.",
+   "ru": "Мы празднуем десятую годовщину.",
+   "es": "Celebramos el décimo aniversario."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_undicesimo",
+  "term": "undicesimo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "eleventh",
+  "ru": "одиннадцатый",
+  "es": "undécimo",
+  "example": {
+   "it": "È l'undicesimo compleanno di Marco.",
+   "en": "It's Marco's eleventh birthday.",
+   "ru": "Это одиннадцатый день рождения Марко.",
+   "es": "Es el undécimo cumpleaños de Marco."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_dodicesimo",
+  "term": "dodicesimo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "twelfth",
+  "ru": "двенадцатый",
+  "es": "duodécimo",
+  "example": {
+   "it": "Il dodicesimo mese è dicembre.",
+   "en": "The twelfth month is December.",
+   "ru": "Двенадцатый месяц — декабрь.",
+   "es": "El duodécimo mes es diciembre."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_tredicesimo",
+  "term": "tredicesimo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "thirteenth",
+  "ru": "тринадцатый",
+  "es": "decimotercero",
+  "example": {
+   "it": "Questo è il tredicesimo capitolo del libro.",
+   "en": "This is the thirteenth chapter of the book.",
+   "ru": "Это тринадцатая глава книги.",
+   "es": "Este es el capítulo decimotercero del libro."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_ventesimo",
+  "term": "ventesimo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "twentieth",
+  "ru": "двадцатый",
+  "es": "vigésimo",
+  "example": {
+   "it": "La squadra è ventesima in classifica.",
+   "en": "The team is twentieth in the table.",
+   "ru": "Команда на двадцатом месте в таблице.",
+   "es": "El equipo es vigésimo en la clasificación."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_ventunesimo",
+  "term": "ventunesimo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "twenty-first",
+  "ru": "двадцать первый",
+  "es": "vigésimo primero",
+  "example": {
+   "it": "Viviamo nel ventunesimo secolo.",
+   "en": "We live in the twenty-first century.",
+   "ru": "Мы живём в двадцать первом веке.",
+   "es": "Vivimos en el siglo veintiuno."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_ventitreesimo",
+  "term": "ventitreesimo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "twenty-third",
+  "ru": "двадцать третий",
+  "es": "vigésimo tercero",
+  "example": {
+   "it": "Oggi è il ventitreesimo giorno di scuola.",
+   "en": "Today is the twenty-third day of school.",
+   "ru": "Сегодня двадцать третий учебный день.",
+   "es": "Hoy es el vigésimo tercer día de clase."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_ventiseiesimo",
+  "term": "ventiseiesimo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "twenty-sixth",
+  "ru": "двадцать шестой",
+  "es": "vigésimo sexto",
+  "example": {
+   "it": "Il ventiseiesimo corridore arriva adesso.",
+   "en": "The twenty-sixth runner is arriving now.",
+   "ru": "Двадцать шестой бегун финиширует сейчас.",
+   "es": "El vigésimo sexto corredor llega ahora."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_trentaseiesimo",
+  "term": "trentaseiesimo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "thirty-sixth",
+  "ru": "тридцать шестой",
+  "es": "trigésimo sexto",
+  "example": {
+   "it": "Festeggio il mio trentaseiesimo compleanno.",
+   "en": "I'm celebrating my thirty-sixth birthday.",
+   "ru": "Я праздную свой тридцать шестой день рождения.",
+   "es": "Celebro mi trigésimo sexto cumpleaños."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_centesimo_adje",
+  "term": "centesimo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "hundredth",
+  "ru": "сотый",
+  "es": "centésimo",
+  "example": {
+   "it": "È la centesima volta che te lo dico!",
+   "en": "It's the hundredth time I've told you!",
+   "ru": "Я говорю тебе это уже в сотый раз!",
+   "es": "¡Es la centésima vez que te lo digo!"
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": "ordinal; also a noun: il centesimo = cent"
+ },
+ {
+  "id": "w_centounesimo",
+  "term": "centounesimo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "hundred and first",
+  "ru": "сто первый",
+  "es": "centésimo primero",
+  "example": {
+   "it": "Il centounesimo visitatore vince un premio.",
+   "en": "The hundred-and-first visitor wins a prize.",
+   "ru": "Сто первый посетитель получает приз.",
+   "es": "El visitante centésimo primero gana un premio."
+  },
+  "category": "numbers",
+  "flashcard": false,
+  "note": "duplicate of w_centunesimo (variant form; centunesimo is the usual spelling)"
+ },
+ {
+  "id": "w_millesimo",
+  "term": "millesimo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "thousandth",
+  "ru": "тысячный",
+  "es": "milésimo",
+  "example": {
+   "it": "Sei il millesimo cliente del negozio!",
+   "en": "You're the shop's thousandth customer!",
+   "ru": "Ты тысячный покупатель магазина!",
+   "es": "¡Eres el cliente milésimo de la tienda!"
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_duemillesimo",
+  "term": "duemillesimo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "two-thousandth",
+  "ru": "двухтысячный",
+  "es": "dosmilésimo",
+  "example": {
+   "it": "Il duemillesimo biglietto è gratis.",
+   "en": "The two-thousandth ticket is free.",
+   "ru": "Двухтысячный билет бесплатный.",
+   "es": "La entrada dosmilésima es gratis."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_premio",
+  "term": "premio",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "premi",
+  "en": "prize, award",
+  "ru": "приз, премия",
+  "es": "premio",
+  "example": {
+   "it": "Il vincitore riceve un premio.",
+   "en": "The winner gets a prize.",
+   "ru": "Победитель получает приз.",
+   "es": "El ganador recibe un premio."
+  },
+  "category": "other",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_vincere",
+  "term": "vincere",
+  "pos": "verb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to win",
+  "ru": "выигрывать, побеждать",
+  "es": "ganar",
+  "example": {
+   "it": "La mia squadra vince sempre.",
+   "en": "My team always wins.",
+   "ru": "Моя команда всегда побеждает.",
+   "es": "Mi equipo siempre gana."
+  },
+  "category": "verbs_general",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_fare_goal",
+  "term": "fare goal",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to score a goal",
+  "ru": "забить гол",
+  "es": "marcar un gol, meter un gol",
+  "example": {
+   "it": "Il calciatore fa goal all'ultimo minuto.",
+   "en": "The player scores in the last minute.",
+   "ru": "Футболист забивает гол на последней минуте.",
+   "es": "El futbolista marca un gol en el último minuto."
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": "also written fare gol"
+ },
+ {
+  "id": "w_fila",
+  "term": "fila",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "file",
+  "en": "row, line, queue",
+  "ru": "ряд, очередь",
+  "es": "fila, cola",
+  "example": {
+   "it": "Siamo seduti in prima fila.",
+   "en": "We're sitting in the front row.",
+   "ru": "Мы сидим в первом ряду.",
+   "es": "Estamos sentados en primera fila."
+  },
+  "category": "other",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_secolo",
+  "term": "secolo",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "secoli",
+  "en": "century",
+  "ru": "век, столетие",
+  "es": "siglo",
+  "example": {
+   "it": "Questa chiesa è del quindicesimo secolo.",
+   "en": "This church is from the fifteenth century.",
+   "ru": "Эта церковь пятнадцатого века.",
+   "es": "Esta iglesia es del siglo quince."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_dado",
+  "term": "dado",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "dadi",
+  "en": "die (pl. dice)",
+  "ru": "игральная кость, кубик",
+  "es": "dado",
+  "example": {
+   "it": "Tocca a te: lancia il dado!",
+   "en": "Your turn: roll the die!",
+   "ru": "Твоя очередь: бросай кубик!",
+   "es": "Te toca: ¡tira el dado!"
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_quindicesimo",
+  "term": "quindicesimo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "fifteenth",
+  "ru": "пятнадцатый",
+  "es": "decimoquinto",
+  "example": {
+   "it": "Mia figlia festeggia il quindicesimo compleanno.",
+   "en": "My daughter is celebrating her fifteenth birthday.",
+   "ru": "Моя дочь празднует пятнадцатый день рождения.",
+   "es": "Mi hija celebra su decimoquinto cumpleaños."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_venticinquesimo",
+  "term": "venticinquesimo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "twenty-fifth",
+  "ru": "двадцать пятый",
+  "es": "vigésimo quinto",
+  "example": {
+   "it": "Oggi è il venticinquesimo anniversario di matrimonio dei nonni.",
+   "en": "Today is my grandparents' twenty-fifth wedding anniversary.",
+   "ru": "Сегодня у бабушки и дедушки двадцать пятая годовщина свадьбы.",
+   "es": "Hoy es el vigésimo quinto aniversario de boda de los abuelos."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_cinquantaquattresimo",
+  "term": "cinquantaquattresimo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "fifty-fourth",
+  "ru": "пятьдесят четвёртый",
+  "es": "quincuagésimo cuarto",
+  "example": {
+   "it": "Il corridore arriva cinquantaquattresimo.",
+   "en": "The runner comes fifty-fourth.",
+   "ru": "Бегун приходит пятьдесят четвёртым.",
+   "es": "El corredor llega en el puesto quincuagésimo cuarto."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_sessantaseiesimo",
+  "term": "sessantaseiesimo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "sixty-sixth",
+  "ru": "шестьдесят шестой",
+  "es": "sexagésimo sexto",
+  "example": {
+   "it": "Il nonno festeggia il sessantaseiesimo compleanno.",
+   "en": "Grandpa is celebrating his sixty-sixth birthday.",
+   "ru": "Дедушка празднует шестьдесят шестой день рождения.",
+   "es": "El abuelo celebra su sexagésimo sexto cumpleaños."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_ottantatreesimo",
+  "term": "ottantatreesimo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "eighty-third",
+  "ru": "восемьдесят третий",
+  "es": "octogésimo tercero",
+  "example": {
+   "it": "Il libro è all'ottantatreesimo posto in classifica.",
+   "en": "The book is eighty-third in the chart.",
+   "ru": "Книга на восемьдесят третьем месте в рейтинге.",
+   "es": "El libro está en el octogésimo tercer puesto de la lista."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_novantaduesimo",
+  "term": "novantaduesimo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "ninety-second",
+  "ru": "девяносто второй",
+  "es": "nonagésimo segundo",
+  "example": {
+   "it": "Sei il novantaduesimo nella lista d'attesa.",
+   "en": "You're ninety-second on the waiting list.",
+   "ru": "Ты девяносто второй в списке ожидания.",
+   "es": "Eres el nonagésimo segundo en la lista de espera."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_centunesimo",
+  "term": "centunesimo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "hundred and first",
+  "ru": "сто первый",
+  "es": "centésimo primero",
+  "example": {
+   "it": "Oggi è il centunesimo giorno dell'anno.",
+   "en": "Today is the hundred and first day of the year.",
+   "ru": "Сегодня сто первый день года.",
+   "es": "Hoy es el centésimo primer día del año."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_centotrentottesimo",
+  "term": "centotrentottesimo",
+  "pos": "numeral",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "hundred and thirty-eighth",
+  "ru": "сто тридцать восьмой",
+  "es": "centésimo trigésimo octavo",
+  "example": {
+   "it": "La squadra è centotrentottesima nel ranking mondiale.",
+   "en": "The team is 138th in the world ranking.",
+   "ru": "Команда на сто тридцать восьмом месте в мировом рейтинге.",
+   "es": "El equipo es el centésimo trigésimo octavo del ranking mundial."
+  },
+  "category": "numbers",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_barbiere",
+  "term": "barbiere",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "barbieri",
+  "en": "barber",
+  "ru": "парикмахер (мужской), барбер",
+  "es": "barbero",
+  "example": {
+   "it": "Il sabato vado dal barbiere.",
+   "en": "On Saturdays I go to the barber's.",
+   "ru": "По субботам я хожу к парикмахеру.",
+   "es": "Los sábados voy al barbero."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_designer_grafico",
+  "term": "designer grafico",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "designer grafici",
+  "en": "graphic designer",
+  "ru": "графический дизайнер",
+  "es": "diseñador gráfico",
+  "example": {
+   "it": "Cerco lavoro come designer grafico.",
+   "en": "I'm looking for work as a graphic designer.",
+   "ru": "Я ищу работу графического дизайнера.",
+   "es": "Busco trabajo de diseñador gráfico."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_chef",
+  "term": "chef",
+  "pos": "noun",
+  "article": "lo",
+  "gender": "m",
+  "plural": "chef",
+  "en": "chef",
+  "ru": "шеф-повар",
+  "es": "chef, jefe de cocina",
+  "example": {
+   "it": "Lo chef prepara un piatto speciale.",
+   "en": "The chef prepares a special dish.",
+   "ru": "Шеф-повар готовит особое блюдо.",
+   "es": "El chef prepara un plato especial."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_porta_pizze",
+  "term": "porta-pizze",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "porta-pizze",
+  "en": "pizza delivery person",
+  "ru": "доставщик пиццы",
+  "es": "repartidor de pizzas",
+  "example": {
+   "it": "Il porta-pizze arriva in motorino.",
+   "en": "The pizza delivery person arrives on a scooter.",
+   "ru": "Доставщик пиццы приезжает на скутере.",
+   "es": "El repartidor de pizzas llega en moto."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": "informal and invariable; also written portapizze, which can also mean a pizza box; doubt: fattorino delle pizze is the more common term"
+ },
+ {
+  "id": "w_babysitter",
+  "term": "babysitter",
+  "pos": "noun",
+  "article": "il/la",
+  "gender": "mf",
+  "plural": "babysitter",
+  "en": "babysitter",
+  "ru": "няня",
+  "es": "niñera, canguro",
+  "example": {
+   "it": "La babysitter gioca con i bambini.",
+   "en": "The babysitter plays with the children.",
+   "ru": "Няня играет с детьми.",
+   "es": "La niñera juega con los niños."
+  },
+  "category": "work_professions",
+  "flashcard": false,
+  "note": "duplicate of w_baby_sitter"
+ },
+ {
+  "id": "w_promoter",
+  "term": "promoter",
+  "pos": "noun",
+  "article": "il/la",
+  "gender": "mf",
+  "plural": "promoter",
+  "en": "promoter (promotional staff)",
+  "ru": "промоутер",
+  "es": "promotor",
+  "example": {
+   "it": "Il promoter distribuisce volantini in piazza.",
+   "en": "The promoter hands out flyers in the square.",
+   "ru": "Промоутер раздаёт листовки на площади.",
+   "es": "El promotor reparte folletos en la plaza."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": "English loanword used in Italian; invariable"
+ },
+ {
+  "id": "w_lavoro_dufficio",
+  "term": "lavoro d'ufficio",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "lavori d'ufficio",
+  "en": "office job, office work",
+  "ru": "офисная работа",
+  "es": "trabajo de oficina",
+  "example": {
+   "it": "Non mi piace il lavoro d'ufficio.",
+   "en": "I don't like office work.",
+   "ru": "Мне не нравится офисная работа.",
+   "es": "No me gusta el trabajo de oficina."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_lavoro_manuale",
+  "term": "lavoro manuale",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "lavori manuali",
+  "en": "manual job, manual work",
+  "ru": "физический труд, ручная работа",
+  "es": "trabajo manual",
+  "example": {
+   "it": "Il falegname fa un lavoro manuale.",
+   "en": "The carpenter does manual work.",
+   "ru": "Столяр занимается ручным трудом.",
+   "es": "El carpintero hace un trabajo manual."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_settore",
+  "term": "settore",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "settori",
+  "en": "sector, field",
+  "ru": "сфера, отрасль",
+  "es": "sector",
+  "example": {
+   "it": "Lavoro nel settore informatico.",
+   "en": "I work in the IT sector.",
+   "ru": "Я работаю в сфере ИТ.",
+   "es": "Trabajo en el sector informático."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_classifica",
+  "term": "classifica",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "classifiche",
+  "en": "ranking, league table, chart",
+  "ru": "рейтинг, турнирная таблица",
+  "es": "clasificación, ranking",
+  "example": {
+   "it": "La mia squadra è prima in classifica.",
+   "en": "My team is top of the table.",
+   "ru": "Моя команда на первом месте в таблице.",
+   "es": "Mi equipo es primero en la clasificación."
+  },
+  "category": "other",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_gara",
+  "term": "gara",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "gare",
+  "en": "race, competition",
+  "ru": "соревнование, гонка",
+  "es": "carrera, competición",
+  "example": {
+   "it": "Domenica c'è una gara di corsa.",
+   "en": "On Sunday there's a running race.",
+   "ru": "В воскресенье соревнование по бегу.",
+   "es": "El domingo hay una carrera."
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_re",
+  "term": "re",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "re",
+  "en": "king",
+  "ru": "король",
+  "es": "rey",
+  "example": {
+   "it": "Il re vive in un grande castello.",
+   "en": "The king lives in a big castle.",
+   "ru": "Король живёт в большом замке.",
+   "es": "El rey vive en un gran castillo."
+  },
+  "category": "people",
+  "flashcard": true,
+  "note": "invariable: i re"
+ },
+ {
+  "id": "w_part_time",
+  "term": "part-time",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "part-time",
+  "ru": "на неполный рабочий день",
+  "es": "a tiempo parcial",
+  "example": {
+   "it": "Cerco un lavoro part-time.",
+   "en": "I'm looking for a part-time job.",
+   "ru": "Я ищу работу на неполный день.",
+   "es": "Busco un trabajo a tiempo parcial."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": "English loanword; invariable"
+ },
+ {
+  "id": "w_laureato_adje",
+  "term": "laureato",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "graduated, with a degree",
+  "ru": "с высшим образованием",
+  "es": "licenciado, graduado",
+  "example": {
+   "it": "Mia sorella è laureata in medicina.",
+   "en": "My sister has a degree in medicine.",
+   "ru": "Моя сестра окончила медицинский факультет.",
+   "es": "Mi hermana es licenciada en medicina."
+  },
+  "category": "school_classroom",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_ambito",
+  "term": "ambito",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "sought-after, coveted",
+  "ru": "желанный, престижный",
+  "es": "codiciado, deseado",
+  "example": {
+   "it": "È un lavoro molto ambito.",
+   "en": "It's a very sought-after job.",
+   "ru": "Это очень престижная работа.",
+   "es": "Es un trabajo muy codiciado."
+  },
+  "category": "adjectives_general",
+  "flashcard": true,
+  "note": "also a noun: l'ambito = field, area"
+ },
+ {
+  "id": "w_pagato",
+  "term": "pagato",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "paid",
+  "ru": "оплачиваемый",
+  "es": "pagado",
+  "example": {
+   "it": "È un lavoro ben pagato.",
+   "en": "It's a well-paid job.",
+   "ru": "Это хорошо оплачиваемая работа.",
+   "es": "Es un trabajo bien pagado."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_richiesto",
+  "term": "richiesto",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "in demand, requested",
+  "ru": "востребованный",
+  "es": "solicitado, demandado",
+  "example": {
+   "it": "Gli informatici sono molto richiesti.",
+   "en": "IT specialists are in high demand.",
+   "ru": "Айтишники очень востребованы.",
+   "es": "Los informáticos están muy solicitados."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_cominciare_a_lavorare_verb",
+  "term": "cominciare a lavorare",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to start working",
+  "ru": "начинать работать",
+  "es": "empezar a trabajar",
+  "example": {
+   "it": "Comincio a lavorare alle otto.",
+   "en": "I start working at eight.",
+   "ru": "Я начинаю работать в восемь.",
+   "es": "Empiezo a trabajar a las ocho."
+  },
+  "category": "daily_routine",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_guadagnare",
+  "term": "guadagnare",
+  "pos": "verb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to earn",
+  "ru": "зарабатывать",
+  "es": "ganar (dinero)",
+  "example": {
+   "it": "Quanto guadagni al mese?",
+   "en": "How much do you earn a month?",
+   "ru": "Сколько ты зарабатываешь в месяц?",
+   "es": "¿Cuánto ganas al mes?"
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_laureato_noun",
+  "term": "laureato",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "laureati",
+  "en": "graduate",
+  "ru": "выпускник вуза",
+  "es": "licenciado, graduado",
+  "example": {
+   "it": "Molti laureati cercano lavoro all'estero.",
+   "en": "Many graduates look for work abroad.",
+   "ru": "Многие выпускники вузов ищут работу за границей.",
+   "es": "Muchos licenciados buscan trabajo en el extranjero."
+  },
+  "category": "school_classroom",
+  "flashcard": true,
+  "note": "feminine: la laureata"
+ },
+ {
+  "id": "w_sito",
+  "term": "sito",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "siti",
+  "en": "website, site",
+  "ru": "сайт",
+  "es": "sitio web, página web",
+  "example": {
+   "it": "Guardo gli orari sul sito del museo.",
+   "en": "I check the opening hours on the museum website.",
+   "ru": "Я смотрю часы работы на сайте музея.",
+   "es": "Miro los horarios en la web del museo."
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_album",
+  "term": "album",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "m",
+  "plural": "album",
+  "en": "album",
+  "ru": "альбом",
+  "es": "álbum",
+  "example": {
+   "it": "Il nuovo album di questa band è bellissimo.",
+   "en": "This band's new album is beautiful.",
+   "ru": "Новый альбом этой группы прекрасен.",
+   "es": "El nuevo álbum de esta banda es precioso."
+  },
+  "category": "hobbies_free_time",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_abitudine",
+  "term": "abitudine",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "f",
+  "plural": "abitudini",
+  "en": "habit",
+  "ru": "привычка",
+  "es": "costumbre, hábito",
+  "example": {
+   "it": "Ho l'abitudine di bere un caffè la mattina.",
+   "en": "I'm in the habit of having a coffee in the morning.",
+   "ru": "У меня привычка пить кофе по утрам.",
+   "es": "Tengo la costumbre de tomar un café por la mañana."
+  },
+  "category": "daily_routine",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_giornata_tipo",
+  "term": "giornata tipo",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "giornate tipo",
+  "en": "typical day",
+  "ru": "обычный день",
+  "es": "día típico, jornada típica",
+  "example": {
+   "it": "Ecco la mia giornata tipo.",
+   "en": "Here's my typical day.",
+   "ru": "Вот мой обычный день.",
+   "es": "Este es mi día típico."
+  },
+  "category": "daily_routine",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_carnevale",
+  "term": "carnevale",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "carnevali",
+  "en": "carnival",
+  "ru": "карнавал",
+  "es": "carnaval",
+  "example": {
+   "it": "A carnevale i bambini si mascherano.",
+   "en": "At carnival children dress up in costumes.",
+   "ru": "На карнавал дети наряжаются в костюмы.",
+   "es": "En carnaval los niños se disfrazan."
+  },
+  "category": "celebrations",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_carne_di_maiale",
+  "term": "carne di maiale",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": null,
+  "en": "pork",
+  "ru": "свинина",
+  "es": "carne de cerdo",
+  "example": {
+   "it": "Non mangio carne di maiale.",
+   "en": "I don't eat pork.",
+   "ru": "Я не ем свинину.",
+   "es": "No como carne de cerdo."
+  },
+  "category": "food",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_una_volta_allanno",
+  "term": "una volta all'anno",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "once a year",
+  "ru": "раз в год",
+  "es": "una vez al año",
+  "example": {
+   "it": "Vado dal dentista una volta all'anno.",
+   "en": "I go to the dentist once a year.",
+   "ru": "Я хожу к стоматологу раз в год.",
+   "es": "Voy al dentista una vez al año."
+  },
+  "category": "time_calendar",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_veramente",
+  "term": "veramente",
+  "pos": "adverb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "really, actually",
+  "ru": "действительно, на самом деле",
+  "es": "de verdad, realmente",
+  "example": {
+   "it": "Questo gelato è veramente buono.",
+   "en": "This ice cream is really good.",
+   "ru": "Это мороженое действительно вкусное.",
+   "es": "Este helado está realmente bueno."
+  },
+  "category": "grammar_words",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_naturalmente",
+  "term": "naturalmente",
+  "pos": "adverb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "naturally, of course",
+  "ru": "естественно, конечно",
+  "es": "naturalmente, por supuesto",
+  "example": {
+   "it": "Naturalmente vieni anche tu!",
+   "en": "Of course you're coming too!",
+   "ru": "Конечно, ты тоже идёшь!",
+   "es": "¡Por supuesto que vienes tú también!"
+  },
+  "category": "grammar_words",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_avere_intenzione_di_verb",
+  "term": "avere intenzione di",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to intend to, plan to",
+  "ru": "собираться, намереваться",
+  "es": "tener la intención de",
+  "example": {
+   "it": "Ho intenzione di studiare a Roma.",
+   "en": "I intend to study in Rome.",
+   "ru": "Я собираюсь учиться в Риме.",
+   "es": "Tengo la intención de estudiar en Roma."
+  },
+  "category": "verbs_general",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_avere_voglia_di_verb",
+  "term": "avere voglia di",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to feel like (doing something)",
+  "ru": "хотеться (кому-то), иметь желание",
+  "es": "tener ganas de",
+  "example": {
+   "it": "Ho voglia di una pizza.",
+   "en": "I feel like a pizza.",
+   "ru": "Мне хочется пиццы.",
+   "es": "Tengo ganas de una pizza."
+  },
+  "category": "verbs_general",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_andare_a_mangiare_fuori",
+  "term": "andare a mangiare fuori",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to eat out",
+  "ru": "ходить в ресторан, есть вне дома",
+  "es": "salir a comer fuera",
+  "example": {
+   "it": "Il venerdì andiamo a mangiare fuori.",
+   "en": "On Fridays we eat out.",
+   "ru": "По пятницам мы ходим в ресторан.",
+   "es": "Los viernes salimos a comer fuera."
+  },
+  "category": "restaurant",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_cercare_lavoro",
+  "term": "cercare lavoro",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to look for a job",
+  "ru": "искать работу",
+  "es": "buscar trabajo",
+  "example": {
+   "it": "Mio fratello cerca lavoro da sei mesi.",
+   "en": "My brother has been looking for a job for six months.",
+   "ru": "Мой брат ищет работу уже полгода.",
+   "es": "Mi hermano busca trabajo desde hace seis meses."
+  },
+  "category": "work_professions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_gettare",
+  "term": "gettare",
+  "pos": "verb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to throw, throw away",
+  "ru": "бросать, выбрасывать",
+  "es": "tirar, echar",
+  "example": {
+   "it": "Non gettare la carta per terra!",
+   "en": "Don't throw paper on the ground!",
+   "ru": "Не бросай бумагу на землю!",
+   "es": "¡No tires papel al suelo!"
+  },
+  "category": "verbs_general",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_ferragosto",
+  "term": "Ferragosto",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": null,
+  "en": "Ferragosto (15 August holiday)",
+  "ru": "Феррагосто (праздник 15 августа)",
+  "es": "Ferragosto (fiesta del 15 de agosto)",
+  "example": {
+   "it": "A Ferragosto le città sono vuote.",
+   "en": "At Ferragosto the cities are empty.",
+   "ru": "На Феррагосто города пустеют.",
+   "es": "En Ferragosto las ciudades están vacías."
+  },
+  "category": "celebrations",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_capodanno",
+  "term": "Capodanno",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": null,
+  "en": "New Year's Day, New Year's Eve",
+  "ru": "Новый год",
+  "es": "Año Nuevo, Nochevieja",
+  "example": {
+   "it": "Dove festeggi Capodanno?",
+   "en": "Where are you celebrating New Year?",
+   "ru": "Где ты встречаешь Новый год?",
+   "es": "¿Dónde celebras el Año Nuevo?"
+  },
+  "category": "celebrations",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_giorno_dellindipendenza",
+  "term": "Giorno dell'Indipendenza",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": null,
+  "en": "Independence Day",
+  "ru": "День независимости",
+  "es": "Día de la Independencia",
+  "example": {
+   "it": "Il Giorno dell'Indipendenza americano è il 4 luglio.",
+   "en": "American Independence Day is on 4 July.",
+   "ru": "День независимости США — 4 июля.",
+   "es": "El Día de la Independencia de EE. UU. es el 4 de julio."
+  },
+  "category": "celebrations",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_giorno_del_ringraziamento",
+  "term": "Giorno del Ringraziamento",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": null,
+  "en": "Thanksgiving",
+  "ru": "День благодарения",
+  "es": "Día de Acción de Gracias",
+  "example": {
+   "it": "Il Giorno del Ringraziamento mangiamo il tacchino.",
+   "en": "On Thanksgiving we eat turkey.",
+   "ru": "В День благодарения мы едим индейку.",
+   "es": "El Día de Acción de Gracias comemos pavo."
+  },
+  "category": "celebrations",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_presepe",
+  "term": "presepe",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "presepi",
+  "en": "nativity scene",
+  "ru": "рождественский вертеп",
+  "es": "belén, pesebre",
+  "example": {
+   "it": "A dicembre facciamo il presepe in casa.",
+   "en": "In December we set up the nativity scene at home.",
+   "ru": "В декабре мы устраиваем дома вертеп.",
+   "es": "En diciembre ponemos el belén en casa."
+  },
+  "category": "celebrations",
+  "flashcard": true,
+  "note": "also presepio"
+ },
+ {
+  "id": "w_settimana_bianca",
+  "term": "settimana bianca",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "settimane bianche",
+  "en": "skiing holiday, ski week",
+  "ru": "горнолыжный отпуск",
+  "es": "semana de esquí, vacaciones en la nieve",
+  "example": {
+   "it": "A febbraio facciamo la settimana bianca.",
+   "en": "In February we go on a skiing holiday.",
+   "ru": "В феврале мы едем на неделю кататься на лыжах.",
+   "es": "En febrero hacemos una semana de esquí."
+  },
+  "category": "travel_holidays",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_camera_doppia",
+  "term": "camera doppia",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "camere doppie",
+  "en": "double room, twin room",
+  "ru": "двухместный номер",
+  "es": "habitación doble",
+  "example": {
+   "it": "Vorrei una camera doppia per due notti.",
+   "en": "I'd like a twin room for two nights.",
+   "ru": "Я бы хотел двухместный номер на две ночи.",
+   "es": "Quisiera una habitación doble para dos noches."
+  },
+  "category": "travel_holidays",
+  "flashcard": true,
+  "note": "the course uses it for a room with two separate beds"
+ },
+ {
+  "id": "w_camera_matrimoniale",
+  "term": "camera matrimoniale",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "camere matrimoniali",
+  "en": "double room (one double bed)",
+  "ru": "номер с двуспальной кроватью",
+  "es": "habitación de matrimonio",
+  "example": {
+   "it": "Avete una camera matrimoniale libera?",
+   "en": "Do you have a double room available?",
+   "ru": "У вас есть свободный номер с двуспальной кроватью?",
+   "es": "¿Tienen una habitación de matrimonio libre?"
+  },
+  "category": "travel_holidays",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_camera_singola",
+  "term": "camera singola",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "camere singole",
+  "en": "single room",
+  "ru": "одноместный номер",
+  "es": "habitación individual",
+  "example": {
+   "it": "La camera singola costa sessanta euro.",
+   "en": "The single room costs sixty euros.",
+   "ru": "Одноместный номер стоит шестьдесят евро.",
+   "es": "La habitación individual cuesta sesenta euros."
+  },
+  "category": "travel_holidays",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_neve",
+  "term": "neve",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": null,
+  "en": "snow",
+  "ru": "снег",
+  "es": "nieve",
+  "example": {
+   "it": "I bambini giocano sulla neve.",
+   "en": "The children are playing in the snow.",
+   "ru": "Дети играют в снегу.",
+   "es": "Los niños juegan en la nieve."
+  },
+  "category": "weather_seasons",
+  "flashcard": true,
+  "note": "plural set to null (nevi is rare)"
+ },
+ {
+  "id": "w_estero",
+  "term": "estero",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "m",
+  "plural": null,
+  "en": "abroad (all'estero)",
+  "ru": "заграница (all'estero = за границей)",
+  "es": "el extranjero",
+  "example": {
+   "it": "Quest'estate vado all'estero.",
+   "en": "This summer I'm going abroad.",
+   "ru": "Этим летом я еду за границу.",
+   "es": "Este verano me voy al extranjero."
+  },
+  "category": "travel_holidays",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_costo",
+  "term": "costo",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "costi",
+  "en": "cost",
+  "ru": "стоимость",
+  "es": "coste, costo",
+  "example": {
+   "it": "Il costo del viaggio è alto.",
+   "en": "The cost of the trip is high.",
+   "ru": "Стоимость поездки высокая.",
+   "es": "El costo del viaje es alto."
+  },
+  "category": "shopping_clothes",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_prezzo",
+  "term": "prezzo",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "prezzi",
+  "en": "price",
+  "ru": "цена",
+  "es": "precio",
+  "example": {
+   "it": "Qual è il prezzo di questa borsa?",
+   "en": "What's the price of this bag?",
+   "ru": "Какая цена у этой сумки?",
+   "es": "¿Cuál es el precio de este bolso?"
+  },
+  "category": "shopping_clothes",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_destinazione",
+  "term": "destinazione",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "destinazioni",
+  "en": "destination",
+  "ru": "место назначения",
+  "es": "destino",
+  "example": {
+   "it": "Qual è la tua destinazione preferita?",
+   "en": "What's your favourite destination?",
+   "ru": "Какое твоё любимое место для путешествий?",
+   "es": "¿Cuál es tu destino favorito?"
+  },
+  "category": "travel_holidays",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_offerta",
+  "term": "offerta",
+  "pos": "noun",
+  "article": "l'",
+  "gender": "f",
+  "plural": "offerte",
+  "en": "offer, deal",
+  "ru": "предложение, акция",
+  "es": "oferta",
+  "example": {
+   "it": "Questa settimana c'è un'offerta speciale.",
+   "en": "This week there's a special offer.",
+   "ru": "На этой неделе действует специальное предложение.",
+   "es": "Esta semana hay una oferta especial."
+  },
+  "category": "shopping_clothes",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_localita_sciistica",
+  "term": "località sciistica",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "località sciistiche",
+  "en": "ski resort",
+  "ru": "горнолыжный курорт",
+  "es": "estación de esquí",
+  "example": {
+   "it": "Cortina è una famosa località sciistica.",
+   "en": "Cortina is a famous ski resort.",
+   "ru": "Кортина — известный горнолыжный курорт.",
+   "es": "Cortina es una famosa estación de esquí."
+  },
+  "category": "travel_holidays",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_localita_balneare",
+  "term": "località balneare",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "località balneari",
+  "en": "seaside resort",
+  "ru": "морской курорт",
+  "es": "balneario, localidad costera",
+  "example": {
+   "it": "Rimini è una località balneare molto famosa.",
+   "en": "Rimini is a very famous seaside resort.",
+   "ru": "Римини — очень известный морской курорт.",
+   "es": "Rímini es un balneario muy famoso."
+  },
+  "category": "travel_holidays",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_frittella_di_ricotta",
+  "term": "frittella di ricotta",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "frittelle di ricotta",
+  "en": "ricotta fritter",
+  "ru": "оладья с рикоттой",
+  "es": "buñuelo de ricota",
+  "example": {
+   "it": "A carnevale mangiamo le frittelle di ricotta.",
+   "en": "At carnival we eat ricotta fritters.",
+   "ru": "На карнавал мы едим оладьи с рикоттой.",
+   "es": "En carnaval comemos buñuelos de ricota."
+  },
+  "category": "food",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_fiocchi_di_latte",
+  "term": "fiocchi di latte",
+  "pos": "noun",
+  "article": "i",
+  "gender": "m",
+  "plural": "fiocchi di latte",
+  "en": "cottage cheese",
+  "ru": "зернистый творог",
+  "es": "requesón, queso cottage",
+  "example": {
+   "it": "A colazione mangio yogurt e fiocchi di latte.",
+   "en": "For breakfast I eat yogurt and cottage cheese.",
+   "ru": "На завтрак я ем йогурт и зернистый творог.",
+   "es": "En el desayuno como yogur y requesón."
+  },
+  "category": "food",
+  "flashcard": true,
+  "note": "plural-only in this sense"
+ },
+ {
+  "id": "w_in_contanti_adve",
+  "term": "in contanti",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "in cash",
+  "ru": "наличными",
+  "es": "en efectivo",
+  "example": {
+   "it": "Pago in contanti.",
+   "en": "I'm paying in cash.",
+   "ru": "Я плачу наличными.",
+   "es": "Pago en efectivo."
+  },
+  "category": "shopping_clothes",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_con_carta_adve",
+  "term": "con carta",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "by card",
+  "ru": "картой",
+  "es": "con tarjeta",
+  "example": {
+   "it": "Posso pagare con carta?",
+   "en": "Can I pay by card?",
+   "ru": "Можно заплатить картой?",
+   "es": "¿Puedo pagar con tarjeta?"
+  },
+  "category": "shopping_clothes",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_a_persona",
+  "term": "a persona",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "per person",
+  "ru": "с человека, на человека",
+  "es": "por persona",
+  "example": {
+   "it": "La cena costa trenta euro a persona.",
+   "en": "Dinner costs thirty euros per person.",
+   "ru": "Ужин стоит тридцать евро с человека.",
+   "es": "La cena cuesta treinta euros por persona."
+  },
+  "category": "shopping_clothes",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_in_tutto",
+  "term": "in tutto",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "in total, altogether",
+  "ru": "всего, итого",
+  "es": "en total",
+  "example": {
+   "it": "Quanto costa in tutto?",
+   "en": "How much is it altogether?",
+   "ru": "Сколько всего это стоит?",
+   "es": "¿Cuánto cuesta en total?"
+  },
+  "category": "shopping_clothes",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_bisogna_verb",
+  "term": "bisogna",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "it is necessary, one must",
+  "ru": "нужно, надо",
+  "es": "hay que",
+  "example": {
+   "it": "Bisogna prenotare in anticipo.",
+   "en": "You need to book in advance.",
+   "ru": "Нужно бронировать заранее.",
+   "es": "Hay que reservar con antelación."
+  },
+  "category": "verbs_general",
+  "flashcard": true,
+  "note": "impersonal form of bisognare; kept as the form learners use"
+ },
+ {
+  "id": "w_fare_per",
+  "term": "fare per",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to suit, be right for",
+  "ru": "подходить (кому-то)",
+  "es": "ser para (alguien), convenir",
+  "example": {
+   "it": "Questa vacanza non fa per me.",
+   "en": "This holiday isn't right for me.",
+   "ru": "Этот отпуск мне не подходит.",
+   "es": "Estas vacaciones no son para mí."
+  },
+  "category": "verbs_general",
+  "flashcard": true,
+  "note": "used as fare per + person: fa per te"
+ },
+ {
+  "id": "w_andarci",
+  "term": "andarci",
+  "pos": "verb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to go there",
+  "ru": "ходить туда, ехать туда",
+  "es": "ir allí",
+  "example": {
+   "it": "Roma è bellissima, ci vado ogni anno.",
+   "en": "Rome is beautiful, I go there every year.",
+   "ru": "Рим прекрасен, я езжу туда каждый год.",
+   "es": "Roma es preciosa, voy allí cada año."
+  },
+  "category": "verbs_general",
+  "flashcard": true,
+  "note": "andare + ci: ci vado"
+ },
+ {
+  "id": "w_costare",
+  "term": "costare",
+  "pos": "verb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to cost",
+  "ru": "стоить",
+  "es": "costar",
+  "example": {
+   "it": "Quanto costa questo vestito?",
+   "en": "How much does this dress cost?",
+   "ru": "Сколько стоит это платье?",
+   "es": "¿Cuánto cuesta este vestido?"
+  },
+  "category": "shopping_clothes",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_prenotare",
+  "term": "prenotare",
+  "pos": "verb",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to book, reserve",
+  "ru": "бронировать, заказывать",
+  "es": "reservar",
+  "example": {
+   "it": "Voglio prenotare un tavolo per due.",
+   "en": "I want to book a table for two.",
+   "ru": "Я хочу забронировать столик на двоих.",
+   "es": "Quiero reservar una mesa para dos."
+  },
+  "category": "travel_holidays",
+  "flashcard": true,
+  "note": ""
+ }
+]

@@ -1,7 +1,10 @@
 {
   "_about": "Known source-file quirks used by make_deck_list.py and find_gaps.py. Paths are relative to the repo root. Edit this file when you find a new quirk; never rename the PDFs to work around one.",
   "exclude": {
-    "IT/A1 Online L1-2.pdf": "Byte-identical copy of the L2-3 deck (same md5 as 'IT/A1 Online L2-3 copy.pdf'). The real L1-2 deck is missing; lesson A1-L1-2 keeps its older content until a real deck is dropped into process/."
+    "IT/A1 Online L1-2.pdf": "Byte-identical copy of the L2-3 deck (same md5 as 'IT/A1 Online L2-3 copy.pdf'). The real L1-2 deck is missing."
+  },
+  "retired_lessons": {
+    "A1-L1-2": "Retired in index v8: its old content came from the mislabeled L1-2 PDF, which is really the L2-3 deck, so it duplicated A1-L2-3. Drop the real L1-2 deck into process/ to bring the lesson back."
   },
   "place_before": {
     "L4-4b": "L4-4"

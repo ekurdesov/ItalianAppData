@@ -1,0 +1,3420 @@
+{
+  "lesson_info": {
+    "id": "A1-L6-4",
+    "title": "Il colloquio",
+    "level": "A1",
+    "unit": 6,
+    "session": 4,
+    "unit_title": {
+      "it": "Il colloquio",
+      "en": "The job interview",
+      "ru": "Собеседование",
+      "es": "La entrevista de trabajo"
+    },
+    "objectives": {
+      "it": [
+        "Ripasso: l'orario di lavoro",
+        "Comprensione orale: C'è un problema",
+        "Grammatica: ci avverbiale (ci di luogo)",
+        "Attività comunicativa: giorni, mesi, stagioni"
+      ],
+      "en": [
+        "Review: working hours",
+        "Listening: \"C'è un problema\"",
+        "Grammar: adverbial ci (ci meaning \"there\")",
+        "Speaking activity: days, months, seasons"
+      ],
+      "ru": [
+        "Повторение: рабочее время",
+        "Аудирование: «C'è un problema»",
+        "Грамматика: наречие ci («там, туда»)",
+        "Коммуникативное задание: дни, месяцы, времена года"
+      ],
+      "es": [
+        "Repaso: el horario de trabajo",
+        "Comprensión auditiva: «C'è un problema»",
+        "Gramática: ci adverbial (ci de lugar)",
+        "Actividad comunicativa: días, meses, estaciones"
+      ]
+    },
+    "order": 46,
+    "source": {
+      "deck": "L6-4",
+      "note": null
+    }
+  },
+  "language_rules": [
+    {
+      "id": "A1-L6-4-R01",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Time prepositions for working hours",
+        "ru": "Предлоги времени: часы работы",
+        "es": "Preposiciones de tiempo para el horario"
+      },
+      "description": {
+        "en": "Use a / alle for an exact time, da / dalle for the starting point and fino a / fino alle for the end. A span is da ... a ...: dalle 9 alle 13, dal lunedì al venerdì. With clock times the preposition joins the article (alle due, all'una), but mezzogiorno and mezzanotte take no article. Il lunedì with the article means \"every Monday\".",
+        "ru": "Для точного времени используйте a / alle, для начала — da / dalle, для конца — fino a / fino alle. Промежуток передаётся конструкцией da ... a ...: dalle 9 alle 13, dal lunedì al venerdì. С часами предлог сливается с артиклем (alle due, all'una), а mezzogiorno и mezzanotte употребляются без артикля. Il lunedì с артиклем значит «по понедельникам».",
+        "es": "Usa a / alle para una hora exacta, da / dalle para el punto de partida y fino a / fino alle para el final. Un intervalo se expresa con da ... a ...: dalle 9 alle 13, dal lunedì al venerdì. Con las horas, la preposición se une al artículo (alle due, all'una), pero mezzogiorno y mezzanotte van sin artículo. Il lunedì, con artículo, significa «todos los lunes»."
+      },
+      "table": {
+        "headers": [
+          "",
+          "esempio"
+        ],
+        "rows": [
+          [
+            "a / alle / all' (ora esatta)",
+            "Comincio alle nove. Pranzo all'una."
+          ],
+          [
+            "da / dalle / dall' (inizio)",
+            "Il medico riceve dalle 15."
+          ],
+          [
+            "fino a / fino alle (fine)",
+            "Resto in ufficio fino alle 18."
+          ],
+          [
+            "da ... a ... (intervallo)",
+            "dalle 9 alle 13; dal lunedì al venerdì"
+          ],
+          [
+            "il + giorno (abitudine)",
+            "Il sabato non lavoro."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Il dentista lavora dalle 9 alle 13.",
+          "en": "The dentist works from 9 to 1.",
+          "ru": "Стоматолог работает с 9 до 13.",
+          "es": "El dentista trabaja de 9 a 13."
+        },
+        {
+          "it": "Lo studio è aperto dal lunedì al venerdì.",
+          "en": "The office is open from Monday to Friday.",
+          "ru": "Контора открыта с понедельника по пятницу.",
+          "es": "La oficina está abierta de lunes a viernes."
+        },
+        {
+          "it": "La pausa pranzo è da mezzogiorno all'una.",
+          "en": "The lunch break is from noon to one.",
+          "ru": "Обеденный перерыв — с полудня до часу.",
+          "es": "La pausa para comer es de las doce a la una."
+        },
+        {
+          "it": "Il venerdì resto in ufficio fino alle 17.",
+          "en": "On Fridays I stay at the office until 5 pm.",
+          "ru": "По пятницам я сижу в офисе до 17:00.",
+          "es": "Los viernes me quedo en la oficina hasta las 17."
+        },
+        {
+          "it": "Mio padre lavora dalla mattina alla sera.",
+          "en": "My father works from morning till night.",
+          "ru": "Мой отец работает с утра до вечера.",
+          "es": "Mi padre trabaja de la mañana a la noche."
+        }
+      ]
+    },
+    {
+      "id": "A1-L6-4-R02",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Ci = \"there\"",
+        "ru": "Ci = «там, туда»",
+        "es": "Ci = «allí, ahí»"
+      },
+      "description": {
+        "en": "Ci replaces a place that has already been mentioned (in Italia, in palestra, al cinema, dal dottore), so you don't repeat it. It goes right before the conjugated verb. In a negative sentence it comes after non: Non ci vado.",
+        "ru": "Ci заменяет уже упомянутое место (in Italia, in palestra, al cinema, dal dottore), чтобы не повторять его. Ci ставится прямо перед спрягаемым глаголом. В отрицании оно стоит после non: Non ci vado.",
+        "es": "Ci sustituye un lugar ya mencionado (in Italia, in palestra, al cinema, dal dottore) para no repetirlo. Se coloca justo antes del verbo conjugado. En una frase negativa va después de non: Non ci vado."
+      },
+      "table": {
+        "headers": [
+          "con il luogo",
+          "con ci"
+        ],
+        "rows": [
+          [
+            "Vado in palestra il martedì.",
+            "Ci vado il martedì."
+          ],
+          [
+            "Vai al cinema stasera?",
+            "Ci vai stasera?"
+          ],
+          [
+            "Non vado dal dottore oggi.",
+            "Non ci vado oggi."
+          ],
+          [
+            "Andiamo al mare ad agosto.",
+            "Ci andiamo ad agosto."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "– Quando vai in piscina? – Ci vado giovedì alle 18.",
+          "en": "– When do you go to the pool? – I go (there) on Thursday at 6 pm.",
+          "ru": "– Когда ты ходишь в бассейн? – Я хожу туда в четверг в 18:00.",
+          "es": "– ¿Cuándo vas a la piscina? – Voy el jueves a las 18."
+        },
+        {
+          "it": "– Vieni alla festa? – Sì, ci vengo volentieri!",
+          "en": "– Are you coming to the party? – Yes, I'd love to come!",
+          "ru": "– Придёшь на праздник? – Да, с удовольствием приду!",
+          "es": "– ¿Vienes a la fiesta? – ¡Sí, voy con mucho gusto!"
+        },
+        {
+          "it": "Abito a Bologna e ci lavoro.",
+          "en": "I live in Bologna and I work there.",
+          "ru": "Я живу в Болонье и там же работаю.",
+          "es": "Vivo en Bolonia y trabajo allí."
+        },
+        {
+          "it": "Al cinema non ci vado mai.",
+          "en": "I never go to the cinema.",
+          "ru": "В кино я никогда не хожу.",
+          "es": "Al cine no voy nunca."
+        },
+        {
+          "it": "– Il direttore va spesso a Milano? – Sì, ci va ogni mese.",
+          "en": "– Does the director often go to Milan? – Yes, he goes there every month.",
+          "ru": "– Директор часто ездит в Милан? – Да, ездит туда каждый месяц.",
+          "es": "– ¿El director va a menudo a Milán? – Sí, va allí cada mes."
+        }
+      ]
+    },
+    {
+      "id": "A1-L6-4-R03",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Ci with potere, dovere, volere",
+        "ru": "Ci с модальными глаголами",
+        "es": "Ci con los verbos modales"
+      },
+      "description": {
+        "en": "With potere, dovere or volere + infinitive, ci has two correct positions: before the modal verb (Non ci posso andare) or joined to the end of the infinitive, which drops its final -e (Non posso andarci). The meaning is the same.",
+        "ru": "С глаголами potere, dovere, volere + инфинитив у ci два правильных места: перед модальным глаголом (Non ci posso andare) или в конце инфинитива, который теряет конечное -e (Non posso andarci). Смысл одинаковый.",
+        "es": "Con potere, dovere o volere + infinitivo, ci tiene dos posiciones correctas: antes del verbo modal (Non ci posso andare) o unido al final del infinitivo, que pierde la -e final (Non posso andarci). El significado es el mismo."
+      },
+      "table": {
+        "headers": [
+          "ci + modale + infinito",
+          "modale + infinito + ci"
+        ],
+        "rows": [
+          [
+            "Non ci posso andare.",
+            "Non posso andarci."
+          ],
+          [
+            "Ci devo tornare domani.",
+            "Devo tornarci domani."
+          ],
+          [
+            "Ci vuoi venire?",
+            "Vuoi venirci?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Stasera non ci posso venire, mi dispiace.",
+          "en": "I can't come tonight, I'm sorry.",
+          "ru": "Сегодня вечером я не смогу туда прийти, извини.",
+          "es": "Esta noche no puedo ir, lo siento."
+        },
+        {
+          "it": "Domani devo andarci presto.",
+          "en": "Tomorrow I have to go there early.",
+          "ru": "Завтра мне нужно пойти туда рано.",
+          "es": "Mañana tengo que ir temprano."
+        },
+        {
+          "it": "Vuoi venirci con noi?",
+          "en": "Do you want to come there with us?",
+          "ru": "Хочешь пойти туда с нами?",
+          "es": "¿Quieres venir con nosotros?"
+        },
+        {
+          "it": "Ci voglio tornare in estate.",
+          "en": "I want to go back there in summer.",
+          "ru": "Я хочу вернуться туда летом.",
+          "es": "Quiero volver allí en verano."
+        }
+      ]
+    },
+    {
+      "id": "A1-L6-4-R04",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "Months and seasons with in, a, ad",
+        "ru": "Месяцы и времена года с in, a, ad",
+        "es": "Meses y estaciones con in, a, ad"
+      },
+      "description": {
+        "en": "Seasons take in: in primavera, in estate, in autunno, in inverno (also d'estate, d'inverno, a primavera). Months take a or in: a maggio or in maggio. Before aprile and agosto, a becomes ad: ad aprile, ad agosto. In Italian, months and seasons are written with a small letter.",
+        "ru": "Времена года употребляются с in: in primavera, in estate, in autunno, in inverno (а также d'estate, d'inverno, a primavera). Месяцы — с a или in: a maggio или in maggio. Перед aprile и agosto предлог a превращается в ad: ad aprile, ad agosto. Месяцы и времена года пишутся со строчной буквы.",
+        "es": "Las estaciones llevan in: in primavera, in estate, in autunno, in inverno (también d'estate, d'inverno, a primavera). Los meses llevan a o in: a maggio o in maggio. Delante de aprile y agosto, a se convierte en ad: ad aprile, ad agosto. En italiano, meses y estaciones se escriben con minúscula."
+      },
+      "table": {
+        "headers": [
+          "stagione",
+          "mesi"
+        ],
+        "rows": [
+          [
+            "la primavera",
+            "marzo, aprile, maggio"
+          ],
+          [
+            "l'estate",
+            "giugno, luglio, agosto"
+          ],
+          [
+            "l'autunno",
+            "settembre, ottobre, novembre"
+          ],
+          [
+            "l'inverno",
+            "dicembre, gennaio, febbraio"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "In inverno metto sempre la sciarpa.",
+          "en": "In winter I always wear a scarf.",
+          "ru": "Зимой я всегда ношу шарф.",
+          "es": "En invierno siempre me pongo la bufanda."
+        },
+        {
+          "it": "Ad agosto vado in spiaggia.",
+          "en": "In August I go to the beach.",
+          "ru": "В августе я хожу на пляж.",
+          "es": "En agosto voy a la playa."
+        },
+        {
+          "it": "A marzo comincia la primavera.",
+          "en": "Spring begins in March.",
+          "ru": "В марте начинается весна.",
+          "es": "En marzo empieza la primavera."
+        },
+        {
+          "it": "In autunno mangiamo le castagne.",
+          "en": "In autumn we eat chestnuts.",
+          "ru": "Осенью мы едим каштаны.",
+          "es": "En otoño comemos castañas."
+        },
+        {
+          "it": "A gennaio nevica spesso in montagna.",
+          "en": "In January it often snows in the mountains.",
+          "ru": "В январе в горах часто идёт снег.",
+          "es": "En enero nieva a menudo en la montaña."
+        }
+      ]
+    },
+    {
+      "id": "A1-L6-4-R05",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Saying the date",
+        "ru": "Как называть дату",
+        "es": "Cómo decir la fecha"
+      },
+      "description": {
+        "en": "A date is il + number + month: il 24 luglio. For the first of the month use the ordinal primo: il primo giugno (written 1º). Before otto and undici the article becomes l': l'8 marzo, l'11 novembre. To ask the date, say Quanti ne abbiamo oggi? or Che giorno è oggi?",
+        "ru": "Дата строится так: il + число + месяц: il 24 luglio. Для первого числа используется порядковое числительное primo: il primo giugno (пишется 1º). Перед otto и undici артикль становится l': l'8 marzo, l'11 novembre. Чтобы спросить число, говорят: Quanti ne abbiamo oggi? или Che giorno è oggi?",
+        "es": "La fecha se forma con il + número + mes: il 24 luglio. Para el día uno se usa el ordinal primo: il primo giugno (se escribe 1º). Delante de otto y undici el artículo se convierte en l': l'8 marzo, l'11 novembre. Para preguntar la fecha se dice Quanti ne abbiamo oggi? o Che giorno è oggi?"
+      },
+      "table": {
+        "headers": [
+          "data",
+          "si legge"
+        ],
+        "rows": [
+          [
+            "1/6",
+            "il primo giugno"
+          ],
+          [
+            "24/7",
+            "il ventiquattro luglio"
+          ],
+          [
+            "8/10",
+            "l'otto ottobre"
+          ],
+          [
+            "11/2",
+            "l'undici febbraio"
+          ],
+          [
+            "25/12",
+            "il venticinque dicembre"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "– Quanti ne abbiamo oggi? – Oggi è il 3 marzo.",
+          "en": "– What's the date today? – Today is the 3rd of March.",
+          "ru": "– Какое сегодня число? – Сегодня 3 марта.",
+          "es": "– ¿A cuántos estamos hoy? – Hoy es 3 de marzo."
+        },
+        {
+          "it": "Il mio compleanno è il primo aprile.",
+          "en": "My birthday is on the 1st of April.",
+          "ru": "Мой день рождения — первого апреля.",
+          "es": "Mi cumpleaños es el 1 de abril."
+        },
+        {
+          "it": "Oggi è l'11 novembre.",
+          "en": "Today is the 11th of November.",
+          "ru": "Сегодня 11 ноября.",
+          "es": "Hoy es 11 de noviembre."
+        },
+        {
+          "it": "Natale è il 25 dicembre.",
+          "en": "Christmas is on the 25th of December.",
+          "ru": "Рождество — 25 декабря.",
+          "es": "Navidad es el 25 de diciembre."
+        }
+      ]
+    },
+    {
+      "id": "A1-L6-4-R06",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Prego, come mai, mi dispiace, arrivederLa",
+        "ru": "Prego, come mai, mi dispiace, arrivederLa",
+        "es": "Prego, come mai, mi dispiace, arrivederLa"
+      },
+      "description": {
+        "en": "Mi dispiace means \"I'm sorry\" when you give bad news or say no. Come mai? asks for a reason with surprise (\"How come?\"). Prego has several uses: \"you're welcome\", \"please, go ahead / come in\" and, as a question, Prego? = \"Pardon?\". ArrivederLa is a very polite goodbye to one person you call Lei.",
+        "ru": "Mi dispiace — «мне жаль, извините», когда сообщают плохую новость или отказываются. Come mai? — вопрос о причине с удивлением («Как так? Почему же?»). У prego несколько значений: «пожалуйста» в ответ на спасибо, «проходите / прошу» и, с вопросительной интонацией, Prego? — «Простите, что вы сказали?». ArrivederLa — очень вежливое прощание с человеком, к которому обращаются на Lei.",
+        "es": "Mi dispiace significa «lo siento» al dar una mala noticia o al decir que no. Come mai? pregunta la causa con sorpresa («¿Y eso?, ¿cómo es que...?»). Prego tiene varios usos: «de nada», «adelante, pase» y, como pregunta, Prego? = «¿Perdón?, ¿cómo dice?». ArrivederLa es una despedida muy cortés para una persona a la que se trata de Lei."
+      },
+      "examples": [
+        {
+          "it": "– Grazie mille! – Prego!",
+          "en": "– Thanks a lot! – You're welcome!",
+          "ru": "– Большое спасибо! – Пожалуйста!",
+          "es": "– ¡Muchas gracias! – ¡De nada!"
+        },
+        {
+          "it": "– Posso entrare? – Prego!",
+          "en": "– May I come in? – Please do!",
+          "ru": "– Можно войти? – Прошу!",
+          "es": "– ¿Puedo pasar? – ¡Adelante!"
+        },
+        {
+          "it": "– Domani non vengo in ufficio. – Come mai?",
+          "en": "– I'm not coming to the office tomorrow. – How come?",
+          "ru": "– Завтра я не приду в офис. – Почему же?",
+          "es": "– Mañana no vengo a la oficina. – ¿Y eso?"
+        },
+        {
+          "it": "Mi dispiace, oggi il direttore non c'è.",
+          "en": "I'm sorry, the director isn't here today.",
+          "ru": "К сожалению, директора сегодня нет.",
+          "es": "Lo siento, hoy el director no está."
+        },
+        {
+          "it": "ArrivederLa, dottore!",
+          "en": "Goodbye, doctor!",
+          "ru": "До свидания, доктор!",
+          "es": "¡Adiós, doctor!"
+        }
+      ]
+    },
+    {
+      "id": "A1-L6-4-R07",
+      "category": {
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
+      },
+      "rule": {
+        "en": "Holidays and the calendar in Italy",
+        "ru": "Праздники и календарь в Италии",
+        "es": "Fiestas y calendario en Italia"
+      },
+      "description": {
+        "en": "Italy's national holiday, the Festa della Repubblica, is on 2 June. At Christmas (25 December) Italians eat panettone. Italians remember the length of the months with a traditional rhyme: November, April, June and September have thirty days, February twenty-eight, all the others thirty-one.",
+        "ru": "Национальный праздник Италии, День Республики (Festa della Repubblica), отмечают 2 июня. На Рождество (25 декабря) итальянцы едят панеттоне. Чтобы запомнить, сколько дней в каждом месяце, есть традиционный стишок: в ноябре, апреле, июне и сентябре — тридцать дней, в феврале — двадцать восемь, во всех остальных — тридцать один.",
+        "es": "La fiesta nacional de Italia, la Festa della Repubblica, es el 2 de junio. En Navidad (25 de diciembre) los italianos comen panettone. Para recordar cuántos días tiene cada mes hay una rima tradicional: noviembre, abril, junio y septiembre tienen treinta días, febrero veintiocho y todos los demás treinta y uno."
+      },
+      "examples": [
+        {
+          "it": "La Festa della Repubblica è il 2 giugno.",
+          "en": "Republic Day is on the 2nd of June.",
+          "ru": "День Республики — 2 июня.",
+          "es": "La Fiesta de la República es el 2 de junio."
+        },
+        {
+          "it": "A Natale mangiamo il panettone.",
+          "en": "At Christmas we eat panettone.",
+          "ru": "На Рождество мы едим панеттоне.",
+          "es": "En Navidad comemos panettone."
+        },
+        {
+          "it": "Trenta giorni ha novembre, con april, giugno e settembre.",
+          "en": "Thirty days has November, with April, June and September.",
+          "ru": "Тридцать дней в ноябре, апреле, июне и сентябре.",
+          "es": "Treinta días tiene noviembre, con abril, junio y septiembre."
+        },
+        {
+          "it": "Di ventotto ce n'è uno, tutti gli altri ne han trentuno.",
+          "en": "There's one with twenty-eight, all the others have thirty-one.",
+          "ru": "В одном — двадцать восемь, во всех остальных — тридцать один.",
+          "es": "Hay uno de veintiocho, todos los demás tienen treinta y uno."
+        }
+      ]
+    },
+    {
+      "id": "A1-L6-4-R08",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "Workplaces and appointments",
+        "ru": "Места работы и встречи",
+        "es": "Lugares de trabajo y citas"
+      },
+      "description": {
+        "en": "Many professionals receive clients in a studio or an ambulatorio: lo studio dentistico, lo studio legale, lo studio d'architettura, l'ambulatorio medico or veterinario. To arrange a meeting you fissare un appuntamento; a job interview is un colloquio. A day without work is il giorno libero; escluso means \"except\": tutti i giorni, escluso il lunedì.",
+        "ru": "Многие специалисты принимают клиентов в studio или ambulatorio: lo studio dentistico (стоматология), lo studio legale (юридическая контора), lo studio d'architettura (архитектурное бюро), l'ambulatorio medico или veterinario (врачебный или ветеринарный кабинет). Назначить встречу — fissare un appuntamento, собеседование — il colloquio. Выходной — il giorno libero; escluso значит «кроме»: tutti i giorni, escluso il lunedì.",
+        "es": "Muchos profesionales atienden en un studio o un ambulatorio: lo studio dentistico (clínica dental), lo studio legale (bufete de abogados), lo studio d'architettura (estudio de arquitectura), l'ambulatorio medico o veterinario (consultorio médico o veterinario). Para quedar se usa fissare un appuntamento; una entrevista de trabajo es il colloquio. Un día sin trabajo es il giorno libero; escluso significa «excepto»: tutti i giorni, escluso il lunedì."
+      },
+      "examples": [
+        {
+          "it": "Vorrei fissare un appuntamento con l'avvocato.",
+          "en": "I'd like to make an appointment with the lawyer.",
+          "ru": "Я хотел бы записаться к адвокату.",
+          "es": "Quisiera pedir una cita con el abogado."
+        },
+        {
+          "it": "Lo studio legale è aperto tutti i giorni, escluso il sabato.",
+          "en": "The law firm is open every day except Saturday.",
+          "ru": "Юридическая контора открыта каждый день, кроме субботы.",
+          "es": "El bufete está abierto todos los días excepto el sábado."
+        },
+        {
+          "it": "Il mercoledì è il mio giorno libero.",
+          "en": "Wednesday is my day off.",
+          "ru": "Среда — мой выходной.",
+          "es": "El miércoles es mi día libre."
+        },
+        {
+          "it": "Oggi ho un colloquio alle dieci.",
+          "en": "Today I have an interview at ten.",
+          "ru": "Сегодня у меня собеседование в десять.",
+          "es": "Hoy tengo una entrevista a las diez."
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "w_antipasto",
+      "term": "l'antipasto",
+      "en": "starter, appetizer",
+      "ru": "закуска",
+      "es": "entrante, entremés",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "antipasto",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "antipasti",
+      "category": "restaurant",
+      "example": {
+        "it": "Come antipasto prendo la bruschetta.",
+        "en": "As a starter I'll have bruschetta.",
+        "ru": "На закуску я возьму брускетту.",
+        "es": "De entrante tomo bruschetta."
+      }
+    },
+    {
+      "id": "w_insalata_caprese",
+      "term": "l'insalata caprese",
+      "en": "caprese salad (tomato, mozzarella, basil)",
+      "ru": "салат капрезе",
+      "es": "ensalada caprese",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "insalata caprese",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "insalate capresi",
+      "category": "food",
+      "example": {
+        "it": "D'estate mangio spesso l'insalata caprese.",
+        "en": "In summer I often eat caprese salad.",
+        "ru": "Летом я часто ем салат капрезе.",
+        "es": "En verano como a menudo ensalada caprese."
+      },
+      "note": "plural corrected to insalate capresi"
+    },
+    {
+      "id": "w_prosciutto_e_melone",
+      "term": "il prosciutto e melone",
+      "en": "cured ham with melon",
+      "ru": "прошутто с дыней",
+      "es": "jamón con melón",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "prosciutto e melone",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "D'estate prendo sempre prosciutto e melone.",
+        "en": "In summer I always have ham and melon.",
+        "ru": "Летом я всегда беру прошутто с дыней.",
+        "es": "En verano siempre pido jamón con melón."
+      }
+    },
+    {
+      "id": "w_studio_darchitettura",
+      "term": "lo studio d'architettura",
+      "en": "architecture firm",
+      "ru": "архитектурное бюро",
+      "es": "estudio de arquitectura",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "studio d'architettura",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": "studi d'architettura",
+      "category": "work_professions",
+      "example": {
+        "it": "Lavoro in uno studio d'architettura.",
+        "en": "I work in an architecture firm.",
+        "ru": "Я работаю в архитектурном бюро.",
+        "es": "Trabajo en un estudio de arquitectura."
+      }
+    },
+    {
+      "id": "w_ambulatorio_veterinario",
+      "term": "l'ambulatorio veterinario",
+      "en": "vet's clinic",
+      "ru": "ветеринарная клиника",
+      "es": "clínica veterinaria",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "ambulatorio veterinario",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "ambulatori veterinari",
+      "category": "work_professions",
+      "example": {
+        "it": "Porto il cane all'ambulatorio veterinario.",
+        "en": "I'm taking the dog to the vet's clinic.",
+        "ru": "Я веду собаку в ветеринарную клинику.",
+        "es": "Llevo al perro a la clínica veterinaria."
+      }
+    },
+    {
+      "id": "w_ambulatorio_medico",
+      "term": "l'ambulatorio medico",
+      "en": "doctor's surgery, outpatient clinic",
+      "ru": "медицинский кабинет, поликлиника",
+      "es": "consultorio médico, ambulatorio",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "ambulatorio medico",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "ambulatori medici",
+      "category": "work_professions",
+      "example": {
+        "it": "L'ambulatorio medico è aperto la mattina.",
+        "en": "The doctor's surgery is open in the morning.",
+        "ru": "Медицинский кабинет открыт по утрам.",
+        "es": "El consultorio médico abre por la mañana."
+      }
+    },
+    {
+      "id": "w_studio_legale",
+      "term": "lo studio legale",
+      "en": "law firm",
+      "ru": "юридическая фирма",
+      "es": "bufete de abogados",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "studio legale",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": "studi legali",
+      "category": "work_professions",
+      "example": {
+        "it": "Mia sorella lavora in uno studio legale.",
+        "en": "My sister works at a law firm.",
+        "ru": "Моя сестра работает в юридической фирме.",
+        "es": "Mi hermana trabaja en un bufete de abogados."
+      }
+    },
+    {
+      "id": "w_escluso",
+      "term": "escluso",
+      "en": "excluded, except",
+      "ru": "исключённый, кроме",
+      "es": "excluido, excepto",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "escluso",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "Il museo è aperto tutti i giorni, escluso il lunedì.",
+        "en": "The museum is open every day except Monday.",
+        "ru": "Музей открыт каждый день, кроме понедельника.",
+        "es": "El museo abre todos los días, excepto el lunes."
+      }
+    },
+    {
+      "id": "w_problema",
+      "term": "il problema",
+      "en": "problem",
+      "ru": "проблема",
+      "es": "problema",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "problema",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "problemi",
+      "category": "other",
+      "example": {
+        "it": "Non c'è problema!",
+        "en": "No problem!",
+        "ru": "Без проблем!",
+        "es": "¡No hay problema!"
+      },
+      "note": "masculine despite -a: il problema, i problemi"
+    },
+    {
+      "id": "w_colloquio",
+      "term": "il colloquio",
+      "en": "interview, talk",
+      "ru": "собеседование, беседа",
+      "es": "entrevista",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "colloquio",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "colloqui",
+      "category": "work_professions",
+      "example": {
+        "it": "Il colloquio è alle dieci.",
+        "en": "The interview is at ten.",
+        "ru": "Собеседование в десять.",
+        "es": "La entrevista es a las diez."
+      }
+    },
+    {
+      "id": "w_essere_in_ritardo",
+      "term": "essere in ritardo",
+      "en": "to be late",
+      "ru": "опаздывать",
+      "es": "llegar tarde, ir con retraso",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "essere in ritardo",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Scusa, sono in ritardo!",
+        "en": "Sorry, I'm late!",
+        "ru": "Извини, я опаздываю!",
+        "es": "¡Perdona, llego tarde!"
+      }
+    },
+    {
+      "id": "w_sbagliare",
+      "term": "sbagliare",
+      "en": "to make a mistake, get wrong",
+      "ru": "ошибаться",
+      "es": "equivocarse",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "sbagliare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Scusi, ho sbagliato numero.",
+        "en": "Sorry, I dialled the wrong number.",
+        "ru": "Извините, я ошибся номером.",
+        "es": "Perdone, me he equivocado de número."
+      }
+    },
+    {
+      "id": "w_fissare",
+      "term": "fissare",
+      "en": "to set, arrange (an appointment)",
+      "ru": "назначать (встречу)",
+      "es": "fijar, concertar (una cita)",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "fissare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Vorrei fissare un appuntamento con il dottore.",
+        "en": "I'd like to make an appointment with the doctor.",
+        "ru": "Я хотел бы записаться к врачу.",
+        "es": "Quisiera concertar una cita con el médico."
+      }
+    },
+    {
+      "id": "w_errore",
+      "term": "l'errore",
+      "en": "mistake, error",
+      "ru": "ошибка",
+      "es": "error",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "errore",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "errori",
+      "category": "school_classroom",
+      "example": {
+        "it": "Nel compito ci sono tre errori.",
+        "en": "There are three mistakes in the homework.",
+        "ru": "В домашнем задании три ошибки.",
+        "es": "En los deberes hay tres errores."
+      }
+    },
+    {
+      "id": "w_biglietteria",
+      "term": "la biglietteria",
+      "en": "ticket office",
+      "ru": "билетная касса",
+      "es": "taquilla, boletería",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "biglietteria",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "biglietterie",
+      "category": "city_transport",
+      "example": {
+        "it": "La biglietteria è vicino all'ingresso.",
+        "en": "The ticket office is near the entrance.",
+        "ru": "Касса находится рядом со входом.",
+        "es": "La taquilla está cerca de la entrada."
+      }
+    },
+    {
+      "id": "w_come_mai",
+      "term": "come mai",
+      "en": "how come, why",
+      "ru": "почему, как так",
+      "es": "¿cómo es que?, ¿por qué?",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "come mai",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Come mai sei qui?",
+        "en": "How come you're here?",
+        "ru": "Почему ты здесь?",
+        "es": "¿Cómo es que estás aquí?"
+      }
+    },
+    {
+      "id": "w_mi_dispiace",
+      "term": "mi dispiace",
+      "en": "I'm sorry",
+      "ru": "мне жаль",
+      "es": "lo siento",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "mi dispiace",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Mi dispiace, non posso venire.",
+        "en": "I'm sorry, I can't come.",
+        "ru": "Мне жаль, я не могу прийти.",
+        "es": "Lo siento, no puedo ir."
+      }
+    },
+    {
+      "id": "w_guarito",
+      "term": "guarito",
+      "en": "recovered, healed",
+      "ru": "выздоровевший",
+      "es": "curado, recuperado",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "guarito",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "body_appearance",
+      "example": {
+        "it": "Finalmente sono guarito dall'influenza.",
+        "en": "I've finally recovered from the flu.",
+        "ru": "Я наконец выздоровел после гриппа.",
+        "es": "Por fin me he curado de la gripe."
+      }
+    },
+    {
+      "id": "w_concerto_di_musica_rock",
+      "term": "il concerto di musica rock",
+      "en": "rock concert",
+      "ru": "рок-концерт",
+      "es": "concierto de rock",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "concerto di musica rock",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "concerti di musica rock",
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Sabato andiamo a un concerto di musica rock.",
+        "en": "On Saturday we're going to a rock concert.",
+        "ru": "В субботу мы идём на рок-концерт.",
+        "es": "El sábado vamos a un concierto de rock."
+      }
+    },
+    {
+      "id": "w_seminario_di_yoga",
+      "term": "il seminario di yoga",
+      "en": "yoga workshop",
+      "ru": "семинар по йоге",
+      "es": "taller de yoga, seminario de yoga",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "seminario di yoga",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "seminari di yoga",
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Domenica faccio un seminario di yoga.",
+        "en": "On Sunday I'm doing a yoga workshop.",
+        "ru": "В воскресенье я иду на семинар по йоге.",
+        "es": "El domingo hago un taller de yoga."
+      }
+    },
+    {
+      "id": "w_escursione_in_bicicletta",
+      "term": "l'escursione in bicicletta",
+      "en": "bike trip, cycling excursion",
+      "ru": "велосипедная прогулка",
+      "es": "excursión en bicicleta",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "escursione in bicicletta",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "escursioni in bicicletta",
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Domani facciamo un'escursione in bicicletta.",
+        "en": "Tomorrow we're going on a bike trip.",
+        "ru": "Завтра у нас велосипедная прогулка.",
+        "es": "Mañana hacemos una excursión en bicicleta."
+      }
+    },
+    {
+      "id": "w_sciopero",
+      "term": "lo sciopero",
+      "en": "strike",
+      "ru": "забастовка",
+      "es": "huelga, paro",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "sciopero",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": "scioperi",
+      "category": "city_transport",
+      "example": {
+        "it": "Oggi c'è sciopero dei treni.",
+        "en": "There's a train strike today.",
+        "ru": "Сегодня забастовка железнодорожников.",
+        "es": "Hoy hay huelga de trenes."
+      }
+    },
+    {
+      "id": "w_mezzi",
+      "term": "i mezzi",
+      "en": "public transport",
+      "ru": "общественный транспорт",
+      "es": "transporte público",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "mezzi",
+      "pos": "noun",
+      "article": "i",
+      "gender": "m",
+      "plural": "mezzi",
+      "category": "city_transport",
+      "example": {
+        "it": "In città uso sempre i mezzi.",
+        "en": "In the city I always use public transport.",
+        "ru": "В городе я всегда езжу на общественном транспорте.",
+        "es": "En la ciudad siempre uso el transporte público."
+      },
+      "note": "short for mezzi pubblici; singular il mezzo"
+    },
+    {
+      "id": "w_mercatino_dellusato",
+      "term": "il mercatino dell'usato",
+      "en": "second-hand market, flea market",
+      "ru": "блошиный рынок, барахолка",
+      "es": "mercadillo de segunda mano",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "mercatino dell'usato",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "mercatini dell'usato",
+      "category": "shopping_clothes",
+      "example": {
+        "it": "La domenica vado al mercatino dell'usato.",
+        "en": "On Sundays I go to the flea market.",
+        "ru": "По воскресеньям я хожу на барахолку.",
+        "es": "Los domingos voy al mercadillo de segunda mano."
+      }
+    },
+    {
+      "id": "w_circo",
+      "term": "il circo",
+      "en": "circus",
+      "ru": "цирк",
+      "es": "circo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "circo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "circhi",
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "I bambini vogliono andare al circo.",
+        "en": "The children want to go to the circus.",
+        "ru": "Дети хотят пойти в цирк.",
+        "es": "Los niños quieren ir al circo."
+      }
+    },
+    {
+      "id": "w_pendolare",
+      "term": "il/la pendolare",
+      "en": "commuter",
+      "ru": "человек, который ездит на работу из другого города",
+      "es": "persona que viaja a diario al trabajo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "pendolare",
+      "pos": "noun",
+      "article": "il/la",
+      "gender": "mf",
+      "plural": "pendolari",
+      "category": "city_transport",
+      "example": {
+        "it": "Sono pendolare: ogni giorno prendo il treno per Milano.",
+        "en": "I'm a commuter: every day I take the train to Milan.",
+        "ru": "Я каждый день езжу на работу на поезде в Милан.",
+        "es": "Viajo a diario al trabajo: cada día tomo el tren a Milán."
+      }
+    },
+    {
+      "id": "w_stagione",
+      "term": "la stagione",
+      "en": "season",
+      "ru": "время года, сезон",
+      "es": "estación, temporada",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "stagione",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "stagioni",
+      "category": "weather_seasons",
+      "example": {
+        "it": "La mia stagione preferita è la primavera.",
+        "en": "My favourite season is spring.",
+        "ru": "Моё любимое время года — весна.",
+        "es": "Mi estación favorita es la primavera."
+      }
+    },
+    {
+      "id": "w_autunno",
+      "term": "l'autunno",
+      "en": "autumn, fall",
+      "ru": "осень",
+      "es": "otoño",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "autunno",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "autunni",
+      "category": "weather_seasons",
+      "example": {
+        "it": "In autunno cadono le foglie.",
+        "en": "In autumn the leaves fall.",
+        "ru": "Осенью опадают листья.",
+        "es": "En otoño caen las hojas."
+      }
+    },
+    {
+      "id": "w_inverno",
+      "term": "l'inverno",
+      "en": "winter",
+      "ru": "зима",
+      "es": "invierno",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "inverno",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "inverni",
+      "category": "weather_seasons",
+      "example": {
+        "it": "In inverno fa molto freddo.",
+        "en": "In winter it's very cold.",
+        "ru": "Зимой очень холодно.",
+        "es": "En invierno hace mucho frío."
+      }
+    },
+    {
+      "id": "w_mese",
+      "term": "il mese",
+      "en": "month",
+      "ru": "месяц",
+      "es": "mes",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "mese",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "mesi",
+      "category": "time_calendar",
+      "example": {
+        "it": "Dicembre è il mio mese preferito.",
+        "en": "December is my favourite month.",
+        "ru": "Декабрь — мой любимый месяц.",
+        "es": "Diciembre es mi mes favorito."
+      }
+    },
+    {
+      "id": "w_gennaio",
+      "term": "gennaio",
+      "en": "January",
+      "ru": "январь",
+      "es": "enero",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "gennaio",
+      "pos": "noun",
+      "article": null,
+      "gender": "m",
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "A gennaio fa freddo.",
+        "en": "It's cold in January.",
+        "ru": "В январе холодно.",
+        "es": "En enero hace frío."
+      },
+      "note": "usually used without the article"
+    },
+    {
+      "id": "w_febbraio",
+      "term": "febbraio",
+      "en": "February",
+      "ru": "февраль",
+      "es": "febrero",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "febbraio",
+      "pos": "noun",
+      "article": null,
+      "gender": "m",
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Il mio compleanno è a febbraio.",
+        "en": "My birthday is in February.",
+        "ru": "Мой день рождения в феврале.",
+        "es": "Mi cumpleaños es en febrero."
+      },
+      "note": "usually used without the article"
+    },
+    {
+      "id": "w_marzo",
+      "term": "marzo",
+      "en": "March",
+      "ru": "март",
+      "es": "marzo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "marzo",
+      "pos": "noun",
+      "article": null,
+      "gender": "m",
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "A marzo comincia la primavera.",
+        "en": "Spring begins in March.",
+        "ru": "В марте начинается весна.",
+        "es": "En marzo empieza la primavera."
+      },
+      "note": "usually used without the article"
+    },
+    {
+      "id": "w_aprile",
+      "term": "aprile",
+      "en": "April",
+      "ru": "апрель",
+      "es": "abril",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "aprile",
+      "pos": "noun",
+      "article": null,
+      "gender": "m",
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Ad aprile piove spesso.",
+        "en": "It often rains in April.",
+        "ru": "В апреле часто идёт дождь.",
+        "es": "En abril llueve a menudo."
+      },
+      "note": "usually used without the article"
+    },
+    {
+      "id": "w_maggio",
+      "term": "maggio",
+      "en": "May",
+      "ru": "май",
+      "es": "mayo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "maggio",
+      "pos": "noun",
+      "article": null,
+      "gender": "m",
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "A maggio andiamo al mare.",
+        "en": "In May we go to the seaside.",
+        "ru": "В мае мы едем на море.",
+        "es": "En mayo vamos a la playa."
+      },
+      "note": "usually used without the article"
+    },
+    {
+      "id": "w_giugno",
+      "term": "giugno",
+      "en": "June",
+      "ru": "июнь",
+      "es": "junio",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "giugno",
+      "pos": "noun",
+      "article": null,
+      "gender": "m",
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "La scuola finisce a giugno.",
+        "en": "School ends in June.",
+        "ru": "Учебный год заканчивается в июне.",
+        "es": "Las clases terminan en junio."
+      },
+      "note": "usually used without the article"
+    },
+    {
+      "id": "w_ottobre",
+      "term": "ottobre",
+      "en": "October",
+      "ru": "октябрь",
+      "es": "octubre",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "ottobre",
+      "pos": "noun",
+      "article": null,
+      "gender": "m",
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "A ottobre le foglie diventano gialle.",
+        "en": "In October the leaves turn yellow.",
+        "ru": "В октябре листья желтеют.",
+        "es": "En octubre las hojas se vuelven amarillas."
+      },
+      "note": "usually used without the article"
+    },
+    {
+      "id": "w_novembre",
+      "term": "novembre",
+      "en": "November",
+      "ru": "ноябрь",
+      "es": "noviembre",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "novembre",
+      "pos": "noun",
+      "article": null,
+      "gender": "m",
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Novembre è un mese piovoso.",
+        "en": "November is a rainy month.",
+        "ru": "Ноябрь — дождливый месяц.",
+        "es": "Noviembre es un mes lluvioso."
+      },
+      "note": "usually used without the article"
+    },
+    {
+      "id": "w_dicembre",
+      "term": "dicembre",
+      "en": "December",
+      "ru": "декабрь",
+      "es": "diciembre",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "dicembre",
+      "pos": "noun",
+      "article": null,
+      "gender": "m",
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "A dicembre festeggiamo il Natale.",
+        "en": "In December we celebrate Christmas.",
+        "ru": "В декабре мы празднуем Рождество.",
+        "es": "En diciembre celebramos la Navidad."
+      },
+      "note": "usually used without the article"
+    },
+    {
+      "id": "w_sciarpa",
+      "term": "la sciarpa",
+      "en": "scarf",
+      "ru": "шарф",
+      "es": "bufanda",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "sciarpa",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "sciarpe",
+      "category": "shopping_clothes",
+      "example": {
+        "it": "In inverno porto sempre la sciarpa.",
+        "en": "In winter I always wear a scarf.",
+        "ru": "Зимой я всегда ношу шарф.",
+        "es": "En invierno siempre llevo bufanda."
+      }
+    },
+    {
+      "id": "w_castagna",
+      "term": "la castagna",
+      "en": "chestnut",
+      "ru": "каштан",
+      "es": "castaña",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "castagna",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "castagne",
+      "category": "food",
+      "example": {
+        "it": "In autunno mangiamo le castagne.",
+        "en": "In autumn we eat chestnuts.",
+        "ru": "Осенью мы едим каштаны.",
+        "es": "En otoño comemos castañas."
+      }
+    },
+    {
+      "id": "w_nevicare",
+      "term": "nevicare",
+      "en": "to snow",
+      "ru": "идти (о снеге)",
+      "es": "nevar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "nevicare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "weather_seasons",
+      "example": {
+        "it": "Oggi nevica in montagna.",
+        "en": "Today it's snowing in the mountains.",
+        "ru": "Сегодня в горах идёт снег.",
+        "es": "Hoy nieva en la montaña."
+      },
+      "note": "impersonal: nevica = it's snowing"
+    },
+    {
+      "id": "w_foglia",
+      "term": "la foglia",
+      "en": "leaf",
+      "ru": "лист",
+      "es": "hoja",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "foglia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "foglie",
+      "category": "weather_seasons",
+      "example": {
+        "it": "Le foglie sono rosse e gialle.",
+        "en": "The leaves are red and yellow.",
+        "ru": "Листья красные и жёлтые.",
+        "es": "Las hojas son rojas y amarillas."
+      }
+    },
+    {
+      "id": "w_natale",
+      "term": "il Natale",
+      "en": "Christmas",
+      "ru": "Рождество",
+      "es": "Navidad",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "Natale",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "celebrations",
+      "example": {
+        "it": "A Natale mangiamo il panettone.",
+        "en": "At Christmas we eat panettone.",
+        "ru": "На Рождество мы едим панеттоне.",
+        "es": "En Navidad comemos panettone."
+      }
+    },
+    {
+      "id": "w_panettone",
+      "term": "il panettone",
+      "en": "panettone (Italian Christmas cake)",
+      "ru": "панеттоне (рождественский кекс)",
+      "es": "panettone, pan dulce",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "panettone",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "panettoni",
+      "category": "food",
+      "example": {
+        "it": "Il panettone è un dolce di Natale.",
+        "en": "Panettone is a Christmas cake.",
+        "ru": "Панеттоне — рождественский кекс.",
+        "es": "El panettone es un dulce navideño."
+      }
+    },
+    {
+      "id": "w_data",
+      "term": "la data",
+      "en": "date",
+      "ru": "дата, число",
+      "es": "fecha",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "data",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "date",
+      "category": "time_calendar",
+      "example": {
+        "it": "Qual è la data di oggi?",
+        "en": "What's today's date?",
+        "ru": "Какое сегодня число?",
+        "es": "¿Cuál es la fecha de hoy?"
+      }
+    },
+    {
+      "id": "w_primo_adje",
+      "term": "primo",
+      "en": "first",
+      "ru": "первый",
+      "es": "primero",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "primo",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Il primo maggio è festa.",
+        "en": "The first of May is a holiday.",
+        "ru": "Первое мая — праздник.",
+        "es": "El primero de mayo es festivo."
+      },
+      "note": "ordinal number (agrees like an adjective)"
+    },
+    {
+      "id": "w_festa_nazionale",
+      "term": "la festa nazionale",
+      "en": "national holiday",
+      "ru": "государственный праздник",
+      "es": "fiesta nacional",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "festa nazionale",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "feste nazionali",
+      "category": "celebrations",
+      "example": {
+        "it": "Il 2 giugno è festa nazionale in Italia.",
+        "en": "2 June is a national holiday in Italy.",
+        "ru": "2 июня — государственный праздник в Италии.",
+        "es": "El 2 de junio es fiesta nacional en Italia."
+      }
+    },
+    {
+      "id": "w_dalla_mattina_alla_sera",
+      "term": "dalla mattina alla sera",
+      "en": "from morning to night",
+      "ru": "с утра до вечера",
+      "es": "de la mañana a la noche",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "dalla mattina alla sera",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Lavoro dalla mattina alla sera.",
+        "en": "I work from morning to night.",
+        "ru": "Я работаю с утра до вечера.",
+        "es": "Trabajo de la mañana a la noche."
+      }
+    },
+    {
+      "id": "w_da_mezzogiorno_alluna",
+      "term": "da mezzogiorno all'una",
+      "en": "from noon to one o'clock",
+      "ru": "с полудня до часу",
+      "es": "de mediodía a la una",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "da mezzogiorno all'una",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Il negozio chiude da mezzogiorno all'una.",
+        "en": "The shop is closed from noon to one.",
+        "ru": "Магазин закрыт с полудня до часу.",
+        "es": "La tienda cierra de mediodía a la una."
+      }
+    }
+  ],
+  "classroom_instructions": [
+    {
+      "it": "Continua secondo il modello.",
+      "en": "Continue following the model.",
+      "ru": "Продолжите по образцу.",
+      "es": "Continúa según el modelo."
+    },
+    {
+      "it": "Rispondi.",
+      "en": "Answer.",
+      "ru": "Ответьте.",
+      "es": "Responde."
+    },
+    {
+      "it": "Ascolta e leggi.",
+      "en": "Listen and read.",
+      "ru": "Послушайте и прочитайте.",
+      "es": "Escucha y lee."
+    },
+    {
+      "it": "Completa.",
+      "en": "Complete.",
+      "ru": "Дополните.",
+      "es": "Completa."
+    },
+    {
+      "it": "Completa e rispondi.",
+      "en": "Complete and answer.",
+      "ru": "Дополните и ответьте.",
+      "es": "Completa y responde."
+    },
+    {
+      "it": "Trasforma.",
+      "en": "Transform.",
+      "ru": "Преобразуйте.",
+      "es": "Transforma."
+    },
+    {
+      "it": "Scegli l'opzione corretta.",
+      "en": "Choose the correct option.",
+      "ru": "Выберите правильный вариант.",
+      "es": "Elige la opción correcta."
+    },
+    {
+      "it": "Completa gli spazi con le parti in rosso.",
+      "en": "Fill in the gaps with the parts in red.",
+      "ru": "Заполните пропуски частями, выделенными красным.",
+      "es": "Completa los huecos con las partes en rojo."
+    },
+    {
+      "it": "Leggi le date.",
+      "en": "Read the dates.",
+      "ru": "Прочитайте даты.",
+      "es": "Lee las fechas."
+    },
+    {
+      "it": "Completa le frasi.",
+      "en": "Complete the sentences.",
+      "ru": "Дополните предложения.",
+      "es": "Completa las frases."
+    },
+    {
+      "it": "Completa con le espressioni di tempo.",
+      "en": "Complete with the time expressions.",
+      "ru": "Дополните выражениями времени.",
+      "es": "Completa con las expresiones de tiempo."
+    },
+    {
+      "it": "Sostituisci le ripetizioni con ci.",
+      "en": "Replace the repetitions with ci.",
+      "ru": "Замените повторы на ci.",
+      "es": "Sustituye las repeticiones por ci."
+    },
+    {
+      "it": "Completa le frasi con parole e preposizioni.",
+      "en": "Complete the sentences with words and prepositions.",
+      "ru": "Дополните предложения словами и предлогами.",
+      "es": "Completa las frases con palabras y preposiciones."
+    },
+    {
+      "it": "Completa con i mesi dell'anno.",
+      "en": "Complete with the months of the year.",
+      "ru": "Дополните названиями месяцев.",
+      "es": "Completa con los meses del año."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "D-A1L6-4-01",
+      "title": "Un appuntamento spostato",
+      "register": "formal",
+      "context": {
+        "en": "Marco arrives at a law firm for an appointment, but the lawyer is away. The secretary apologises and they fix a new date.",
+        "ru": "Марко приходит в юридическую контору на встречу, но адвоката нет на месте. Секретарь извиняется, и они назначают новую дату.",
+        "es": "Marco llega a un bufete para una cita, pero el abogado no está. La secretaria se disculpa y fijan una nueva fecha."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Paola",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Marco",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "B",
+          "it": "Buongiorno! Sono Marco Bianchi. Ho un appuntamento alle undici con l'avvocato Conti.",
+          "en": "Good morning! I'm Marco Bianchi. I have an appointment at eleven with Mr Conti, the lawyer.",
+          "ru": "Добрый день! Я Марко Бьянки. У меня встреча в одиннадцать с адвокатом Конти.",
+          "es": "¡Buenos días! Soy Marco Bianchi. Tengo una cita a las once con el abogado Conti."
+        },
+        {
+          "speaker": "A",
+          "it": "Buongiorno, signor Bianchi. Purtroppo c'è un problema: oggi l'avvocato non c'è.",
+          "en": "Good morning, Mr Bianchi. Unfortunately there's a problem: the lawyer isn't here today.",
+          "ru": "Здравствуйте, синьор Бьянки. К сожалению, есть проблема: сегодня адвоката нет.",
+          "es": "Buenos días, señor Bianchi. Por desgracia hay un problema: hoy el abogado no está."
+        },
+        {
+          "speaker": "B",
+          "it": "Come mai?",
+          "en": "How come?",
+          "ru": "Как так?",
+          "es": "¿Y eso?"
+        },
+        {
+          "speaker": "A",
+          "it": "È a Milano. Ci va ogni mese per lavoro. Mi dispiace molto, l'errore è mio.",
+          "en": "He's in Milan. He goes there every month for work. I'm very sorry, it's my mistake.",
+          "ru": "Он в Милане. Он ездит туда каждый месяц по работе. Мне очень жаль, это моя ошибка.",
+          "es": "Está en Milán. Va allí cada mes por trabajo. Lo siento mucho, el error es mío."
+        },
+        {
+          "speaker": "B",
+          "it": "Non fa niente. Possiamo fissare un altro appuntamento?",
+          "en": "Never mind. Can we set another appointment?",
+          "ru": "Ничего страшного. Можно назначить другую встречу?",
+          "es": "No pasa nada. ¿Podemos fijar otra cita?"
+        },
+        {
+          "speaker": "A",
+          "it": "Certo. Scusi un momento, guardo l'agenda... Per Lei va bene giovedì alle tre?",
+          "en": "Of course. Excuse me a moment, I'll look at the diary... Is Thursday at three all right for you?",
+          "ru": "Конечно. Минуточку, посмотрю в ежедневник... Вам удобно в четверг в три?",
+          "es": "Claro. Perdone un momento, miro la agenda... ¿Le va bien el jueves a las tres?"
+        },
+        {
+          "speaker": "B",
+          "it": "Giovedì non posso, lavoro fino alle sei. Lo studio è aperto il venerdì?",
+          "en": "I can't on Thursday, I work until six. Is the office open on Fridays?",
+          "ru": "В четверг не могу, я работаю до шести. Контора открыта по пятницам?",
+          "es": "El jueves no puedo, trabajo hasta las seis. ¿El bufete abre los viernes?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, il venerdì siamo aperti dalle nove all'una.",
+          "en": "Yes, on Fridays we're open from nine to one.",
+          "ru": "Да, по пятницам мы работаем с девяти до часу.",
+          "es": "Sí, los viernes abrimos de nueve a una."
+        },
+        {
+          "speaker": "B",
+          "it": "Allora venerdì alle dieci. È possibile?",
+          "en": "Then Friday at ten. Is that possible?",
+          "ru": "Тогда в пятницу в десять. Это возможно?",
+          "es": "Entonces el viernes a las diez. ¿Es posible?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, perfetto: venerdì 14 marzo alle dieci.",
+          "en": "Yes, perfect: Friday the 14th of March at ten.",
+          "ru": "Да, отлично: в пятницу, 14 марта, в десять.",
+          "es": "Sí, perfecto: el viernes 14 de marzo a las diez."
+        },
+        {
+          "speaker": "B",
+          "it": "Scusi, l'avvocato resta molto a Milano?",
+          "en": "Excuse me, is the lawyer staying long in Milan?",
+          "ru": "Простите, адвокат надолго в Милане?",
+          "es": "Perdone, ¿el abogado se queda mucho tiempo en Milán?"
+        },
+        {
+          "speaker": "A",
+          "it": "No, ci resta solo tre giorni. Torna mercoledì.",
+          "en": "No, he's only staying there three days. He's back on Wednesday.",
+          "ru": "Нет, он там всего три дня. Вернётся в среду.",
+          "es": "No, se queda allí solo tres días. Vuelve el miércoles."
+        },
+        {
+          "speaker": "B",
+          "it": "Benissimo. Grazie e arrivederLa!",
+          "en": "Very good. Thank you and goodbye!",
+          "ru": "Отлично. Спасибо, до свидания!",
+          "es": "Muy bien. ¡Gracias y adiós!"
+        },
+        {
+          "speaker": "A",
+          "it": "ArrivederLa, signor Bianchi, e scusi ancora!",
+          "en": "Goodbye, Mr Bianchi, and sorry again!",
+          "ru": "До свидания, синьор Бьянки, и ещё раз извините!",
+          "es": "¡Adiós, señor Bianchi, y disculpe otra vez!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Say that you have an appointment at eleven.",
+            "ru": "Скажите, что у вас встреча в одиннадцать.",
+            "es": "Di que tienes una cita a las once."
+          },
+          "expected_it": "Ho un appuntamento alle undici.",
+          "accepted_it": [
+            "Ho un appuntamento alle undici.",
+            "Ho un appuntamento alle 11.",
+            "Ho appuntamento alle undici."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask the reason, showing surprise.",
+            "ru": "Удивлённо спросите о причине.",
+            "es": "Pregunta la causa con sorpresa."
+          },
+          "expected_it": "Come mai?",
+          "accepted_it": [
+            "Come mai?",
+            "Come mai non c'è?",
+            "Perché?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you can't on Thursday because you work until six.",
+            "ru": "Скажите, что в четверг не можете, потому что работаете до шести.",
+            "es": "Di que el jueves no puedes porque trabajas hasta las seis."
+          },
+          "expected_it": "Giovedì non posso, lavoro fino alle sei.",
+          "accepted_it": [
+            "Giovedì non posso, lavoro fino alle sei.",
+            "Giovedì non posso perché lavoro fino alle sei.",
+            "Giovedì non posso, lavoro fino alle 18.",
+            "Mi dispiace, giovedì non posso: lavoro fino alle sei."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say goodbye formally.",
+            "ru": "Вежливо попрощайтесь.",
+            "es": "Despídete formalmente."
+          },
+          "expected_it": "ArrivederLa!",
+          "accepted_it": [
+            "ArrivederLa!",
+            "Arrivederci!",
+            "Grazie e arrivederLa!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L6-4-02",
+      "title": "Quando ci vai?",
+      "register": "informal",
+      "context": {
+        "en": "Two friends compare their busy weeks and try to find a day to go out together.",
+        "ru": "Двое друзей сравнивают свои загруженные недели и ищут день, чтобы куда-нибудь сходить вместе.",
+        "es": "Dos amigos comparan sus semanas ocupadas e intentan encontrar un día para salir juntos."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Alice",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Massimo",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Ciao Massimo! Vai ancora in piscina?",
+          "en": "Hi Massimo! Do you still go to the pool?",
+          "ru": "Привет, Массимо! Ты всё ещё ходишь в бассейн?",
+          "es": "¡Hola, Massimo! ¿Todavía vas a la piscina?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, ci vado due volte alla settimana, il martedì e il venerdì.",
+          "en": "Yes, I go twice a week, on Tuesdays and Fridays.",
+          "ru": "Да, хожу два раза в неделю, по вторникам и пятницам.",
+          "es": "Sí, voy dos veces por semana, los martes y los viernes."
+        },
+        {
+          "speaker": "A",
+          "it": "E a che ora ci vai?",
+          "en": "And what time do you go?",
+          "ru": "А во сколько ты туда ходишь?",
+          "es": "¿Y a qué hora vas?"
+        },
+        {
+          "speaker": "B",
+          "it": "Il martedì ci vado alle sette di sera, il venerdì alle sei e mezza.",
+          "en": "On Tuesdays I go at seven in the evening, on Fridays at half past six.",
+          "ru": "По вторникам — в семь вечера, по пятницам — в половине седьмого.",
+          "es": "Los martes voy a las siete de la tarde, los viernes a las seis y media."
+        },
+        {
+          "speaker": "A",
+          "it": "Senti, giovedì c'è un concerto di musica rock in piazza. Vieni?",
+          "en": "Listen, on Thursday there's a rock concert in the square. Are you coming?",
+          "ru": "Слушай, в четверг на площади рок-концерт. Пойдёшь?",
+          "es": "Oye, el jueves hay un concierto de rock en la plaza. ¿Vienes?"
+        },
+        {
+          "speaker": "B",
+          "it": "Giovedì? Mi dispiace, non ci posso venire. Ho un seminario di yoga dalle otto alle dieci.",
+          "en": "Thursday? Sorry, I can't come. I have a yoga workshop from eight to ten.",
+          "ru": "В четверг? Извини, не смогу прийти. У меня семинар по йоге с восьми до десяти.",
+          "es": "¿El jueves? Lo siento, no puedo ir. Tengo un taller de yoga de ocho a diez."
+        },
+        {
+          "speaker": "A",
+          "it": "Peccato! E sabato? Io e Bruno andiamo al mercatino dell'usato.",
+          "en": "Too bad! What about Saturday? Bruno and I are going to the second-hand market.",
+          "ru": "Жаль! А в субботу? Мы с Бруно идём на блошиный рынок.",
+          "es": "¡Qué pena! ¿Y el sábado? Bruno y yo vamos al mercadillo de segunda mano."
+        },
+        {
+          "speaker": "B",
+          "it": "Al mercatino? Ci vengo volentieri! A che ora ci andate?",
+          "en": "To the market? I'd love to come! What time are you going?",
+          "ru": "На рынок? С удовольствием пойду! Во сколько вы туда идёте?",
+          "es": "¿Al mercadillo? ¡Voy con mucho gusto! ¿A qué hora vais?"
+        },
+        {
+          "speaker": "A",
+          "it": "Ci andiamo la mattina, verso le dieci. Poi mangiamo in pizzeria.",
+          "en": "We're going in the morning, around ten. Then we're eating at a pizzeria.",
+          "ru": "Идём утром, около десяти. Потом поедим в пиццерии.",
+          "es": "Vamos por la mañana, hacia las diez. Luego comemos en una pizzería."
+        },
+        {
+          "speaker": "B",
+          "it": "Perfetto. Ci andiamo a piedi?",
+          "en": "Perfect. Are we walking there?",
+          "ru": "Отлично. Пойдём туда пешком?",
+          "es": "Perfecto. ¿Vamos andando?"
+        },
+        {
+          "speaker": "A",
+          "it": "No, è lontano. Prendiamo l'autobus, se non c'è sciopero dei mezzi!",
+          "en": "No, it's far. We'll take the bus, if there's no public transport strike!",
+          "ru": "Нет, это далеко. Поедем на автобусе, если не будет забастовки транспорта!",
+          "es": "No, está lejos. Cogemos el autobús, ¡si no hay huelga de transporte!"
+        },
+        {
+          "speaker": "B",
+          "it": "Ah, è vero! Allora a sabato, alle dieci alla fermata.",
+          "en": "Oh, that's true! See you on Saturday then, at ten at the bus stop.",
+          "ru": "А, точно! Тогда до субботы, в десять на остановке.",
+          "es": "¡Ah, es verdad! Entonces hasta el sábado, a las diez en la parada."
+        },
+        {
+          "speaker": "A",
+          "it": "A sabato! Ciao!",
+          "en": "See you Saturday! Bye!",
+          "ru": "До субботы! Пока!",
+          "es": "¡Hasta el sábado! ¡Chao!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask your friend when they go there (to the pool).",
+            "ru": "Спросите друга, когда он туда ходит (в бассейн).",
+            "es": "Pregunta a tu amigo cuándo va (a la piscina)."
+          },
+          "expected_it": "Quando ci vai?",
+          "accepted_it": [
+            "Quando ci vai?",
+            "E quando ci vai?",
+            "A che ora ci vai?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that you go there on Tuesdays and Fridays.",
+            "ru": "Скажите, что ходите туда по вторникам и пятницам.",
+            "es": "Di que vas los martes y los viernes."
+          },
+          "expected_it": "Ci vado il martedì e il venerdì.",
+          "accepted_it": [
+            "Ci vado il martedì e il venerdì.",
+            "Il martedì e il venerdì ci vado.",
+            "Ci vado ogni martedì e ogni venerdì."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that you can't come (use ci).",
+            "ru": "Скажите, что не можете прийти (используйте ci).",
+            "es": "Di que no puedes ir (usa ci)."
+          },
+          "expected_it": "Non ci posso venire.",
+          "accepted_it": [
+            "Non ci posso venire.",
+            "Non posso venirci.",
+            "Mi dispiace, non ci posso venire.",
+            "Mi dispiace, non posso venirci."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Accept gladly (use ci).",
+            "ru": "С радостью согласитесь (используйте ci).",
+            "es": "Acepta con gusto (usa ci)."
+          },
+          "expected_it": "Ci vengo volentieri!",
+          "accepted_it": [
+            "Ci vengo volentieri!",
+            "Sì, ci vengo volentieri!",
+            "Volentieri, ci vengo!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L6-4-03",
+      "title": "Quanti ne abbiamo oggi?",
+      "register": "informal",
+      "context": {
+        "en": "Two colleagues talk about the date, the coming holiday, their favourite seasons and their birthdays.",
+        "ru": "Двое коллег говорят о сегодняшнем числе, ближайшем празднике, любимых временах года и днях рождения.",
+        "es": "Dos compañeros hablan de la fecha, de la próxima fiesta, de sus estaciones favoritas y de sus cumpleaños."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Gianni",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Carla",
+          "gender": "female"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Carla, quanti ne abbiamo oggi?",
+          "en": "Carla, what's the date today?",
+          "ru": "Карла, какое сегодня число?",
+          "es": "Carla, ¿a cuántos estamos hoy?"
+        },
+        {
+          "speaker": "B",
+          "it": "Oggi è il trenta maggio. Perché?",
+          "en": "Today is the 30th of May. Why?",
+          "ru": "Сегодня тридцатое мая. А что?",
+          "es": "Hoy es 30 de mayo. ¿Por qué?"
+        },
+        {
+          "speaker": "A",
+          "it": "Fra tre giorni è il due giugno, la Festa della Repubblica! È un giorno libero.",
+          "en": "In three days it's the 2nd of June, Republic Day! It's a day off.",
+          "ru": "Через три дня второе июня, День Республики! Это выходной.",
+          "es": "¡Dentro de tres días es el 2 de junio, la Fiesta de la República! Es un día libre."
+        },
+        {
+          "speaker": "B",
+          "it": "È vero! Che cosa fai?",
+          "en": "That's right! What are you doing?",
+          "ru": "Точно! Что будешь делать?",
+          "es": "¡Es verdad! ¿Qué vas a hacer?"
+        },
+        {
+          "speaker": "A",
+          "it": "Di solito vado al mare con la famiglia. E tu?",
+          "en": "I usually go to the seaside with my family. And you?",
+          "ru": "Обычно я езжу на море с семьёй. А ты?",
+          "es": "Normalmente voy a la playa con la familia. ¿Y tú?"
+        },
+        {
+          "speaker": "B",
+          "it": "Io a giugno non ci vado: l'acqua è ancora fredda! Preferisco la montagna.",
+          "en": "I don't go there in June: the water is still cold! I prefer the mountains.",
+          "ru": "А я в июне туда не езжу: вода ещё холодная! Я предпочитаю горы.",
+          "es": "Yo en junio no voy: ¡el agua todavía está fría! Prefiero la montaña."
+        },
+        {
+          "speaker": "A",
+          "it": "E in estate? Ad agosto vai al mare?",
+          "en": "And in summer? Do you go to the seaside in August?",
+          "ru": "А летом? В августе ты ездишь на море?",
+          "es": "¿Y en verano? ¿En agosto vas a la playa?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, ad agosto ci vado sempre. In inverno invece vado in montagna a sciare.",
+          "en": "Yes, in August I always go. In winter, on the other hand, I go skiing in the mountains.",
+          "ru": "Да, в августе всегда езжу. А зимой езжу в горы кататься на лыжах.",
+          "es": "Sí, en agosto voy siempre. En invierno, en cambio, voy a la montaña a esquiar."
+        },
+        {
+          "speaker": "A",
+          "it": "Qual è la tua stagione preferita?",
+          "en": "What's your favourite season?",
+          "ru": "Какое твоё любимое время года?",
+          "es": "¿Cuál es tu estación favorita?"
+        },
+        {
+          "speaker": "B",
+          "it": "L'autunno: mi piacciono le foglie colorate e le castagne. E la tua?",
+          "en": "Autumn: I like the coloured leaves and the chestnuts. And yours?",
+          "ru": "Осень: мне нравятся разноцветные листья и каштаны. А твоё?",
+          "es": "El otoño: me gustan las hojas de colores y las castañas. ¿Y la tuya?"
+        },
+        {
+          "speaker": "A",
+          "it": "L'inverno, per il Natale e il panettone!",
+          "en": "Winter, for Christmas and panettone!",
+          "ru": "Зима — из-за Рождества и панеттоне!",
+          "es": "¡El invierno, por la Navidad y el panettone!"
+        },
+        {
+          "speaker": "B",
+          "it": "Ah, ecco! E quando è il tuo compleanno?",
+          "en": "Ah, I see! And when is your birthday?",
+          "ru": "А, понятно! А когда твой день рождения?",
+          "es": "¡Ah, claro! ¿Y cuándo es tu cumpleaños?"
+        },
+        {
+          "speaker": "A",
+          "it": "Il primo dicembre. E il tuo?",
+          "en": "On the 1st of December. And yours?",
+          "ru": "Первого декабря. А твой?",
+          "es": "El 1 de diciembre. ¿Y el tuyo?"
+        },
+        {
+          "speaker": "B",
+          "it": "L'otto marzo, il giorno della festa della donna!",
+          "en": "On the 8th of March, International Women's Day!",
+          "ru": "Восьмого марта, в Международный женский день!",
+          "es": "¡El 8 de marzo, el Día de la Mujer!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask what the date is today.",
+            "ru": "Спросите, какое сегодня число.",
+            "es": "Pregunta a cuántos estáis hoy."
+          },
+          "expected_it": "Quanti ne abbiamo oggi?",
+          "accepted_it": [
+            "Quanti ne abbiamo oggi?",
+            "Che giorno è oggi?",
+            "Quanti ne abbiamo?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that your birthday is on the 1st of December.",
+            "ru": "Скажите, что ваш день рождения первого декабря.",
+            "es": "Di que tu cumpleaños es el 1 de diciembre."
+          },
+          "expected_it": "Il mio compleanno è il primo dicembre.",
+          "accepted_it": [
+            "Il mio compleanno è il primo dicembre.",
+            "Il mio compleanno è il 1º dicembre.",
+            "È il primo dicembre."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that in August you always go there (to the seaside).",
+            "ru": "Скажите, что в августе всегда ездите туда (на море).",
+            "es": "Di que en agosto siempre vas (a la playa)."
+          },
+          "expected_it": "Ad agosto ci vado sempre.",
+          "accepted_it": [
+            "Ad agosto ci vado sempre.",
+            "Ci vado sempre ad agosto.",
+            "In agosto ci vado sempre."
+          ]
+        }
+      ]
+    }
+  ],
+  "verb_tables": [
+    {
+      "infinitive": "andare",
+      "translation": {
+        "en": "to go",
+        "ru": "идти, ехать",
+        "es": "ir"
+      },
+      "forms": {
+        "io": "vado",
+        "tu": "vai",
+        "lui/lei/Lei": "va",
+        "noi": "andiamo",
+        "voi": "andate",
+        "loro": "vanno"
+      },
+      "reflexive": false,
+      "irregular": true
+    },
+    {
+      "infinitive": "venire",
+      "translation": {
+        "en": "to come",
+        "ru": "приходить, приезжать",
+        "es": "venir"
+      },
+      "forms": {
+        "io": "vengo",
+        "tu": "vieni",
+        "lui/lei/Lei": "viene",
+        "noi": "veniamo",
+        "voi": "venite",
+        "loro": "vengono"
+      },
+      "reflexive": false,
+      "irregular": true
+    },
+    {
+      "infinitive": "potere",
+      "translation": {
+        "en": "to be able to, can",
+        "ru": "мочь",
+        "es": "poder"
+      },
+      "forms": {
+        "io": "posso",
+        "tu": "puoi",
+        "lui/lei/Lei": "può",
+        "noi": "possiamo",
+        "voi": "potete",
+        "loro": "possono"
+      },
+      "reflexive": false,
+      "irregular": true,
+      "note": "modal verb; with an essere verb it can take essere (sono potuto andare)"
+    },
+    {
+      "infinitive": "lavorare",
+      "translation": {
+        "en": "to work",
+        "ru": "работать",
+        "es": "trabajar"
+      },
+      "forms": {
+        "io": "lavoro",
+        "tu": "lavori",
+        "lui/lei/Lei": "lavora",
+        "noi": "lavoriamo",
+        "voi": "lavorate",
+        "loro": "lavorano"
+      },
+      "reflexive": false,
+      "irregular": false
+    }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L6-4-P01",
+      "it": "Ho un appuntamento alle dieci.",
+      "en": "I have an appointment at ten.",
+      "ru": "У меня встреча в десять.",
+      "es": "Tengo una cita a las diez.",
+      "function": {
+        "en": "announcing your appointment on arrival",
+        "ru": "сообщить о назначенной встрече",
+        "es": "anunciar una cita al llegar"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L6-4-P02",
+      "it": "Purtroppo c'è un problema.",
+      "en": "Unfortunately there's a problem.",
+      "ru": "К сожалению, есть проблема.",
+      "es": "Por desgracia hay un problema.",
+      "function": {
+        "en": "announcing a problem",
+        "ru": "сообщить о проблеме",
+        "es": "anunciar un problema"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L6-4-P03",
+      "it": "Mi dispiace molto, l'errore è mio.",
+      "en": "I'm very sorry, it's my mistake.",
+      "ru": "Мне очень жаль, это моя ошибка.",
+      "es": "Lo siento mucho, el error es mío.",
+      "function": {
+        "en": "apologising and admitting a mistake",
+        "ru": "извиниться и признать ошибку",
+        "es": "disculparse y admitir un error"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L6-4-P04",
+      "it": "Scusi un momento!",
+      "en": "Excuse me a moment!",
+      "ru": "Минуточку, извините!",
+      "es": "¡Perdone un momento!",
+      "function": {
+        "en": "asking someone (Lei) to wait",
+        "ru": "попросить подождать (на Lei)",
+        "es": "pedir a alguien (usted) que espere"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L6-4-P05",
+      "it": "Pronto?",
+      "en": "Hello? (on the phone)",
+      "ru": "Алло?",
+      "es": "¿Diga? / ¿Aló?",
+      "function": {
+        "en": "answering the phone",
+        "ru": "ответить на телефонный звонок",
+        "es": "contestar al teléfono"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L6-4-P06",
+      "it": "Come mai?",
+      "en": "How come?",
+      "ru": "Как так? Почему же?",
+      "es": "¿Y eso? / ¿Cómo es que...?",
+      "function": {
+        "en": "asking for a reason with surprise",
+        "ru": "удивлённо спросить о причине",
+        "es": "preguntar la causa con sorpresa"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L6-4-P07",
+      "it": "Prego?",
+      "en": "Pardon?",
+      "ru": "Простите, что вы сказали?",
+      "es": "¿Perdón? / ¿Cómo dice?",
+      "function": {
+        "en": "asking someone to repeat",
+        "ru": "попросить повторить",
+        "es": "pedir que repitan"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L6-4-P08",
+      "it": "Per Lei va bene martedì a mezzogiorno?",
+      "en": "Is Tuesday at noon all right for you?",
+      "ru": "Вам удобно во вторник в полдень?",
+      "es": "¿Le va bien el martes a mediodía?",
+      "function": {
+        "en": "proposing a time for an appointment",
+        "ru": "предложить время встречи",
+        "es": "proponer una hora para una cita"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L6-4-P09",
+      "it": "Scusi, va bene se aspetto qui?",
+      "en": "Excuse me, is it all right if I wait here?",
+      "ru": "Извините, можно я подожду здесь?",
+      "es": "Perdone, ¿puedo esperar aquí?",
+      "function": {
+        "en": "asking permission",
+        "ru": "спросить разрешения",
+        "es": "pedir permiso"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L6-4-P10",
+      "it": "Mi dispiace, ho da fare.",
+      "en": "Sorry, I'm busy.",
+      "ru": "Извини, у меня дела.",
+      "es": "Lo siento, tengo cosas que hacer.",
+      "function": {
+        "en": "declining an invitation",
+        "ru": "отказаться от приглашения",
+        "es": "rechazar una invitación"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L6-4-P11",
+      "it": "Mi dispiace, non ho tempo.",
+      "en": "I'm sorry, I don't have time.",
+      "ru": "Извините, у меня нет времени.",
+      "es": "Lo siento, no tengo tiempo.",
+      "function": {
+        "en": "declining for lack of time",
+        "ru": "отказаться из-за нехватки времени",
+        "es": "rechazar por falta de tiempo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L6-4-P12",
+      "it": "Quando ci vai?",
+      "en": "When do you go there?",
+      "ru": "Когда ты туда ходишь?",
+      "es": "¿Cuándo vas?",
+      "function": {
+        "en": "asking when someone goes to a place",
+        "ru": "спросить, когда человек туда идёт",
+        "es": "preguntar cuándo va alguien a un sitio"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L6-4-P13",
+      "it": "Ci vado giovedì alle nove e mezza.",
+      "en": "I'm going there on Thursday at half past nine.",
+      "ru": "Я иду туда в четверг в половине десятого.",
+      "es": "Voy el jueves a las nueve y media.",
+      "function": {
+        "en": "saying when you go to a place",
+        "ru": "сказать, когда идёшь туда",
+        "es": "decir cuándo vas a un sitio"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L6-4-P14",
+      "it": "Non ci posso venire.",
+      "en": "I can't come.",
+      "ru": "Я не могу туда прийти.",
+      "es": "No puedo ir.",
+      "function": {
+        "en": "declining with ci",
+        "ru": "отказаться, используя ci",
+        "es": "rechazar usando ci"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L6-4-P15",
+      "it": "Ci vengo volentieri!",
+      "en": "I'd love to come!",
+      "ru": "С удовольствием приду!",
+      "es": "¡Voy con mucho gusto!",
+      "function": {
+        "en": "accepting an invitation",
+        "ru": "принять приглашение",
+        "es": "aceptar una invitación"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L6-4-P16",
+      "it": "Quanti ne abbiamo oggi?",
+      "en": "What's the date today?",
+      "ru": "Какое сегодня число?",
+      "es": "¿A cuántos estamos hoy?",
+      "function": {
+        "en": "asking today's date",
+        "ru": "спросить сегодняшнее число",
+        "es": "preguntar la fecha de hoy"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L6-4-P17",
+      "it": "Oggi è il primo giugno.",
+      "en": "Today is the 1st of June.",
+      "ru": "Сегодня первое июня.",
+      "es": "Hoy es 1 de junio.",
+      "function": {
+        "en": "saying the first of the month",
+        "ru": "назвать первое число месяца",
+        "es": "decir el día uno del mes"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L6-4-P18",
+      "it": "Quando è la festa nazionale del tuo Paese?",
+      "en": "When is your country's national holiday?",
+      "ru": "Когда национальный праздник в твоей стране?",
+      "es": "¿Cuándo es la fiesta nacional de tu país?",
+      "function": {
+        "en": "asking about a national holiday",
+        "ru": "спросить о национальном празднике",
+        "es": "preguntar por la fiesta nacional"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L6-4-P19",
+      "it": "Che antipasto italiano vorresti assaggiare?",
+      "en": "Which Italian starter would you like to try?",
+      "ru": "Какую итальянскую закуску ты хотел бы попробовать?",
+      "es": "¿Qué entrante italiano te gustaría probar?",
+      "function": {
+        "en": "asking what someone would like to try",
+        "ru": "спросить, что человек хотел бы попробовать",
+        "es": "preguntar qué le gustaría probar a alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L6-4-P20",
+      "it": "ArrivederLa, signora!",
+      "en": "Goodbye, madam!",
+      "ru": "До свидания, синьора!",
+      "es": "¡Adiós, señora!",
+      "function": {
+        "en": "saying goodbye formally",
+        "ru": "вежливо попрощаться",
+        "es": "despedirse formalmente"
+      },
+      "register": "formal"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L6-4-01",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completa con la preposizione giusta.",
+        "en": "Complete with the right preposition.",
+        "ru": "Вставьте нужный предлог.",
+        "es": "Completa con la preposición correcta."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Lo studio legale è aperto ___ lunedì al venerdì.",
+          "answer_it": "dal",
+          "accepted_it": [
+            "dal"
+          ]
+        },
+        {
+          "prompt_it": "Il dentista lavora dalle 9 ___ 13.",
+          "answer_it": "alle",
+          "accepted_it": [
+            "alle"
+          ]
+        },
+        {
+          "prompt_it": "La pausa pranzo è da mezzogiorno ___.",
+          "answer_it": "all'una",
+          "accepted_it": [
+            "all'una"
+          ]
+        },
+        {
+          "prompt_it": "Il venerdì resto in ufficio fino ___ 17.",
+          "answer_it": "alle",
+          "accepted_it": [
+            "alle"
+          ]
+        },
+        {
+          "prompt_it": "Mio padre lavora ___ mattina alla sera.",
+          "answer_it": "dalla",
+          "accepted_it": [
+            "dalla"
+          ]
+        },
+        {
+          "prompt_it": "Il medico riceve ___ 15.30 alle 18.",
+          "answer_it": "dalle",
+          "accepted_it": [
+            "dalle"
+          ]
+        },
+        {
+          "prompt_it": "Comincio a lavorare ___ otto.",
+          "answer_it": "alle",
+          "accepted_it": [
+            "alle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L6-4-02",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Scegli l'opzione corretta.",
+        "en": "Choose the correct option.",
+        "ru": "Выберите правильный вариант.",
+        "es": "Elige la opción correcta."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "– Vai spesso in palestra? – Sì, ___ vado tre volte alla settimana.",
+          "options": [
+            "ci",
+            "la",
+            "ne"
+          ],
+          "answer_it": "ci"
+        },
+        {
+          "prompt_it": "– Venite alla festa sabato? – Sì, ___!",
+          "options": [
+            "ci veniamo",
+            "ci venite",
+            "veniamo ci"
+          ],
+          "answer_it": "ci veniamo"
+        },
+        {
+          "prompt_it": "– Vai dal dottore oggi? – No, oggi ___ vado.",
+          "options": [
+            "non ci",
+            "ci non",
+            "ci"
+          ],
+          "answer_it": "non ci"
+        },
+        {
+          "prompt_it": "– Vieni al concerto? – Mi dispiace, non posso ___.",
+          "options": [
+            "venirci",
+            "ci venire",
+            "venire ci"
+          ],
+          "answer_it": "venirci"
+        },
+        {
+          "prompt_it": "– Quando andate al mare? – ___ andiamo ad agosto.",
+          "options": [
+            "Ci",
+            "Lo",
+            "Non"
+          ],
+          "answer_it": "Ci"
+        },
+        {
+          "prompt_it": "Abito a Bologna e ___ lavoro.",
+          "options": [
+            "ci",
+            "lo",
+            "la"
+          ],
+          "answer_it": "ci"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L6-4-03",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completa con in, a o ad.",
+        "en": "Complete with in, a or ad.",
+        "ru": "Вставьте in, a или ad.",
+        "es": "Completa con in, a o ad."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "prompt_it": "___ inverno metto la sciarpa.",
+          "answer_it": "In",
+          "accepted_it": [
+            "In"
+          ]
+        },
+        {
+          "prompt_it": "___ agosto molti italiani vanno in vacanza.",
+          "answer_it": "Ad",
+          "accepted_it": [
+            "Ad",
+            "In"
+          ]
+        },
+        {
+          "prompt_it": "___ autunno cadono le foglie.",
+          "answer_it": "In",
+          "accepted_it": [
+            "In"
+          ]
+        },
+        {
+          "prompt_it": "___ dicembre mangiamo il panettone.",
+          "answer_it": "A",
+          "accepted_it": [
+            "A",
+            "In"
+          ]
+        },
+        {
+          "prompt_it": "___ aprile comincia a fare caldo.",
+          "answer_it": "Ad",
+          "accepted_it": [
+            "Ad",
+            "In"
+          ]
+        },
+        {
+          "prompt_it": "Il mio compleanno è ___ estate.",
+          "answer_it": "in",
+          "accepted_it": [
+            "in",
+            "d'"
+          ]
+        },
+        {
+          "prompt_it": "___ marzo comincia la primavera.",
+          "answer_it": "A",
+          "accepted_it": [
+            "A",
+            "In"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L6-4-04",
+      "type": "match",
+      "instruction": {
+        "it": "Abbina le date.",
+        "en": "Match the dates.",
+        "ru": "Соотнесите даты.",
+        "es": "Relaciona las fechas."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "left": "1/5",
+          "right": "il primo maggio"
+        },
+        {
+          "left": "8/3",
+          "right": "l'otto marzo"
+        },
+        {
+          "left": "2/6",
+          "right": "il due giugno"
+        },
+        {
+          "left": "11/11",
+          "right": "l'undici novembre"
+        },
+        {
+          "left": "25/12",
+          "right": "il venticinque dicembre"
+        },
+        {
+          "left": "15/8",
+          "right": "il quindici agosto"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L6-4-05",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traduci in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведите на итальянский.",
+        "es": "Traduce al italiano."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt": {
+            "en": "Today is the 1st of June.",
+            "ru": "Сегодня первое июня.",
+            "es": "Hoy es 1 de junio."
+          },
+          "answer_it": "Oggi è il primo giugno.",
+          "accepted_it": [
+            "Oggi è il primo giugno.",
+            "Oggi è il 1º giugno.",
+            "È il primo giugno."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What's the date today?",
+            "ru": "Какое сегодня число?",
+            "es": "¿A cuántos estamos hoy?"
+          },
+          "answer_it": "Quanti ne abbiamo oggi?",
+          "accepted_it": [
+            "Quanti ne abbiamo oggi?",
+            "Che giorno è oggi?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I have an appointment at ten.",
+            "ru": "У меня встреча в десять.",
+            "es": "Tengo una cita a las diez."
+          },
+          "answer_it": "Ho un appuntamento alle dieci.",
+          "accepted_it": [
+            "Ho un appuntamento alle dieci.",
+            "Ho un appuntamento alle 10."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I'm sorry, I can't come tonight.",
+            "ru": "Извини, сегодня вечером я не могу прийти.",
+            "es": "Lo siento, esta noche no puedo ir."
+          },
+          "answer_it": "Mi dispiace, stasera non ci posso venire.",
+          "accepted_it": [
+            "Mi dispiace, stasera non ci posso venire.",
+            "Mi dispiace, stasera non posso venirci.",
+            "Mi dispiace, non ci posso venire stasera.",
+            "Mi dispiace, stasera non posso venire."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "The law firm is open from Monday to Friday.",
+            "ru": "Юридическая контора открыта с понедельника по пятницу.",
+            "es": "El bufete está abierto de lunes a viernes."
+          },
+          "answer_it": "Lo studio legale è aperto dal lunedì al venerdì.",
+          "accepted_it": [
+            "Lo studio legale è aperto dal lunedì al venerdì."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Christmas is on the 25th of December.",
+            "ru": "Рождество — 25 декабря.",
+            "es": "Navidad es el 25 de diciembre."
+          },
+          "answer_it": "Natale è il 25 dicembre.",
+          "accepted_it": [
+            "Natale è il 25 dicembre.",
+            "Natale è il venticinque dicembre.",
+            "Il Natale è il 25 dicembre."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L6-4-06",
+      "type": "reorder",
+      "instruction": {
+        "it": "Metti in ordine le parole.",
+        "en": "Put the words in order.",
+        "ru": "Расставьте слова по порядку.",
+        "es": "Ordena las palabras."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "words": [
+            "vado",
+            "ci",
+            "giovedì",
+            "alle",
+            "nove"
+          ],
+          "answer_it": "Ci vado giovedì alle nove."
+        },
+        {
+          "words": [
+            "posso",
+            "stasera",
+            "ci",
+            "non",
+            "venire"
+          ],
+          "answer_it": "Stasera non ci posso venire."
+        },
+        {
+          "words": [
+            "sempre",
+            "in",
+            "estate",
+            "vado",
+            "al",
+            "mare"
+          ],
+          "answer_it": "In estate vado sempre al mare."
+        },
+        {
+          "words": [
+            "primo",
+            "oggi",
+            "il",
+            "è",
+            "agosto"
+          ],
+          "answer_it": "Oggi è il primo agosto."
+        },
+        {
+          "words": [
+            "lavora",
+            "il",
+            "dentista",
+            "dalle",
+            "nove",
+            "all'una"
+          ],
+          "answer_it": "Il dentista lavora dalle nove all'una."
+        },
+        {
+          "words": [
+            "ci",
+            "quando",
+            "vai"
+          ],
+          "answer_it": "Quando ci vai?"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L6-4-07",
+      "type": "answer_question",
+      "instruction": {
+        "it": "Rispondi alle domande.",
+        "en": "Answer the questions.",
+        "ru": "Ответьте на вопросы.",
+        "es": "Responde a las preguntas."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "Quando vai in palestra?",
+          "answer_it": "Ci vado il lunedì e il giovedì.",
+          "accepted_it": [
+            "Ci vado il lunedì e il giovedì.",
+            "Ci vado due volte alla settimana.",
+            "Non ci vado mai."
+          ]
+        },
+        {
+          "prompt_it": "Che cosa fai in estate?",
+          "answer_it": "In estate vado al mare.",
+          "accepted_it": [
+            "In estate vado al mare.",
+            "D'estate vado in montagna.",
+            "In estate lavoro."
+          ]
+        },
+        {
+          "prompt_it": "Quando è il tuo compleanno?",
+          "answer_it": "Il mio compleanno è il 12 maggio.",
+          "accepted_it": [
+            "Il mio compleanno è il 12 maggio.",
+            "È il primo ottobre.",
+            "Il mio compleanno è l'8 marzo."
+          ]
+        },
+        {
+          "prompt_it": "Quando è la festa nazionale del tuo Paese?",
+          "answer_it": "La festa nazionale del mio Paese è il 4 luglio.",
+          "accepted_it": [
+            "La festa nazionale del mio Paese è il 4 luglio.",
+            "È il 12 ottobre.",
+            "È il 12 giugno."
+          ]
+        },
+        {
+          "prompt_it": "Qual è la tua stagione preferita?",
+          "answer_it": "La mia stagione preferita è la primavera.",
+          "accepted_it": [
+            "La mia stagione preferita è la primavera.",
+            "Preferisco l'estate.",
+            "L'autunno."
+          ]
+        },
+        {
+          "prompt_it": "Che antipasto italiano vorresti assaggiare?",
+          "answer_it": "Vorrei assaggiare l'insalata caprese.",
+          "accepted_it": [
+            "Vorrei assaggiare l'insalata caprese.",
+            "Vorrei assaggiare il prosciutto e melone.",
+            "Gli affettati misti."
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L6-4-01",
+      "title": {
+        "it": "Fissare un nuovo appuntamento",
+        "en": "Setting a new appointment",
+        "ru": "Назначить новую встречу",
+        "es": "Fijar una nueva cita"
+      },
+      "register": "formal",
+      "setting": {
+        "en": "The reception of a dental practice in Turin, on a Monday morning. You arrive for your appointment, but the dentist is not there today.",
+        "ru": "Приёмная стоматологической клиники в Турине, утро понедельника. Вы приходите на приём, но стоматолога сегодня нет.",
+        "es": "La recepción de una clínica dental en Turín, un lunes por la mañana. Llegas a tu cita, pero hoy el dentista no está."
+      },
+      "ai_role": {
+        "name": "Laura",
+        "gender": "female",
+        "description": {
+          "en": "A polite receptionist who apologises for the mix-up, explains why the dentist is away and offers new days and times.",
+          "ru": "Вежливая администратор: извиняется за путаницу, объясняет, почему стоматолога нет, и предлагает новые дни и время.",
+          "es": "Una recepcionista amable que se disculpa por la confusión, explica por qué el dentista no está y ofrece nuevos días y horas."
+        }
+      },
+      "learner_role": {
+        "en": "A patient who works and has a fixed timetable.",
+        "ru": "Пациент, который работает по твёрдому графику.",
+        "es": "Un paciente que trabaja y tiene un horario fijo."
+      },
+      "goals": [
+        {
+          "en": "Say that you have an appointment and at what time",
+          "ru": "Сказать, что у вас запись, и на какое время",
+          "es": "Decir que tienes una cita y a qué hora"
+        },
+        {
+          "en": "Ask why the dentist is not there",
+          "ru": "Спросить, почему стоматолога нет",
+          "es": "Preguntar por qué no está el dentista"
+        },
+        {
+          "en": "Explain your working hours and refuse a time that does not suit you",
+          "ru": "Объяснить свой рабочий график и отказаться от неудобного времени",
+          "es": "Explicar tu horario de trabajo y rechazar una hora que no te va bien"
+        },
+        {
+          "en": "Agree on a new day and time and say goodbye politely",
+          "ru": "Договориться о новом дне и времени и вежливо попрощаться",
+          "es": "Acordar un nuevo día y hora y despedirte con cortesía"
+        }
+      ],
+      "target_vocabulary": [
+        "appuntamento",
+        "studio dentistico",
+        "problema",
+        "errore",
+        "giorno libero",
+        "mi dispiace"
+      ],
+      "target_structures": [
+        "Ho un appuntamento alle...",
+        "Come mai?",
+        "Per Lei va bene...?",
+        "dalle ... alle ...",
+        "fino alle..."
+      ],
+      "opening_it": "Buongiorno! Prego, mi dice il Suo nome?",
+      "hints_it": [
+        "Ho un appuntamento alle...",
+        "Come mai?",
+        "Giovedì non posso, lavoro fino alle...",
+        "Va bene venerdì alle...?",
+        "ArrivederLa!"
+      ]
+    },
+    {
+      "id": "S-A1L6-4-02",
+      "title": {
+        "it": "Quando ci vai?",
+        "en": "When do you go there?",
+        "ru": "Когда ты туда ходишь?",
+        "es": "¿Cuándo vas?"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A café on a Sunday afternoon. You and a friend look at your plans for the week and try to do something together.",
+        "ru": "Кафе, воскресенье днём. Вы с другом смотрите свои планы на неделю и пытаетесь найти время, чтобы сходить куда-то вместе.",
+        "es": "Una cafetería un domingo por la tarde. Tú y un amigo miráis vuestros planes de la semana e intentáis hacer algo juntos."
+      },
+      "ai_role": {
+        "name": "Bruno",
+        "gender": "male",
+        "description": {
+          "en": "A sporty, busy friend who goes to the pool, the gym and concerts, and invites you to come along.",
+          "ru": "Спортивный и очень занятой друг: ходит в бассейн, спортзал и на концерты и зовёт вас с собой.",
+          "es": "Un amigo deportista y muy ocupado que va a la piscina, al gimnasio y a conciertos, y te invita a ir con él."
+        }
+      },
+      "learner_role": {
+        "en": "A friend with your own busy week.",
+        "ru": "Друг со своей загруженной неделей.",
+        "es": "Un amigo con su propia semana ocupada."
+      },
+      "goals": [
+        {
+          "en": "Ask when your friend goes to different places",
+          "ru": "Спросить, когда друг ходит в разные места",
+          "es": "Preguntar cuándo va tu amigo a distintos sitios"
+        },
+        {
+          "en": "Answer with ci + day + time",
+          "ru": "Отвечать с ci + день + время",
+          "es": "Responder con ci + día + hora"
+        },
+        {
+          "en": "Decline one invitation politely and accept another",
+          "ru": "Вежливо отказаться от одного приглашения и принять другое",
+          "es": "Rechazar una invitación con cortesía y aceptar otra"
+        },
+        {
+          "en": "Agree on a day and a meeting time",
+          "ru": "Договориться о дне и времени встречи",
+          "es": "Acordar un día y una hora para quedar"
+        }
+      ],
+      "target_vocabulary": [
+        "piscina",
+        "palestra",
+        "concerto",
+        "mostra",
+        "pizzeria",
+        "volentieri"
+      ],
+      "target_structures": [
+        "Quando ci vai?",
+        "Ci vado + giorno + ora",
+        "Non ci posso venire / Non posso venirci",
+        "Ci vengo volentieri!"
+      ],
+      "opening_it": "Ciao! Che settimana piena! Martedì vado in piscina. Tu ci vai mai?",
+      "hints_it": [
+        "Ci vado il...",
+        "Quando ci vai?",
+        "Mi dispiace, non ci posso venire.",
+        "Ci vengo volentieri!",
+        "A che ora?"
+      ]
+    },
+    {
+      "id": "S-A1L6-4-03",
+      "title": {
+        "it": "Giorni, mesi, stagioni",
+        "en": "Days, months, seasons",
+        "ru": "Дни, месяцы, времена года",
+        "es": "Días, meses, estaciones"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A language exchange evening in Bologna. An Italian student wants to know about the calendar and holidays in your country.",
+        "ru": "Вечер языкового обмена в Болонье. Итальянская студентка хочет узнать о календаре и праздниках в вашей стране.",
+        "es": "Una tarde de intercambio de idiomas en Bolonia. Una estudiante italiana quiere saber del calendario y las fiestas de tu país."
+      },
+      "ai_role": {
+        "name": "Sofia",
+        "gender": "female",
+        "description": {
+          "en": "A curious Italian student who asks simple questions about dates, seasons and holidays and talks about Italy.",
+          "ru": "Любознательная итальянская студентка: задаёт простые вопросы о датах, временах года и праздниках и рассказывает об Италии.",
+          "es": "Una estudiante italiana curiosa que hace preguntas sencillas sobre fechas, estaciones y fiestas y habla de Italia."
+        }
+      },
+      "learner_role": {
+        "en": "A learner talking about their own country and habits.",
+        "ru": "Ученик, который рассказывает о своей стране и привычках.",
+        "es": "Un estudiante que habla de su país y de sus costumbres."
+      },
+      "goals": [
+        {
+          "en": "Say today's date",
+          "ru": "Назвать сегодняшнее число",
+          "es": "Decir la fecha de hoy"
+        },
+        {
+          "en": "Say when your birthday is",
+          "ru": "Сказать, когда ваш день рождения",
+          "es": "Decir cuándo es tu cumpleaños"
+        },
+        {
+          "en": "Say what you do in two different seasons",
+          "ru": "Рассказать, что вы делаете в два разных времени года",
+          "es": "Decir qué haces en dos estaciones distintas"
+        },
+        {
+          "en": "Say when your country's national holiday is",
+          "ru": "Сказать, когда национальный праздник вашей страны",
+          "es": "Decir cuándo es la fiesta nacional de tu país"
+        }
+      ],
+      "target_vocabulary": [
+        "stagione",
+        "mese",
+        "compleanno",
+        "festa nazionale",
+        "estate",
+        "inverno"
+      ],
+      "target_structures": [
+        "Oggi è il...",
+        "Il mio compleanno è il...",
+        "In estate / In inverno...",
+        "Ad agosto...",
+        "La festa nazionale è il..."
+      ],
+      "opening_it": "Ciao! Io sono Sofia. Senti, quanti ne abbiamo oggi?",
+      "hints_it": [
+        "Oggi è il...",
+        "Il mio compleanno è il...",
+        "In estate vado...",
+        "La festa nazionale del mio Paese è il..."
+      ]
+    }
+  ],
+  "review_vocabulary": [
+    "w_stazione",
+    "w_arrivederla",
+    "w_prego",
+    "w_festa",
+    "w_archeologia",
+    "w_libero",
+    "w_freddo_adje",
+    "w_spiaggia",
+    "w_primavera",
+    "w_piovere",
+    "w_a_piedi_expr",
+    "w_spesso",
+    "w_estate",
+    "w_magro",
+    "w_pizzeria",
+    "w_segretaria",
+    "w_vestiti",
+    "w_vaso",
+    "w_luglio",
+    "w_agosto",
+    "w_settembre",
+    "w_stasera",
+    "w_passeggiata",
+    "w_piscina",
+    "w_volentieri",
+    "w_giorno_libero",
+    "w_assaggiare",
+    "w_tutti_i_giorni",
+    "w_studio_dentistico",
+    "w_appuntamento",
+    "w_orario_di_lavoro",
+    "w_mostra",
+    "w_chiacchierare",
+    "w_direttore"
+  ]
+}

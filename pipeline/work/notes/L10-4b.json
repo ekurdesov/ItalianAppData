@@ -1,0 +1,1668 @@
+{
+  "deck": "L10-4b",
+  "unit": 10,
+  "unit_title_it": "A fare spese",
+  "session": 4,
+  "page_count": 36,
+  "objectives_it": [
+    "Ripasso: Shopping online",
+    "Comprensione orale: Che taglia porta?",
+    "Frasi utili per fare shopping",
+    "Attività comunicativa: Posso provare?"
+  ],
+  "vocabulary": [
+    {
+      "it": "shopping online",
+      "article": "lo",
+      "pos": "noun",
+      "gender": "m",
+      "plural": null,
+      "gloss_en": "online shopping",
+      "topic": "shopping",
+      "pages": [
+        6,
+        8
+      ]
+    },
+    {
+      "it": "sconto",
+      "article": "lo",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli sconti",
+      "gloss_en": "discount (c'è il 10% di sconto)",
+      "topic": "shopping",
+      "pages": [
+        6,
+        7,
+        18,
+        27,
+        29
+      ]
+    },
+    {
+      "it": "saldi",
+      "article": "i",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i saldi",
+      "gloss_en": "the sales",
+      "topic": "shopping",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "prezzo",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i prezzi",
+      "gloss_en": "price (prezzi speciali)",
+      "topic": "shopping",
+      "pages": [
+        6,
+        7,
+        18
+      ]
+    },
+    {
+      "it": "filtro",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i filtri",
+      "gloss_en": "filter (applica filtri)",
+      "topic": "shopping",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "it": "prodotto",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i prodotti",
+      "gloss_en": "product",
+      "topic": "shopping",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "it": "taglia",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le taglie",
+      "gloss_en": "clothing size (XXS-XXL, la 42, la 46)",
+      "topic": "shopping",
+      "pages": [
+        6,
+        7,
+        12,
+        18,
+        19,
+        21,
+        28,
+        29
+      ]
+    },
+    {
+      "it": "numero",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i numeri",
+      "gloss_en": "shoe size (il 39)",
+      "topic": "shopping",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "tessuto",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i tessuti",
+      "gloss_en": "fabric (cotone, lana, pelle, seta)",
+      "topic": "fabrics",
+      "pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "it": "cotone",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": null,
+      "gloss_en": "cotton",
+      "topic": "fabrics",
+      "pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "it": "lana",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": null,
+      "gloss_en": "wool",
+      "topic": "fabrics",
+      "pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "it": "pelle",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": null,
+      "gloss_en": "leather (cintura di pelle)",
+      "topic": "fabrics",
+      "pages": [
+        6,
+        7,
+        25
+      ]
+    },
+    {
+      "it": "seta",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": null,
+      "gloss_en": "silk",
+      "topic": "fabrics",
+      "pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "it": "lino",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": null,
+      "gloss_en": "linen (di lino)",
+      "topic": "fabrics",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "fantasia",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le fantasie",
+      "gloss_en": "pattern (a righe, a quadretti, a fiori, a tinta unita)",
+      "topic": "patterns",
+      "pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "it": "a quadretti",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "small-checked",
+      "topic": "patterns",
+      "pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "it": "a righe",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "striped",
+      "topic": "patterns",
+      "pages": [
+        6,
+        7,
+        28
+      ]
+    },
+    {
+      "it": "a fiori",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "floral",
+      "topic": "patterns",
+      "pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "it": "a tinta unita",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "plain",
+      "topic": "patterns",
+      "pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "it": "armadio",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli armadi",
+      "gloss_en": "wardrobe",
+      "topic": "home",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "it": "riempire",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to fill (riempio l'armadio)",
+      "topic": "shopping",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "it": "spendere",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to spend (money)",
+      "topic": "shopping",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "it": "convenire",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to be worth it, to be good value (conviene)",
+      "topic": "shopping",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "it": "capitare",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to happen (ti capita di...?)",
+      "topic": "shopping",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "it": "in media",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "on average",
+      "topic": "shopping",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "it": "necessario",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "necessary",
+      "topic": "shopping",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "it": "divertimento",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i divertimenti",
+      "gloss_en": "fun (fare shopping per il divertimento)",
+      "topic": "shopping",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "it": "abbigliamento",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": null,
+      "gloss_en": "clothing (negozio di abbigliamento)",
+      "topic": "shopping",
+      "pages": [
+        8,
+        19,
+        23
+      ]
+    },
+    {
+      "it": "commesso",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i commessi",
+      "gloss_en": "shop assistant (f. la commessa)",
+      "topic": "shopping",
+      "pages": [
+        13,
+        19,
+        26,
+        27
+      ]
+    },
+    {
+      "it": "commessa",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le commesse",
+      "gloss_en": "shop assistant (female)",
+      "topic": "shopping",
+      "pages": [
+        13,
+        19
+      ]
+    },
+    {
+      "it": "cliente",
+      "article": "il/la",
+      "pos": "noun",
+      "gender": "m/f",
+      "plural": "i/le clienti",
+      "gloss_en": "customer",
+      "topic": "shopping",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "vetrina",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le vetrine",
+      "gloss_en": "shop window (in vetrina)",
+      "topic": "shopping",
+      "pages": [
+        13,
+        18,
+        19,
+        21,
+        24,
+        25,
+        28
+      ]
+    },
+    {
+      "it": "camerino",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i camerini",
+      "gloss_en": "fitting room",
+      "topic": "shopping",
+      "pages": [
+        14,
+        19,
+        21,
+        28
+      ]
+    },
+    {
+      "it": "modello",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i modelli",
+      "gloss_en": "model, style (of a garment)",
+      "topic": "shopping",
+      "pages": [
+        26,
+        27,
+        29
+      ]
+    },
+    {
+      "it": "alla moda",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "fashionable",
+      "topic": "shopping",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "dare un'occhiata",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to have a look",
+      "topic": "shopping",
+      "pages": [
+        19,
+        21
+      ]
+    },
+    {
+      "it": "provare",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to try on",
+      "topic": "shopping",
+      "pages": [
+        9,
+        18,
+        19,
+        21,
+        22,
+        28,
+        29
+      ]
+    },
+    {
+      "it": "prendere",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to take (buy) (la prendo)",
+      "topic": "shopping",
+      "pages": [
+        26,
+        29
+      ]
+    },
+    {
+      "it": "costare",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to cost",
+      "topic": "shopping",
+      "pages": [
+        12,
+        18,
+        24,
+        29
+      ]
+    },
+    {
+      "it": "pagare",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to pay",
+      "topic": "shopping",
+      "pages": [
+        15,
+        19,
+        20,
+        29
+      ]
+    },
+    {
+      "it": "in contanti",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "in cash",
+      "topic": "payment",
+      "pages": [
+        19,
+        20
+      ]
+    },
+    {
+      "it": "con carta",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "by card",
+      "topic": "payment",
+      "pages": [
+        19,
+        20,
+        29
+      ]
+    },
+    {
+      "it": "carta di credito",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le carte di credito",
+      "gloss_en": "credit card",
+      "topic": "payment",
+      "pages": [
+        15,
+        20
+      ]
+    },
+    {
+      "it": "contanti",
+      "article": "i",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i contanti",
+      "gloss_en": "cash",
+      "topic": "payment",
+      "pages": [
+        16,
+        20
+      ]
+    },
+    {
+      "it": "pin",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i pin",
+      "gloss_en": "PIN (card number code)",
+      "topic": "payment",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "per cento",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "per cent (il 10 per cento, il 50%)",
+      "topic": "payment",
+      "pages": [
+        17,
+        18,
+        27
+      ]
+    },
+    {
+      "it": "stare bene",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to suit, to fit well (ti sta bene)",
+      "topic": "fit",
+      "pages": [
+        19,
+        21,
+        29
+      ]
+    },
+    {
+      "it": "stare male",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to not suit, to look bad on",
+      "topic": "fit",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "stare a pennello",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to fit perfectly",
+      "topic": "fit",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "stretto",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "tight",
+      "topic": "fit",
+      "pages": [
+        19,
+        21,
+        22,
+        29
+      ]
+    },
+    {
+      "it": "largo",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "loose, big",
+      "topic": "fit",
+      "pages": [
+        19,
+        21,
+        22
+      ]
+    },
+    {
+      "it": "corto",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "short",
+      "topic": "fit",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "lungo",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "long",
+      "topic": "fit",
+      "pages": [
+        13,
+        18,
+        21
+      ]
+    },
+    {
+      "it": "grande",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "big (una taglia più grande)",
+      "topic": "fit",
+      "pages": [
+        19,
+        22,
+        29
+      ]
+    },
+    {
+      "it": "piccolo",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "small (una taglia più piccola)",
+      "topic": "fit",
+      "pages": [
+        19,
+        22
+      ]
+    },
+    {
+      "it": "caro",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "expensive",
+      "topic": "shopping",
+      "pages": [
+        25
+      ]
+    },
+    {
+      "it": "elegante",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "elegant",
+      "topic": "style",
+      "pages": [
+        15,
+        18,
+        28
+      ]
+    },
+    {
+      "it": "bellissimo",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "very beautiful",
+      "topic": "style",
+      "pages": [
+        15,
+        18
+      ]
+    },
+    {
+      "it": "perfetto",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "perfect",
+      "topic": "fit",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "vestito",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i vestiti",
+      "gloss_en": "dress",
+      "topic": "clothes",
+      "pages": [
+        12,
+        13,
+        18,
+        19,
+        21
+      ]
+    },
+    {
+      "it": "giacca",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le giacche",
+      "gloss_en": "jacket (giacca da donna)",
+      "topic": "clothes",
+      "pages": [
+        24,
+        26,
+        28
+      ]
+    },
+    {
+      "it": "pantaloni da bambino",
+      "article": "i",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i pantaloni da bambino",
+      "gloss_en": "children's trousers",
+      "topic": "clothes",
+      "pages": [
+        24
+      ]
+    },
+    {
+      "it": "cintura",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le cinture",
+      "gloss_en": "belt",
+      "topic": "accessories",
+      "pages": [
+        25
+      ]
+    },
+    {
+      "it": "scarpe da uomo",
+      "article": "le",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le scarpe da uomo",
+      "gloss_en": "men's shoes",
+      "topic": "shoes",
+      "pages": [
+        25
+      ]
+    },
+    {
+      "it": "scarpa",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le scarpe",
+      "gloss_en": "shoe",
+      "topic": "shoes",
+      "pages": [
+        16,
+        22,
+        23
+      ]
+    },
+    {
+      "it": "bianco",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "white",
+      "topic": "colours",
+      "pages": [
+        6,
+        7,
+        14
+      ]
+    },
+    {
+      "it": "nero",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "black (in nero = in black)",
+      "topic": "colours",
+      "pages": [
+        6,
+        7,
+        14,
+        16,
+        18
+      ]
+    },
+    {
+      "it": "grigio",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "grey",
+      "topic": "colours",
+      "pages": [
+        6,
+        7,
+        26
+      ]
+    },
+    {
+      "it": "verde",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "green",
+      "topic": "colours",
+      "pages": [
+        6,
+        7,
+        27,
+        29
+      ]
+    },
+    {
+      "it": "rosso",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "red",
+      "topic": "colours",
+      "pages": [
+        6,
+        7,
+        21,
+        26
+      ]
+    },
+    {
+      "it": "blu",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "blue (invariable)",
+      "topic": "colours",
+      "pages": [
+        6,
+        7,
+        26,
+        28
+      ]
+    },
+    {
+      "it": "in fondo a destra",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "at the back on the right",
+      "topic": "directions",
+      "pages": [
+        14,
+        27
+      ]
+    },
+    {
+      "it": "lì a sinistra",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "there on the left",
+      "topic": "directions",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "cattivo presentimento",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": null,
+      "gloss_en": "bad feeling, foreboding",
+      "topic": "feelings",
+      "pages": [
+        12,
+        14
+      ]
+    },
+    {
+      "it": "svegliarsi",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to wake up",
+      "topic": "daily routine",
+      "pages": [
+        12,
+        13
+      ]
+    },
+    {
+      "it": "campagna",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le campagne",
+      "gloss_en": "countryside",
+      "topic": "warm-up",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "città",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le città",
+      "gloss_en": "city",
+      "topic": "warm-up",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "lato positivo",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i lati positivi",
+      "gloss_en": "advantage, positive side (opposite: lato negativo)",
+      "topic": "warm-up",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "paesino",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i paesini",
+      "gloss_en": "small village",
+      "topic": "warm-up",
+      "pages": [
+        4
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "it": "Posso dare un'occhiata?",
+      "function_en": "asking to look around in a shop",
+      "register": "neutral",
+      "pages": [
+        19,
+        21
+      ]
+    },
+    {
+      "it": "Certo, faccia pure! / Fate pure!",
+      "function_en": "shop assistant inviting the customer to look",
+      "register": "formal",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "Vorrei vedere il vestito in vetrina.",
+      "function_en": "asking to see an item in the window",
+      "register": "formal",
+      "pages": [
+        18,
+        19,
+        21
+      ]
+    },
+    {
+      "it": "Cerco un vestito...",
+      "function_en": "saying what you are looking for",
+      "register": "neutral",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "Quale? - Quello rosso in vetrina.",
+      "function_en": "specifying which item",
+      "register": "neutral",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "Che taglia porta? / Che taglia porti?",
+      "function_en": "asking someone's clothing size (formal / informal)",
+      "register": "formal",
+      "pages": [
+        10,
+        18,
+        21,
+        26
+      ]
+    },
+    {
+      "it": "La 42. / La 46.",
+      "function_en": "giving your clothing size",
+      "register": "neutral",
+      "pages": [
+        18,
+        28
+      ]
+    },
+    {
+      "it": "Che numero porta?",
+      "function_en": "asking someone's shoe size",
+      "register": "formal",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "Il 39.",
+      "function_en": "giving your shoe size",
+      "register": "neutral",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "Lo posso provare? / Posso provarlo?",
+      "function_en": "asking to try something on",
+      "register": "neutral",
+      "pages": [
+        9,
+        19,
+        21
+      ]
+    },
+    {
+      "it": "Dov'è il camerino?",
+      "function_en": "asking where the fitting room is",
+      "register": "neutral",
+      "pages": [
+        19,
+        28
+      ]
+    },
+    {
+      "it": "Il camerino è in fondo a destra.",
+      "function_en": "indicating the fitting room",
+      "register": "neutral",
+      "pages": [
+        14,
+        27
+      ]
+    },
+    {
+      "it": "C'è di un altro colore?",
+      "function_en": "asking for another colour",
+      "register": "neutral",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "C'è anche in bianco.",
+      "function_en": "saying an item comes in another colour",
+      "register": "neutral",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "Preferisco provare quello nero.",
+      "function_en": "choosing a colour to try",
+      "register": "neutral",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "Come mi sta?",
+      "function_en": "asking how something looks on you",
+      "register": "neutral",
+      "pages": [
+        19,
+        21
+      ]
+    },
+    {
+      "it": "Ti sta bene / Le sta benissimo / Ti sta a pennello.",
+      "function_en": "saying something suits someone",
+      "register": "neutral",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "Mi sta stretto / largo.",
+      "function_en": "saying something is too tight / loose",
+      "register": "neutral",
+      "pages": [
+        19,
+        21
+      ]
+    },
+    {
+      "it": "C'è una taglia più grande / più piccola?",
+      "function_en": "asking for a different size",
+      "register": "neutral",
+      "pages": [
+        19,
+        29
+      ]
+    },
+    {
+      "it": "Come vanno? - Mi sembrano un po' strette.",
+      "function_en": "talking about how shoes fit",
+      "register": "neutral",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "Posso provare il numero più grande?",
+      "function_en": "asking to try another shoe size",
+      "register": "neutral",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "Il modello mi piace, ma mi sta stretta.",
+      "function_en": "saying you like the style but it does not fit",
+      "register": "neutral",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "La posso provare in verde?",
+      "function_en": "asking to try an item in another colour",
+      "register": "neutral",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "Quanto viene? / Quanto costa?",
+      "function_en": "asking the price",
+      "register": "neutral",
+      "pages": [
+        18,
+        29
+      ]
+    },
+    {
+      "it": "Costa 70 euro, c'è il 10% di sconto.",
+      "function_en": "giving price and discount",
+      "register": "neutral",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "C'è lo sconto?",
+      "function_en": "asking about a discount",
+      "register": "neutral",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "Sta bene, la prendo.",
+      "function_en": "deciding to buy",
+      "register": "neutral",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "Posso pagare in contanti / con carta?",
+      "function_en": "asking how you can pay",
+      "register": "neutral",
+      "pages": [
+        19,
+        29
+      ]
+    },
+    {
+      "it": "Bellissimo! Molto elegante!",
+      "function_en": "complimenting a garment",
+      "register": "neutral",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "Buongiorno, desidera?",
+      "function_en": "shop assistant greeting a customer",
+      "register": "formal",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "Ecco a Lei.",
+      "function_en": "handing something to a customer",
+      "register": "formal",
+      "pages": [
+        26
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "topic_it": "pronomi diretti con i verbi modali",
+      "explanation_en": "A direct object pronoun goes before the conjugated verb (lo provo). With a modal verb + infinitive it can go either before the modal or attached to the end of the infinitive: lo voglio provare = voglio provarlo; la posso provare = posso provarla.",
+      "forms_or_table": "lo provo; lo voglio provare / voglio provarlo; lo posso provare? / posso provarlo?; la posso provare in verde?",
+      "examples_it": [
+        "Vedo un bel vestito e lo provo.",
+        "Vedo un bel vestito e lo voglio provare.",
+        "La posso provare?",
+        "Lo posso provare?"
+      ],
+      "pages": [
+        9,
+        19,
+        21,
+        28,
+        29
+      ]
+    },
+    {
+      "topic_it": "stare / andare per parlare della misura",
+      "explanation_en": "To say how clothes fit or suit someone Italian uses an indirect pronoun + stare (mi sta, ti sta, Le sta) with bene, male, a pennello or an adjective agreeing with the garment (stretto/stretta, largo, corto, lungo). For shoes, andare is also used (Come vanno?).",
+      "forms_or_table": "Come mi sta? - Ti/Le sta bene / male / a pennello / benissimo; Ti/Le sta stretto / largo / corto / lungo; Come vanno? - Mi sembrano / le sento strette / larghe",
+      "examples_it": [
+        "Come mi sta?",
+        "Ti sta a pennello.",
+        "Il modello mi piace, ma mi sta stretta."
+      ],
+      "pages": [
+        19,
+        21,
+        22,
+        29
+      ]
+    },
+    {
+      "topic_it": "aggettivo dimostrativo quello",
+      "explanation_en": "Quello (that) before a noun changes like the definite article: quel vestito, quello scontrino, quell'abito, quella giacca, quei pantaloni, quegli stivali, quelle scarpe. Used alone (pronoun) it is quello/quella/quelli/quelle.",
+      "forms_or_table": "quel vestito; quella giacca; quella cintura; quei pantaloni; quelle scarpe; (pronome) quello rosso, quella blu, quello nero",
+      "examples_it": [
+        "Vorrei vedere quei pantaloni da bambino in vetrina.",
+        "Quanto costa quella giacca da donna in vetrina?",
+        "Mi piacciono molto quelle scarpe da uomo.",
+        "No, quella blu a righe."
+      ],
+      "pages": [
+        13,
+        18,
+        21,
+        24,
+        25,
+        28
+      ]
+    },
+    {
+      "topic_it": "il Lei di cortesia nel negozio",
+      "explanation_en": "In shops the assistant and customer normally use the formal Lei (third person singular): Che taglia porta?, Ecco a Lei, Faccia pure, Desidera?; with friends tu is used (Che taglia porti?).",
+      "forms_or_table": "formale: Che taglia porta? / Le sta bene / Faccia pure / Desidera? / Ecco a Lei; informale: Che taglia porti? / Ti sta bene",
+      "examples_it": [
+        "Buongiorno, desidera?",
+        "Che taglia porta?",
+        "Ecco a Lei."
+      ],
+      "pages": [
+        21,
+        22,
+        26
+      ]
+    },
+    {
+      "topic_it": "comparativo con più: più grande / più piccolo",
+      "explanation_en": "To ask for a different size, più goes before the adjective, which agrees with the noun: una taglia più grande, il numero più piccolo.",
+      "forms_or_table": "una taglia più grande / più piccola; il numero più grande / più piccolo",
+      "examples_it": [
+        "C'è una taglia più grande?",
+        "Posso provare il numero più piccolo?"
+      ],
+      "pages": [
+        19,
+        22,
+        29
+      ]
+    }
+  ],
+  "verbs_drilled": [
+    {
+      "infinitive": "provare",
+      "tense": "presente",
+      "evidence": "objective 'Posso provare?'; Lo/La posso provare? p.19, 21, 28-29; correction p.9"
+    },
+    {
+      "infinitive": "stare",
+      "tense": "presente",
+      "evidence": "Come mi sta? / Ti/Le sta bene... p.19, 21; mi sta stretta p.29"
+    },
+    {
+      "infinitive": "portare",
+      "tense": "presente",
+      "evidence": "Che taglia porta/porti? Che numero porta/porti? p.10, 21, 22"
+    }
+  ],
+  "classroom_instructions_it": [
+    "Completa.",
+    "Rispondi.",
+    "Osserva la foto.",
+    "Fai delle ipotesi.",
+    "Guarda e verifica le ipotesi.",
+    "Guarda e rispondi.",
+    "Leggi e verifica.",
+    "Rileggi e completa.",
+    "Rimetti in ordine.",
+    "Crea un dialogo."
+  ],
+  "exercise_patterns": [
+    {
+      "type": "open_speaking",
+      "instruction_it": "Quale preferisci? Campagna o città?",
+      "skill": "warm-up: positives and negatives of living in the countryside or the city",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Completa.",
+      "skill": "completing missing letters in an online shop filter (prezzo, taglia, colore, tessuto, fantasia, sconto)",
+      "pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "type": "q_and_a",
+      "instruction_it": "Rispondi.",
+      "skill": "talking about online shopping habits and spending on clothes",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "type": "q_and_a",
+      "instruction_it": "Fai delle ipotesi.",
+      "skill": "predicting the content of a video episode from photos",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "type": "q_and_a",
+      "instruction_it": "Guarda e rispondi.",
+      "skill": "video comprehension questions",
+      "pages": [
+        12
+      ]
+    },
+    {
+      "type": "other",
+      "instruction_it": "Leggi e verifica.",
+      "skill": "reading the episode script to check answers",
+      "pages": [
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "type": "categorize",
+      "instruction_it": "Rileggi e completa.",
+      "skill": "classifying useful shopping phrases by function (asking to see/try, size, colour, describing, price)",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "type": "other",
+      "instruction_it": "In un negozio di abbigliamento o di scarpe? (gioco online)",
+      "skill": "random-card practice of shop phrases",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "type": "reorder",
+      "instruction_it": "Rimetti in ordine.",
+      "skill": "ordering words into shop sentences with quello/quella/quei/quelle",
+      "pages": [
+        24,
+        25
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Crea un dialogo.",
+      "skill": "building the customer's lines in a shop dialogue from prompts",
+      "pages": [
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "type": "open_speaking",
+      "instruction_it": "Momenti di riflessione",
+      "skill": "end-of-lesson reflection",
+      "pages": [
+        31
+      ]
+    }
+  ],
+  "communicative_activities": [
+    {
+      "title_it": "Posso provare?",
+      "task_en": "Role play in a clothes shop: the customer asks to see a jacket in the window, specifies colour and pattern, gives their size, asks to try it on and where the fitting room is, says it is tight and asks for a bigger size or another colour, asks the price and about discounts, and pays by card.",
+      "roles_en": [
+        "shop assistant",
+        "customer"
+      ],
+      "target_language_it": [
+        "Buongiorno, desidera?",
+        "Vorrei vedere quella giacca in vetrina.",
+        "Che taglia porta? - La 46.",
+        "La posso provare? Dov'è il camerino?",
+        "Mi sta stretta. C'è una taglia più grande?",
+        "Sta bene, la prendo. Quanto costa? C'è lo sconto?",
+        "Posso pagare con carta?"
+      ],
+      "pages": [
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "title_it": "In un negozio",
+      "task_en": "Learners practise buying a dress and a pair of shoes using model phrases: looking around, asking for an item, size or shoe number, trying on, asking how it fits, and paying in cash or by card.",
+      "roles_en": [
+        "shop assistant",
+        "customer"
+      ],
+      "target_language_it": [
+        "Posso dare un'occhiata?",
+        "Che numero porta?",
+        "Come mi sta?",
+        "Ti sta a pennello.",
+        "Posso pagare in contanti?"
+      ],
+      "pages": [
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "title_it": "Shopping online",
+      "task_en": "Learners discuss how often they buy clothes online and why, what is worth buying online, how much they spend on average and whether they buy things they do not need.",
+      "roles_en": [
+        "speaker",
+        "partner/teacher"
+      ],
+      "target_language_it": [
+        "Compro online...",
+        "Conviene comprare online...",
+        "In media spendo...",
+        "fare shopping per il divertimento"
+      ],
+      "pages": [
+        8
+      ]
+    }
+  ],
+  "listening_reading": [
+    {
+      "title_it": "Che taglia porta?",
+      "kind": "video",
+      "summary_en": "Episode of the course video: Anna and her friend Carla go to a clothes shop, where Anna asks to try on a long dress from the window. Only one is left, in black; it suits her and is discounted, but at the till Anna cannot remember the PIN of her new card and has no cash, so Carla pays. A side thread shows Anna worried about a friend who does not answer the phone.",
+      "characters": [
+        {
+          "name": "Anna",
+          "gender": "female"
+        },
+        {
+          "name": "Carla",
+          "gender": "female"
+        },
+        {
+          "name": "commessa",
+          "gender": "female"
+        }
+      ],
+      "pages": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18
+      ]
+    }
+  ],
+  "pronunciation": [],
+  "culture_en": [
+    "In Italian shops you can usually pay in contanti (cash) or con carta (card, entering the PIN); seasonal saldi can bring discounts of 50% or more.",
+    "Shop assistants address customers with the formal Lei (Desidera? Che taglia porta? Ecco a Lei)."
+  ],
+  "corrections_it": [
+    "fra virgolette",
+    "in un paesino",
+    "per le feste",
+    "con l'età",
+    "tra qualche anno",
+    "Vedo un bel vestito e lo provo.",
+    "Vedo un bel vestito e lo voglio provare.",
+    "Voglio provarlo.",
+    "Riempio l'armadio.",
+    "fare shopping per il divertimento",
+    "l'unico rimasto",
+    "il ... per cento"
+  ],
+  "uncertain": [
+    "Session number: L10-4b is an extra session after L10-4; recorded as session 4 because the schema has an integer field.",
+    "p.23: the online card game shows many small shop phrases that are too small to read reliably; not transcribed.",
+    "p.8: 'Riempire: riempio l'armadio' and 'fare shopping per il divertimento' are teacher notes; added to corrections as likely fixes.",
+    "pp.13-16: the episode script is shown as stills with dialogue; only summarised, not transcribed.",
+    "p.33: calendar slide with '160 USD' ignored; p.30 correction slide is blank."
+  ]
+}

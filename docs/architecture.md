@@ -48,7 +48,7 @@ flowchart TD
 |---|---|
 | `IT/` | Original source decks (units 1 to 4). Treated as read-only. |
 | `process/` | Newer decks (units 4 to 11) and **where every new or replacement PDF goes**. |
-| `pipeline/config/deck_config.json` | Known quirks: excluded files, order exceptions, unit titles. |
+| `pipeline/config/deck_config.json` | Known quirks: excluded files, order exceptions, retired lessons, unit titles. |
 | `pipeline/work/` | Work dir: deck list, renders (not in git), notes, vocabulary, lesson content. |
 | `pipeline/data/verbs_db.json` | Central verb conjugation database used for verb tables. |
 | `lessons/`, `index.json`, `vocabulary.json`, `verbs.json`, `extra/`, `flashcard_image_map.json` | The published dataset (written by the assembler, never by hand). |
@@ -67,8 +67,10 @@ for history; this document and the stories replace them.
 ### Known source quirks
 
 - `IT/A1 Online L1-2.pdf` is a byte-identical copy of the L2-3 deck (same md5 as
-  `IT/A1 Online L2-3 copy.pdf`). The real L1-2 deck is missing, so lesson `A1-L1-2` keeps
-  its older content. The file is listed under `exclude` in `deck_config.json`.
+  `IT/A1 Online L2-3 copy.pdf`). The real L1-2 deck is missing, so lesson `A1-L1-2` is retired
+  (its old content came from this wrong PDF and duplicated `A1-L2-3`). The file is listed under
+  `exclude` and the lesson under `retired_lessons` in `deck_config.json`; drop the real deck into
+  `process/` and remove that entry to bring the lesson back.
 - There are no decks for L2-5 and L2-6. Those lessons were authored from older files and
   keep their content (they have `deck: null` in `lessons_plan.json`).
 - Some unit 6 decks say "Lezione 5" on the slides. The file name (deck key) is the truth.
@@ -145,7 +147,7 @@ Paths are relative to the repo root; `WORK` = `pipeline/work`.
   database, writes `lessons/*.json`, `index.json` (version 8, with locales and units),
   top-level `vocabulary.json` and `verbs.json`, keeps `extra/verbs.json`, regenerates
   `flashcard_image_map.json` (keeping existing image entries), and runs validation.
-  Lessons without a deck (L1-2, L2-5, L2-6) keep their published content.
+  Lessons without a deck (L2-5, L2-6) keep their published content; ids in `retired_lessons` are left out and their files removed.
 
 ### Phase 4: publish (story 1.7)
 Branch, commit, pull request, merge to `main`. GitHub Pages rebuilds and serves the files.

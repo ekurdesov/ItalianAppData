@@ -1,0 +1,1366 @@
+{
+  "deck": "L8-7",
+  "unit": 8,
+  "unit_title_it": "Al matrimonio",
+  "session": 7,
+  "page_count": 39,
+  "objectives_it": [
+    "Ripasso: i contrari",
+    "Comprensione orale/scritta: Italia&italiani",
+    "Ripasso unità: Quiz di ripasso 1, 2",
+    "Attività comunicativa: Com'è la tua famiglia?"
+  ],
+  "vocabulary": [
+    {
+      "it": "argomento",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli argomenti",
+      "gloss_en": "topic",
+      "topic": "classroom",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "andare a dormire",
+      "pos": "expression",
+      "gloss_en": "to go to bed",
+      "topic": "daily routine",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "polenta",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": null,
+      "gloss_en": "polenta (cornmeal dish)",
+      "topic": "food",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "it": "coda alla vaccinara",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": null,
+      "gloss_en": "oxtail stew (Roman dish)",
+      "topic": "food",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "it": "cuoca",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le cuoche",
+      "gloss_en": "cook (female; m. il cuoco)",
+      "topic": "work",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "it": "contrario",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i contrari",
+      "gloss_en": "opposite",
+      "topic": "opposites",
+      "pages": [
+        5,
+        10
+      ]
+    },
+    {
+      "it": "pulito",
+      "pos": "adjective",
+      "gloss_en": "clean",
+      "topic": "opposites",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "nonno",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i nonni",
+      "gloss_en": "grandfather; (pl.) grandparents",
+      "topic": "family",
+      "pages": [
+        11,
+        12,
+        13,
+        17,
+        20
+      ]
+    },
+    {
+      "it": "nonna",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le nonne",
+      "gloss_en": "grandmother",
+      "topic": "family",
+      "pages": [
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "it": "padre",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i padri",
+      "gloss_en": "father",
+      "topic": "family",
+      "pages": [
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "it": "madre",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le madri",
+      "gloss_en": "mother",
+      "topic": "family",
+      "pages": [
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "it": "figlio",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i figli",
+      "gloss_en": "son; (pl.) children",
+      "topic": "family",
+      "pages": [
+        13,
+        17,
+        18,
+        20
+      ]
+    },
+    {
+      "it": "figlia",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le figlie",
+      "gloss_en": "daughter",
+      "topic": "family",
+      "pages": [
+        11,
+        13
+      ]
+    },
+    {
+      "it": "fratello",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i fratelli",
+      "gloss_en": "brother",
+      "topic": "family",
+      "pages": [
+        11,
+        12,
+        13,
+        31
+      ]
+    },
+    {
+      "it": "sorella",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le sorelle",
+      "gloss_en": "sister",
+      "topic": "family",
+      "pages": [
+        11,
+        12,
+        13,
+        28,
+        31
+      ]
+    },
+    {
+      "it": "marito",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i mariti",
+      "gloss_en": "husband",
+      "topic": "family",
+      "pages": [
+        11,
+        13
+      ]
+    },
+    {
+      "it": "moglie",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le mogli",
+      "gloss_en": "wife",
+      "topic": "family",
+      "pages": [
+        13
+      ]
+    },
+    {
+      "it": "zio",
+      "article": "lo",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli zii",
+      "gloss_en": "uncle",
+      "topic": "family",
+      "pages": [
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "it": "zia",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le zie",
+      "gloss_en": "aunt",
+      "topic": "family",
+      "pages": [
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "it": "cugino",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i cugini",
+      "gloss_en": "cousin (male)",
+      "topic": "family",
+      "pages": [
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "it": "cugina",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le cugine",
+      "gloss_en": "cousin (female)",
+      "topic": "family",
+      "pages": [
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "it": "nipote",
+      "article": "il / la",
+      "pos": "noun",
+      "gender": "m/f",
+      "plural": "i nipoti / le nipoti",
+      "gloss_en": "nephew/niece; grandchild",
+      "topic": "family",
+      "pages": [
+        11,
+        12,
+        13,
+        17,
+        20
+      ]
+    },
+    {
+      "it": "nipotina",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le nipotine",
+      "gloss_en": "little granddaughter/niece",
+      "topic": "family",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "cognato",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i cognati",
+      "gloss_en": "brother-in-law",
+      "topic": "family",
+      "pages": [
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "it": "cognata",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le cognate",
+      "gloss_en": "sister-in-law",
+      "topic": "family",
+      "pages": [
+        11,
+        13
+      ]
+    },
+    {
+      "it": "suocero",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i suoceri",
+      "gloss_en": "father-in-law",
+      "topic": "family",
+      "pages": [
+        11,
+        13
+      ]
+    },
+    {
+      "it": "suocera",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le suocere",
+      "gloss_en": "mother-in-law",
+      "topic": "family",
+      "pages": [
+        11,
+        13
+      ]
+    },
+    {
+      "it": "genero",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i generi",
+      "gloss_en": "son-in-law",
+      "topic": "family",
+      "pages": [
+        11
+      ]
+    },
+    {
+      "it": "maggiore",
+      "pos": "adjective",
+      "gloss_en": "older (sibling)",
+      "topic": "family",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "coppia",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le coppie",
+      "gloss_en": "couple",
+      "topic": "family",
+      "pages": [
+        17,
+        18,
+        20,
+        21
+      ]
+    },
+    {
+      "it": "componente",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i componenti",
+      "gloss_en": "member (of a household)",
+      "topic": "family",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "in media",
+      "pos": "expression",
+      "gloss_en": "on average",
+      "topic": "general",
+      "pages": [
+        17,
+        22
+      ]
+    },
+    {
+      "it": "coppia senza figli",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le coppie senza figli",
+      "gloss_en": "childless couple",
+      "topic": "family",
+      "pages": [
+        17,
+        20
+      ]
+    },
+    {
+      "it": "genitore",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i genitori",
+      "gloss_en": "parent",
+      "topic": "family",
+      "pages": [
+        17,
+        22
+      ]
+    },
+    {
+      "it": "multiculturale",
+      "pos": "adjective",
+      "gloss_en": "multicultural",
+      "topic": "family",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "famiglia allargata",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le famiglie allargate",
+      "gloss_en": "blended family",
+      "topic": "family",
+      "pages": [
+        17,
+        19
+      ]
+    },
+    {
+      "it": "separazione",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le separazioni",
+      "gloss_en": "separation",
+      "topic": "family",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "divorzio",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i divorzi",
+      "gloss_en": "divorce",
+      "topic": "family",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "convivenza",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le convivenze",
+      "gloss_en": "living together without marrying",
+      "topic": "family",
+      "pages": [
+        18,
+        19,
+        21
+      ]
+    },
+    {
+      "it": "sposarsi",
+      "pos": "verb",
+      "gloss_en": "to get married",
+      "topic": "wedding",
+      "pages": [
+        18,
+        20,
+        22,
+        29
+      ]
+    },
+    {
+      "it": "matrimonio",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i matrimoni",
+      "gloss_en": "wedding, marriage",
+      "topic": "wedding",
+      "pages": [
+        18,
+        22,
+        25,
+        29
+      ]
+    },
+    {
+      "it": "matrimonio civile",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i matrimoni civili",
+      "gloss_en": "civil wedding",
+      "topic": "wedding",
+      "pages": [
+        18,
+        21,
+        29
+      ]
+    },
+    {
+      "it": "matrimonio in chiesa",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i matrimoni in chiesa",
+      "gloss_en": "church wedding",
+      "topic": "wedding",
+      "pages": [
+        21,
+        29
+      ]
+    },
+    {
+      "it": "religioso",
+      "pos": "adjective",
+      "gloss_en": "religious",
+      "topic": "wedding",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "chiesa",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le chiese",
+      "gloss_en": "church",
+      "topic": "wedding",
+      "pages": [
+        18,
+        22,
+        28
+      ]
+    },
+    {
+      "it": "rito",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i riti",
+      "gloss_en": "ceremony, rite",
+      "topic": "wedding",
+      "pages": [
+        18,
+        22,
+        28,
+        29
+      ]
+    },
+    {
+      "it": "sposi",
+      "article": "gli",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli sposi",
+      "gloss_en": "the bride and groom, newlyweds",
+      "topic": "wedding",
+      "pages": [
+        18,
+        19,
+        21,
+        28
+      ]
+    },
+    {
+      "it": "sposa",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le spose",
+      "gloss_en": "bride",
+      "topic": "wedding",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "invitato",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli invitati",
+      "gloss_en": "guest",
+      "topic": "wedding",
+      "pages": [
+        18,
+        19,
+        21,
+        28
+      ]
+    },
+    {
+      "it": "riso",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": null,
+      "gloss_en": "rice",
+      "topic": "wedding",
+      "pages": [
+        18,
+        21,
+        25,
+        28,
+        29
+      ]
+    },
+    {
+      "it": "lancio del riso",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": null,
+      "gloss_en": "throwing of rice",
+      "topic": "wedding",
+      "pages": [
+        18,
+        29
+      ]
+    },
+    {
+      "it": "lanciare",
+      "pos": "verb",
+      "gloss_en": "to throw",
+      "topic": "wedding",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "bomboniera",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le bomboniere",
+      "gloss_en": "wedding favour",
+      "topic": "wedding",
+      "pages": [
+        18,
+        29
+      ]
+    },
+    {
+      "it": "confetti",
+      "article": "i",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i confetti",
+      "gloss_en": "sugared almonds",
+      "topic": "wedding",
+      "pages": [
+        18,
+        20,
+        21,
+        29
+      ]
+    },
+    {
+      "it": "lista di nozze",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le liste di nozze",
+      "gloss_en": "wedding gift list",
+      "topic": "wedding",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "nozze",
+      "article": "le",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le nozze",
+      "gloss_en": "wedding",
+      "topic": "wedding",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "viaggio di nozze",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i viaggi di nozze",
+      "gloss_en": "honeymoon",
+      "topic": "wedding",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "regalare",
+      "pos": "verb",
+      "gloss_en": "to give as a present",
+      "topic": "wedding",
+      "pages": [
+        18,
+        19,
+        21
+      ]
+    },
+    {
+      "it": "regalo",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i regali",
+      "gloss_en": "present, gift",
+      "topic": "wedding",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "oggetto",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli oggetti",
+      "gloss_en": "object",
+      "topic": "objects",
+      "pages": [
+        19,
+        21
+      ]
+    },
+    {
+      "it": "negozio",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i negozi",
+      "gloss_en": "shop",
+      "topic": "shopping",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "agenzia di viaggi",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le agenzie di viaggi",
+      "gloss_en": "travel agency",
+      "topic": "travel",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "soldi",
+      "article": "i",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i soldi",
+      "gloss_en": "money",
+      "topic": "shopping",
+      "pages": [
+        19,
+        21
+      ]
+    },
+    {
+      "it": "busta",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le buste",
+      "gloss_en": "envelope",
+      "topic": "objects",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "straniero",
+      "article": "lo",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli stranieri",
+      "gloss_en": "foreigner",
+      "topic": "people",
+      "pages": [
+        19,
+        25
+      ]
+    },
+    {
+      "it": "città d'arte",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le città d'arte",
+      "gloss_en": "historic art city",
+      "topic": "travel",
+      "pages": [
+        19,
+        25
+      ]
+    },
+    {
+      "it": "nascere",
+      "pos": "verb",
+      "gloss_en": "to be born",
+      "topic": "family",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "bambino",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i bambini",
+      "gloss_en": "child",
+      "topic": "family",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "diventare",
+      "pos": "verb",
+      "gloss_en": "to become",
+      "topic": "general",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "fotografo",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i fotografi",
+      "gloss_en": "photographer (f. la fotografa)",
+      "topic": "work",
+      "pages": [
+        25,
+        27
+      ]
+    },
+    {
+      "it": "preparare",
+      "pos": "verb",
+      "gloss_en": "to prepare, get ready",
+      "topic": "wedding",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "fare gli auguri",
+      "pos": "expression",
+      "gloss_en": "to offer good wishes, congratulate",
+      "topic": "wedding",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "festeggiare",
+      "pos": "verb",
+      "gloss_en": "to celebrate",
+      "topic": "wedding",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "tagliare la torta",
+      "pos": "expression",
+      "gloss_en": "to cut the cake",
+      "topic": "wedding",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "torta",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le torte",
+      "gloss_en": "cake",
+      "topic": "food",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "ristorante",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i ristoranti",
+      "gloss_en": "restaurant",
+      "topic": "food",
+      "pages": [
+        18,
+        28,
+        29
+      ]
+    },
+    {
+      "it": "palloncino",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i palloncini",
+      "gloss_en": "balloon",
+      "topic": "events",
+      "pages": [
+        30
+      ]
+    },
+    {
+      "it": "coriandoli",
+      "article": "i",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i coriandoli",
+      "gloss_en": "confetti (paper)",
+      "topic": "events",
+      "pages": [
+        30
+      ]
+    },
+    {
+      "it": "egoista",
+      "pos": "adjective",
+      "plural": "egoisti / egoiste",
+      "gloss_en": "selfish",
+      "topic": "personality",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "triste",
+      "pos": "adjective",
+      "gloss_en": "sad",
+      "topic": "emotions",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "maleducato",
+      "pos": "adjective",
+      "gloss_en": "rude",
+      "topic": "personality",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "vestito",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i vestiti",
+      "gloss_en": "dress, suit; (pl.) clothes",
+      "topic": "clothes",
+      "pages": [
+        32
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "it": "Cosa fai prima di andare a dormire?",
+      "function_en": "asking about evening routine",
+      "register": "informal",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "Scegli un numero e rispondi.",
+      "function_en": "game instruction",
+      "register": "informal",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "una brava cuoca",
+      "function_en": "praising someone's cooking (a good cook)",
+      "register": "neutral",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "it": "Da quante persone è composta, in media, una famiglia?",
+      "function_en": "asking about average family size",
+      "register": "neutral",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "Gli italiani si sposano sempre più tardi.",
+      "function_en": "describing a social trend",
+      "register": "neutral",
+      "pages": [
+        18,
+        20
+      ]
+    },
+    {
+      "it": "Che lavoro fa Giulia?",
+      "function_en": "asking someone's job",
+      "register": "neutral",
+      "pages": [
+        24
+      ]
+    },
+    {
+      "it": "Fai delle ipotesi.",
+      "function_en": "make guesses (instruction)",
+      "register": "informal",
+      "pages": [
+        24
+      ]
+    },
+    {
+      "it": "Parenti e amici vanno a casa degli sposi per fare gli auguri.",
+      "function_en": "describing a wedding custom",
+      "register": "neutral",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "Lei è la mia sorella maggiore.",
+      "function_en": "introducing an older sister",
+      "register": "neutral",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "Che bella la nostra nipotina!",
+      "function_en": "admiring a family member",
+      "register": "informal",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "Bella la festa di ieri, no?",
+      "function_en": "commenting on a party and inviting agreement",
+      "register": "informal",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "Che bei vestiti!",
+      "function_en": "complimenting clothes",
+      "register": "informal",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "Vedono il lato positivo di tutto.",
+      "function_en": "describing optimistic people",
+      "register": "neutral",
+      "pages": [
+        32
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "topic_it": "ripasso: possessivi con i nomi di parentela",
+      "explanation_en": "Review quiz: spot the incorrect sentence. A singular family noun without an adjective takes no article (mio fratello), while an adjective or a diminutive brings it back (la mia sorella maggiore, la nostra nipotina).",
+      "examples_it": [
+        "Lei è la mia sorella maggiore.",
+        "Che bella la nostra nipotina!",
+        "Arriva mio fratello!"
+      ],
+      "pages": [
+        31
+      ]
+    },
+    {
+      "topic_it": "ripasso: i contrari",
+      "explanation_en": "Review of opposite adjectives through a card game (e.g. pulito/sporco, triste/allegro, pessimista/ottimista).",
+      "examples_it": [
+        "pulito / sporco",
+        "triste / allegro",
+        "pessimista / ottimista"
+      ],
+      "pages": [
+        10
+      ]
+    },
+    {
+      "topic_it": "ripasso unità 8",
+      "explanation_en": "Two interactive review quizzes cover the unit: personality adjectives and agreement, possessives with and without the article, family words and wedding vocabulary.",
+      "examples_it": [
+        "È egoista ed è sempre triste.",
+        "Giuseppe è un bell'uomo."
+      ],
+      "pages": [
+        31,
+        32
+      ]
+    }
+  ],
+  "verbs_drilled": [],
+  "classroom_instructions_it": [
+    "Scegli un numero e rispondi.",
+    "Lavorate a coppie.",
+    "Scegli una foto.",
+    "Descrivi la famiglia.",
+    "Usa i possessivi.",
+    "Leggi e rispondi.",
+    "Scegli.",
+    "Fai delle ipotesi.",
+    "Guarda e verifica.",
+    "Rispondi.",
+    "Abbina.",
+    "Guarda e rispondi."
+  ],
+  "exercise_patterns": [
+    {
+      "type": "open_speaking",
+      "instruction_it": "Scegli un numero e rispondi.",
+      "skill": "speaking for two minutes on a hidden topic (e.g. evening routine)",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "type": "match",
+      "instruction_it": "I contrari",
+      "skill": "online card game pairing opposite adjectives",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "type": "q_and_a",
+      "instruction_it": "Leggi e rispondi.",
+      "skill": "reading comprehension on Italian families and weddings",
+      "pages": [
+        17,
+        18,
+        19,
+        22
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "instruction_it": "Scegli.",
+      "skill": "reading comprehension check",
+      "pages": [
+        20,
+        21
+      ]
+    },
+    {
+      "type": "open_speaking",
+      "instruction_it": "Scrivi almeno 3 domande che vorresti fare al fotografo di matrimoni.",
+      "skill": "writing questions before watching an interview",
+      "pages": [
+        25
+      ]
+    },
+    {
+      "type": "match",
+      "instruction_it": "Abbina.",
+      "skill": "matching photos of wedding moments to descriptions",
+      "pages": [
+        27,
+        28
+      ]
+    },
+    {
+      "type": "q_and_a",
+      "instruction_it": "Guarda e rispondi.",
+      "skill": "video comprehension on Italian wedding customs",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "instruction_it": "Quale di queste frasi NON è corretta?",
+      "skill": "online review quiz spotting incorrect sentences",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "type": "match",
+      "instruction_it": "Quiz di ripasso 2",
+      "skill": "online review game matching prompts and responses on personality, family and wedding vocabulary",
+      "pages": [
+        32
+      ]
+    }
+  ],
+  "communicative_activities": [
+    {
+      "title_it": "2 minuti per 1 argomento",
+      "task_en": "Learners pick a number and speak for two minutes about the topic revealed, e.g. what they do before going to bed.",
+      "roles_en": [
+        "speaker",
+        "listeners"
+      ],
+      "target_language_it": [
+        "Prima di andare a dormire...",
+        "Di solito..."
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "title_it": "Com'è la tua famiglia?",
+      "task_en": "Pair work: choose a family photo and describe the family as if it were yours, using family words and possessives.",
+      "roles_en": [
+        "describer",
+        "partner"
+      ],
+      "target_language_it": [
+        "Questo è mio padre.",
+        "Questi sono i miei nonni.",
+        "Mia sorella è alta e simpatica."
+      ],
+      "pages": [
+        14,
+        15
+      ]
+    }
+  ],
+  "listening_reading": [
+    {
+      "title_it": "Famiglie e... matrimoni (Italia & italiani)",
+      "kind": "reading",
+      "summary_en": "Culture text: Italy has many grandparents and few grandchildren, families are small and increasingly varied; Italians marry later, most prefer church weddings though civil ones and cohabitation are rising, and the text describes wedding customs and gifts.",
+      "characters": [],
+      "pages": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "title_it": "Italia&italiani: Tradizioni e tendenze del Belpaese (Intervista)",
+      "kind": "video",
+      "summary_en": "Cultural video: a journalist interviews a wedding photographer about Italian weddings, her favourite moments of the day, church versus civil ceremonies and traditions like throwing rice.",
+      "characters": [
+        {
+          "name": "Giulia",
+          "gender": "female"
+        }
+      ],
+      "pages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    }
+  ],
+  "pronunciation": [],
+  "culture_en": [
+    "Italy is the European country with the most grandparents and the fewest grandchildren; the average family has about 2.4 members.",
+    "Childless couples, single-parent, multicultural and blended families are increasing in Italy.",
+    "Italians marry later and later, and many women have their first child after 35.",
+    "Most couples prefer a church wedding, but civil weddings and simple cohabitation are increasingly common.",
+    "After the ceremony guests throw rice at the couple, then everyone goes to a restaurant to eat, drink and dance for hours.",
+    "By tradition the couple gives each guest a bomboniera with five or seven sugared almonds (confetti).",
+    "Guests usually give household items from the couple's gift list (lista di nozze) at a shop, or contribute to the honeymoon; money in an envelope is also given.",
+    "Many foreigners, including celebrities, choose to marry in Italian art cities such as Florence, Rome and Venice (wedding tourism).",
+    "Polenta and coda alla vaccinara are traditional Italian regional dishes."
+  ],
+  "corrections_it": [
+    "la polenta",
+    "la coda alla vaccinara",
+    "una brava cuoca",
+    "i palloncini, i coriandoli"
+  ],
+  "uncertain": [
+    "p.30 correction slide reads 'il palloncini' (likely a slide typo); recorded as 'i palloncini'.",
+    "p.32 Quiz di ripasso 2 is a wordwall match-up; cards are small but mostly legible (e.g. 'È egoista ed è sempre triste.', 'Giuseppe è un bell'uomo.', 'Bella la festa di ieri, no?', 'Che bei vestiti!'); the exact pairings are not visible.",
+    "p.10 'I contrari' card game shows only one card ('Pulito'); its partner 'sporco' is inferred.",
+    "Homework slides p.6-8 and p.37 ignored per spec.",
+    "p.35 shows a September 2026 calendar with '120 USD' (course advertisement); ignored."
+  ]
+}

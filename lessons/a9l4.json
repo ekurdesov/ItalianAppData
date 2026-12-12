@@ -1,0 +1,3593 @@
+{
+  "lesson_info": {
+    "id": "A1-L9-4",
+    "title": "Al ristorante",
+    "level": "A1",
+    "unit": 9,
+    "session": 4,
+    "unit_title": {
+      "it": "Al ristorante",
+      "en": "At the restaurant",
+      "ru": "В ресторане",
+      "es": "En el restaurante"
+    },
+    "objectives": {
+      "it": [
+        "Ripasso: il menù",
+        "Comprensione orale: Ora vogliamo ordinare?",
+        "Frasi utili per chiedere e dare consigli",
+        "Attività comunicativa: Al ristorante"
+      ],
+      "en": [
+        "Review: the menu",
+        "Listening: \"Ora vogliamo ordinare?\"",
+        "Useful phrases for asking for and giving advice",
+        "Speaking activity: At the restaurant"
+      ],
+      "ru": [
+        "Повторение: меню",
+        "Аудирование: «Ora vogliamo ordinare?»",
+        "Полезные фразы: как попросить совета и посоветовать",
+        "Коммуникативное задание: «В ресторане»"
+      ],
+      "es": [
+        "Repaso: el menú",
+        "Comprensión auditiva: «Ora vogliamo ordinare?»",
+        "Frases útiles para pedir y dar consejos",
+        "Actividad comunicativa: En el restaurante"
+      ]
+    },
+    "order": 66,
+    "source": {
+      "deck": "L9-4",
+      "note": null
+    }
+  },
+  "language_rules": [
+    {
+      "id": "A1-L9-4-R01",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Offering food and drink: tu or Lei",
+        "ru": "Как предложить еду и напитки: tu или Lei",
+        "es": "Ofrecer comida y bebida: tu o Lei"
+      },
+      "description": {
+        "en": "When you offer something to a friend, use the tu form: vuoi, prendi. A waiter, or anyone speaking formally, uses the Lei form: vuole, prende. To a group, use the voi form: volete, prendete. Come + course name (without article) asks what someone will have for that course, and E da bere? asks about drinks.",
+        "ru": "Когда вы предлагаете что-то другу, используйте форму на tu: vuoi, prendi. Официант или любой, кто говорит официально, использует форму Lei: vuole, prende. К группе обращаются на voi: volete, prendete. Come + название блюда (без артикля) спрашивает, что человек возьмёт на это блюдо, а E da bere? — что он будет пить.",
+        "es": "Cuando ofreces algo a un amigo, usas la forma de tu: vuoi, prendi. Un camarero, o cualquiera que hable de manera formal, usa la forma de Lei: vuole, prende. A un grupo se le habla de voi: volete, prendete. Come + nombre del plato (sin artículo) pregunta qué va a tomar alguien de ese plato, y E da bere? pregunta por la bebida."
+      },
+      "table": {
+        "headers": [
+          "",
+          "informale (tu)",
+          "formale (Lei)"
+        ],
+        "rows": [
+          [
+            "offrire",
+            "Vuoi / Prendi un antipasto?",
+            "Vuole / Prende un contorno?"
+          ],
+          [
+            "chiedere la portata",
+            "Che cosa vuoi / prendi come primo?",
+            "Che cosa vuole / prende come secondo?"
+          ],
+          [
+            "chiedere da bere",
+            "E da bere?",
+            "Che cosa Le porto da bere?"
+          ],
+          [
+            "dopo cena",
+            "Prendi un caffè?",
+            "Prende anche un digestivo?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Vuoi un antipasto?",
+          "en": "Would you like a starter?",
+          "ru": "Хочешь закуску?",
+          "es": "¿Quieres un entrante?",
+          "context": "informal"
+        },
+        {
+          "it": "Che cosa prendi come primo?",
+          "en": "What are you having as a first course?",
+          "ru": "Что ты возьмёшь на первое?",
+          "es": "¿Qué tomas de primero?",
+          "context": "informal"
+        },
+        {
+          "it": "Signora, vuole anche un contorno?",
+          "en": "Madam, would you also like a side dish?",
+          "ru": "Синьора, хотите ещё гарнир?",
+          "es": "Señora, ¿quiere también una guarnición?",
+          "context": "formal"
+        },
+        {
+          "it": "Che cosa prende come secondo?",
+          "en": "What will you have as a main course?",
+          "ru": "Что вы возьмёте на второе?",
+          "es": "¿Qué toma de segundo?",
+          "context": "formal"
+        },
+        {
+          "it": "Prende anche un digestivo?",
+          "en": "Will you have an after-dinner drink too?",
+          "ru": "Возьмёте ещё дижестив?",
+          "es": "¿Toma también un digestivo?",
+          "context": "formal"
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-4-R02",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Ordering and asking for the bill",
+        "ru": "Как заказать и попросить счёт",
+        "es": "Pedir la comida y la cuenta"
+      },
+      "description": {
+        "en": "To order you can say Per me..., Vorrei..., Prendo... or simply name the dish and add per favore. Mi può portare...? is a polite request to the waiter, and Ho voglia di... says what you feel like. At the end ask Il conto, per favore! If you want to leave the change as a tip, say Tenga pure il resto!",
+        "ru": "Чтобы заказать, можно сказать Per me..., Vorrei..., Prendo... или просто назвать блюдо и добавить per favore. Mi può portare...? — вежливая просьба к официанту, а Ho voglia di... выражает, чего вам хочется. В конце попросите: Il conto, per favore! Если хотите оставить сдачу на чай, скажите: Tenga pure il resto!",
+        "es": "Para pedir puedes decir Per me..., Vorrei..., Prendo... o simplemente nombrar el plato y añadir per favore. Mi può portare...? es una petición cortés al camarero, y Ho voglia di... expresa lo que te apetece. Al final pide: Il conto, per favore! Si quieres dejar el cambio como propina, di: Tenga pure il resto!"
+      },
+      "examples": [
+        {
+          "it": "Per me la bistecca, per favore.",
+          "en": "The steak for me, please.",
+          "ru": "Мне стейк, пожалуйста.",
+          "es": "Para mí el filete, por favor.",
+          "context": "neutral"
+        },
+        {
+          "it": "Vorrei una pizza margherita.",
+          "en": "I'd like a margherita pizza.",
+          "ru": "Я бы хотел пиццу «Маргарита».",
+          "es": "Quisiera una pizza margarita.",
+          "context": "neutral"
+        },
+        {
+          "it": "Mi può portare una porzione di patate arrosto?",
+          "en": "Could you bring me a portion of roast potatoes?",
+          "ru": "Можете принести мне порцию запечённого картофеля?",
+          "es": "¿Me puede traer una ración de patatas asadas?",
+          "context": "formal"
+        },
+        {
+          "it": "Ho voglia di un piatto di pesce.",
+          "en": "I feel like a fish dish.",
+          "ru": "Мне хочется рыбного блюда.",
+          "es": "Me apetece un plato de pescado.",
+          "context": "neutral"
+        },
+        {
+          "it": "Il conto, per favore!",
+          "en": "The bill, please!",
+          "ru": "Счёт, пожалуйста!",
+          "es": "¡La cuenta, por favor!",
+          "context": "neutral"
+        },
+        {
+          "it": "Ecco trenta euro. Tenga pure il resto!",
+          "en": "Here's thirty euros. Keep the change!",
+          "ru": "Вот тридцать евро. Сдачи не надо!",
+          "es": "Aquí tiene treinta euros. ¡Quédese con el cambio!",
+          "context": "formal"
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-4-R03",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Mi, ci, Le, Vi at the restaurant",
+        "ru": "Mi, ci, Le, Vi в ресторане",
+        "es": "Mi, ci, Le, Vi en el restaurante"
+      },
+      "description": {
+        "en": "These small words mean \"to me, to us, to you\" and go right before the verb. A customer says mi (for me) or ci (for us): Mi porta il menù? Che cosa ci consiglia? The waiter answers one customer with formal Le and a group with Vi: Le consiglio..., Vi porto...",
+        "ru": "Эти короткие слова значат «мне, нам, вам» и ставятся прямо перед глаголом. Клиент говорит mi (мне) или ci (нам): Mi porta il menù? Che cosa ci consiglia? Официант обращается к одному клиенту с вежливым Le, а к группе — с Vi: Le consiglio..., Vi porto...",
+        "es": "Estas palabras cortas significan «me, nos, le, les» y van justo antes del verbo. El cliente dice mi (a mí) o ci (a nosotros): Mi porta il menù? Che cosa ci consiglia? El camarero contesta a un cliente con el formal Le y a un grupo con Vi: Le consiglio..., Vi porto..."
+      },
+      "table": {
+        "headers": [
+          "chi parla",
+          "per una persona",
+          "per un gruppo"
+        ],
+        "rows": [
+          [
+            "il cliente",
+            "Mi porta il menù?",
+            "Ci porta il menù?"
+          ],
+          [
+            "il cliente",
+            "Cosa mi consiglia?",
+            "Cosa ci consiglia?"
+          ],
+          [
+            "il cameriere",
+            "Le consiglio il pesce.",
+            "Vi consiglio il pesce."
+          ],
+          [
+            "il cameriere",
+            "Che cosa Le porto?",
+            "Che cosa vi porto?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Scusi, mi porta il conto, per favore?",
+          "en": "Excuse me, could you bring me the bill, please?",
+          "ru": "Извините, принесите мне, пожалуйста, счёт.",
+          "es": "Perdone, ¿me trae la cuenta, por favor?",
+          "context": "formal"
+        },
+        {
+          "it": "Che cosa ci consiglia?",
+          "en": "What do you recommend (to us)?",
+          "ru": "Что вы нам посоветуете?",
+          "es": "¿Qué nos recomienda?",
+          "context": "formal"
+        },
+        {
+          "it": "Vi consiglio del pesce fresco.",
+          "en": "I recommend some fresh fish to you.",
+          "ru": "Советую вам свежую рыбу.",
+          "es": "Les recomiendo pescado fresco.",
+          "context": "formal"
+        },
+        {
+          "it": "Le propongo le tagliatelle ai funghi.",
+          "en": "I suggest the tagliatelle with mushrooms.",
+          "ru": "Предлагаю вам тальятелле с грибами.",
+          "es": "Le propongo los tallarines con setas.",
+          "context": "formal"
+        },
+        {
+          "it": "Che cosa Le porto da bere?",
+          "en": "What can I bring you to drink?",
+          "ru": "Что вам принести из напитков?",
+          "es": "¿Qué le traigo de beber?",
+          "context": "formal"
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-4-R04",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "A or di in dish names",
+        "ru": "A или di в названиях блюд",
+        "es": "A o di en los nombres de los platos"
+      },
+      "description": {
+        "en": "On a menu, a + article tells you the style, the sauce or the cooking method: alla toscana, ai frutti di mare, al burro, al forno, allo spiedo. Di introduces the main ingredient or the animal the meat comes from: arrosto di vitello, insalata di rucola, macedonia di frutta. Secondi di carne and secondi di pesce are the meat and fish main courses.",
+        "ru": "В меню a + артикль указывает на стиль, соус или способ приготовления: alla toscana, ai frutti di mare, al burro, al forno, allo spiedo. Di вводит основной ингредиент или животное, из которого мясо: arrosto di vitello, insalata di rucola, macedonia di frutta. Secondi di carne и secondi di pesce — мясные и рыбные вторые блюда.",
+        "es": "En una carta, a + artículo indica el estilo, la salsa o la forma de cocinar: alla toscana, ai frutti di mare, al burro, al forno, allo spiedo. Di introduce el ingrediente principal o el animal del que viene la carne: arrosto di vitello, insalata di rucola, macedonia di frutta. Secondi di carne y secondi di pesce son los segundos de carne y de pescado."
+      },
+      "table": {
+        "headers": [
+          "a + articolo (stile, salsa, cottura)",
+          "di (ingrediente principale)"
+        ],
+        "rows": [
+          [
+            "alla toscana, alla siciliana",
+            "arrosto di vitello"
+          ],
+          [
+            "ai frutti di mare, ai funghi",
+            "insalata di rucola e pomodori"
+          ],
+          [
+            "al burro, al forno",
+            "bistecca di maiale"
+          ],
+          [
+            "allo spiedo, alla griglia",
+            "macedonia di frutta fresca"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "crostini alla toscana",
+          "en": "Tuscan-style crostini",
+          "ru": "кростини по-тоскански",
+          "es": "crostini a la toscana"
+        },
+        {
+          "it": "pollo allo spiedo",
+          "en": "spit-roasted chicken",
+          "ru": "курица на вертеле",
+          "es": "pollo al espetón"
+        },
+        {
+          "it": "spaghetti ai frutti di mare",
+          "en": "seafood spaghetti",
+          "ru": "спагетти с морепродуктами",
+          "es": "espaguetis con marisco"
+        },
+        {
+          "it": "arrosto di vitello",
+          "en": "roast veal",
+          "ru": "жаркое из телятины",
+          "es": "asado de ternera"
+        },
+        {
+          "it": "macedonia di frutta fresca",
+          "en": "fresh fruit salad",
+          "ru": "салат из свежих фруктов",
+          "es": "macedonia de fruta fresca"
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-4-R05",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "Similar words: pesce / pesche, frutto / frutta",
+        "ru": "Похожие слова: pesce / pesche, frutto / frutta",
+        "es": "Palabras parecidas: pesce / pesche, frutto / frutta"
+      },
+      "description": {
+        "en": "Il pesce (masculine) is fish; le pesche (feminine plural of la pesca) are peaches, the fruit of the peach tree, il pesco. Il frutto is one product of a plant (plural i frutti), while la frutta is the uncountable word for the fruit we eat. Fruit trees are often masculine and their fruits feminine: il melo, la mela.",
+        "ru": "Il pesce (мужской род) — рыба; le pesche (женский род, мн. ч. от la pesca) — персики, плоды персикового дерева il pesco. Il frutto — отдельный плод растения (мн. ч. i frutti), а la frutta — неисчисляемое слово для фруктов, которые мы едим. Фруктовые деревья часто мужского рода, а их плоды — женского: il melo, la mela.",
+        "es": "Il pesce (masculino) es el pescado; le pesche (femenino plural de la pesca) son los melocotones, el fruto del melocotonero, il pesco. Il frutto es un fruto concreto de una planta (plural i frutti), mientras que la frutta es la palabra incontable para la fruta que comemos. Los árboles frutales suelen ser masculinos y sus frutos femeninos: il melo, la mela."
+      },
+      "table": {
+        "headers": [
+          "parola",
+          "significato"
+        ],
+        "rows": [
+          [
+            "il pesce / i pesci",
+            "animale che vive nell'acqua"
+          ],
+          [
+            "la pesca / le pesche",
+            "il frutto del pesco"
+          ],
+          [
+            "il frutto / i frutti",
+            "il prodotto di una pianta"
+          ],
+          [
+            "la frutta",
+            "mele, pere, pesche... che mangiamo"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Il venerdì mangio il pesce.",
+          "en": "On Fridays I eat fish.",
+          "ru": "По пятницам я ем рыбу.",
+          "es": "Los viernes como pescado."
+        },
+        {
+          "it": "Le pesche d'estate sono buonissime.",
+          "en": "Peaches are delicious in summer.",
+          "ru": "Летом персики очень вкусные.",
+          "es": "Los melocotones en verano están buenísimos."
+        },
+        {
+          "it": "Il frutto del melo è la mela.",
+          "en": "The fruit of the apple tree is the apple.",
+          "ru": "Плод яблони — яблоко.",
+          "es": "El fruto del manzano es la manzana."
+        },
+        {
+          "it": "La frutta è ricca di vitamine.",
+          "en": "Fruit is rich in vitamins.",
+          "ru": "Фрукты богаты витаминами.",
+          "es": "La fruta es rica en vitaminas."
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-4-R06",
+      "category": {
+        "en": "Pronunciation",
+        "ru": "Произношение",
+        "es": "Pronunciación"
+      },
+      "rule": {
+        "en": "Sce or sche?",
+        "ru": "Sce или sche?",
+        "es": "¿Sce o sche?"
+      },
+      "description": {
+        "en": "Sc before e or i sounds soft, like English \"sh\": pesce, piscina. If an h comes in between, the sound is hard, like \"sk\": pesche, schiena. So il pesce and le pesche sound clearly different.",
+        "ru": "Сочетание sc перед e или i звучит мягко, как «ш»: pesce, piscina. Если между ними стоит h, звук твёрдый, как «ск»: pesche, schiena. Поэтому il pesce и le pesche звучат совсем по-разному.",
+        "es": "Sc delante de e o i suena suave, como el inglés «sh»: pesce, piscina. Si hay una h en medio, el sonido es duro, como «sk»: pesche, schiena. Por eso il pesce y le pesche suenan muy distinto."
+      },
+      "examples": [
+        {
+          "it": "il pesce",
+          "en": "fish (soft sc, as in \"sh\")",
+          "ru": "рыба (мягкое sc, как «ш»)",
+          "es": "el pescado (sc suave, como «sh»)"
+        },
+        {
+          "it": "le pesche",
+          "en": "peaches (hard sch, as in \"sk\")",
+          "ru": "персики (твёрдое sch, как «ск»)",
+          "es": "los melocotones (sch duro, como «sk»)"
+        },
+        {
+          "it": "la piscina",
+          "en": "swimming pool",
+          "ru": "бассейн",
+          "es": "la piscina"
+        },
+        {
+          "it": "la schiena",
+          "en": "back (of the body)",
+          "ru": "спина",
+          "es": "la espalda"
+        },
+        {
+          "it": "il pesce fresco",
+          "en": "fresh fish",
+          "ru": "свежая рыба",
+          "es": "el pescado fresco"
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-4-R07",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "Colloquial expressions",
+        "ru": "Разговорные выражения",
+        "es": "Expresiones coloquiales"
+      },
+      "description": {
+        "en": "In everyday speech Italians often use: un sacco di (= tanto, molto), mi va / mi va di (= ho voglia di), se no (= altrimenti), qualcosa che non va (= qualcosa di strano) and a volte (= qualche volta). Mi va works like mi piace: Non mi va la carne, Non mi vanno le patate.",
+        "ru": "В обычной речи итальянцы часто говорят: un sacco di (= tanto, molto), mi va / mi va di (= ho voglia di), se no (= altrimenti), qualcosa che non va (= qualcosa di strano) и a volte (= qualche volta). Mi va устроено как mi piace: Non mi va la carne, Non mi vanno le patate.",
+        "es": "En la lengua de todos los días los italianos usan mucho: un sacco di (= tanto, molto), mi va / mi va di (= ho voglia di), se no (= altrimenti), qualcosa che non va (= qualcosa di strano) y a volte (= qualche volta). Mi va funciona como mi piace: Non mi va la carne, Non mi vanno le patate."
+      },
+      "examples": [
+        {
+          "it": "Non mi va la carne.",
+          "en": "I don't fancy meat.",
+          "ru": "Мне не хочется мяса.",
+          "es": "No me apetece la carne.",
+          "context": "informal"
+        },
+        {
+          "it": "Ci sono un sacco di piatti!",
+          "en": "There are loads of dishes!",
+          "ru": "Тут куча блюд!",
+          "es": "¡Hay un montón de platos!",
+          "context": "informal"
+        },
+        {
+          "it": "Quando non ho voglia di cucinare, ordino una pizza.",
+          "en": "When I don't feel like cooking, I order a pizza.",
+          "ru": "Когда мне не хочется готовить, я заказываю пиццу.",
+          "es": "Cuando no me apetece cocinar, pido una pizza.",
+          "context": "neutral"
+        },
+        {
+          "it": "Ordiniamo adesso, se no è tardi.",
+          "en": "Let's order now, otherwise it'll be late.",
+          "ru": "Давай закажем сейчас, а то будет поздно.",
+          "es": "Pidamos ahora; si no, se hace tarde.",
+          "context": "informal"
+        },
+        {
+          "it": "C'è qualcosa che non va?",
+          "en": "Is something wrong?",
+          "ru": "Что-то не так?",
+          "es": "¿Pasa algo?",
+          "context": "informal"
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-4-R08",
+      "category": {
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
+      },
+      "rule": {
+        "en": "The Italian menu",
+        "ru": "Итальянское меню",
+        "es": "La carta italiana"
+      },
+      "description": {
+        "en": "An Italian menu is divided into antipasti, primi (pasta, risotto, soups), secondi (meat or fish), contorni (side dishes) and dolci. Drinks (bevande) include house wine by the litre, half litre or quarter, mineral water, soft drinks and small or medium beers. After the meal many people have a digestivo such as an amaro or a grappa, or a caffè corretto, an espresso with a dash of liqueur.",
+        "ru": "Итальянское меню делится на antipasti (закуски), primi (паста, ризотто, супы), secondi (мясо или рыба), contorni (гарниры) и dolci (десерты). Среди напитков (bevande) — домашнее вино литром, пол-литра или четвертью, минеральная вода, безалкогольные напитки, малое или среднее пиво. После еды многие пьют дижестив, например амаро или граппу, или caffè corretto — эспрессо с каплей ликёра.",
+        "es": "La carta italiana se divide en antipasti (entrantes), primi (pasta, risotto, sopas), secondi (carne o pescado), contorni (guarniciones) y dolci (postres). Entre las bebidas (bevande) hay vino de la casa por litro, medio litro o cuarto, agua mineral, refrescos y cerveza pequeña o mediana. Después de comer muchos toman un digestivo, como un amaro o una grappa, o un caffè corretto, un expreso con un chorrito de licor."
+      },
+      "examples": [
+        {
+          "it": "Come antipasto prendo i salumi e formaggi locali.",
+          "en": "As a starter I'll have the local cured meats and cheeses.",
+          "ru": "На закуску я возьму местные мясные деликатесы и сыры.",
+          "es": "De entrante tomo los embutidos y quesos locales."
+        },
+        {
+          "it": "Un quarto di vino della casa, per favore.",
+          "en": "A quarter litre of house wine, please.",
+          "ru": "Четверть литра домашнего вина, пожалуйста.",
+          "es": "Un cuarto de vino de la casa, por favor."
+        },
+        {
+          "it": "Per me una birra media.",
+          "en": "A medium beer for me.",
+          "ru": "Мне среднее пиво.",
+          "es": "Para mí una cerveza mediana."
+        },
+        {
+          "it": "Dopo cena mio nonno beve sempre un amaro.",
+          "en": "After dinner my grandfather always drinks an amaro.",
+          "ru": "После ужина мой дедушка всегда пьёт амаро.",
+          "es": "Después de cenar mi abuelo siempre se toma un amaro."
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "w_suono",
+      "term": "il suono",
+      "en": "sound",
+      "ru": "звук",
+      "es": "sonido",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "suono",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "suoni",
+      "category": "communication",
+      "example": {
+        "it": "Mi piace il suono della lingua italiana.",
+        "en": "I like the sound of the Italian language.",
+        "ru": "Мне нравится звучание итальянского языка.",
+        "es": "Me gusta el sonido del idioma italiano."
+      }
+    },
+    {
+      "id": "w_parolaccia",
+      "term": "la parolaccia",
+      "en": "swear word",
+      "ru": "ругательство, бранное слово",
+      "es": "palabrota, grosería",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "parolaccia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "parolacce",
+      "category": "communication",
+      "example": {
+        "it": "Non si dicono le parolacce a tavola!",
+        "en": "You don't use swear words at the table!",
+        "ru": "За столом не ругаются!",
+        "es": "¡En la mesa no se dicen palabrotas!"
+      }
+    },
+    {
+      "id": "w_fettuccine_ai_funghi",
+      "term": "le fettuccine ai funghi",
+      "en": "fettuccine with mushrooms",
+      "ru": "феттуччине с грибами",
+      "es": "fettuccine con setas",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "fettuccine ai funghi",
+      "pos": "noun",
+      "article": "le",
+      "gender": "f",
+      "plural": "fettuccine ai funghi",
+      "category": "food",
+      "example": {
+        "it": "Le fettuccine ai funghi sono il piatto del giorno.",
+        "en": "Fettuccine with mushrooms is the dish of the day.",
+        "ru": "Феттуччине с грибами — блюдо дня.",
+        "es": "Los fettuccine con setas son el plato del día."
+      }
+    },
+    {
+      "id": "w_panna_cotta",
+      "term": "la panna cotta",
+      "en": "panna cotta (cream dessert)",
+      "ru": "панна-котта (сливочный десерт)",
+      "es": "panna cotta",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "panna cotta",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "panne cotte",
+      "category": "food",
+      "example": {
+        "it": "Come dolce vorrei una panna cotta.",
+        "en": "For dessert I'd like a panna cotta.",
+        "ru": "На десерт я бы хотел панна-котту.",
+        "es": "De postre quisiera una panna cotta."
+      }
+    },
+    {
+      "id": "w_gnocchi_al_pesto",
+      "term": "gli gnocchi al pesto",
+      "en": "gnocchi with pesto",
+      "ru": "ньокки с песто",
+      "es": "ñoquis al pesto",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "gnocchi al pesto",
+      "pos": "noun",
+      "article": "gli",
+      "gender": "m",
+      "plural": "gnocchi al pesto",
+      "category": "food",
+      "example": {
+        "it": "In Liguria ho mangiato gli gnocchi al pesto.",
+        "en": "In Liguria I ate gnocchi with pesto.",
+        "ru": "В Лигурии я ел ньокки с песто.",
+        "es": "En Liguria comí ñoquis al pesto."
+      }
+    },
+    {
+      "id": "w_crostini_alla_toscana",
+      "term": "i crostini alla toscana",
+      "en": "Tuscan crostini (toasts with liver pâté)",
+      "ru": "тосканские кростини (гренки с паштетом)",
+      "es": "crostini a la toscana (tostadas con paté)",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "crostini alla toscana",
+      "pos": "noun",
+      "article": "i",
+      "gender": "m",
+      "plural": "crostini alla toscana",
+      "category": "food",
+      "example": {
+        "it": "Come antipasto prendiamo i crostini alla toscana.",
+        "en": "As a starter we'll have Tuscan crostini.",
+        "ru": "На закуску мы возьмём тосканские кростини.",
+        "es": "De entrante tomamos crostini a la toscana."
+      }
+    },
+    {
+      "id": "w_tortellini_alla_panna",
+      "term": "i tortellini alla panna",
+      "en": "tortellini in cream sauce",
+      "ru": "тортеллини в сливочном соусе",
+      "es": "tortellini con nata, tortellini a la crema",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "tortellini alla panna",
+      "pos": "noun",
+      "article": "i",
+      "gender": "m",
+      "plural": "tortellini alla panna",
+      "category": "food",
+      "example": {
+        "it": "I tortellini alla panna sono molto pesanti.",
+        "en": "Tortellini in cream sauce are very heavy.",
+        "ru": "Тортеллини в сливочном соусе очень сытные.",
+        "es": "Los tortellini a la crema son muy pesados."
+      }
+    },
+    {
+      "id": "w_maccheroni_alla_siciliana",
+      "term": "i maccheroni alla siciliana",
+      "en": "Sicilian-style macaroni",
+      "ru": "макароны по-сицилийски",
+      "es": "macarrones a la siciliana",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "maccheroni alla siciliana",
+      "pos": "noun",
+      "article": "i",
+      "gender": "m",
+      "plural": "maccheroni alla siciliana",
+      "category": "food",
+      "example": {
+        "it": "Mia zia cucina i maccheroni alla siciliana.",
+        "en": "My aunt cooks Sicilian-style macaroni.",
+        "ru": "Моя тётя готовит макароны по-сицилийски.",
+        "es": "Mi tía cocina macarrones a la siciliana."
+      }
+    },
+    {
+      "id": "w_insalata_di_rucola_e_pomodori",
+      "term": "l'insalata di rucola e pomodori",
+      "en": "rocket and tomato salad",
+      "ru": "салат из рукколы и помидоров",
+      "es": "ensalada de rúcula y tomates",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "insalata di rucola e pomodori",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Per contorno vorrei un'insalata di rucola e pomodori.",
+        "en": "As a side I'd like a rocket and tomato salad.",
+        "ru": "На гарнир мне салат из рукколы и помидоров.",
+        "es": "De guarnición quisiera una ensalada de rúcula y tomates."
+      }
+    },
+    {
+      "id": "w_spinaci_al_burro",
+      "term": "gli spinaci al burro",
+      "en": "buttered spinach",
+      "ru": "шпинат со сливочным маслом",
+      "es": "espinacas con mantequilla",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "spinaci al burro",
+      "pos": "noun",
+      "article": "gli",
+      "gender": "m",
+      "plural": "spinaci al burro",
+      "category": "food",
+      "example": {
+        "it": "Con il pesce prendo gli spinaci al burro.",
+        "en": "With the fish I'll have buttered spinach.",
+        "ru": "К рыбе я возьму шпинат с маслом.",
+        "es": "Con el pescado tomo espinacas con mantequilla."
+      }
+    },
+    {
+      "id": "w_bistecca_di_maiale",
+      "term": "la bistecca di maiale",
+      "en": "pork steak",
+      "ru": "свиной стейк",
+      "es": "bistec de cerdo, chuleta de cerdo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "bistecca di maiale",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "bistecche di maiale",
+      "category": "food",
+      "example": {
+        "it": "Stasera cucino una bistecca di maiale.",
+        "en": "Tonight I'm cooking a pork steak.",
+        "ru": "Сегодня вечером я готовлю свиной стейк.",
+        "es": "Esta noche cocino un bistec de cerdo."
+      }
+    },
+    {
+      "id": "w_scaloppine_al_marsala",
+      "term": "le scaloppine al marsala",
+      "en": "veal escalopes in Marsala wine",
+      "ru": "эскалопы в вине марсала",
+      "es": "escalopines al marsala",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "scaloppine al marsala",
+      "pos": "noun",
+      "article": "le",
+      "gender": "f",
+      "plural": "scaloppine al marsala",
+      "category": "food",
+      "example": {
+        "it": "Le scaloppine al marsala sono dolci e morbide.",
+        "en": "Escalopes in Marsala are sweet and tender.",
+        "ru": "Эскалопы в марсале сладковатые и нежные.",
+        "es": "Los escalopines al marsala son dulces y tiernos."
+      }
+    },
+    {
+      "id": "w_arrosto_di_vitello",
+      "term": "l'arrosto di vitello",
+      "en": "roast veal",
+      "ru": "жаркое из телятины",
+      "es": "asado de ternera",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "arrosto di vitello",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "arrosti di vitello",
+      "category": "food",
+      "example": {
+        "it": "La domenica la mamma prepara l'arrosto di vitello.",
+        "en": "On Sundays mum makes roast veal.",
+        "ru": "По воскресеньям мама готовит жаркое из телятины.",
+        "es": "Los domingos mamá prepara asado de ternera."
+      }
+    },
+    {
+      "id": "w_filetto_di_manzo",
+      "term": "il filetto di manzo",
+      "en": "beef fillet",
+      "ru": "говяжья вырезка",
+      "es": "solomillo de ternera, filete de res",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "filetto di manzo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "filetti di manzo",
+      "category": "food",
+      "example": {
+        "it": "Il filetto di manzo costa caro.",
+        "en": "Beef fillet is expensive.",
+        "ru": "Говяжья вырезка стоит дорого.",
+        "es": "El solomillo de ternera es caro."
+      }
+    },
+    {
+      "id": "w_pollo_allo_spiedo",
+      "term": "il pollo allo spiedo",
+      "en": "spit-roasted chicken",
+      "ru": "курица на вертеле",
+      "es": "pollo asado al espetón",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "pollo allo spiedo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Il sabato compriamo il pollo allo spiedo.",
+        "en": "On Saturdays we buy spit-roasted chicken.",
+        "ru": "По субботам мы покупаем курицу на вертеле.",
+        "es": "Los sábados compramos pollo asado al espetón."
+      }
+    },
+    {
+      "id": "w_trancia_di_pesce_spada",
+      "term": "la trancia di pesce spada",
+      "en": "swordfish steak",
+      "ru": "стейк из меч-рыбы",
+      "es": "rodaja de pez espada",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "trancia di pesce spada",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "trance di pesce spada",
+      "category": "food",
+      "example": {
+        "it": "Vorrei una trancia di pesce spada alla griglia.",
+        "en": "I'd like a grilled swordfish steak.",
+        "ru": "Мне, пожалуйста, стейк из меч-рыбы на гриле.",
+        "es": "Quisiera una rodaja de pez espada a la parrilla."
+      }
+    },
+    {
+      "id": "w_trota_alla_mugnaia",
+      "term": "la trota alla mugnaia",
+      "en": "trout meunière (floured, cooked in butter)",
+      "ru": "форель по-мельничьи (в муке и масле)",
+      "es": "trucha a la molinera",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "trota alla mugnaia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "La trota alla mugnaia è cotta nel burro.",
+        "en": "Trout meunière is cooked in butter.",
+        "ru": "Форель по-мельничьи жарят на сливочном масле.",
+        "es": "La trucha a la molinera se cocina en mantequilla."
+      }
+    },
+    {
+      "id": "w_calamari_fritti",
+      "term": "i calamari fritti",
+      "en": "fried squid, calamari",
+      "ru": "жареные кальмары",
+      "es": "calamares fritos",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "calamari fritti",
+      "pos": "noun",
+      "article": "i",
+      "gender": "m",
+      "plural": "calamari fritti",
+      "category": "food",
+      "example": {
+        "it": "Come antipasto prendiamo i calamari fritti.",
+        "en": "As a starter we'll have fried squid.",
+        "ru": "На закуску мы возьмём жареных кальмаров.",
+        "es": "De entrante tomamos calamares fritos."
+      }
+    },
+    {
+      "id": "w_macedonia_di_frutta_fresca",
+      "term": "la macedonia di frutta fresca",
+      "en": "fresh fruit salad",
+      "ru": "салат из свежих фруктов",
+      "es": "macedonia de fruta fresca",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "macedonia di frutta fresca",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "D'estate preparo una macedonia di frutta fresca.",
+        "en": "In summer I make a fresh fruit salad.",
+        "ru": "Летом я делаю салат из свежих фруктов.",
+        "es": "En verano preparo una macedonia de fruta fresca."
+      }
+    },
+    {
+      "id": "w_spiedo",
+      "term": "lo spiedo",
+      "en": "spit, skewer (allo spiedo = spit-roasted)",
+      "ru": "вертел, шампур (allo spiedo = на вертеле)",
+      "es": "espetón, brocheta (allo spiedo = al espetón)",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "spiedo",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": "spiedi",
+      "category": "food",
+      "example": {
+        "it": "La carne gira sullo spiedo.",
+        "en": "The meat turns on the spit.",
+        "ru": "Мясо крутится на вертеле.",
+        "es": "La carne gira en el espetón."
+      }
+    },
+    {
+      "id": "w_pesce_spada",
+      "term": "il pesce spada",
+      "en": "swordfish",
+      "ru": "меч-рыба",
+      "es": "pez espada",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "pesce spada",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "pesci spada",
+      "category": "food",
+      "example": {
+        "it": "In Sicilia il pesce spada è molto comune.",
+        "en": "In Sicily swordfish is very common.",
+        "ru": "На Сицилии меч-рыба очень распространена.",
+        "es": "En Sicilia el pez espada es muy común."
+      }
+    },
+    {
+      "id": "w_manzo",
+      "term": "il manzo",
+      "en": "beef",
+      "ru": "говядина",
+      "es": "ternera, carne de res",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "manzo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "manzi",
+      "category": "food",
+      "example": {
+        "it": "Per cena compro due etti di manzo.",
+        "en": "For dinner I'm buying two hundred grams of beef.",
+        "ru": "На ужин я покупаю двести граммов говядины.",
+        "es": "Para cenar compro doscientos gramos de ternera."
+      }
+    },
+    {
+      "id": "w_vitello",
+      "term": "il vitello",
+      "en": "veal, calf",
+      "ru": "телятина, телёнок",
+      "es": "ternera",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "vitello",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "vitelli",
+      "category": "food",
+      "example": {
+        "it": "La carne di vitello è molto tenera.",
+        "en": "Veal is very tender.",
+        "ru": "Телятина очень нежная.",
+        "es": "La carne de ternera es muy tierna."
+      }
+    },
+    {
+      "id": "w_maiale",
+      "term": "il maiale",
+      "en": "pork, pig",
+      "ru": "свинина, свинья",
+      "es": "cerdo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "maiale",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "maiali",
+      "category": "food",
+      "example": {
+        "it": "Non mangio carne di maiale.",
+        "en": "I don't eat pork.",
+        "ru": "Я не ем свинину.",
+        "es": "No como carne de cerdo."
+      }
+    },
+    {
+      "id": "w_pesco",
+      "term": "il pesco",
+      "en": "peach tree",
+      "ru": "персиковое дерево",
+      "es": "melocotonero, duraznero",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "pesco",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "peschi",
+      "category": "food",
+      "example": {
+        "it": "Nel giardino abbiamo un pesco.",
+        "en": "We have a peach tree in the garden.",
+        "ru": "У нас в саду растёт персиковое дерево.",
+        "es": "En el jardín tenemos un melocotonero."
+      },
+      "note": "Fruit trees are usually masculine (il pesco), their fruits feminine (la pesca)."
+    },
+    {
+      "id": "w_frutto",
+      "term": "il frutto",
+      "en": "fruit (a single fruit of a plant)",
+      "ru": "плод",
+      "es": "fruto",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "frutto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "frutti",
+      "category": "food",
+      "example": {
+        "it": "La mela è il frutto del melo.",
+        "en": "The apple is the fruit of the apple tree.",
+        "ru": "Яблоко — плод яблони.",
+        "es": "La manzana es el fruto del manzano."
+      },
+      "note": "La frutta = fruit as food (uncountable); il frutto = a single fruit."
+    },
+    {
+      "id": "w_melo",
+      "term": "il melo",
+      "en": "apple tree",
+      "ru": "яблоня",
+      "es": "manzano",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "melo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "meli",
+      "category": "food",
+      "example": {
+        "it": "Il melo del nonno fa mele dolci.",
+        "en": "Grandpa's apple tree gives sweet apples.",
+        "ru": "Дедушкина яблоня даёт сладкие яблоки.",
+        "es": "El manzano del abuelo da manzanas dulces."
+      }
+    },
+    {
+      "id": "w_indeciso",
+      "term": "indeciso",
+      "en": "undecided, indecisive",
+      "ru": "нерешительный, колеблющийся",
+      "es": "indeciso",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "indeciso",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "character",
+      "example": {
+        "it": "Sono indeciso tra la pizza e la pasta.",
+        "en": "I can't decide between pizza and pasta.",
+        "ru": "Я не могу выбрать между пиццей и пастой.",
+        "es": "Estoy indeciso entre la pizza y la pasta."
+      }
+    },
+    {
+      "id": "w_prendere_in_giro",
+      "term": "prendere in giro",
+      "en": "to tease, to make fun of",
+      "ru": "дразнить, подшучивать",
+      "es": "tomar el pelo, burlarse de",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "prendere in giro",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Non prendermi in giro!",
+        "en": "Don't make fun of me!",
+        "ru": "Не дразни меня!",
+        "es": "¡No me tomes el pelo!"
+      }
+    },
+    {
+      "id": "w_un_sacco_di",
+      "term": "un sacco di",
+      "en": "a lot of, loads of",
+      "ru": "куча, масса (много)",
+      "es": "un montón de",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "un sacco di",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "Ho un sacco di cose da fare.",
+        "en": "I have loads of things to do.",
+        "ru": "У меня куча дел.",
+        "es": "Tengo un montón de cosas que hacer."
+      }
+    },
+    {
+      "id": "w_qualcosa_che_non_va",
+      "term": "qualcosa che non va",
+      "en": "something wrong",
+      "ru": "что-то не так",
+      "es": "algo que no va bien",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "qualcosa che non va",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "C'è qualcosa che non va?",
+        "en": "Is something wrong?",
+        "ru": "Что-то не так?",
+        "es": "¿Hay algo que no va bien?"
+      }
+    },
+    {
+      "id": "w_mi_va",
+      "term": "mi va",
+      "en": "I feel like (it), I fancy",
+      "ru": "мне хочется",
+      "es": "me apetece, tengo ganas",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "mi va",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Stasera non mi va la carne.",
+        "en": "I don't feel like meat tonight.",
+        "ru": "Сегодня вечером мне не хочется мяса.",
+        "es": "Esta noche no me apetece la carne."
+      },
+      "note": "From andare: ti va? = do you feel like it?"
+    },
+    {
+      "id": "w_se_no",
+      "term": "se no",
+      "en": "otherwise, or else",
+      "ru": "иначе, а то",
+      "es": "si no, de lo contrario",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "se no",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "Prenota il tavolo, se no non troviamo posto.",
+        "en": "Book the table, otherwise we won't find a place.",
+        "ru": "Забронируй столик, а то не найдём места.",
+        "es": "Reserva la mesa, si no, no encontramos sitio."
+      },
+      "note": "Also written sennò."
+    },
+    {
+      "id": "w_digestivo",
+      "term": "il digestivo",
+      "en": "digestif (after-dinner liqueur)",
+      "ru": "дижестив (ликёр после еды)",
+      "es": "digestivo, licor digestivo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "digestivo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "digestivi",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Dopo il caffè offriamo un digestivo.",
+        "en": "After the coffee we offer a digestif.",
+        "ru": "После кофе мы угощаем дижестивом.",
+        "es": "Después del café ofrecemos un digestivo."
+      }
+    },
+    {
+      "id": "w_salumi_e_formaggi_locali",
+      "term": "i salumi e formaggi locali",
+      "en": "local cured meats and cheeses",
+      "ru": "местные мясные деликатесы и сыры",
+      "es": "embutidos y quesos locales",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "salumi e formaggi locali",
+      "pos": "noun",
+      "article": "i",
+      "gender": "m",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Come antipasto prendiamo salumi e formaggi locali.",
+        "en": "As a starter we'll have local cured meats and cheeses.",
+        "ru": "На закуску мы возьмём местные мясные деликатесы и сыры.",
+        "es": "De entrante tomamos embutidos y quesos locales."
+      }
+    },
+    {
+      "id": "w_bruschette_pomodoro_e_basilico",
+      "term": "le bruschette pomodoro e basilico",
+      "en": "tomato and basil bruschetta",
+      "ru": "брускетты с помидорами и базиликом",
+      "es": "bruschettas de tomate y albahaca",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "bruschette pomodoro e basilico",
+      "pos": "noun",
+      "article": "le",
+      "gender": "f",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Le bruschette pomodoro e basilico sono perfette d'estate.",
+        "en": "Tomato and basil bruschetta is perfect in summer.",
+        "ru": "Брускетты с помидорами и базиликом идеальны летом.",
+        "es": "Las bruschettas de tomate y albahaca son perfectas en verano."
+      }
+    },
+    {
+      "id": "w_lasagne_al_forno",
+      "term": "le lasagne al forno",
+      "en": "baked lasagne",
+      "ru": "запечённая лазанья",
+      "es": "lasaña al horno",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "lasagne al forno",
+      "pos": "noun",
+      "article": "le",
+      "gender": "f",
+      "plural": "lasagne al forno",
+      "category": "food",
+      "example": {
+        "it": "La domenica mangiamo le lasagne al forno.",
+        "en": "On Sundays we eat baked lasagne.",
+        "ru": "По воскресеньям мы едим лазанью из духовки.",
+        "es": "Los domingos comemos lasaña al horno."
+      }
+    },
+    {
+      "id": "w_tortellini_al_burro",
+      "term": "i tortellini al burro",
+      "en": "tortellini with butter",
+      "ru": "тортеллини со сливочным маслом",
+      "es": "tortellini con mantequilla",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "tortellini al burro",
+      "pos": "noun",
+      "article": "i",
+      "gender": "m",
+      "plural": "tortellini al burro",
+      "category": "food",
+      "example": {
+        "it": "Per i bambini prendo i tortellini al burro.",
+        "en": "For the children I'll get tortellini with butter.",
+        "ru": "Детям я возьму тортеллини с маслом.",
+        "es": "Para los niños tomo tortellini con mantequilla."
+      }
+    },
+    {
+      "id": "w_pollo_arrosto",
+      "term": "il pollo arrosto",
+      "en": "roast chicken",
+      "ru": "запечённая курица",
+      "es": "pollo asado",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "pollo arrosto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Il pollo arrosto con le patate è un classico.",
+        "en": "Roast chicken with potatoes is a classic.",
+        "ru": "Запечённая курица с картошкой — классика.",
+        "es": "El pollo asado con patatas es un clásico."
+      }
+    },
+    {
+      "id": "w_pesce_alla_griglia",
+      "term": "il pesce alla griglia",
+      "en": "grilled fish",
+      "ru": "рыба на гриле",
+      "es": "pescado a la parrilla",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "pesce alla griglia",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Stasera mangio pesce alla griglia.",
+        "en": "Tonight I'm eating grilled fish.",
+        "ru": "Сегодня вечером я ем рыбу на гриле.",
+        "es": "Esta noche como pescado a la parrilla."
+      }
+    },
+    {
+      "id": "w_insalata_di_stagione",
+      "term": "l'insalata di stagione",
+      "en": "seasonal salad",
+      "ru": "сезонный салат",
+      "es": "ensalada de temporada",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "insalata di stagione",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "L'insalata di stagione è fresca e leggera.",
+        "en": "The seasonal salad is fresh and light.",
+        "ru": "Сезонный салат свежий и лёгкий.",
+        "es": "La ensalada de temporada es fresca y ligera."
+      }
+    },
+    {
+      "id": "w_verdure_grigliate",
+      "term": "le verdure grigliate",
+      "en": "grilled vegetables",
+      "ru": "овощи на гриле",
+      "es": "verduras a la parrilla",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "verdure grigliate",
+      "pos": "noun",
+      "article": "le",
+      "gender": "f",
+      "plural": "verdure grigliate",
+      "category": "food",
+      "example": {
+        "it": "Le verdure grigliate sono il mio contorno preferito.",
+        "en": "Grilled vegetables are my favourite side dish.",
+        "ru": "Овощи на гриле — мой любимый гарнир.",
+        "es": "Las verduras a la parrilla son mi guarnición favorita."
+      },
+      "note": "Same meaning as verdure alla griglia."
+    },
+    {
+      "id": "w_caprese",
+      "term": "la caprese",
+      "en": "caprese salad (tomato and mozzarella)",
+      "ru": "салат капрезе (помидоры и моцарелла)",
+      "es": "ensalada caprese",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "caprese",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "D'estate mangio spesso una caprese.",
+        "en": "In summer I often eat a caprese salad.",
+        "ru": "Летом я часто ем салат капрезе.",
+        "es": "En verano como a menudo una ensalada caprese."
+      }
+    },
+    {
+      "id": "w_crostata_di_frutta",
+      "term": "la crostata di frutta",
+      "en": "fruit tart",
+      "ru": "фруктовый тарт",
+      "es": "tarta de frutas",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "crostata di frutta",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "crostate di frutta",
+      "category": "food",
+      "example": {
+        "it": "La crostata di frutta è il dolce della casa.",
+        "en": "The fruit tart is the house dessert.",
+        "ru": "Фруктовый тарт — фирменный десерт.",
+        "es": "La tarta de frutas es el postre de la casa."
+      }
+    },
+    {
+      "id": "w_torta_di_mele",
+      "term": "la torta di mele",
+      "en": "apple cake, apple pie",
+      "ru": "яблочный пирог",
+      "es": "tarta de manzana",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "torta di mele",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "torte di mele",
+      "category": "food",
+      "example": {
+        "it": "La nonna fa la torta di mele ogni domenica.",
+        "en": "Grandma makes apple cake every Sunday.",
+        "ru": "Бабушка печёт яблочный пирог каждое воскресенье.",
+        "es": "La abuela hace tarta de manzana cada domingo."
+      },
+      "note": "Also: torta alle mele."
+    },
+    {
+      "id": "w_vino_della_casa",
+      "term": "il vino della casa",
+      "en": "house wine",
+      "ru": "домашнее вино (вино заведения)",
+      "es": "vino de la casa",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "vino della casa",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "vini della casa",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Prendiamo mezzo litro di vino della casa.",
+        "en": "Let's have half a litre of house wine.",
+        "ru": "Возьмём пол-литра домашнего вина.",
+        "es": "Pedimos medio litro de vino de la casa."
+      }
+    },
+    {
+      "id": "w_birra_media",
+      "term": "la birra media",
+      "en": "medium beer (about 0.4 l)",
+      "ru": "среднее пиво (около 0,4 л)",
+      "es": "cerveza mediana",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "birra media",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "birre medie",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Una birra media, per favore.",
+        "en": "A medium beer, please.",
+        "ru": "Среднее пиво, пожалуйста.",
+        "es": "Una cerveza mediana, por favor."
+      }
+    },
+    {
+      "id": "w_birra_chiara",
+      "term": "la birra chiara",
+      "en": "lager, light beer",
+      "ru": "светлое пиво",
+      "es": "cerveza rubia",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "birra chiara",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "birre chiare",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Preferisco la birra chiara.",
+        "en": "I prefer lager.",
+        "ru": "Я предпочитаю светлое пиво.",
+        "es": "Prefiero la cerveza rubia."
+      }
+    },
+    {
+      "id": "w_un_quarto_di_vino",
+      "term": "un quarto di vino",
+      "en": "a quarter litre of wine",
+      "ru": "четверть литра вина",
+      "es": "un cuarto de litro de vino",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "un quarto di vino",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "drinks_bar",
+      "example": {
+        "it": "Per me un quarto di vino rosso.",
+        "en": "A quarter litre of red wine for me.",
+        "ru": "Мне четверть литра красного вина.",
+        "es": "Para mí un cuarto de litro de vino tinto."
+      }
+    },
+    {
+      "id": "w_penne_allarrabbiata",
+      "term": "le penne all'arrabbiata",
+      "en": "penne arrabbiata (spicy tomato sauce)",
+      "ru": "пенне арраббьята (в остром томатном соусе)",
+      "es": "penne a la arrabbiata (salsa de tomate picante)",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "penne all'arrabbiata",
+      "pos": "noun",
+      "article": "le",
+      "gender": "f",
+      "plural": "penne all'arrabbiata",
+      "category": "food",
+      "example": {
+        "it": "Le penne all'arrabbiata sono piccanti.",
+        "en": "Penne arrabbiata is spicy.",
+        "ru": "Пенне арраббьята — острое блюдо.",
+        "es": "Los penne a la arrabbiata son picantes."
+      }
+    },
+    {
+      "id": "w_vitello_al_latte",
+      "term": "il vitello al latte",
+      "en": "veal cooked in milk",
+      "ru": "телятина, тушённая в молоке",
+      "es": "ternera a la leche",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "vitello al latte",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Il vitello al latte è un piatto delicato.",
+        "en": "Veal cooked in milk is a delicate dish.",
+        "ru": "Телятина в молоке — нежное блюдо.",
+        "es": "La ternera a la leche es un plato delicado."
+      }
+    },
+    {
+      "id": "w_maiale_al_forno",
+      "term": "il maiale al forno",
+      "en": "roast pork",
+      "ru": "запечённая свинина",
+      "es": "cerdo al horno",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "maiale al forno",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "A cena c'è maiale al forno con le patate.",
+        "en": "For dinner there's roast pork with potatoes.",
+        "ru": "На ужин запечённая свинина с картошкой.",
+        "es": "Para cenar hay cerdo al horno con patatas."
+      }
+    },
+    {
+      "id": "w_pollo_con_peperoni",
+      "term": "il pollo con peperoni",
+      "en": "chicken with peppers",
+      "ru": "курица с перцем",
+      "es": "pollo con pimientos",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "pollo con peperoni",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Il pollo con peperoni è un piatto romano.",
+        "en": "Chicken with peppers is a Roman dish.",
+        "ru": "Курица с перцем — римское блюдо.",
+        "es": "El pollo con pimientos es un plato romano."
+      }
+    },
+    {
+      "id": "w_patate_arrosto",
+      "term": "le patate arrosto",
+      "en": "roast potatoes",
+      "ru": "запечённый картофель",
+      "es": "patatas asadas",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "patate arrosto",
+      "pos": "noun",
+      "article": "le",
+      "gender": "f",
+      "plural": "patate arrosto",
+      "category": "food",
+      "example": {
+        "it": "Con il pollo servo le patate arrosto.",
+        "en": "With the chicken I serve roast potatoes.",
+        "ru": "К курице я подаю запечённый картофель.",
+        "es": "Con el pollo sirvo patatas asadas."
+      }
+    },
+    {
+      "id": "w_porzione",
+      "term": "la porzione",
+      "en": "portion",
+      "ru": "порция",
+      "es": "porción, ración",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "porzione",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "porzioni",
+      "category": "restaurant",
+      "example": {
+        "it": "Le porzioni qui sono enormi.",
+        "en": "The portions here are huge.",
+        "ru": "Порции здесь огромные.",
+        "es": "Las raciones aquí son enormes."
+      }
+    },
+    {
+      "id": "w_pesce_fresco",
+      "term": "il pesce fresco",
+      "en": "fresh fish",
+      "ru": "свежая рыба",
+      "es": "pescado fresco",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "pesce fresco",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Il venerdì al mercato c'è il pesce fresco.",
+        "en": "On Fridays there's fresh fish at the market.",
+        "ru": "По пятницам на рынке есть свежая рыба.",
+        "es": "Los viernes hay pescado fresco en el mercado."
+      }
+    },
+    {
+      "id": "w_fagiolini",
+      "term": "il fagiolino",
+      "en": "green bean",
+      "ru": "стручковая фасоль",
+      "es": "judía verde, ejote",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "fagiolino",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "fagiolini",
+      "category": "food",
+      "example": {
+        "it": "Come contorno prendo i fagiolini.",
+        "en": "As a side I'll have green beans.",
+        "ru": "На гарнир я возьму стручковую фасоль.",
+        "es": "De guarnición tomo judías verdes."
+      },
+      "note": "Lemma changed to singular fagiolino (pl. fagiolini)."
+    },
+    {
+      "id": "w_spezzatino_di_manzo",
+      "term": "lo spezzatino di manzo",
+      "en": "beef stew",
+      "ru": "говяжье рагу",
+      "es": "estofado de ternera",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "spezzatino di manzo",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "D'inverno cucino lo spezzatino di manzo.",
+        "en": "In winter I cook beef stew.",
+        "ru": "Зимой я готовлю говяжье рагу.",
+        "es": "En invierno cocino estofado de ternera."
+      }
+    },
+    {
+      "id": "w_cappero",
+      "term": "il cappero",
+      "en": "caper",
+      "ru": "каперс",
+      "es": "alcaparra",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "cappero",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "capperi",
+      "category": "food",
+      "example": {
+        "it": "Sulla pizza metto acciughe e capperi.",
+        "en": "I put anchovies and capers on the pizza.",
+        "ru": "На пиццу я кладу анчоусы и каперсы.",
+        "es": "En la pizza pongo anchoas y alcaparras."
+      }
+    },
+    {
+      "id": "w_consigliare",
+      "term": "consigliare",
+      "en": "to recommend, to advise",
+      "ru": "советовать, рекомендовать",
+      "es": "recomendar, aconsejar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "consigliare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Che cosa mi consiglia?",
+        "en": "What do you recommend?",
+        "ru": "Что вы мне посоветуете?",
+        "es": "¿Qué me recomienda?"
+      }
+    }
+  ],
+  "classroom_instructions": [
+    {
+      "it": "Completa con le preposizioni.",
+      "en": "Complete with the prepositions.",
+      "ru": "Вставьте предлоги.",
+      "es": "Completa con las preposiciones."
+    },
+    {
+      "it": "Ascolta e abbina.",
+      "en": "Listen and match.",
+      "ru": "Послушайте и соотнесите.",
+      "es": "Escucha y relaciona."
+    },
+    {
+      "it": "Guarda e abbina.",
+      "en": "Watch and match.",
+      "ru": "Посмотрите и соотнесите.",
+      "es": "Mira y relaciona."
+    },
+    {
+      "it": "Leggi e verifica.",
+      "en": "Read and check.",
+      "ru": "Прочитайте и проверьте.",
+      "es": "Lee y comprueba."
+    },
+    {
+      "it": "Trova nel dialogo.",
+      "en": "Find in the dialogue.",
+      "ru": "Найдите в диалоге.",
+      "es": "Busca en el diálogo."
+    },
+    {
+      "it": "Lavorate a coppie.",
+      "en": "Work in pairs.",
+      "ru": "Работайте в парах.",
+      "es": "Trabajad en parejas."
+    },
+    {
+      "it": "Completa.",
+      "en": "Complete.",
+      "ru": "Дополните.",
+      "es": "Completa."
+    },
+    {
+      "it": "Scrivi.",
+      "en": "Write.",
+      "ru": "Напишите.",
+      "es": "Escribe."
+    },
+    {
+      "it": "Fate il dialogo al ristorante.",
+      "en": "Act out the dialogue at the restaurant.",
+      "ru": "Разыграйте диалог в ресторане.",
+      "es": "Representad el diálogo en el restaurante."
+    },
+    {
+      "it": "Metti in ordine.",
+      "en": "Put in order.",
+      "ru": "Расставьте по порядку.",
+      "es": "Ordena."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "D-A1L9-4-01",
+      "title": "Sei indecisa?",
+      "register": "informal",
+      "context": {
+        "en": "Paolo and Giulia are at a trattoria. Giulia can't decide what to order, and Paolo suggests some dishes.",
+        "ru": "Паоло и Джулия в траттории. Джулия не может решить, что заказать, и Паоло советует ей блюда.",
+        "es": "Paolo y Giulia están en una trattoria. Giulia no sabe qué pedir y Paolo le sugiere algunos platos."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Paolo",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Giulia",
+          "gender": "female"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Allora, Giulia, che cosa prendi?",
+          "en": "So, Giulia, what are you having?",
+          "ru": "Ну что, Джулия, что ты будешь?",
+          "es": "Bueno, Giulia, ¿qué vas a pedir?"
+        },
+        {
+          "speaker": "B",
+          "it": "Non so... Ci sono un sacco di piatti!",
+          "en": "I don't know... There are loads of dishes!",
+          "ru": "Не знаю... Тут куча блюд!",
+          "es": "No sé... ¡Hay un montón de platos!"
+        },
+        {
+          "speaker": "A",
+          "it": "Perché non prendi le lasagne al forno? Qui sono fantastiche.",
+          "en": "Why don't you have the baked lasagne? They're fantastic here.",
+          "ru": "Почему бы тебе не взять лазанью? Здесь она потрясающая.",
+          "es": "¿Por qué no pides la lasaña al horno? Aquí está buenísima."
+        },
+        {
+          "speaker": "B",
+          "it": "Mmm, no, oggi non ho voglia di pasta.",
+          "en": "Mmm, no, I don't feel like pasta today.",
+          "ru": "Ммм, нет, сегодня мне не хочется пасты.",
+          "es": "Mmm, no, hoy no me apetece pasta."
+        },
+        {
+          "speaker": "A",
+          "it": "Allora un secondo? Il filetto di manzo è molto buono.",
+          "en": "A main course, then? The beef fillet is very good.",
+          "ru": "Тогда второе? Говяжье филе очень хорошее.",
+          "es": "¿Entonces un segundo? El solomillo de ternera está muy bueno."
+        },
+        {
+          "speaker": "B",
+          "it": "Non mi va la carne. Preferisco il pesce.",
+          "en": "I don't fancy meat. I prefer fish.",
+          "ru": "Мне не хочется мяса. Я предпочитаю рыбу.",
+          "es": "No me apetece la carne. Prefiero el pescado."
+        },
+        {
+          "speaker": "A",
+          "it": "Qui fanno un pesce alla griglia fantastico. E costa solo quattordici euro.",
+          "en": "They do fantastic grilled fish here. And it only costs fourteen euros.",
+          "ru": "Здесь потрясающая рыба на гриле. И стоит всего четырнадцать евро.",
+          "es": "Aquí hacen un pescado a la parrilla fantástico. Y solo cuesta catorce euros."
+        },
+        {
+          "speaker": "B",
+          "it": "Va bene, per me il pesce alla griglia. E tu?",
+          "en": "OK, the grilled fish for me. And you?",
+          "ru": "Хорошо, мне рыбу на гриле. А тебе?",
+          "es": "Vale, para mí el pescado a la parrilla. ¿Y tú?"
+        },
+        {
+          "speaker": "A",
+          "it": "Io ho una fame! Prendo le lasagne e poi il pollo arrosto.",
+          "en": "I'm starving! I'll have the lasagne and then the roast chicken.",
+          "ru": "Я ужасно голоден! Возьму лазанью, а потом жареную курицу.",
+          "es": "¡Tengo un hambre! Pido la lasaña y luego el pollo asado."
+        },
+        {
+          "speaker": "B",
+          "it": "Prendiamo un contorno? Le verdure grigliate, per esempio.",
+          "en": "Shall we get a side dish? The grilled vegetables, for example.",
+          "ru": "Возьмём гарнир? Например, овощи на гриле.",
+          "es": "¿Pedimos una guarnición? Las verduras a la parrilla, por ejemplo."
+        },
+        {
+          "speaker": "A",
+          "it": "D'accordo. E da bere? Un quarto di vino della casa?",
+          "en": "Agreed. And to drink? A quarter litre of house wine?",
+          "ru": "Договорились. А что будем пить? Четверть литра домашнего вина?",
+          "es": "De acuerdo. ¿Y de beber? ¿Un cuarto de vino de la casa?"
+        },
+        {
+          "speaker": "B",
+          "it": "No, per me acqua naturale. Domani lavoro presto, se no ho sonno tutto il giorno.",
+          "en": "No, still water for me. I'm working early tomorrow, otherwise I'll be sleepy all day.",
+          "ru": "Нет, мне воду без газа. Завтра мне рано на работу, а то буду весь день сонная.",
+          "es": "No, para mí agua sin gas. Mañana trabajo temprano; si no, tengo sueño todo el día."
+        },
+        {
+          "speaker": "A",
+          "it": "Va bene. Scusi! Possiamo ordinare?",
+          "en": "All right. Excuse me! Can we order?",
+          "ru": "Хорошо. Извините! Можно сделать заказ?",
+          "es": "Vale. ¡Perdone! ¿Podemos pedir?"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Suggest that your friend have the baked lasagne.",
+            "ru": "Предложите другу взять лазанью.",
+            "es": "Sugiere a tu amiga que pida la lasaña al horno."
+          },
+          "expected_it": "Perché non prendi le lasagne al forno?",
+          "accepted_it": [
+            "Perché non prendi le lasagne al forno?",
+            "Perché non prendi le lasagne?",
+            "Prendi le lasagne al forno!"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that you don't fancy meat.",
+            "ru": "Скажите, что вам не хочется мяса.",
+            "es": "Di que no te apetece la carne."
+          },
+          "expected_it": "Non mi va la carne.",
+          "accepted_it": [
+            "Non mi va la carne.",
+            "Oggi non mi va la carne.",
+            "Non ho voglia di carne."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Suggest getting a side dish together.",
+            "ru": "Предложите взять гарнир.",
+            "es": "Propón pedir una guarnición."
+          },
+          "expected_it": "Prendiamo un contorno?",
+          "accepted_it": [
+            "Prendiamo un contorno?",
+            "Prendiamo anche un contorno?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L9-4-02",
+      "title": "Che cosa ci consiglia?",
+      "register": "formal",
+      "context": {
+        "en": "Alice and Massimo are having dinner at a restaurant. They ask the waiter for advice, order and pay at the end.",
+        "ru": "Алиса и Массимо ужинают в ресторане. Они просят официанта посоветовать блюда, делают заказ и в конце расплачиваются.",
+        "es": "Alice y Massimo cenan en un restaurante. Piden consejo al camarero, piden la comida y al final pagan."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Giorgio",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Alice",
+          "gender": "female"
+        },
+        {
+          "id": "C",
+          "name": "Massimo",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Buonasera, signori. Volete ordinare?",
+          "en": "Good evening. Would you like to order?",
+          "ru": "Добрый вечер. Готовы сделать заказ?",
+          "es": "Buenas noches, señores. ¿Quieren pedir?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, ma prima una domanda: che cosa ci consiglia?",
+          "en": "Yes, but first a question: what do you recommend?",
+          "ru": "Да, но сначала вопрос: что вы нам посоветуете?",
+          "es": "Sí, pero primero una pregunta: ¿qué nos recomienda?"
+        },
+        {
+          "speaker": "A",
+          "it": "Come primo vi consiglio le tagliatelle ai funghi. Oggi abbiamo anche del pesce fresco.",
+          "en": "For the first course I recommend the tagliatelle with mushrooms. Today we also have fresh fish.",
+          "ru": "На первое советую вам тальятелле с грибами. Сегодня у нас есть и свежая рыба.",
+          "es": "De primero les recomiendo los tallarines con setas. Hoy también tenemos pescado fresco."
+        },
+        {
+          "speaker": "C",
+          "it": "Per me le tagliatelle, allora. E come secondo una trancia di pesce spada.",
+          "en": "The tagliatelle for me, then. And as a main course a swordfish steak.",
+          "ru": "Мне тогда тальятелле. А на второе — стейк из рыбы-меч.",
+          "es": "Para mí los tallarines, entonces. Y de segundo una rodaja de pez espada."
+        },
+        {
+          "speaker": "A",
+          "it": "Benissimo. E Lei, signora?",
+          "en": "Very good. And you, madam?",
+          "ru": "Отлично. А вы, синьора?",
+          "es": "Muy bien. ¿Y usted, señora?"
+        },
+        {
+          "speaker": "B",
+          "it": "Io non prendo il primo. Vorrei l'arrosto di vitello.",
+          "en": "I won't have a first course. I'd like the roast veal.",
+          "ru": "Я не буду первое. Я бы хотела жаркое из телятины.",
+          "es": "Yo no tomo primero. Quisiera el asado de ternera."
+        },
+        {
+          "speaker": "A",
+          "it": "Desidera anche un contorno?",
+          "en": "Would you also like a side dish?",
+          "ru": "Желаете ещё гарнир?",
+          "es": "¿Desea también una guarnición?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, le patate arrosto, per favore.",
+          "en": "Yes, the roast potatoes, please.",
+          "ru": "Да, запечённый картофель, пожалуйста.",
+          "es": "Sí, las patatas asadas, por favor."
+        },
+        {
+          "speaker": "A",
+          "it": "E da bere che cosa vi porto?",
+          "en": "And what can I bring you to drink?",
+          "ru": "А что вам принести из напитков?",
+          "es": "¿Y de beber qué les traigo?"
+        },
+        {
+          "speaker": "C",
+          "it": "Mezzo litro di vino rosso della casa e una bottiglia di acqua minerale.",
+          "en": "Half a litre of red house wine and a bottle of mineral water.",
+          "ru": "Пол-литра красного домашнего вина и бутылку минеральной воды.",
+          "es": "Medio litro de vino tinto de la casa y una botella de agua mineral."
+        },
+        {
+          "speaker": "A",
+          "it": "Perfetto. Buon appetito!",
+          "en": "Perfect. Enjoy your meal!",
+          "ru": "Отлично. Приятного аппетита!",
+          "es": "Perfecto. ¡Buen provecho!"
+        },
+        {
+          "speaker": "A",
+          "it": "Tutto bene? Prendete anche un digestivo? Un amaro, una grappa?",
+          "en": "Is everything all right? Will you have an after-dinner drink? An amaro, a grappa?",
+          "ru": "Всё в порядке? Возьмёте дижестив? Амаро, граппу?",
+          "es": "¿Todo bien? ¿Toman también un digestivo? ¿Un amaro, una grappa?"
+        },
+        {
+          "speaker": "C",
+          "it": "No, grazie. Ci porta il conto, per favore?",
+          "en": "No, thank you. Could you bring us the bill, please?",
+          "ru": "Нет, спасибо. Принесите нам, пожалуйста, счёт.",
+          "es": "No, gracias. ¿Nos trae la cuenta, por favor?"
+        },
+        {
+          "speaker": "A",
+          "it": "Subito. Sono settantadue euro.",
+          "en": "Right away. That's seventy-two euros.",
+          "ru": "Сейчас. С вас семьдесят два евро.",
+          "es": "Enseguida. Son setenta y dos euros."
+        },
+        {
+          "speaker": "C",
+          "it": "Ecco ottanta euro. Tenga pure il resto!",
+          "en": "Here's eighty euros. Keep the change!",
+          "ru": "Вот восемьдесят евро. Сдачи не надо!",
+          "es": "Aquí tiene ochenta euros. ¡Quédese con el cambio!"
+        },
+        {
+          "speaker": "A",
+          "it": "Grazie mille, signori. Buonanotte!",
+          "en": "Thank you very much. Good night!",
+          "ru": "Большое спасибо. Доброй ночи!",
+          "es": "Muchas gracias, señores. ¡Buenas noches!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask the waiter what he recommends to you and your partner.",
+            "ru": "Спросите официанта, что он посоветует вам двоим.",
+            "es": "Pregunta al camarero qué os recomienda a los dos."
+          },
+          "expected_it": "Che cosa ci consiglia?",
+          "accepted_it": [
+            "Che cosa ci consiglia?",
+            "Cosa ci consiglia?",
+            "Scusi, che cosa ci consiglia?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Order the roast veal politely.",
+            "ru": "Вежливо закажите жаркое из телятины.",
+            "es": "Pide con cortesía el asado de ternera."
+          },
+          "expected_it": "Vorrei l'arrosto di vitello.",
+          "accepted_it": [
+            "Vorrei l'arrosto di vitello.",
+            "Per me l'arrosto di vitello.",
+            "Prendo l'arrosto di vitello.",
+            "Vorrei l'arrosto di vitello, per favore."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask the waiter to bring the two of you the bill.",
+            "ru": "Попросите официанта принести вам двоим счёт.",
+            "es": "Pide al camarero que os traiga la cuenta."
+          },
+          "expected_it": "Ci porta il conto, per favore?",
+          "accepted_it": [
+            "Ci porta il conto, per favore?",
+            "Ci può portare il conto, per favore?",
+            "Scusi, ci porta il conto, per favore?",
+            "Ci può fare il conto, per favore?",
+            "Il conto, per favore!"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Tell the waiter to keep the change.",
+            "ru": "Скажите официанту, что сдачи не надо.",
+            "es": "Dile al camarero que se quede con el cambio."
+          },
+          "expected_it": "Tenga pure il resto!",
+          "accepted_it": [
+            "Tenga pure il resto!",
+            "Tenga il resto!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L9-4-03",
+      "title": "Ho un po' di fretta",
+      "register": "formal",
+      "context": {
+        "en": "Carla has a short lunch break. She goes into a trattoria and orders the menu of the day.",
+        "ru": "У Карлы короткий обеденный перерыв. Она заходит в тратторию и заказывает меню дня.",
+        "es": "Carla tiene poco tiempo para comer. Entra en una trattoria y pide el menú del día."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Luca",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Carla",
+          "gender": "female"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Buongiorno! Vuole ordinare?",
+          "en": "Good afternoon! Would you like to order?",
+          "ru": "Здравствуйте! Хотите сделать заказ?",
+          "es": "¡Buenos días! ¿Quiere pedir?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, grazie. Ho un po' di fretta: c'è un menù del giorno?",
+          "en": "Yes, thank you. I'm in a bit of a hurry: is there a menu of the day?",
+          "ru": "Да, спасибо. Я немного тороплюсь: есть меню дня?",
+          "es": "Sí, gracias. Tengo un poco de prisa: ¿hay menú del día?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, costa quindici euro: un primo, un secondo con contorno e l'acqua.",
+          "en": "Yes, it costs fifteen euros: a first course, a main course with a side dish, and water.",
+          "ru": "Да, оно стоит пятнадцать евро: первое, второе с гарниром и вода.",
+          "es": "Sí, cuesta quince euros: un primero, un segundo con guarnición y el agua."
+        },
+        {
+          "speaker": "B",
+          "it": "Cosa c'è di primo?",
+          "en": "What is there for the first course?",
+          "ru": "Что есть из первых блюд?",
+          "es": "¿Qué hay de primero?"
+        },
+        {
+          "speaker": "A",
+          "it": "Penne all'arrabbiata o gnocchi al pesto.",
+          "en": "Penne all'arrabbiata or gnocchi with pesto.",
+          "ru": "Пенне арраббьята или ньокки с песто.",
+          "es": "Penne a la arrabbiata o ñoquis al pesto."
+        },
+        {
+          "speaker": "B",
+          "it": "Gli gnocchi al pesto, per favore. E di secondo?",
+          "en": "The gnocchi with pesto, please. And for the main course?",
+          "ru": "Ньокки с песто, пожалуйста. А на второе?",
+          "es": "Los ñoquis al pesto, por favor. ¿Y de segundo?"
+        },
+        {
+          "speaker": "A",
+          "it": "Pollo allo spiedo o calamari fritti. Preferisce carne o pesce?",
+          "en": "Spit-roasted chicken or fried squid. Do you prefer meat or fish?",
+          "ru": "Курица на вертеле или жареные кальмары. Вы предпочитаете мясо или рыбу?",
+          "es": "Pollo al espetón o calamares fritos. ¿Prefiere carne o pescado?"
+        },
+        {
+          "speaker": "B",
+          "it": "Pesce. Mi può portare i calamari con un'insalata verde?",
+          "en": "Fish. Could you bring me the squid with a green salad?",
+          "ru": "Рыбу. Можете принести мне кальмаров с зелёным салатом?",
+          "es": "Pescado. ¿Me puede traer los calamares con una ensalada verde?"
+        },
+        {
+          "speaker": "A",
+          "it": "Certo. Che cosa Le porto da bere? Acqua naturale o frizzante?",
+          "en": "Of course. What can I bring you to drink? Still or sparkling water?",
+          "ru": "Конечно. Что вам принести попить? Воду без газа или с газом?",
+          "es": "Claro. ¿Qué le traigo de beber? ¿Agua sin gas o con gas?"
+        },
+        {
+          "speaker": "B",
+          "it": "Naturale, grazie. E alla fine un caffè, per favore.",
+          "en": "Still, thank you. And a coffee at the end, please.",
+          "ru": "Без газа, спасибо. А в конце кофе, пожалуйста.",
+          "es": "Sin gas, gracias. Y al final un café, por favor."
+        },
+        {
+          "speaker": "A",
+          "it": "Un caffè normale o un caffè corretto?",
+          "en": "A normal coffee or a caffè corretto?",
+          "ru": "Обычный кофе или кофе корретто, с ликёром?",
+          "es": "¿Un café normal o un café corretto?"
+        },
+        {
+          "speaker": "B",
+          "it": "Normale! Oggi pomeriggio lavoro.",
+          "en": "Normal! I'm working this afternoon.",
+          "ru": "Обычный! Сегодня днём я работаю.",
+          "es": "¡Normal! Esta tarde trabajo."
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Say that you are in a bit of a hurry.",
+            "ru": "Скажите, что вы немного торопитесь.",
+            "es": "Di que tienes un poco de prisa."
+          },
+          "expected_it": "Ho un po' di fretta.",
+          "accepted_it": [
+            "Ho un po' di fretta.",
+            "Ho fretta.",
+            "Scusi, ho un po' di fretta."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask what there is for the first course.",
+            "ru": "Спросите, что есть из первых блюд.",
+            "es": "Pregunta qué hay de primero."
+          },
+          "expected_it": "Cosa c'è di primo?",
+          "accepted_it": [
+            "Cosa c'è di primo?",
+            "Che cosa c'è di primo?",
+            "Quali primi avete?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask the waiter politely to bring you a green salad.",
+            "ru": "Вежливо попросите официанта принести вам зелёный салат.",
+            "es": "Pide con cortesía al camarero que te traiga una ensalada verde."
+          },
+          "expected_it": "Mi può portare un'insalata verde?",
+          "accepted_it": [
+            "Mi può portare un'insalata verde?",
+            "Mi porta un'insalata verde?",
+            "Mi può portare un'insalata verde, per favore?",
+            "Può portarmi un'insalata verde?"
+          ]
+        }
+      ]
+    }
+  ],
+  "verb_tables": [
+    {
+      "infinitive": "volere",
+      "translation": {
+        "en": "to want",
+        "ru": "хотеть",
+        "es": "querer"
+      },
+      "forms": {
+        "io": "voglio",
+        "tu": "vuoi",
+        "lui/lei/Lei": "vuole",
+        "noi": "vogliamo",
+        "voi": "volete",
+        "loro": "vogliono"
+      },
+      "reflexive": false,
+      "irregular": true,
+      "note": "As a modal it often takes essere when the next verb does (sono voluto/a andare)."
+    },
+    {
+      "infinitive": "prendere",
+      "translation": {
+        "en": "to take, to have (food, drink)",
+        "ru": "брать, принимать",
+        "es": "tomar, coger"
+      },
+      "forms": {
+        "io": "prendo",
+        "tu": "prendi",
+        "lui/lei/Lei": "prende",
+        "noi": "prendiamo",
+        "voi": "prendete",
+        "loro": "prendono"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "irregular participle preso"
+    },
+    {
+      "infinitive": "portare",
+      "translation": {
+        "en": "to bring, to carry",
+        "ru": "приносить, носить",
+        "es": "llevar, traer"
+      },
+      "forms": {
+        "io": "porto",
+        "tu": "porti",
+        "lui/lei/Lei": "porta",
+        "noi": "portiamo",
+        "voi": "portate",
+        "loro": "portano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "consigliare",
+      "translation": {
+        "en": "to advise, to recommend",
+        "ru": "советовать, рекомендовать",
+        "es": "aconsejar, recomendar"
+      },
+      "forms": {
+        "io": "consiglio",
+        "tu": "consigli",
+        "lui/lei/Lei": "consiglia",
+        "noi": "consigliamo",
+        "voi": "consigliate",
+        "loro": "consigliano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "ordinare",
+      "translation": {
+        "en": "to order",
+        "ru": "заказывать",
+        "es": "pedir, ordenar"
+      },
+      "forms": {
+        "io": "ordino",
+        "tu": "ordini",
+        "lui/lei/Lei": "ordina",
+        "noi": "ordiniamo",
+        "voi": "ordinate",
+        "loro": "ordinano"
+      },
+      "reflexive": false,
+      "irregular": false
+    }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L9-4-P01",
+      "it": "Perché non prendi un secondo?",
+      "en": "Why don't you have a main course?",
+      "ru": "Почему бы тебе не взять второе?",
+      "es": "¿Por qué no pides un segundo?",
+      "function": {
+        "en": "recommending a dish",
+        "ru": "совет, что заказать",
+        "es": "recomendar un plato"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L9-4-P02",
+      "it": "Qui fanno una margherita fantastica.",
+      "en": "They make a fantastic margherita here.",
+      "ru": "Здесь делают потрясающую «Маргариту».",
+      "es": "Aquí hacen una margarita fantástica.",
+      "function": {
+        "en": "praising a dish to recommend it",
+        "ru": "похвалить блюдо, чтобы его посоветовать",
+        "es": "elogiar un plato para recomendarlo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L9-4-P03",
+      "it": "Prendiamo un contorno?",
+      "en": "Shall we get a side dish?",
+      "ru": "Возьмём гарнир?",
+      "es": "¿Pedimos una guarnición?",
+      "function": {
+        "en": "suggesting to share a side dish",
+        "ru": "предложить взять гарнир на двоих",
+        "es": "proponer compartir una guarnición"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L9-4-P04",
+      "it": "Preferisco la pizza alla pasta.",
+      "en": "I prefer pizza to pasta.",
+      "ru": "Я предпочитаю пиццу пасте.",
+      "es": "Prefiero la pizza a la pasta.",
+      "function": {
+        "en": "expressing a preference",
+        "ru": "выразить предпочтение",
+        "es": "expresar una preferencia"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-4-P05",
+      "it": "Mi piacciono tutte!",
+      "en": "I like them all!",
+      "ru": "Мне нравятся все!",
+      "es": "¡Me gustan todas!",
+      "function": {
+        "en": "saying you like everything",
+        "ru": "сказать, что нравится всё",
+        "es": "decir que te gusta todo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L9-4-P06",
+      "it": "Non mi va la carne.",
+      "en": "I don't fancy meat.",
+      "ru": "Мне не хочется мяса.",
+      "es": "No me apetece la carne.",
+      "function": {
+        "en": "saying you don't feel like something",
+        "ru": "сказать, что чего-то не хочется",
+        "es": "decir que algo no te apetece"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L9-4-P07",
+      "it": "Vuoi un antipasto?",
+      "en": "Would you like a starter?",
+      "ru": "Хочешь закуску?",
+      "es": "¿Quieres un entrante?",
+      "function": {
+        "en": "offering food to a friend",
+        "ru": "предложить еду другу",
+        "es": "ofrecer comida a un amigo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L9-4-P08",
+      "it": "Che cosa prende come secondo?",
+      "en": "What will you have as a main course?",
+      "ru": "Что вы возьмёте на второе?",
+      "es": "¿Qué toma de segundo?",
+      "function": {
+        "en": "asking about the main course (formal)",
+        "ru": "спросить о втором блюде (официально)",
+        "es": "preguntar por el segundo (formal)"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L9-4-P09",
+      "it": "E da bere?",
+      "en": "And to drink?",
+      "ru": "А из напитков?",
+      "es": "¿Y de beber?",
+      "function": {
+        "en": "asking about drinks",
+        "ru": "спросить о напитках",
+        "es": "preguntar por la bebida"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-4-P10",
+      "it": "Vorrei una pizza margherita.",
+      "en": "I'd like a margherita pizza.",
+      "ru": "Я бы хотел пиццу «Маргарита».",
+      "es": "Quisiera una pizza margarita.",
+      "function": {
+        "en": "ordering politely",
+        "ru": "вежливо заказать",
+        "es": "pedir con cortesía"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-4-P11",
+      "it": "Mi può portare una birra media?",
+      "en": "Could you bring me a medium beer?",
+      "ru": "Можете принести мне среднее пиво?",
+      "es": "¿Me puede traer una cerveza mediana?",
+      "function": {
+        "en": "asking the waiter to bring something",
+        "ru": "попросить официанта что-то принести",
+        "es": "pedir al camarero que traiga algo"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L9-4-P12",
+      "it": "Ho voglia di un piatto di pesce.",
+      "en": "I feel like a fish dish.",
+      "ru": "Мне хочется рыбного блюда.",
+      "es": "Me apetece un plato de pescado.",
+      "function": {
+        "en": "saying what you feel like eating",
+        "ru": "сказать, что хочется съесть",
+        "es": "decir qué te apetece comer"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-4-P13",
+      "it": "Che cosa mi consiglia?",
+      "en": "What do you recommend?",
+      "ru": "Что вы мне посоветуете?",
+      "es": "¿Qué me recomienda?",
+      "function": {
+        "en": "asking for a recommendation",
+        "ru": "попросить совета",
+        "es": "pedir una recomendación"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L9-4-P14",
+      "it": "Cosa c'è di primo?",
+      "en": "What is there for the first course?",
+      "ru": "Что есть из первых блюд?",
+      "es": "¿Qué hay de primero?",
+      "function": {
+        "en": "asking what is available for a course",
+        "ru": "спросить, что есть из блюд",
+        "es": "preguntar qué hay de cada plato"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-4-P15",
+      "it": "Vi consiglio del pesce fresco.",
+      "en": "I recommend some fresh fish to you.",
+      "ru": "Советую вам свежую рыбу.",
+      "es": "Les recomiendo pescado fresco.",
+      "function": {
+        "en": "waiter recommending a dish",
+        "ru": "официант советует блюдо",
+        "es": "el camarero recomienda un plato"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L9-4-P16",
+      "it": "Preferisce carne o pesce?",
+      "en": "Do you prefer meat or fish?",
+      "ru": "Вы предпочитаете мясо или рыбу?",
+      "es": "¿Prefiere carne o pescado?",
+      "function": {
+        "en": "waiter asking about a preference",
+        "ru": "официант спрашивает о предпочтениях",
+        "es": "el camarero pregunta una preferencia"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L9-4-P17",
+      "it": "Ho un po' di fretta.",
+      "en": "I'm in a bit of a hurry.",
+      "ru": "Я немного тороплюсь.",
+      "es": "Tengo un poco de prisa.",
+      "function": {
+        "en": "saying you are in a hurry",
+        "ru": "сказать, что торопишься",
+        "es": "decir que tienes prisa"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-4-P18",
+      "it": "Scusi, ci porta il conto, per favore?",
+      "en": "Excuse me, could you bring us the bill, please?",
+      "ru": "Извините, принесите нам, пожалуйста, счёт.",
+      "es": "Perdone, ¿nos trae la cuenta, por favor?",
+      "function": {
+        "en": "asking for the bill",
+        "ru": "попросить счёт",
+        "es": "pedir la cuenta"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L9-4-P19",
+      "it": "Tenga pure il resto!",
+      "en": "Keep the change!",
+      "ru": "Сдачи не надо!",
+      "es": "¡Quédese con el cambio!",
+      "function": {
+        "en": "leaving the change as a tip",
+        "ru": "оставить сдачу на чай",
+        "es": "dejar el cambio de propina"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L9-4-P20",
+      "it": "Buon appetito!",
+      "en": "Enjoy your meal!",
+      "ru": "Приятного аппетита!",
+      "es": "¡Buen provecho!",
+      "function": {
+        "en": "wishing a good meal",
+        "ru": "пожелать приятного аппетита",
+        "es": "desear buen provecho"
+      },
+      "register": "neutral"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L9-4-01",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completa con la preposizione giusta: a + articolo o di.",
+        "en": "Complete with the right preposition: a + article or di.",
+        "ru": "Вставьте нужный предлог: a + артикль или di.",
+        "es": "Completa con la preposición correcta: a + artículo o di."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "crostini ___ toscana",
+          "answer_it": "alla",
+          "accepted_it": [
+            "alla"
+          ]
+        },
+        {
+          "prompt_it": "pollo ___ spiedo",
+          "answer_it": "allo",
+          "accepted_it": [
+            "allo"
+          ]
+        },
+        {
+          "prompt_it": "arrosto ___ vitello",
+          "answer_it": "di",
+          "accepted_it": [
+            "di"
+          ]
+        },
+        {
+          "prompt_it": "spaghetti ___ frutti di mare",
+          "answer_it": "ai",
+          "accepted_it": [
+            "ai"
+          ]
+        },
+        {
+          "prompt_it": "macedonia ___ frutta fresca",
+          "answer_it": "di",
+          "accepted_it": [
+            "di"
+          ]
+        },
+        {
+          "prompt_it": "spinaci ___ burro",
+          "answer_it": "al",
+          "accepted_it": [
+            "al"
+          ]
+        },
+        {
+          "prompt_it": "insalata ___ rucola e pomodori",
+          "answer_it": "di",
+          "accepted_it": [
+            "di"
+          ]
+        },
+        {
+          "prompt_it": "lasagne ___ forno",
+          "answer_it": "al",
+          "accepted_it": [
+            "al"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L9-4-02",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Tu, Lei o voi? Scegli la forma giusta.",
+        "en": "Tu, Lei or voi? Choose the right form.",
+        "ru": "Tu, Lei или voi? Выберите правильную форму.",
+        "es": "¿Tu, Lei o voi? Elige la forma correcta."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Signora, che cosa ___ come secondo?",
+          "options": [
+            "prendi",
+            "prende",
+            "prendete"
+          ],
+          "answer_it": "prende"
+        },
+        {
+          "prompt_it": "Marco, ___ un antipasto?",
+          "options": [
+            "vuoi",
+            "vuole",
+            "volete"
+          ],
+          "answer_it": "vuoi"
+        },
+        {
+          "prompt_it": "Signor Rossi, ___ anche un digestivo?",
+          "options": [
+            "prendi",
+            "prende",
+            "prendo"
+          ],
+          "answer_it": "prende"
+        },
+        {
+          "prompt_it": "Giulia, che cosa ___ come primo?",
+          "options": [
+            "prendi",
+            "prende",
+            "prendono"
+          ],
+          "answer_it": "prendi"
+        },
+        {
+          "prompt_it": "Scusi, mi ___ portare il menù?",
+          "options": [
+            "puoi",
+            "può",
+            "posso"
+          ],
+          "answer_it": "può"
+        },
+        {
+          "prompt_it": "Dottore, ___ carne o pesce?",
+          "options": [
+            "preferisci",
+            "preferisce",
+            "preferiscono"
+          ],
+          "answer_it": "preferisce"
+        },
+        {
+          "prompt_it": "Ragazzi, che cosa ___ da bere?",
+          "options": [
+            "prendi",
+            "prende",
+            "prendete"
+          ],
+          "answer_it": "prendete"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L9-4-03",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Scegli il pronome giusto.",
+        "en": "Choose the right pronoun.",
+        "ru": "Выберите правильное местоимение.",
+        "es": "Elige el pronombre correcto."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Il cameriere a due clienti: «___ consiglio il pesce fresco.»",
+          "options": [
+            "Vi",
+            "Le",
+            "Ci"
+          ],
+          "answer_it": "Vi"
+        },
+        {
+          "prompt_it": "Una cliente al cameriere: «Scusi, ___ porta il menù, per favore?»",
+          "options": [
+            "mi",
+            "Le",
+            "vi"
+          ],
+          "answer_it": "mi"
+        },
+        {
+          "prompt_it": "Due amici al cameriere: «Che cosa ___ consiglia?»",
+          "options": [
+            "ci",
+            "vi",
+            "Le"
+          ],
+          "answer_it": "ci"
+        },
+        {
+          "prompt_it": "Il cameriere a una signora: «Che cosa ___ porto da bere?»",
+          "options": [
+            "Le",
+            "mi",
+            "ci"
+          ],
+          "answer_it": "Le"
+        },
+        {
+          "prompt_it": "Un signore da solo: «___ può fare il conto, per favore?»",
+          "options": [
+            "Mi",
+            "Ci",
+            "Vi"
+          ],
+          "answer_it": "Mi"
+        },
+        {
+          "prompt_it": "Il cameriere a un gruppo: «___ propongo le tagliatelle ai funghi.»",
+          "options": [
+            "Vi",
+            "Ci",
+            "Mi"
+          ],
+          "answer_it": "Vi"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L9-4-04",
+      "type": "match",
+      "instruction": {
+        "it": "Abbina la voce del menù al piatto.",
+        "en": "Match the menu section with the dish.",
+        "ru": "Соотнесите раздел меню с блюдом.",
+        "es": "Relaciona la sección de la carta con el plato."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "left": "antipasto",
+          "right": "prosciutto e melone"
+        },
+        {
+          "left": "primo",
+          "right": "tortellini alla panna"
+        },
+        {
+          "left": "secondo",
+          "right": "filetto di manzo"
+        },
+        {
+          "left": "contorno",
+          "right": "patate arrosto"
+        },
+        {
+          "left": "dolce",
+          "right": "panna cotta"
+        },
+        {
+          "left": "bevanda",
+          "right": "acqua minerale"
+        },
+        {
+          "left": "digestivo",
+          "right": "amaro"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L9-4-05",
+      "type": "match",
+      "instruction": {
+        "it": "Abbina l'espressione colloquiale al suo significato.",
+        "en": "Match the colloquial expression with its meaning.",
+        "ru": "Соотнесите разговорное выражение с его значением.",
+        "es": "Relaciona la expresión coloquial con su significado."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "left": "un sacco di",
+          "right": "tanto, molto"
+        },
+        {
+          "left": "se no",
+          "right": "altrimenti"
+        },
+        {
+          "left": "mi va di",
+          "right": "ho voglia di"
+        },
+        {
+          "left": "qualcosa che non va",
+          "right": "qualcosa di strano"
+        },
+        {
+          "left": "a volte",
+          "right": "qualche volta"
+        },
+        {
+          "left": "essere d'accordo",
+          "right": "pensare la stessa cosa"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L9-4-06",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traduci in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведите на итальянский.",
+        "es": "Traduce al italiano."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt": {
+            "en": "I'd like a margherita pizza.",
+            "ru": "Я бы хотел пиццу «Маргарита».",
+            "es": "Quisiera una pizza margarita."
+          },
+          "answer_it": "Vorrei una pizza margherita.",
+          "accepted_it": [
+            "Vorrei una pizza margherita.",
+            "Vorrei una margherita."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you recommend? (formal)",
+            "ru": "Что вы мне посоветуете?",
+            "es": "¿Qué me recomienda?"
+          },
+          "answer_it": "Che cosa mi consiglia?",
+          "accepted_it": [
+            "Che cosa mi consiglia?",
+            "Cosa mi consiglia?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Why don't you have a main course? (to a friend)",
+            "ru": "Почему бы тебе не взять второе?",
+            "es": "¿Por qué no pides un segundo? (a un amigo)"
+          },
+          "answer_it": "Perché non prendi un secondo?",
+          "accepted_it": [
+            "Perché non prendi un secondo?",
+            "Perché non prendi un secondo piatto?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I don't feel like pasta today.",
+            "ru": "Сегодня мне не хочется пасты.",
+            "es": "Hoy no me apetece pasta."
+          },
+          "answer_it": "Oggi non ho voglia di pasta.",
+          "accepted_it": [
+            "Oggi non ho voglia di pasta.",
+            "Non ho voglia di pasta oggi.",
+            "Oggi non mi va la pasta.",
+            "Non mi va la pasta oggi."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What can I bring you to drink? (formal)",
+            "ru": "Что вам принести из напитков?",
+            "es": "¿Qué le traigo de beber?"
+          },
+          "answer_it": "Che cosa Le porto da bere?",
+          "accepted_it": [
+            "Che cosa Le porto da bere?",
+            "Cosa Le porto da bere?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "There are loads of dishes here!",
+            "ru": "Тут куча блюд!",
+            "es": "¡Aquí hay un montón de platos!"
+          },
+          "answer_it": "Qui ci sono un sacco di piatti!",
+          "accepted_it": [
+            "Qui ci sono un sacco di piatti!",
+            "Ci sono un sacco di piatti qui!",
+            "Ci sono un sacco di piatti!"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "The bill, please!",
+            "ru": "Счёт, пожалуйста!",
+            "es": "¡La cuenta, por favor!"
+          },
+          "answer_it": "Il conto, per favore!",
+          "accepted_it": [
+            "Il conto, per favore!",
+            "Il conto, per favore."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L9-4-07",
+      "type": "reorder",
+      "instruction": {
+        "it": "Metti in ordine le parole.",
+        "en": "Put the words in order.",
+        "ru": "Расставьте слова по порядку.",
+        "es": "Ordena las palabras."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "words": [
+            "porta",
+            "mi",
+            "menù",
+            "il",
+            "scusi"
+          ],
+          "answer_it": "Scusi, mi porta il menù?"
+        },
+        {
+          "words": [
+            "come",
+            "che",
+            "cosa",
+            "prende",
+            "secondo"
+          ],
+          "answer_it": "Che cosa prende come secondo?"
+        },
+        {
+          "words": [
+            "non",
+            "la",
+            "carne",
+            "mi",
+            "va"
+          ],
+          "answer_it": "Non mi va la carne."
+        },
+        {
+          "words": [
+            "consiglio",
+            "vi",
+            "pesce",
+            "il",
+            "fresco"
+          ],
+          "answer_it": "Vi consiglio il pesce fresco."
+        },
+        {
+          "words": [
+            "prendi",
+            "perché",
+            "un",
+            "non",
+            "contorno"
+          ],
+          "answer_it": "Perché non prendi un contorno?"
+        },
+        {
+          "words": [
+            "pure",
+            "resto",
+            "tenga",
+            "il"
+          ],
+          "answer_it": "Tenga pure il resto!"
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L9-4-01",
+      "title": {
+        "it": "Una cena in trattoria",
+        "en": "Dinner at a trattoria",
+        "ru": "Ужин в траттории",
+        "es": "Una cena en la trattoria"
+      },
+      "register": "formal",
+      "setting": {
+        "en": "A family trattoria in Bologna on a Saturday evening. The menu has antipasti, primi, secondi, contorni and dolci, and the waiter has some dishes of the day.",
+        "ru": "Семейная траттория в Болонье, субботний вечер. В меню есть закуски, первые и вторые блюда, гарниры и десерты, а у официанта есть блюда дня.",
+        "es": "Una trattoria familiar en Bolonia, un sábado por la noche. La carta tiene entrantes, primeros, segundos, guarniciones y postres, y el camarero tiene algunos platos del día."
+      },
+      "ai_role": {
+        "name": "Giorgio",
+        "gender": "male",
+        "description": {
+          "en": "A friendly waiter who speaks slowly, offers the dishes of the day and asks about drinks.",
+          "ru": "Дружелюбный официант, который говорит медленно, предлагает блюда дня и спрашивает о напитках.",
+          "es": "Un camarero simpático que habla despacio, ofrece los platos del día y pregunta por la bebida."
+        }
+      },
+      "learner_role": {
+        "en": "A customer who orders a full meal, asks for advice and pays at the end.",
+        "ru": "Клиент, который заказывает полный обед, просит совета и в конце расплачивается.",
+        "es": "Un cliente que pide una comida completa, pide consejo y al final paga."
+      },
+      "goals": [
+        {
+          "en": "Ask the waiter for a recommendation",
+          "ru": "Попросить официанта что-нибудь посоветовать",
+          "es": "Pedir al camarero una recomendación"
+        },
+        {
+          "en": "Order a first course, a main course and a side dish",
+          "ru": "Заказать первое, второе и гарнир",
+          "es": "Pedir un primero, un segundo y una guarnición"
+        },
+        {
+          "en": "Order something to drink",
+          "ru": "Заказать напиток",
+          "es": "Pedir algo de beber"
+        },
+        {
+          "en": "Ask for the bill and leave the change",
+          "ru": "Попросить счёт и оставить сдачу",
+          "es": "Pedir la cuenta y dejar el cambio"
+        }
+      ],
+      "target_vocabulary": [
+        "primo",
+        "secondo",
+        "contorno",
+        "dolce",
+        "il conto",
+        "consigliare",
+        "portare"
+      ],
+      "target_structures": [
+        "Che cosa mi consiglia?",
+        "Vorrei...",
+        "Per me...",
+        "Mi può portare...?",
+        "Il conto, per favore!",
+        "Tenga pure il resto!"
+      ],
+      "opening_it": "Buonasera! Ecco il menù. Vuole ordinare?",
+      "hints_it": [
+        "Che cosa mi consiglia?",
+        "Come primo prendo...",
+        "Per me...",
+        "Da bere vorrei...",
+        "Il conto, per favore!"
+      ]
+    },
+    {
+      "id": "S-A1L9-4-02",
+      "title": {
+        "it": "Sei indecisa?",
+        "en": "Can't decide?",
+        "ru": "Не можешь выбрать?",
+        "es": "¿No te decides?"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A pizzeria with a long menu. Your friend Marta has been reading it for ten minutes and still can't choose.",
+        "ru": "Пиццерия с длинным меню. Ваша подруга Марта читает его уже десять минут и всё никак не выберет.",
+        "es": "Una pizzería con una carta muy larga. Tu amiga Marta lleva diez minutos leyéndola y todavía no se decide."
+      },
+      "ai_role": {
+        "name": "Marta",
+        "gender": "female",
+        "description": {
+          "en": "An undecided friend who doesn't fancy many things and needs suggestions.",
+          "ru": "Нерешительная подруга, которой мало чего хочется и которой нужны советы.",
+          "es": "Una amiga indecisa a la que no le apetecen muchas cosas y necesita sugerencias."
+        }
+      },
+      "learner_role": {
+        "en": "A friend who suggests dishes and helps her decide.",
+        "ru": "Друг, который советует блюда и помогает ей решить.",
+        "es": "Un amigo que le sugiere platos y la ayuda a decidirse."
+      },
+      "goals": [
+        {
+          "en": "Suggest at least two dishes",
+          "ru": "Предложить как минимум два блюда",
+          "es": "Sugerir al menos dos platos"
+        },
+        {
+          "en": "Say what you prefer and what you are having",
+          "ru": "Сказать, что вы предпочитаете и что берёте",
+          "es": "Decir qué prefieres y qué vas a pedir"
+        },
+        {
+          "en": "Agree on a side dish and a drink to share",
+          "ru": "Договориться о гарнире и напитке на двоих",
+          "es": "Poneros de acuerdo en una guarnición y una bebida para compartir"
+        }
+      ],
+      "target_vocabulary": [
+        "primo",
+        "secondo",
+        "contorno",
+        "pizza",
+        "avere voglia di",
+        "un sacco di"
+      ],
+      "target_structures": [
+        "Perché non prendi...?",
+        "Qui fanno un/una... fantastico/a.",
+        "Preferisco...",
+        "Prendiamo un contorno?",
+        "Non mi va..."
+      ],
+      "opening_it": "Mamma mia, ci sono un sacco di piatti! Non so cosa prendere... Tu che cosa prendi?",
+      "hints_it": [
+        "Perché non prendi...?",
+        "Qui fanno una... fantastica.",
+        "Io prendo...",
+        "Prendiamo un contorno?"
+      ]
+    }
+  ],
+  "review_vocabulary": [
+    "w_parola",
+    "w_daccordo",
+    "w_pesce",
+    "w_cameriere",
+    "w_dolce_noun",
+    "w_avere_voglia_di_expr",
+    "w_avere_fretta",
+    "w_strano",
+    "w_portare",
+    "w_divertente",
+    "w_preoccupato",
+    "w_bevanda",
+    "w_amaro_noun",
+    "w_acqua_minerale",
+    "w_ordinare",
+    "w_insalata_mista",
+    "w_acqua_naturale",
+    "w_litro",
+    "w_bibita",
+    "w_frutta",
+    "w_cliente",
+    "w_conto",
+    "w_birra_piccola",
+    "w_tonno",
+    "w_assaggiare",
+    "w_mela",
+    "w_pesca",
+    "w_caffe_corretto",
+    "w_a_volte",
+    "w_altrimenti",
+    "w_consiglio",
+    "w_antipasto",
+    "w_prosciutto_e_melone",
+    "w_primo_noun",
+    "w_secondo_noun",
+    "w_grappa",
+    "w_menu_del_giorno",
+    "w_contorno",
+    "w_insalata_verde",
+    "w_spaghetti_ai_frutti_di_mare",
+    "w_forno"
+  ]
+}

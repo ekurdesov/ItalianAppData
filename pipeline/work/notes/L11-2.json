@@ -1,0 +1,1221 @@
+{
+  "deck": "L11-2",
+  "unit": 11,
+  "unit_title_it": "In giro per la città",
+  "session": 2,
+  "page_count": 41,
+  "objectives_it": [
+    "Lessico: I mezzi di trasporto pubblici e privati",
+    "Comprensione orale: Una giornataccia",
+    "Grammatica: passato prossimo",
+    "Attività comunicativa: Quiz del passato"
+  ],
+  "vocabulary": [
+    {
+      "it": "lo sci",
+      "article": "lo",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli sci",
+      "gloss_en": "skiing; ski",
+      "topic": "sport",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "lo snowboard",
+      "article": "lo",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli snowboard",
+      "gloss_en": "snowboard(ing)",
+      "topic": "sport",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "o l'uno o l'altro",
+      "pos": "expression",
+      "gloss_en": "either one or the other",
+      "topic": "opinions",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "il meccanico",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i meccanici",
+      "gloss_en": "mechanic",
+      "topic": "transport",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "it": "portare la macchina dal meccanico",
+      "pos": "expression",
+      "gloss_en": "to take the car to the mechanic",
+      "topic": "transport",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "it": "gratis",
+      "pos": "adjective",
+      "gloss_en": "free (of charge), invariable",
+      "topic": "shopping",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "it": "l'elicottero",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli elicotteri",
+      "gloss_en": "helicopter",
+      "topic": "transport",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "i piedi",
+      "article": "i",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i piedi",
+      "gloss_en": "feet",
+      "topic": "body",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "a piedi",
+      "pos": "expression",
+      "gloss_en": "on foot",
+      "topic": "transport",
+      "pages": [
+        9,
+        13
+      ]
+    },
+    {
+      "it": "in piedi",
+      "pos": "expression",
+      "gloss_en": "standing",
+      "topic": "general",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "la ruota",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le ruote",
+      "gloss_en": "wheel",
+      "topic": "transport",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "il vaporetto",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i vaporetti",
+      "gloss_en": "water bus (Venice)",
+      "topic": "transport",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "la nave",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le navi",
+      "gloss_en": "ship",
+      "topic": "transport",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "il traghetto",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i traghetti",
+      "gloss_en": "ferry",
+      "topic": "transport",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "l'aereo",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli aerei",
+      "gloss_en": "plane",
+      "topic": "transport",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "il treno",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i treni",
+      "gloss_en": "train",
+      "topic": "transport",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "la stazione",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le stazioni",
+      "gloss_en": "station",
+      "topic": "transport",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "l'automobile",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le automobili",
+      "gloss_en": "car",
+      "topic": "transport",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "inquinare",
+      "pos": "verb",
+      "gloss_en": "to pollute",
+      "topic": "transport",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "l'autobus",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli autobus",
+      "gloss_en": "bus",
+      "topic": "transport",
+      "pages": [
+        10,
+        13
+      ]
+    },
+    {
+      "it": "dappertutto",
+      "pos": "adverb",
+      "gloss_en": "everywhere",
+      "topic": "general",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "la metropolitana",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le metropolitane",
+      "gloss_en": "underground, subway",
+      "topic": "transport",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "in superficie",
+      "pos": "expression",
+      "gloss_en": "above ground",
+      "topic": "transport",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "sottoterra",
+      "pos": "adverb",
+      "gloss_en": "underground",
+      "topic": "transport",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "la bici",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le bici",
+      "gloss_en": "bike",
+      "topic": "transport",
+      "pages": [
+        13
+      ]
+    },
+    {
+      "it": "la metro",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le metro",
+      "gloss_en": "metro",
+      "topic": "transport",
+      "pages": [
+        13
+      ]
+    },
+    {
+      "it": "la macchina",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le macchine",
+      "gloss_en": "car",
+      "topic": "transport",
+      "pages": [
+        13
+      ]
+    },
+    {
+      "it": "la giornataccia",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le giornatacce",
+      "gloss_en": "awful day",
+      "topic": "feelings",
+      "pages": [
+        5,
+        13
+      ]
+    },
+    {
+      "it": "l'incidente",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli incidenti",
+      "gloss_en": "accident",
+      "topic": "transport",
+      "pages": [
+        13,
+        24
+      ]
+    },
+    {
+      "it": "sbattere contro",
+      "pos": "verb",
+      "gloss_en": "to crash into, to bump into",
+      "topic": "transport",
+      "pages": [
+        14,
+        24
+      ]
+    },
+    {
+      "it": "scappare",
+      "pos": "verb",
+      "gloss_en": "to run away, to flee",
+      "topic": "general",
+      "pages": [
+        14,
+        33
+      ]
+    },
+    {
+      "it": "andare via",
+      "pos": "expression",
+      "gloss_en": "to leave, to go away",
+      "topic": "general",
+      "pages": [
+        14,
+        24
+      ]
+    },
+    {
+      "it": "il sogno",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i sogni",
+      "gloss_en": "dream",
+      "topic": "general",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "l'incubo",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli incubi",
+      "gloss_en": "nightmare",
+      "topic": "general",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "it": "la pioggia",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le piogge",
+      "gloss_en": "rain",
+      "topic": "weather",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "it": "urlare",
+      "pos": "verb",
+      "gloss_en": "to shout",
+      "topic": "general",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "it": "matto",
+      "pos": "adjective",
+      "gloss_en": "crazy",
+      "topic": "description",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "succedere",
+      "pos": "verb",
+      "gloss_en": "to happen",
+      "topic": "general",
+      "pages": [
+        13
+      ]
+    },
+    {
+      "it": "il concerto",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i concerti",
+      "gloss_en": "concert",
+      "topic": "leisure",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "esserci",
+      "pos": "verb",
+      "gloss_en": "to be there, there is/are",
+      "topic": "general",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "aspettare un figlio",
+      "pos": "expression",
+      "gloss_en": "to be expecting a child",
+      "topic": "family",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "il Capodanno",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": null,
+      "gloss_en": "New Year's Eve / Day",
+      "topic": "holidays",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "nevicare",
+      "pos": "verb",
+      "gloss_en": "to snow",
+      "topic": "weather",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "le fettuccine ai funghi",
+      "article": "le",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le fettuccine ai funghi",
+      "gloss_en": "fettuccine with mushrooms",
+      "topic": "food",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "il participio passato",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i participi passati",
+      "gloss_en": "past participle",
+      "topic": "grammar",
+      "pages": [
+        25,
+        30
+      ]
+    },
+    {
+      "it": "l'ostello",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli ostelli",
+      "gloss_en": "hostel",
+      "topic": "travel",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "il campeggio",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i campeggi",
+      "gloss_en": "campsite, camping",
+      "topic": "travel",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "sciare",
+      "pos": "verb",
+      "gloss_en": "to ski",
+      "topic": "sport",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "l'appuntamento",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli appuntamenti",
+      "gloss_en": "appointment, date",
+      "topic": "general",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "litigare",
+      "pos": "verb",
+      "gloss_en": "to argue, to quarrel",
+      "topic": "relationships",
+      "pages": [
+        33
+      ]
+    },
+    {
+      "it": "preoccupato",
+      "pos": "adjective",
+      "gloss_en": "worried",
+      "topic": "feelings",
+      "pages": [
+        33
+      ]
+    },
+    {
+      "it": "il giubbotto",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i giubbotti",
+      "gloss_en": "jacket",
+      "topic": "clothes",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "it": "viola",
+      "pos": "adjective",
+      "gloss_en": "purple (invariable)",
+      "topic": "colours",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "it": "regalare",
+      "pos": "verb",
+      "gloss_en": "to give (as a gift)",
+      "topic": "general",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "it": "ordinare",
+      "pos": "verb",
+      "gloss_en": "to order",
+      "topic": "shopping",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "it": "il sito internet",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i siti internet",
+      "gloss_en": "website",
+      "topic": "technology",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "it": "il figlio maschio",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i figli maschi",
+      "gloss_en": "son (male child)",
+      "topic": "family",
+      "pages": [
+        22
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "it": "Ma va!",
+      "function_en": "expressing surprise / disbelief",
+      "register": "informal",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "Ma sei matto?!",
+      "function_en": "expressing surprise / disbelief",
+      "register": "informal",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "Davvero?!",
+      "function_en": "expressing surprise",
+      "register": "neutral",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "No! / Ma dai!",
+      "function_en": "expressing surprise",
+      "register": "informal",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "Caspita!",
+      "function_en": "expressing surprise / amazement",
+      "register": "informal",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "Sul serio?!",
+      "function_en": "expressing surprise",
+      "register": "informal",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "Veramente?!",
+      "function_en": "expressing surprise",
+      "register": "neutral",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "Incredibile!",
+      "function_en": "expressing surprise",
+      "register": "neutral",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "Sai, a settembre c'è...",
+      "function_en": "announcing news to someone",
+      "register": "informal",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "Cos'è successo?",
+      "function_en": "asking what happened",
+      "register": "neutral",
+      "pages": [
+        13
+      ]
+    },
+    {
+      "it": "Ho avuto un incidente.",
+      "function_en": "reporting an accident",
+      "register": "neutral",
+      "pages": [
+        13,
+        24
+      ]
+    },
+    {
+      "it": "Che c'è, non ti senti bene?",
+      "function_en": "asking if someone is unwell",
+      "register": "informal",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "it": "Come passa il tempo!",
+      "function_en": "remarking how time flies",
+      "register": "neutral",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "it": "Può ripetere, per favore?",
+      "function_en": "asking someone to repeat (formal)",
+      "register": "formal",
+      "pages": [
+        34
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "topic_it": "passato prossimo: formazione",
+      "explanation_en": "The passato prossimo is formed with the present of avere or essere plus the past participle. Regular participles: -are > -ato, -ere > -uto, -ire > -ito.",
+      "forms_or_table": "andare > andato, avere > avuto, capire > capito | avere: ho, hai, ha, abbiamo, avete, hanno + mangiato/creduto/dormito | essere: sono, sei, è, siamo, siete, sono + andato/a, andati/e",
+      "examples_it": [
+        "Gianni ha parlato. / Noi abbiamo parlato.",
+        "Gianni è andato. / Gianni e Bruno sono andati.",
+        "Anna è andata. / Anna e Carla sono andate.",
+        "Ho mangiato tutte le patatine."
+      ],
+      "pages": [
+        24,
+        25,
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "topic_it": "passato prossimo: accordo del participio con essere",
+      "explanation_en": "With essere the past participle agrees in gender and number with the subject (-o, -a, -i, -e); with avere it normally stays in -o.",
+      "forms_or_table": "è andato / è andata / sono andati / sono andate | hanno visitato, hanno dormito, hanno lavorato",
+      "examples_it": [
+        "Carlo è andato al mare.",
+        "Lucia è tornata dalle vacanze.",
+        "I miei amici sono partiti per la montagna.",
+        "Dove sono andate in vacanza Lucia e Giulia?",
+        "I signori Rossi hanno visitato Venezia."
+      ],
+      "pages": [
+        25,
+        29
+      ]
+    },
+    {
+      "topic_it": "ausiliari essere e avere",
+      "explanation_en": "Presents of essere and avere are reviewed as the auxiliaries of the passato prossimo. Verbs of movement and change (andare, venire, uscire, partire, tornare, riuscire) and piacere take essere; most other verbs take avere.",
+      "forms_or_table": "essere: sono, sei, è, siamo, siete, sono | avere: ho, hai, ha, abbiamo, avete, hanno",
+      "examples_it": [
+        "Sei riuscito a fare tutto?",
+        "Vi è piaciuto lo spettacolo?",
+        "Paola è uscita con Luca.",
+        "Avete conosciuto Federico?",
+        "Hai scritto alla nonna?"
+      ],
+      "pages": [
+        27,
+        31,
+        32
+      ]
+    },
+    {
+      "topic_it": "participi passati irregolari",
+      "explanation_en": "Ten common irregular past participles are presented.",
+      "forms_or_table": "dire > detto, bere > bevuto, essere > stato/a, fare > fatto, leggere > letto, prendere > preso, rimanere > rimasto/a, scrivere > scritto, vedere > visto, venire > venuto/a",
+      "examples_it": [
+        "ho detto una frase in italiano",
+        "ho bevuto un caffè",
+        "sono stato/a a Napoli",
+        "ho fatto un viaggio",
+        "ho letto un libro",
+        "ho preso il treno",
+        "sono rimasto/a a casa",
+        "ho scritto una cartolina",
+        "ho visto un film",
+        "sono venuto/a a piedi"
+      ],
+      "pages": [
+        30,
+        32
+      ]
+    }
+  ],
+  "verbs_drilled": [
+    {
+      "infinitive": "avere",
+      "tense": "presente",
+      "evidence": "VERBI AUSILIARI table p.27"
+    },
+    {
+      "infinitive": "essere",
+      "tense": "presente",
+      "evidence": "VERBI AUSILIARI table p.27"
+    },
+    {
+      "infinitive": "parlare",
+      "tense": "passato prossimo",
+      "evidence": "abbina p.24; Nota bene p.25"
+    },
+    {
+      "infinitive": "andare",
+      "tense": "passato prossimo",
+      "evidence": "p.24-25, 28-29, 32-33"
+    },
+    {
+      "infinitive": "avere",
+      "tense": "passato prossimo",
+      "evidence": "Ho avuto un incidente p.24; avere>avuto p.25, 28"
+    },
+    {
+      "infinitive": "sbattere",
+      "tense": "passato prossimo",
+      "evidence": "abbina p.24"
+    },
+    {
+      "infinitive": "salire",
+      "tense": "passato prossimo",
+      "evidence": "abbina p.24"
+    },
+    {
+      "infinitive": "capire",
+      "tense": "passato prossimo",
+      "evidence": "abbina p.24; Nota bene p.25; dialogue p.34"
+    },
+    {
+      "infinitive": "mangiare",
+      "tense": "passato prossimo",
+      "evidence": "table p.26"
+    },
+    {
+      "infinitive": "credere",
+      "tense": "passato prossimo",
+      "evidence": "table p.26"
+    },
+    {
+      "infinitive": "dormire",
+      "tense": "passato prossimo",
+      "evidence": "table p.26; ordina p.28; completa p.29"
+    },
+    {
+      "infinitive": "visitare",
+      "tense": "passato prossimo",
+      "evidence": "ordina p.28; completa p.29"
+    },
+    {
+      "infinitive": "passare",
+      "tense": "passato prossimo",
+      "evidence": "ordina p.28"
+    },
+    {
+      "infinitive": "pranzare",
+      "tense": "passato prossimo",
+      "evidence": "ordina p.28"
+    },
+    {
+      "infinitive": "preferire",
+      "tense": "passato prossimo",
+      "evidence": "ordina p.28"
+    },
+    {
+      "infinitive": "ricevere",
+      "tense": "passato prossimo",
+      "evidence": "ordina p.28"
+    },
+    {
+      "infinitive": "sentire",
+      "tense": "passato prossimo",
+      "evidence": "ordina p.28"
+    },
+    {
+      "infinitive": "uscire",
+      "tense": "passato prossimo",
+      "evidence": "ordina p.28; (uscire) p.32"
+    },
+    {
+      "infinitive": "tornare",
+      "tense": "passato prossimo",
+      "evidence": "completa p.29"
+    },
+    {
+      "infinitive": "partire",
+      "tense": "passato prossimo",
+      "evidence": "completa p.29"
+    },
+    {
+      "infinitive": "lavorare",
+      "tense": "passato prossimo",
+      "evidence": "completa p.29"
+    },
+    {
+      "infinitive": "dire",
+      "tense": "passato prossimo",
+      "evidence": "participi irregolari p.30"
+    },
+    {
+      "infinitive": "bere",
+      "tense": "passato prossimo",
+      "evidence": "participi irregolari p.30"
+    },
+    {
+      "infinitive": "essere",
+      "tense": "passato prossimo",
+      "evidence": "participi irregolari p.30; dialogue p.34"
+    },
+    {
+      "infinitive": "fare",
+      "tense": "passato prossimo",
+      "evidence": "participi irregolari p.30"
+    },
+    {
+      "infinitive": "leggere",
+      "tense": "passato prossimo",
+      "evidence": "participi irregolari p.30"
+    },
+    {
+      "infinitive": "prendere",
+      "tense": "passato prossimo",
+      "evidence": "participi irregolari p.30"
+    },
+    {
+      "infinitive": "rimanere",
+      "tense": "passato prossimo",
+      "evidence": "participi irregolari p.30"
+    },
+    {
+      "infinitive": "scrivere",
+      "tense": "passato prossimo",
+      "evidence": "participi irregolari p.30; (tu scrivere) p.32"
+    },
+    {
+      "infinitive": "vedere",
+      "tense": "passato prossimo",
+      "evidence": "participi irregolari p.30"
+    },
+    {
+      "infinitive": "venire",
+      "tense": "passato prossimo",
+      "evidence": "participi irregolari p.30; (venire) p.32"
+    },
+    {
+      "infinitive": "conoscere",
+      "tense": "passato prossimo",
+      "evidence": "(voi - conoscere) p.31"
+    },
+    {
+      "infinitive": "comprare",
+      "tense": "passato prossimo",
+      "evidence": "(comprare) p.31"
+    },
+    {
+      "infinitive": "finire",
+      "tense": "passato prossimo",
+      "evidence": "(tu - finire) p.31"
+    },
+    {
+      "infinitive": "riuscire",
+      "tense": "passato prossimo",
+      "evidence": "(tu - riuscire) p.31"
+    },
+    {
+      "infinitive": "piacere",
+      "tense": "passato prossimo",
+      "evidence": "(piacere) p.31"
+    },
+    {
+      "infinitive": "aprire",
+      "tense": "passato prossimo",
+      "evidence": "(aprire) p.32"
+    },
+    {
+      "infinitive": "litigare",
+      "tense": "passato prossimo",
+      "evidence": "dialogue completion p.33"
+    },
+    {
+      "infinitive": "scappare",
+      "tense": "passato prossimo",
+      "evidence": "dialogue completion p.33"
+    },
+    {
+      "infinitive": "arrivare",
+      "tense": "passato prossimo",
+      "evidence": "dialogue completion p.33"
+    },
+    {
+      "infinitive": "regalare",
+      "tense": "passato prossimo",
+      "evidence": "dialogue completion p.34"
+    },
+    {
+      "infinitive": "ordinare",
+      "tense": "passato prossimo",
+      "evidence": "dialogue completion p.34"
+    }
+  ],
+  "classroom_instructions_it": [
+    "Indovina le parole.",
+    "Ascolta e rispondi.",
+    "Riascolta e metti in ordine le vignette.",
+    "Completa.",
+    "Lavorate in coppia.",
+    "Poi i ruoli cambiano.",
+    "Abbina.",
+    "Ordina i verbi della lista.",
+    "Completa i dialoghi con i verbi. Abbina alle immagini."
+  ],
+  "exercise_patterns": [
+    {
+      "type": "other",
+      "instruction_it": "O l'uno o l'altro",
+      "skill": "online 'this or that' warm-up game choosing between two activities",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Indovina le parole.",
+      "skill": "guessing means of transport from riddle-style definitions with letter hints",
+      "pages": [
+        9,
+        10
+      ]
+    },
+    {
+      "type": "q_and_a",
+      "instruction_it": "Ascolta e rispondi.",
+      "skill": "gist listening: what happened to the main character",
+      "pages": [
+        13
+      ]
+    },
+    {
+      "type": "true_false",
+      "instruction_it": "Ascolta e rispondi.",
+      "skill": "detail listening: true/false statements about the story",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "type": "reorder",
+      "instruction_it": "Riascolta e metti in ordine le vignette.",
+      "skill": "ordering comic panels to match the story",
+      "pages": [
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Completa.",
+      "skill": "completing a table of expressions of surprise",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "type": "match",
+      "instruction_it": "Abbina.",
+      "skill": "matching passato prossimo forms in sentences with their infinitives",
+      "pages": [
+        24
+      ]
+    },
+    {
+      "type": "categorize",
+      "instruction_it": "Ordina i verbi della lista.",
+      "skill": "sorting verbs by participle ending -ato / -uto / -ito",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Completa.",
+      "skill": "adding the participle ending (-o/-a/-i/-e) with essere vs avere",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Completa.",
+      "skill": "conjugating verbs in the passato prossimo choosing the auxiliary",
+      "pages": [
+        31,
+        32
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Completa i dialoghi con i verbi. Abbina alle immagini.",
+      "skill": "putting verbs into the passato prossimo in short dialogues and matching to photos",
+      "pages": [
+        33,
+        34
+      ]
+    }
+  ],
+  "communicative_activities": [
+    {
+      "title_it": "Quanto spesso usi i mezzi?",
+      "task_en": "Learners say how often they use each means of transport from the riddle activity and why.",
+      "roles_en": [],
+      "target_language_it": [
+        "Prendo spesso il treno perché...",
+        "Non uso mai l'elicottero."
+      ],
+      "pages": [
+        11
+      ]
+    },
+    {
+      "title_it": "Sul serio?",
+      "task_en": "In pairs, A tells B a piece of news based on a picture prompt (a concert in September, a friend expecting a fourth child, a boy, New Year in Paris, snow outside, mum cooking fettuccine with mushrooms, a friend being 42); B reacts with an expression of surprise; then roles swap.",
+      "roles_en": [
+        "news-giver",
+        "listener"
+      ],
+      "target_language_it": [
+        "Sai, a settembre c'è...",
+        "Davvero?!",
+        "Ma dai!",
+        "Sul serio?!",
+        "Incredibile!",
+        "Caspita!"
+      ],
+      "pages": [
+        22
+      ]
+    }
+  ],
+  "listening_reading": [
+    {
+      "title_it": "Una giornataccia",
+      "kind": "audio",
+      "summary_en": "On the phone, a man tells his friend about a terrible day: he crashed his bike into a friend's Ferrari, fled into the metro, saw the owner again at Roma Termini, jumped on a bus and walked home in the rain - then reveals it was all a nightmare.",
+      "characters": [
+        {
+          "name": "Gianni",
+          "gender": "male"
+        },
+        {
+          "name": "Anna",
+          "gender": "female"
+        },
+        {
+          "name": "Ferrara",
+          "gender": "male"
+        }
+      ],
+      "pages": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    }
+  ],
+  "pronunciation": [],
+  "culture_en": [
+    "Venice has vaporetti (water buses) instead of an ordinary bus network; to reach Sardinia you take a plane or a ferry.",
+    "In Italian cities the train station is usually central, making the train a convenient way to travel between cities; Roma Termini is Rome's main station."
+  ],
+  "corrections_it": [
+    "portare la macchina dal meccanico",
+    "è gratis"
+  ],
+  "uncertain": [
+    "Homework slides p.6-7 (VdC A1 p.213 es.1a-1b) skipped per spec.",
+    "Page 15 shows the full transcript of 'Una giornataccia'; it was summarised, not copied.",
+    "'Quiz del passato' named in the objectives (p.5) has no dedicated slide; the passato prossimo exercises p.31-34 may serve as it.",
+    "Correction slide p.4 has a third item that is empty."
+  ]
+}

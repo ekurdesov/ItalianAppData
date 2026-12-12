@@ -1,0 +1,1508 @@
+{
+  "deck": "L8-3",
+  "unit": 8,
+  "unit_title_it": "Al matrimonio",
+  "session": 3,
+  "page_count": 47,
+  "objectives_it": [
+    "Ripasso: Un mondo al contrario",
+    "Comprensione orale: Che tipo è?",
+    "Grammatica: i possessivi",
+    "Attività comunicativa: Chi cerca trova"
+  ],
+  "vocabulary": [
+    {
+      "it": "personalità",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le personalità",
+      "gloss_en": "personality",
+      "topic": "personality",
+      "pages": [
+        18,
+        19
+      ]
+    },
+    {
+      "it": "pregio",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i pregi",
+      "gloss_en": "good quality, strength",
+      "topic": "personality",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "difetto",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i difetti",
+      "gloss_en": "flaw, defect",
+      "topic": "personality",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "ottimista",
+      "pos": "adjective",
+      "plural": "ottimisti / ottimiste",
+      "gloss_en": "optimistic",
+      "topic": "personality",
+      "pages": [
+        12,
+        19
+      ]
+    },
+    {
+      "it": "pessimista",
+      "pos": "adjective",
+      "plural": "pessimisti / pessimiste",
+      "gloss_en": "pessimistic",
+      "topic": "personality",
+      "pages": [
+        13,
+        19
+      ]
+    },
+    {
+      "it": "arrabbiato",
+      "pos": "adjective",
+      "gloss_en": "angry",
+      "topic": "mood",
+      "pages": [
+        12,
+        21
+      ]
+    },
+    {
+      "it": "sorridente",
+      "pos": "adjective",
+      "gloss_en": "smiling",
+      "topic": "mood",
+      "pages": [
+        12
+      ]
+    },
+    {
+      "it": "contento",
+      "pos": "adjective",
+      "gloss_en": "happy, pleased",
+      "topic": "mood",
+      "pages": [
+        13
+      ]
+    },
+    {
+      "it": "triste",
+      "pos": "adjective",
+      "gloss_en": "sad",
+      "topic": "mood",
+      "pages": [
+        13
+      ]
+    },
+    {
+      "it": "gentile",
+      "pos": "adjective",
+      "gloss_en": "kind",
+      "topic": "personality",
+      "pages": [
+        14,
+        19,
+        21
+      ]
+    },
+    {
+      "it": "introverso",
+      "pos": "adjective",
+      "gloss_en": "introverted",
+      "topic": "personality",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "estroverso",
+      "pos": "adjective",
+      "gloss_en": "extroverted",
+      "topic": "personality",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "simpatico",
+      "pos": "adjective",
+      "plural": "simpatici / simpatiche",
+      "gloss_en": "nice, likeable",
+      "topic": "personality",
+      "pages": [
+        14,
+        19
+      ]
+    },
+    {
+      "it": "antipatico",
+      "pos": "adjective",
+      "plural": "antipatici / antipatiche",
+      "gloss_en": "unpleasant, unlikeable",
+      "topic": "personality",
+      "pages": [
+        14,
+        15
+      ]
+    },
+    {
+      "it": "allegro",
+      "pos": "adjective",
+      "gloss_en": "cheerful",
+      "topic": "personality",
+      "pages": [
+        15,
+        19
+      ]
+    },
+    {
+      "it": "divertente",
+      "pos": "adjective",
+      "gloss_en": "fun, amusing",
+      "topic": "personality",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "timido",
+      "pos": "adjective",
+      "gloss_en": "shy",
+      "topic": "personality",
+      "pages": [
+        19,
+        21
+      ]
+    },
+    {
+      "it": "noioso",
+      "pos": "adjective",
+      "gloss_en": "boring",
+      "topic": "personality",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "dinamico",
+      "pos": "adjective",
+      "plural": "dinamici / dinamiche",
+      "gloss_en": "dynamic, energetic",
+      "topic": "personality",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "curioso",
+      "pos": "adjective",
+      "gloss_en": "curious",
+      "topic": "personality",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "intelligente",
+      "pos": "adjective",
+      "gloss_en": "intelligent",
+      "topic": "personality",
+      "pages": [
+        16,
+        19
+      ]
+    },
+    {
+      "it": "nervoso",
+      "pos": "adjective",
+      "gloss_en": "nervous, irritable",
+      "topic": "personality",
+      "pages": [
+        19,
+        21
+      ]
+    },
+    {
+      "it": "distinto",
+      "pos": "adjective",
+      "gloss_en": "refined, distinguished",
+      "topic": "personality",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "educato",
+      "pos": "adjective",
+      "gloss_en": "polite, well-mannered",
+      "topic": "personality",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "maleducato",
+      "pos": "adjective",
+      "gloss_en": "rude, ill-mannered",
+      "topic": "personality",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "generoso",
+      "pos": "adjective",
+      "gloss_en": "generous",
+      "topic": "personality",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "calmo",
+      "pos": "adjective",
+      "gloss_en": "calm",
+      "topic": "personality",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "tranquillo",
+      "pos": "adjective",
+      "gloss_en": "quiet, calm",
+      "topic": "personality",
+      "pages": [
+        14,
+        21
+      ]
+    },
+    {
+      "it": "dolce",
+      "pos": "adjective",
+      "gloss_en": "sweet",
+      "topic": "personality",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "aggressivo",
+      "pos": "adjective",
+      "gloss_en": "aggressive",
+      "topic": "personality",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "carino",
+      "pos": "adjective",
+      "gloss_en": "pretty, cute",
+      "topic": "appearance",
+      "pages": [
+        15,
+        22
+      ]
+    },
+    {
+      "it": "bello",
+      "pos": "adjective",
+      "gloss_en": "beautiful, handsome",
+      "topic": "appearance",
+      "pages": [
+        15,
+        21
+      ]
+    },
+    {
+      "it": "affascinante",
+      "pos": "adjective",
+      "gloss_en": "charming, fascinating",
+      "topic": "description",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "cattivo",
+      "pos": "adjective",
+      "gloss_en": "bad, mean",
+      "topic": "personality",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "altruista",
+      "pos": "adjective",
+      "plural": "altruisti / altruiste",
+      "gloss_en": "selfless, altruistic",
+      "topic": "personality",
+      "pages": [
+        40
+      ]
+    },
+    {
+      "it": "famoso",
+      "pos": "adjective",
+      "gloss_en": "famous",
+      "topic": "description",
+      "pages": [
+        40
+      ]
+    },
+    {
+      "it": "organizzato",
+      "pos": "adjective",
+      "gloss_en": "organised",
+      "topic": "personality",
+      "pages": [
+        40
+      ]
+    },
+    {
+      "it": "positivo",
+      "pos": "adjective",
+      "gloss_en": "positive",
+      "topic": "personality",
+      "pages": [
+        40
+      ]
+    },
+    {
+      "it": "bravo",
+      "pos": "adjective",
+      "gloss_en": "good, skilled",
+      "topic": "personality",
+      "pages": [
+        40
+      ]
+    },
+    {
+      "it": "piccolo",
+      "pos": "adjective",
+      "gloss_en": "small",
+      "topic": "opposites",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "grande",
+      "pos": "adjective",
+      "gloss_en": "big",
+      "topic": "opposites",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "caotico",
+      "pos": "adjective",
+      "plural": "caotici / caotiche",
+      "gloss_en": "chaotic",
+      "topic": "opposites",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "rumoroso",
+      "pos": "adjective",
+      "gloss_en": "noisy",
+      "topic": "opposites",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "basso",
+      "pos": "adjective",
+      "gloss_en": "short (height)",
+      "topic": "appearance",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "alto",
+      "pos": "adjective",
+      "gloss_en": "tall",
+      "topic": "appearance",
+      "pages": [
+        14,
+        17
+      ]
+    },
+    {
+      "it": "leggero",
+      "pos": "adjective",
+      "gloss_en": "light (weight)",
+      "topic": "opposites",
+      "pages": [
+        14,
+        16
+      ]
+    },
+    {
+      "it": "pesante",
+      "pos": "adjective",
+      "gloss_en": "heavy",
+      "topic": "opposites",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "grasso",
+      "pos": "adjective",
+      "gloss_en": "fat",
+      "topic": "appearance",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "magro",
+      "pos": "adjective",
+      "gloss_en": "thin",
+      "topic": "appearance",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "vivace",
+      "pos": "adjective",
+      "gloss_en": "lively",
+      "topic": "personality",
+      "pages": [
+        14,
+        15
+      ]
+    },
+    {
+      "it": "giovane",
+      "pos": "adjective",
+      "gloss_en": "young",
+      "topic": "appearance",
+      "pages": [
+        14,
+        15
+      ]
+    },
+    {
+      "it": "anziano",
+      "pos": "adjective",
+      "gloss_en": "elderly, old",
+      "topic": "appearance",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "facile",
+      "pos": "adjective",
+      "gloss_en": "easy",
+      "topic": "opposites",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "difficile",
+      "pos": "adjective",
+      "gloss_en": "difficult",
+      "topic": "opposites",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "economico",
+      "pos": "adjective",
+      "plural": "economici / economiche",
+      "gloss_en": "cheap, inexpensive",
+      "topic": "opposites",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "costoso",
+      "pos": "adjective",
+      "gloss_en": "expensive",
+      "topic": "opposites",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "veloce",
+      "pos": "adjective",
+      "gloss_en": "fast",
+      "topic": "opposites",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "it": "lungo",
+      "pos": "adjective",
+      "plural": "lunghi / lunghe",
+      "gloss_en": "long",
+      "topic": "appearance",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "corto",
+      "pos": "adjective",
+      "gloss_en": "short (length)",
+      "topic": "appearance",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "fresco",
+      "pos": "adjective",
+      "plural": "freschi / fresche",
+      "gloss_en": "fresh, cool",
+      "topic": "description",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "socievole",
+      "pos": "adjective",
+      "gloss_en": "sociable",
+      "topic": "personality",
+      "pages": [
+        41
+      ]
+    },
+    {
+      "it": "vicino di casa",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i vicini di casa",
+      "gloss_en": "neighbour",
+      "topic": "people",
+      "pages": [
+        21,
+        23
+      ]
+    },
+    {
+      "it": "collega",
+      "article": "il / la",
+      "pos": "noun",
+      "gender": "m/f",
+      "plural": "i colleghi / le colleghe",
+      "gloss_en": "colleague",
+      "topic": "people",
+      "pages": [
+        21,
+        23
+      ]
+    },
+    {
+      "it": "interesse",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli interessi",
+      "gloss_en": "interest",
+      "topic": "free time",
+      "pages": [
+        33
+      ]
+    },
+    {
+      "it": "passatempo",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i passatempi",
+      "gloss_en": "hobby, pastime",
+      "topic": "free time",
+      "pages": [
+        33
+      ]
+    },
+    {
+      "it": "cantante",
+      "article": "il / la",
+      "pos": "noun",
+      "gender": "m/f",
+      "plural": "i / le cantanti",
+      "gloss_en": "singer",
+      "topic": "people",
+      "pages": [
+        33,
+        40
+      ]
+    },
+    {
+      "it": "attore",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli attori",
+      "gloss_en": "actor",
+      "topic": "people",
+      "pages": [
+        33
+      ]
+    },
+    {
+      "it": "attrice",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le attrici",
+      "gloss_en": "actress",
+      "topic": "people",
+      "pages": [
+        33,
+        40
+      ]
+    },
+    {
+      "it": "squadra",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le squadre",
+      "gloss_en": "team",
+      "topic": "free time",
+      "pages": [
+        33
+      ]
+    },
+    {
+      "it": "cibo",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i cibi",
+      "gloss_en": "food",
+      "topic": "free time",
+      "pages": [
+        33
+      ]
+    },
+    {
+      "it": "abbigliamento",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": null,
+      "gloss_en": "clothing",
+      "topic": "clothes",
+      "pages": [
+        33
+      ]
+    },
+    {
+      "it": "giocattolo",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i giocattoli",
+      "gloss_en": "toy",
+      "topic": "objects",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "disegno",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i disegni",
+      "gloss_en": "drawing",
+      "topic": "objects",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "foto",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le foto",
+      "gloss_en": "photo",
+      "topic": "objects",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "mano",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le mani",
+      "gloss_en": "hand",
+      "topic": "body",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "compleanno",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i compleanni",
+      "gloss_en": "birthday",
+      "topic": "events",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "viaggio",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i viaggi",
+      "gloss_en": "trip, journey",
+      "topic": "travel",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "chiave",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le chiavi",
+      "gloss_en": "key",
+      "topic": "objects",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "stivale",
+      "article": "lo",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli stivali",
+      "gloss_en": "boot",
+      "topic": "clothes",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "cravatta",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le cravatte",
+      "gloss_en": "tie",
+      "topic": "clothes",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "valigia",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le valigie",
+      "gloss_en": "suitcase",
+      "topic": "travel",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "motorino",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i motorini",
+      "gloss_en": "moped, scooter",
+      "topic": "transport",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "stanza",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le stanze",
+      "gloss_en": "room",
+      "topic": "home",
+      "pages": [
+        29,
+        34
+      ]
+    },
+    {
+      "it": "documento",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i documenti",
+      "gloss_en": "document",
+      "topic": "objects",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "maglietta",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le magliette",
+      "gloss_en": "T-shirt",
+      "topic": "clothes",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "sporco",
+      "pos": "adjective",
+      "plural": "sporchi / sporche",
+      "gloss_en": "dirty",
+      "topic": "description",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "scarpa",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le scarpe",
+      "gloss_en": "shoe",
+      "topic": "clothes",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "ombrello",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli ombrelli",
+      "gloss_en": "umbrella",
+      "topic": "objects",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "fotocopia",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le fotocopie",
+      "gloss_en": "photocopy",
+      "topic": "objects",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "bicchiere",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i bicchieri",
+      "gloss_en": "glass (for drinking)",
+      "topic": "objects",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "borsa",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le borse",
+      "gloss_en": "bag, handbag",
+      "topic": "objects",
+      "pages": [
+        31,
+        32
+      ]
+    },
+    {
+      "it": "telefonino",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i telefonini",
+      "gloss_en": "mobile phone",
+      "topic": "objects",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "bottiglia",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le bottiglie",
+      "gloss_en": "bottle",
+      "topic": "objects",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "occhiali",
+      "article": "gli",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli occhiali",
+      "gloss_en": "glasses (spectacles)",
+      "topic": "objects",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "centro commerciale",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i centri commerciali",
+      "gloss_en": "shopping centre",
+      "topic": "city",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "it": "tempo libero",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": null,
+      "gloss_en": "free time",
+      "topic": "free time",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "rilassarsi",
+      "pos": "verb",
+      "gloss_en": "to relax",
+      "topic": "free time",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "it": "sembrare",
+      "pos": "verb",
+      "gloss_en": "to seem",
+      "topic": "description",
+      "pages": [
+        21,
+        22
+      ]
+    },
+    {
+      "it": "proprio",
+      "pos": "adjective",
+      "gloss_en": "one's own",
+      "topic": "possessives",
+      "pages": [
+        29
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "it": "Che tipo è?",
+      "function_en": "asking what someone is like (personality)",
+      "register": "neutral",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "Com'è il tuo nuovo collega?",
+      "function_en": "asking for a description of a person",
+      "register": "informal",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "Come sono i tuoi vicini di casa?",
+      "function_en": "asking what people are like",
+      "register": "informal",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "it": "Mi sembra un po' timido.",
+      "function_en": "giving an impression of someone",
+      "register": "neutral",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "Un vero disastro!",
+      "function_en": "expressing a strongly negative judgement",
+      "register": "informal",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "Di chi è?",
+      "function_en": "asking who something (singular) belongs to",
+      "register": "neutral",
+      "pages": [
+        31,
+        32
+      ]
+    },
+    {
+      "it": "Di chi sono?",
+      "function_en": "asking who things (plural) belong to",
+      "register": "neutral",
+      "pages": [
+        31,
+        32
+      ]
+    },
+    {
+      "it": "È tua?",
+      "function_en": "asking if something is someone's",
+      "register": "informal",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "È mia.",
+      "function_en": "stating ownership (singular)",
+      "register": "neutral",
+      "pages": [
+        31,
+        32
+      ]
+    },
+    {
+      "it": "Sono mie.",
+      "function_en": "stating ownership (plural)",
+      "register": "neutral",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "Sono pregi o difetti?",
+      "function_en": "asking whether traits are good or bad qualities",
+      "register": "neutral",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "Cosa ti piace fare nel tempo libero?",
+      "function_en": "asking about free-time activities",
+      "register": "informal",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "a casa mia",
+      "function_en": "at my place (possessive after noun, no article)",
+      "register": "neutral",
+      "pages": [
+        35
+      ]
+    },
+    {
+      "it": "Mamma mia!",
+      "function_en": "exclamation of surprise",
+      "register": "informal",
+      "pages": [
+        35
+      ]
+    },
+    {
+      "it": "Amore mio!",
+      "function_en": "term of endearment",
+      "register": "informal",
+      "pages": [
+        35
+      ]
+    },
+    {
+      "it": "Dio mio!",
+      "function_en": "exclamation of surprise or dismay",
+      "register": "informal",
+      "pages": [
+        35
+      ]
+    },
+    {
+      "it": "Chi cerca trova.",
+      "function_en": "proverb: seek and you shall find (activity title)",
+      "register": "neutral",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "it": "A ognuno il suo.",
+      "function_en": "to each his own (game title)",
+      "register": "neutral",
+      "pages": [
+        41
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "topic_it": "accordo nome + aggettivo (maschile)",
+      "explanation_en": "Adjectives agree with the noun. Masculine adjectives in -o form the plural in -i, those in -e form it in -i, and those in -ista form it in -isti. If the nouns are of mixed gender, the adjective goes in the masculine plural.",
+      "forms_or_table": "-o → -i (arrabbiato → arrabbiati); -e → -i (sorridente → sorridenti); -ista → -isti (ottimista → ottimisti)",
+      "examples_it": [
+        "ottimista / ottimisti",
+        "arrabbiato / arrabbiati",
+        "sorridente / sorridenti"
+      ],
+      "pages": [
+        12
+      ]
+    },
+    {
+      "topic_it": "accordo nome + aggettivo (femminile)",
+      "explanation_en": "Feminine adjectives in -a form the plural in -e, those in -e form it in -i, and those in -ista form it in -iste.",
+      "forms_or_table": "-a → -e (contenta → contente); -e → -i (triste → tristi); -ista → -iste (pessimista → pessimiste)",
+      "examples_it": [
+        "pessimista / pessimiste",
+        "contenta / contente",
+        "triste / tristi"
+      ],
+      "pages": [
+        13
+      ]
+    },
+    {
+      "topic_it": "aggettivi contrari",
+      "explanation_en": "Learners practise opposite adjectives by rewriting statements so they say the reverse, keeping agreement with the noun.",
+      "examples_it": [
+        "piccolo / grande",
+        "basso / alto",
+        "giovane / anziano",
+        "facile / difficile",
+        "economico / costoso"
+      ],
+      "pages": [
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "topic_it": "i possessivi",
+      "explanation_en": "Possessive adjectives agree in gender and number with the thing possessed, not with the owner, and are normally preceded by the definite article. Loro is invariable.",
+      "forms_or_table": "io: mio, mia, miei, mie | tu: tuo, tua, tuoi, tue | lui/lei: suo, sua, suoi, sue | noi: nostro, nostra, nostri, nostre | voi: vostro, vostra, vostri, vostre | loro: loro (all forms)",
+      "examples_it": [
+        "la sua casa",
+        "le mie amiche",
+        "il nostro viaggio",
+        "i loro disegni",
+        "le vostre foto"
+      ],
+      "pages": [
+        25,
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "topic_it": "Di chi è? / Di chi sono?",
+      "explanation_en": "To ask who owns something use Di chi è? (singular) or Di chi sono? (plural). The answer can be essere + article + possessive + noun, or essere + possessive alone, in which case the article is usually dropped.",
+      "forms_or_table": "È + articolo + possessivo + nome (sing): È la mia borsa. | È + possessivo (sing): È mia. | Sono + articolo + possessivo + nome (pl): Sono le mie borse. | Sono + possessivo (pl): Sono mie.",
+      "examples_it": [
+        "È la mia borsa.",
+        "È mia.",
+        "Sono le mie borse.",
+        "Sono mie."
+      ],
+      "pages": [
+        31,
+        32
+      ]
+    },
+    {
+      "topic_it": "suo / Suo e proprio",
+      "explanation_en": "Suo means his, her or (formal, capitalised Suo) your. Proprio means one's own and is used in impersonal or general statements such as ognuno ama il proprio Paese.",
+      "examples_it": [
+        "i Suoi nuovi vicini",
+        "Ognuno ama il proprio Paese."
+      ],
+      "pages": [
+        22,
+        29
+      ]
+    },
+    {
+      "topic_it": "possessivo dopo il nome",
+      "explanation_en": "In some fixed expressions the possessive follows the noun without an article, e.g. a casa mia and exclamations like mamma mia!",
+      "examples_it": [
+        "a casa mia",
+        "a casa tua",
+        "amore mio",
+        "mamma mia"
+      ],
+      "pages": [
+        35
+      ]
+    }
+  ],
+  "verbs_drilled": [
+    {
+      "infinitive": "sembrare",
+      "tense": "presente",
+      "evidence": "Che tipo è? listening: mi sembra / le sembra ____ p.21-22"
+    }
+  ],
+  "classroom_instructions_it": [
+    "Trasforma.",
+    "Completa.",
+    "Rispondi.",
+    "Ascolta e completa.",
+    "Lavorate in coppia.",
+    "Abbina."
+  ],
+  "exercise_patterns": [
+    {
+      "type": "other",
+      "instruction_it": "Trasforma.",
+      "skill": "rewriting sentences with opposite adjectives (Un mondo al contrario)",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "type": "multiple_choice",
+      "instruction_it": "Completa.",
+      "skill": "choosing the adjective that fits meaning and agreement",
+      "pages": [
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "type": "categorize",
+      "instruction_it": "Rispondi. Sono pregi o difetti?",
+      "skill": "sorting personality adjectives into strengths and flaws",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Ascolta e completa.",
+      "skill": "listening for adjectives describing people",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Completa.",
+      "skill": "article + possessive from a picture and a subject pronoun",
+      "pages": [
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Completa.",
+      "skill": "choosing possessive forms and proprio from a word bank",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Completa.",
+      "skill": "answering Di chi è / sono? with the correct possessive",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "type": "other",
+      "instruction_it": "Ruota della fortuna",
+      "skill": "online spin-the-wheel game on singular/plural of nouns and adjectives",
+      "pages": [
+        30
+      ]
+    },
+    {
+      "type": "match",
+      "instruction_it": "Sostantivo - aggettivo",
+      "skill": "online game matching nouns with agreeing adjectives",
+      "pages": [
+        40
+      ]
+    },
+    {
+      "type": "match",
+      "instruction_it": "A ognuno il suo contrario!",
+      "skill": "online game matching words with their opposites",
+      "pages": [
+        41
+      ]
+    },
+    {
+      "type": "other",
+      "instruction_it": "La personalità",
+      "skill": "online anagram game on personality adjectives",
+      "pages": [
+        18
+      ]
+    }
+  ],
+  "communicative_activities": [
+    {
+      "title_it": "La mia amica",
+      "task_en": "Pair work: one student asks about the other's interests and hobbies, favourite singer or actor, team, food and clothing; the other answers using possessives.",
+      "roles_en": [
+        "interviewer",
+        "interviewee"
+      ],
+      "target_language_it": [
+        "Qual è il tuo cantante preferito?",
+        "Il mio cibo preferito è...",
+        "La mia squadra preferita è..."
+      ],
+      "pages": [
+        33
+      ]
+    },
+    {
+      "title_it": "Chi cerca trova",
+      "task_en": "Find-someone-who game: learners circulate asking questions to find a classmate who can answer yes to statements like their room is very small or their favourite actor is Italian.",
+      "roles_en": [
+        "classmates"
+      ],
+      "target_language_it": [
+        "La tua stanza è molto piccola?",
+        "Il tuo attore preferito è italiano?",
+        "I tuoi vicini sono rumorosi?"
+      ],
+      "pages": [
+        34
+      ]
+    },
+    {
+      "title_it": "Cosa ti piace fare nel tempo libero?",
+      "task_en": "Warm-up conversation about free-time activities.",
+      "roles_en": [
+        "students"
+      ],
+      "target_language_it": [
+        "Mi piace...",
+        "Nel tempo libero..."
+      ],
+      "pages": [
+        3
+      ]
+    }
+  ],
+  "listening_reading": [
+    {
+      "title_it": "Che tipo è?",
+      "kind": "audio",
+      "summary_en": "Four short exchanges in which people are asked what someone is like (new neighbours, a boyfriend, a new friend, a new colleague) and answer with personality adjectives and mi sembra.",
+      "characters": [
+        {
+          "name": "Signora Berti",
+          "gender": "female"
+        },
+        {
+          "name": "Manuela",
+          "gender": "female"
+        },
+        {
+          "name": "Luca",
+          "gender": "male"
+        },
+        {
+          "name": "Anna",
+          "gender": "female"
+        },
+        {
+          "name": "Lucia",
+          "gender": "female"
+        }
+      ],
+      "pages": [
+        21,
+        22,
+        23
+      ]
+    }
+  ],
+  "pronunciation": [],
+  "culture_en": [],
+  "corrections_it": [
+    "Mi piace rilassarmi.",
+    "a casa mia (tua, sua, nostra, vostra, loro)",
+    "Amore mio! Mamma mia! Dio mio!"
+  ],
+  "uncertain": [
+    "p.40 wordwall screenshot: one adjective tile is cut off ('organizzat...'); recorded as organizzato.",
+    "p.43 shows a September 2026 calendar with '120 USD' (course advertisement), not lesson content; ignored.",
+    "Homework slides p.6-10 and p.36-39 (possessive drills and solutions) ignored per spec; their vocabulary not included."
+  ]
+}

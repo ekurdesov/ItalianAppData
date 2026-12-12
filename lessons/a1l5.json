@@ -3,879 +3,1827 @@
     "id": "A1-L1-5",
     "title": "Piacere!",
     "level": "A1",
+    "unit": 1,
+    "session": 5,
+    "unit_title": {
+      "it": "Piacere!",
+      "en": "Nice to meet you!",
+      "ru": "Приятно познакомиться!",
+      "es": "¡Mucho gusto!"
+    },
     "objectives": {
       "it": [
-        "Comprensione orale: 'Lei è Gianni'",
-        "Il sostantivo",
-        "Attività comunicativa: 'Sei la mia collega?'",
-        "Fonetica: lettere D/T"
+        "Comprensione orale: Lui è Gianni",
+        "Grammatica: il sostantivo",
+        "Attività comunicativa: Sei la mia collega?",
+        "Pronuncia: le lettere D e T"
       ],
       "en": [
-        "Listening comprehension: 'Are you Gianni?'",
-        "The noun",
-        "Communicative activity: 'Are you my colleague?'",
-        "Phonetics: letters D/T"
+        "Listening: \"Lui è Gianni\"",
+        "Grammar: the noun",
+        "Speaking activity: \"Sei la mia collega?\"",
+        "Pronunciation: the letters D and T"
       ],
       "ru": [
-        "Аудирование: 'Lei è Gianni'",
-        "Существительное",
-        "Коммуникативное задание: 'Sei la mia collega?'",
-        "Фонетика: буквы D/T"
+        "Аудирование: «Lui è Gianni»",
+        "Грамматика: имя существительное",
+        "Коммуникативное задание: «Sei la mia collega?»",
+        "Произношение: буквы D и T"
       ],
       "es": [
-        "Comprensión auditiva: '¿Eres Gianni?'",
-        "el sustantivo",
-        "Actividad comunicativa: '¿Eres mi colega?'",
-        "Fonética: letras D/T"
+        "Comprensión auditiva: «Lui è Gianni»",
+        "Gramática: el sustantivo",
+        "Actividad comunicativa: «Sei la mia collega?»",
+        "Pronunciación: las letras D y T"
       ]
+    },
+    "order": 4,
+    "source": {
+      "deck": "L1-5",
+      "note": null
     }
   },
   "language_rules": [
     {
+      "id": "A1-L1-5-R01",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "Affirmative, interrogative, and negative sentences",
-        "ru": "Утвердительные, вопросительные и отрицательные предложения",
-        "es": "Oraciones afirmativas, interrogativas y negativas."
+        "en": "Nouns: masculine or feminine?",
+        "ru": "Существительные: мужской или женский род?",
+        "es": "Sustantivos: ¿masculino o femenino?"
       },
       "description": {
-        "en": "In Italian, the interrogative sentence keeps the same word order as the affirmative sentence but uses rising intonation. Negative sentences are formed by placing 'non' before the verb.",
-        "ru": "В итальянском языке вопросительное предложение сохраняет тот же порядок слов, что и утвердительное, но произносится с восходящей интонацией. Отрицательные предложения образуются путём постановки 'non' перед глаголом.",
-        "es": "En italiano, la oración interrogativa mantiene el mismo orden de palabras que la oración afirmativa pero usa entonación ascendente. Las oraciones negativas se forman colocando \"non\" antes del verbo."
+        "en": "Every Italian noun is masculine or feminine. Nouns ending in -o are usually masculine (il libro) and nouns ending in -a are usually feminine (la penna). Nouns ending in -e can be either, so learn them with their article: il fiore, la chiave. Some endings help: -ore, -ale, -ile, -iere and -tore are masculine; -sione, -zione, -gione and -trice are feminine.",
+        "ru": "Каждое итальянское существительное — мужского или женского рода (среднего рода нет). Слова на -o обычно мужского рода (il libro), на -a — обычно женского (la penna). Слова на -e могут быть любого рода, поэтому учите их с артиклем: il fiore, la chiave. Помогают некоторые окончания: -ore, -ale, -ile, -iere и -tore — мужской род; -sione, -zione, -gione и -trice — женский.",
+        "es": "Todos los sustantivos italianos son masculinos o femeninos. Los que terminan en -o suelen ser masculinos (il libro) y los que terminan en -a, femeninos (la penna). Los que terminan en -e pueden ser de los dos géneros, así que apréndelos con su artículo: il fiore, la chiave. Algunas terminaciones ayudan: -ore, -ale, -ile, -iere y -tore son masculinas; -sione, -zione, -gione y -trice, femeninas. Ojo: el género no siempre coincide con el español (il fiore, la flor)."
+      },
+      "table": {
+        "headers": [
+          "finale",
+          "genere",
+          "esempi"
+        ],
+        "rows": [
+          [
+            "-o",
+            "maschile (di solito)",
+            "il ragazzo, il treno, il libro"
+          ],
+          [
+            "-a",
+            "femminile (di solito)",
+            "la ragazza, la macchina, la penna"
+          ],
+          [
+            "-e",
+            "maschile o femminile",
+            "il pesce, il fiore / la carne, la voce"
+          ],
+          [
+            "-ore, -ale, -ile, -iere, -tore",
+            "maschile",
+            "il colore, il giornale, il cameriere, il ventilatore"
+          ],
+          [
+            "-sione, -zione, -gione, -trice",
+            "femminile",
+            "la televisione, la colazione, la stagione, la direttrice"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "il libro, il quaderno, lo zaino",
+          "en": "the book, the exercise book, the backpack",
+          "ru": "книга, тетрадь, рюкзак",
+          "es": "el libro, el cuaderno, la mochila"
+        },
+        {
+          "it": "la penna, la matita, la sedia",
+          "en": "the pen, the pencil, the chair",
+          "ru": "ручка, карандаш, стул",
+          "es": "el bolígrafo, el lápiz, la silla"
+        },
+        {
+          "it": "il fiore, il pesce, il bicchiere",
+          "en": "the flower, the fish, the glass",
+          "ru": "цветок, рыба, стакан",
+          "es": "la flor, el pescado, el vaso"
+        },
+        {
+          "it": "la chiave, la carne, la notte",
+          "en": "the key, the meat, the night",
+          "ru": "ключ, мясо, ночь",
+          "es": "la llave, la carne, la noche"
+        },
+        {
+          "it": "il cameriere, il ventilatore, il televisore",
+          "en": "the waiter, the fan, the TV set",
+          "ru": "официант, вентилятор, телевизор",
+          "es": "el camarero, el ventilador, el televisor"
+        },
+        {
+          "it": "la colazione, la televisione, la direttrice",
+          "en": "breakfast, television, the (woman) director",
+          "ru": "завтрак, телевидение, директор (женщина)",
+          "es": "el desayuno, la televisión, la directora"
+        }
+      ]
+    },
+    {
+      "id": "A1-L1-5-R02",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Nouns: singular and plural",
+        "ru": "Существительные: единственное и множественное число",
+        "es": "Sustantivos: singular y plural"
+      },
+      "description": {
+        "en": "Italian makes the plural by changing the last vowel, not by adding -s. Masculine nouns in -o change to -i, feminine nouns in -a change to -e, and all nouns in -e (masculine or feminine) change to -i.",
+        "ru": "Множественное число в итальянском образуется заменой последней гласной. Существительные мужского рода на -o меняют её на -i, женского рода на -a — на -e, а все существительные на -e (мужского и женского рода) — на -i.",
+        "es": "El italiano forma el plural cambiando la última vocal, no añadiendo -s. Los masculinos en -o cambian a -i, los femeninos en -a cambian a -e, y todos los sustantivos en -e (masculinos o femeninos) cambian a -i."
+      },
+      "table": {
+        "headers": [
+          "",
+          "singolare",
+          "plurale"
+        ],
+        "rows": [
+          [
+            "maschile -o",
+            "libro",
+            "libri"
+          ],
+          [
+            "femminile -a",
+            "penna",
+            "penne"
+          ],
+          [
+            "maschile -e",
+            "fiore",
+            "fiori"
+          ],
+          [
+            "femminile -e",
+            "chiave",
+            "chiavi"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "un ragazzo, due ragazzi",
+          "en": "one boy, two boys",
+          "ru": "один парень, два парня",
+          "es": "un chico, dos chicos"
+        },
+        {
+          "it": "una parola, tre parole",
+          "en": "one word, three words",
+          "ru": "одно слово, три слова",
+          "es": "una palabra, tres palabras"
+        },
+        {
+          "it": "un fiore, quattro fiori",
+          "en": "one flower, four flowers",
+          "ru": "один цветок, четыре цветка",
+          "es": "una flor, cuatro flores"
+        },
+        {
+          "it": "un'immagine, due immagini",
+          "en": "one picture, two pictures",
+          "ru": "одна картинка, две картинки",
+          "es": "una imagen, dos imágenes"
+        },
+        {
+          "it": "uno studente, dieci studenti",
+          "en": "one student, ten students",
+          "ru": "один студент, десять студентов",
+          "es": "un estudiante, diez estudiantes"
+        }
+      ]
+    },
+    {
+      "id": "A1-L1-5-R03",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Statements, questions and negatives",
+        "ru": "Утверждение, вопрос и отрицание",
+        "es": "Frases afirmativas, interrogativas y negativas"
+      },
+      "description": {
+        "en": "A yes/no question has the same word order as a statement: Lui è italiano. / Lui è italiano? Only the voice changes. To make a sentence negative, put non directly before the verb: Lui non è italiano. In a short answer you often say No, then the negative sentence.",
+        "ru": "Общий вопрос строится с тем же порядком слов, что и утверждение: Lui è italiano. / Lui è italiano? Меняется только интонация. Чтобы построить отрицание, поставьте non прямо перед глаголом: Lui non è italiano. В кратком ответе часто говорят No, а потом отрицательное предложение.",
+        "es": "Una pregunta de sí o no tiene el mismo orden de palabras que una afirmación: Lui è italiano. / Lui è italiano? Solo cambia la entonación. Para negar, se pone non justo delante del verbo: Lui non è italiano. En una respuesta corta se suele decir No y después la frase negativa."
+      },
+      "table": {
+        "headers": [
+          "frase",
+          "esempio"
+        ],
+        "rows": [
+          [
+            "affermativa",
+            "Lui è italiano."
+          ],
+          [
+            "interrogativa",
+            "Lui è italiano?"
+          ],
+          [
+            "negativa",
+            "Lui non è italiano."
+          ]
+        ]
       },
       "examples": [
         {
           "it": "Lui è italiano.",
           "en": "He is Italian.",
           "ru": "Он итальянец.",
-          "es": "El es italiano."
+          "es": "Él es italiano."
         },
         {
           "it": "Lui è italiano?",
           "en": "Is he Italian?",
           "ru": "Он итальянец?",
-          "es": "¿Es italiano?"
+          "es": "¿Él es italiano?"
         },
         {
-          "it": "Lui non è italiano.",
-          "en": "He is not Italian.",
-          "ru": "Он не итальянец.",
-          "es": "Él no es italiano."
+          "it": "No, lui non è italiano.",
+          "en": "No, he isn't Italian.",
+          "ru": "Нет, он не итальянец.",
+          "es": "No, él no es italiano."
         },
         {
-          "it": "Sì. / No, lui non è italiano.",
-          "en": "Yes. / No, he is not Italian.",
-          "ru": "Да. / Нет, он не итальянец.",
-          "es": "Sí. / No, no es italiano."
+          "it": "Voi siete italiani? – No, non siamo italiani.",
+          "en": "Are you Italian? – No, we aren't Italian.",
+          "ru": "Вы итальянцы? – Нет, мы не итальянцы.",
+          "es": "¿Sois italianos? – No, no somos italianos."
+        },
+        {
+          "it": "Non mi chiamo Marco, mi chiamo Mario.",
+          "en": "My name isn't Marco, it's Mario.",
+          "ru": "Меня зовут не Марко, а Марио.",
+          "es": "No me llamo Marco, me llamo Mario."
         }
       ]
     },
     {
+      "id": "A1-L1-5-R04",
       "category": {
-        "en": "Grammar",
-        "ru": "Грамматика",
-        "es": "Gramática"
+        "en": "Pronunciation",
+        "ru": "Произношение",
+        "es": "Pronunciación"
       },
       "rule": {
-        "en": "Noun gender by ending",
-        "ru": "Род существительного по окончанию",
-        "es": "Género sustantivo por terminación"
+        "en": "Question intonation",
+        "ru": "Интонация вопроса",
+        "es": "La entonación de la pregunta"
       },
       "description": {
-        "en": "Italian nouns often indicate gender through their final vowel.",
-        "ru": "В итальянском языке существительные часто указывают на род через последнюю гласную.",
-        "es": "Los sustantivos italianos suelen indicar el género mediante su vocal final."
-      }
-    },
-    {
-      "category": {
-        "en": "Grammar",
-        "ru": "Грамматика",
-        "es": "Gramática"
-      },
-      "rule": {
-        "en": "Noun gender by common suffix",
-        "ru": "Род существительного по типичным суффиксам",
-        "es": "Género sustantivo por sufijo común"
-      },
-      "description": {
-        "en": "Some noun endings strongly predict grammatical gender.",
-        "ru": "Некоторые суффиксы существительных позволяют уверенно определить грамматический род.",
-        "es": "Algunas terminaciones de sustantivos predicen fuertemente el género gramatical."
-      }
-    },
-    {
-      "category": {
-        "en": "Pragmatics",
-        "ru": "Прагматика",
-        "es": "Pragmática"
-      },
-      "rule": {
-        "en": "Introducing yourself and asking names",
-        "ru": "Знакомство и вопрос об имени",
-        "es": "Presentarse y preguntar nombres"
-      },
-      "description": {
-        "en": "Italian uses informal 'tu' and formal 'Lei' forms for introductions.",
-        "ru": "В итальянском языке для знакомства используются неформальная форма 'tu' и формальная 'Lei'.",
-        "es": "El italiano utiliza formas informales 'tu' y formales 'Lei' para las presentaciones."
+        "en": "Because the words don't change, your voice shows that you are asking a question: in a yes/no question the voice rises at the end. In a statement it falls.",
+        "ru": "Поскольку слова не меняются, вопрос передаётся голосом: в общем вопросе тон повышается в конце фразы. В утверждении тон понижается.",
+        "es": "Como las palabras no cambian, es la voz la que indica la pregunta: en una pregunta de sí o no, la voz sube al final. En una afirmación, baja."
       },
       "examples": [
         {
-          "context": "informal",
-          "it": "Come ti chiami?",
-          "en": "What is your name?",
-          "ru": "Как тебя зовут?",
-          "es": "¿Cómo te llamas?"
+          "it": "Sei la mia collega? ↗",
+          "en": "Are you my colleague? (voice rises)",
+          "ru": "Ты моя коллега? ↗ (тон повышается)",
+          "es": "¿Eres mi compañera? ↗ (la voz sube)"
         },
         {
-          "context": "formal",
-          "it": "Come si chiama?",
-          "en": "What is your name? (formal)",
-          "ru": "Как вас зовут? (формально)",
-          "es": "¿Cómo te llamas? (formal)"
+          "it": "Sei la mia collega. ↘",
+          "en": "You are my colleague. (voice falls)",
+          "ru": "Ты моя коллега. ↘ (тон понижается)",
+          "es": "Eres mi compañera. ↘ (la voz baja)"
         },
         {
-          "context": "statement",
-          "it": "Mi chiamo Paolo.",
-          "en": "My name is Paolo.",
-          "ru": "Меня зовут Паоло.",
-          "es": "Mi nombre es Pablo."
-        },
-        {
-          "context": "statement",
-          "it": "Il mio nome è...",
-          "en": "My name is...",
-          "ru": "Моё имя — ...",
-          "es": "Mi nombre es..."
-        },
-        {
-          "context": "statement",
-          "it": "Il mio cognome è...",
-          "en": "My surname is...",
-          "ru": "Моя фамилия — ...",
-          "es": "Mi apellido es..."
+          "it": "Voi siete italiani? ↗",
+          "en": "Are you Italian? (voice rises)",
+          "ru": "Вы итальянцы? ↗",
+          "es": "¿Sois italianos? ↗"
         }
       ]
     },
     {
+      "id": "A1-L1-5-R05",
       "category": {
-        "en": "Pragmatics",
-        "ru": "Прагматика",
-        "es": "Pragmática"
+        "en": "Pronunciation",
+        "ru": "Произношение",
+        "es": "Pronunciación"
       },
       "rule": {
-        "en": "Talking about classmates and colleagues",
-        "ru": "Разговор об одноклассниках и коллегах",
-        "es": "Hablar de compañeros y colegas"
-      },
-      "description": {
-        "en": "Agreement in gender appears in role nouns and possessive phrases used in introductions.",
-        "ru": "Согласование по роду проявляется в названиях ролей и притяжательных конструкциях при знакомстве.",
-        "es": "La concordancia de género aparece en los sustantivos de rol y las frases posesivas utilizadas en las introducciones."
-      },
-      "examples": [
-        {
-          "it": "studente d'italiano / studentessa d'italiano",
-          "en": "male student of Italian / female student of Italian",
-          "ru": "студент итальянского / студентка итальянского",
-          "es": "estudiante de italiano / estudiante de italiano"
-        },
-        {
-          "it": "il mio collega / la mia collega",
-          "en": "my male colleague / my female colleague",
-          "ru": "мой коллега / моя коллега",
-          "es": "mi colega / mi colega"
-        },
-        {
-          "it": "il mio compagno di gruppo / la mia compagna di gruppo",
-          "en": "my male groupmate / my female groupmate",
-          "ru": "мой одногруппник / моя одногруппница",
-          "es": "mi compañero de grupo masculino / mi compañera de grupo femenina"
-        }
-      ]
-    },
-    {
-      "category": {
-        "en": "Phonetics",
-        "ru": "Фонетика",
-        "es": "Fonética"
-      },
-      "rule": {
-        "en": "Letters D and T",
+        "en": "The letters D and T",
         "ru": "Буквы D и T",
-        "es": "Letras D y T"
+        "es": "Las letras D y T"
       },
       "description": {
-        "en": "The lesson includes recognition and pronunciation practice for the consonants D and T.",
-        "ru": "Урок включает практику распознавания и произношения согласных D и T.",
-        "es": "La lección incluye práctica de reconocimiento y pronunciación de las consonantes D y T."
+        "en": "In Italian, d and t are pronounced with the tip of the tongue against the upper front teeth. The t has no puff of air after it, unlike English t. Double tt is held a little longer: tutti, matita, attento.",
+        "ru": "В итальянском d и t произносятся кончиком языка у верхних зубов, почти как русские «д» и «т». После t нет придыхания, как в английском. Двойное tt произносится чуть дольше: tutti, attento.",
+        "es": "En italiano, la d y la t se pronuncian con la punta de la lengua contra los dientes de arriba, casi como en español. La t no lleva aspiración, a diferencia del inglés. La tt doble se mantiene un poco más: tutti, attento."
       },
       "examples": [
         {
-          "it": "D/T",
-          "en": "contrast between the sounds d and t",
-          "ru": "противопоставление звуков d и t",
-          "es": "contraste entre los sonidos d y t"
+          "it": "dieci, due, dove",
+          "en": "ten, two, where",
+          "ru": "десять, два, где",
+          "es": "diez, dos, dónde"
+        },
+        {
+          "it": "treno, tre, tavolo",
+          "en": "train, three, table",
+          "ru": "поезд, три, стол",
+          "es": "tren, tres, mesa"
+        },
+        {
+          "it": "tutti, matita, attento",
+          "en": "everyone, pencil, careful",
+          "ru": "все, карандаш, внимательный",
+          "es": "todos, lápiz, atento"
+        }
+      ]
+    },
+    {
+      "id": "A1-L1-5-R06",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "Classroom objects",
+        "ru": "Предметы в классе",
+        "es": "Objetos de la clase"
+      },
+      "description": {
+        "en": "Learn the words for the things around you in class, each with its article: il or lo for masculine, la for feminine. Lo is used before z and before s + consonant: lo zaino, lo studente.",
+        "ru": "Выучите названия предметов в классе вместе с артиклем: il или lo — мужской род, la — женский. Lo ставится перед z и перед s + согласная: lo zaino, lo studente.",
+        "es": "Aprende el nombre de las cosas de la clase con su artículo: il o lo para el masculino, la para el femenino. Lo se usa delante de z y de s + consonante: lo zaino, lo studente."
+      },
+      "table": {
+        "headers": [
+          "maschile",
+          "femminile"
+        ],
+        "rows": [
+          [
+            "il libro",
+            "la penna"
+          ],
+          [
+            "il quaderno",
+            "la matita"
+          ],
+          [
+            "il banco",
+            "la lavagna"
+          ],
+          [
+            "lo zaino",
+            "la sedia"
+          ],
+          [
+            "il righello",
+            "la gomma"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Aprite il libro.",
+          "en": "Open the book.",
+          "ru": "Откройте книгу.",
+          "es": "Abrid el libro."
+        },
+        {
+          "it": "la penna, la matita, la gomma",
+          "en": "the pen, the pencil, the eraser",
+          "ru": "ручка, карандаш, ластик",
+          "es": "el bolígrafo, el lápiz, la goma"
+        },
+        {
+          "it": "il quaderno, il righello, il pennarello",
+          "en": "the exercise book, the ruler, the marker",
+          "ru": "тетрадь, линейка, фломастер",
+          "es": "el cuaderno, la regla, el rotulador"
+        },
+        {
+          "it": "la lavagna, la cattedra, il banco",
+          "en": "the board, the teacher's desk, the school desk",
+          "ru": "доска, учительский стол, парта",
+          "es": "la pizarra, la mesa del profesor, el pupitre"
+        },
+        {
+          "it": "lo zaino, la sedia, il cellulare",
+          "en": "the backpack, the chair, the mobile phone",
+          "ru": "рюкзак, стул, мобильный телефон",
+          "es": "la mochila, la silla, el móvil"
+        }
+      ]
+    },
+    {
+      "id": "A1-L1-5-R07",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Men and women: studente, studentessa, collega",
+        "ru": "Мужчины и женщины: studente, studentessa, collega",
+        "es": "Hombres y mujeres: studente, studentessa, collega"
+      },
+      "description": {
+        "en": "Some nouns for people have a masculine and a feminine form: studente / studentessa, compagno / compagna, amico / amica. Others are the same for both, and only the word before them changes: l'insegnante, il mio collega / la mia collega. After essere, a job or role usually has no article: Sono insegnante d'italiano.",
+        "ru": "У некоторых существительных, обозначающих людей, есть мужская и женская форма: studente / studentessa, compagno / compagna, amico / amica. Другие одинаковы для обоих полов, меняется только слово перед ними: l'insegnante, il mio collega / la mia collega. После essere профессия или роль обычно идёт без артикля: Sono insegnante d'italiano.",
+        "es": "Algunos sustantivos de persona tienen forma masculina y femenina: studente / studentessa, compagno / compagna, amico / amica. Otros son iguales para los dos y solo cambia la palabra de delante: l'insegnante, il mio collega / la mia collega. Después de essere, la profesión o el papel no suele llevar artículo: Sono insegnante d'italiano."
+      },
+      "table": {
+        "headers": [
+          "maschile",
+          "femminile"
+        ],
+        "rows": [
+          [
+            "lo studente",
+            "la studentessa"
+          ],
+          [
+            "il compagno di gruppo",
+            "la compagna di gruppo"
+          ],
+          [
+            "l'amico",
+            "l'amica"
+          ],
+          [
+            "il mio collega",
+            "la mia collega"
+          ],
+          [
+            "l'insegnante",
+            "l'insegnante"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Tu sei studentessa d'italiano?",
+          "en": "Are you a student of Italian?",
+          "ru": "Ты изучаешь итальянский? (о женщине)",
+          "es": "¿Eres estudiante de italiano?",
+          "context": "informal"
+        },
+        {
+          "it": "Sei la mia collega?",
+          "en": "Are you my colleague? (to a woman)",
+          "ru": "Ты моя коллега?",
+          "es": "¿Eres mi compañera de trabajo?",
+          "context": "informal"
+        },
+        {
+          "it": "Sei il mio compagno di gruppo?",
+          "en": "Are you my group mate? (to a man)",
+          "ru": "Ты в моей группе? (мужчине)",
+          "es": "¿Eres mi compañero de grupo?",
+          "context": "informal"
+        },
+        {
+          "it": "No, sono insegnante d'italiano.",
+          "en": "No, I'm an Italian teacher.",
+          "ru": "Нет, я преподаватель итальянского.",
+          "es": "No, soy profesor de italiano."
+        },
+        {
+          "it": "Bruno è studente di archeologia.",
+          "en": "Bruno is an archaeology student.",
+          "ru": "Бруно — студент-археолог.",
+          "es": "Bruno es estudiante de arqueología."
+        }
+      ]
+    },
+    {
+      "id": "A1-L1-5-R08",
+      "category": {
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
+      },
+      "rule": {
+        "en": "The Trevi Fountain",
+        "ru": "Фонтан Треви",
+        "es": "La Fontana de Trevi"
+      },
+      "description": {
+        "en": "The Trevi Fountain (la fontana di Trevi) is one of the most famous places in Rome. Tradition says that if you throw a coin into the fountain with your back to it, you will come back to Rome. It is a popular meeting point for tourists and young Romans.",
+        "ru": "Фонтан Треви (la fontana di Trevi) — одно из самых известных мест Рима. По традиции, если бросить в фонтан монетку, стоя к нему спиной, вы обязательно вернётесь в Рим. Это популярное место встречи туристов и римской молодёжи.",
+        "es": "La Fontana de Trevi (la fontana di Trevi) es uno de los lugares más famosos de Roma. Según la tradición, si lanzas una moneda a la fuente de espaldas, volverás a Roma. Es un punto de encuentro muy popular entre turistas y jóvenes romanos."
+      },
+      "examples": [
+        {
+          "it": "Che città è? – È Roma, è la fontana di Trevi.",
+          "en": "Which city is it? – It's Rome, it's the Trevi Fountain.",
+          "ru": "Что это за город? – Это Рим, фонтан Треви.",
+          "es": "¿Qué ciudad es? – Es Roma, es la Fontana de Trevi."
+        },
+        {
+          "it": "Secondo me è Roma.",
+          "en": "I think it's Rome.",
+          "ru": "По-моему, это Рим.",
+          "es": "Creo que es Roma."
+        },
+        {
+          "it": "Non lo so.",
+          "en": "I don't know.",
+          "ru": "Не знаю.",
+          "es": "No lo sé."
         }
       ]
     }
   ],
   "flashcards": [
     {
+      "id": "w_libro",
+      "term": "il libro",
+      "en": "book",
+      "ru": "книга",
+      "es": "libro",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "libro",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "libri",
+      "category": "school_classroom",
+      "example": {
+        "it": "Questo libro è molto interessante.",
+        "en": "This book is very interesting.",
+        "ru": "Эта книга очень интересная.",
+        "es": "Este libro es muy interesante."
+      }
+    },
+    {
+      "id": "w_cattedra",
+      "term": "la cattedra",
+      "en": "teacher's desk",
+      "ru": "учительский стол, кафедра",
+      "es": "mesa del profesor",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "cattedra",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "cattedre",
+      "category": "school_classroom",
+      "example": {
+        "it": "Il libro è sulla cattedra.",
+        "en": "The book is on the teacher's desk.",
+        "ru": "Книга на учительском столе.",
+        "es": "El libro está en la mesa del profesor."
+      }
+    },
+    {
+      "id": "w_quaderno",
+      "term": "il quaderno",
+      "en": "notebook, exercise book",
+      "ru": "тетрадь",
+      "es": "cuaderno",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "quaderno",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "quaderni",
+      "category": "school_classroom",
+      "example": {
+        "it": "Scrivo le parole nuove sul quaderno.",
+        "en": "I write the new words in my notebook.",
+        "ru": "Я записываю новые слова в тетрадь.",
+        "es": "Escribo las palabras nuevas en el cuaderno."
+      }
+    },
+    {
+      "id": "w_penna",
+      "term": "la penna",
+      "en": "pen",
+      "ru": "ручка",
+      "es": "bolígrafo, pluma",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "penna",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "penne",
+      "category": "school_classroom",
+      "example": {
+        "it": "Mi presti una penna?",
+        "en": "Can you lend me a pen?",
+        "ru": "Одолжишь мне ручку?",
+        "es": "¿Me prestas un bolígrafo?"
+      }
+    },
+    {
+      "id": "w_gomma",
+      "term": "la gomma",
+      "en": "eraser, rubber; tyre",
+      "ru": "ластик, резинка; шина",
+      "es": "goma (de borrar); neumático",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "gomma",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "gomme",
+      "category": "school_classroom",
+      "example": {
+        "it": "Hai una gomma? Ho sbagliato.",
+        "en": "Do you have an eraser? I made a mistake.",
+        "ru": "У тебя есть ластик? Я ошибся.",
+        "es": "¿Tienes una goma? Me equivoqué."
+      }
+    },
+    {
+      "id": "w_zaino",
+      "term": "lo zaino",
+      "en": "backpack, rucksack",
+      "ru": "рюкзак",
+      "es": "mochila",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "zaino",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": "zaini",
+      "category": "school_classroom",
+      "example": {
+        "it": "Lo zaino di Luca è pesante.",
+        "en": "Luca's backpack is heavy.",
+        "ru": "Рюкзак Луки тяжёлый.",
+        "es": "La mochila de Luca pesa mucho."
+      }
+    },
+    {
+      "id": "w_pennarello",
+      "term": "il pennarello",
+      "en": "marker, felt-tip pen",
+      "ru": "фломастер, маркер",
+      "es": "rotulador, marcador",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "pennarello",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "pennarelli",
+      "category": "school_classroom",
+      "example": {
+        "it": "Scrivo con il pennarello rosso.",
+        "en": "I write with the red marker.",
+        "ru": "Я пишу красным фломастером.",
+        "es": "Escribo con el rotulador rojo."
+      }
+    },
+    {
+      "id": "w_matita",
+      "term": "la matita",
+      "en": "pencil",
+      "ru": "карандаш",
+      "es": "lápiz",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "matita",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "matite",
+      "category": "school_classroom",
+      "example": {
+        "it": "Scrivete con la matita.",
+        "en": "Write with a pencil.",
+        "ru": "Пишите карандашом.",
+        "es": "Escriban con lápiz."
+      }
+    },
+    {
+      "id": "w_banco",
+      "term": "il banco",
+      "en": "school desk; counter (in a bar)",
+      "ru": "парта; стойка (в баре)",
+      "es": "pupitre; barra, mostrador",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "banco",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "banchi",
+      "category": "school_classroom",
+      "example": {
+        "it": "Prendo il caffè al banco.",
+        "en": "I have my coffee at the counter.",
+        "ru": "Я пью кофе у стойки.",
+        "es": "Tomo el café en la barra."
+      }
+    },
+    {
+      "id": "w_righello",
+      "term": "il righello",
+      "en": "ruler",
+      "ru": "линейка",
+      "es": "regla",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "righello",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "righelli",
+      "category": "school_classroom",
+      "example": {
+        "it": "Uso il righello per sottolineare.",
+        "en": "I use the ruler to underline.",
+        "ru": "Я подчёркиваю по линейке.",
+        "es": "Uso la regla para subrayar."
+      }
+    },
+    {
+      "id": "w_sedia",
+      "term": "la sedia",
+      "en": "chair",
+      "ru": "стул",
+      "es": "silla",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "sedia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "sedie",
+      "category": "home",
+      "example": {
+        "it": "Prendi una sedia e siediti.",
+        "en": "Take a chair and sit down.",
+        "ru": "Возьми стул и садись.",
+        "es": "Toma una silla y siéntate."
+      }
+    },
+    {
+      "id": "w_classe",
+      "term": "la classe",
+      "en": "class, classroom",
+      "ru": "класс",
+      "es": "clase, aula",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "classe",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "classi",
+      "category": "school_classroom",
+      "example": {
+        "it": "Nella mia classe siamo in dodici.",
+        "en": "There are twelve of us in my class.",
+        "ru": "В моём классе нас двенадцать.",
+        "es": "En mi clase somos doce."
+      }
+    },
+    {
+      "id": "w_spumante",
+      "term": "lo spumante",
+      "en": "sparkling wine",
+      "ru": "игристое вино",
+      "es": "vino espumoso",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "spumante",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": "spumanti",
+      "category": "drinks_bar",
+      "example": {
+        "it": "A Capodanno beviamo lo spumante.",
+        "en": "On New Year's Eve we drink sparkling wine.",
+        "ru": "В Новый год мы пьём игристое вино.",
+        "es": "En Nochevieja bebemos espumoso."
+      }
+    },
+    {
+      "id": "w_bicchiere",
+      "term": "il bicchiere",
+      "en": "glass (for drinking)",
+      "ru": "стакан, бокал",
+      "es": "vaso, copa",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "bicchiere",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "bicchieri",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Un bicchiere d'acqua, per favore.",
+        "en": "A glass of water, please.",
+        "ru": "Стакан воды, пожалуйста.",
+        "es": "Un vaso de agua, por favor."
+      }
+    },
+    {
+      "id": "w_patente",
+      "term": "la patente",
+      "en": "driving licence",
+      "ru": "водительские права",
+      "es": "carné de conducir, licencia de conducir",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "patente",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "patenti",
+      "category": "city_transport",
+      "example": {
+        "it": "Ho la patente da due anni.",
+        "en": "I've had my driving licence for two years.",
+        "ru": "У меня права уже два года.",
+        "es": "Tengo el carné de conducir desde hace dos años."
+      }
+    },
+    {
+      "id": "w_televisore",
+      "term": "il televisore",
+      "en": "television set, TV",
+      "ru": "телевизор",
+      "es": "televisor",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "televisore",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "televisori",
+      "category": "home",
+      "example": {
+        "it": "Il televisore è in soggiorno.",
+        "en": "The TV is in the living room.",
+        "ru": "Телевизор в гостиной.",
+        "es": "El televisor está en el salón."
+      }
+    },
+    {
+      "id": "w_giornale",
+      "term": "il giornale",
+      "en": "newspaper",
+      "ru": "газета",
+      "es": "periódico",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "giornale",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "giornali",
+      "category": "communication",
+      "example": {
+        "it": "La mattina leggo il giornale.",
+        "en": "In the morning I read the newspaper.",
+        "ru": "Утром я читаю газету.",
+        "es": "Por la mañana leo el periódico."
+      }
+    },
+    {
+      "id": "w_fiore",
+      "term": "il fiore",
+      "en": "flower",
+      "ru": "цветок",
+      "es": "flor",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "fiore",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "fiori",
+      "category": "other",
+      "example": {
+        "it": "Questo fiore è per te.",
+        "en": "This flower is for you.",
+        "ru": "Этот цветок для тебя.",
+        "es": "Esta flor es para ti."
+      }
+    },
+    {
+      "id": "w_chiave",
+      "term": "la chiave",
+      "en": "key",
+      "ru": "ключ",
+      "es": "llave",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "chiave",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "chiavi",
+      "category": "home",
+      "example": {
+        "it": "Dove sono le chiavi di casa?",
+        "en": "Where are the house keys?",
+        "ru": "Где ключи от дома?",
+        "es": "¿Dónde están las llaves de casa?"
+      }
+    },
+    {
+      "id": "w_notte",
+      "term": "la notte",
+      "en": "night",
+      "ru": "ночь",
+      "es": "noche",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "notte",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "notti",
+      "category": "time_calendar",
+      "example": {
+        "it": "Di notte la città è tranquilla.",
+        "en": "At night the city is quiet.",
+        "ru": "Ночью город спокойный.",
+        "es": "De noche la ciudad está tranquila."
+      }
+    },
+    {
+      "id": "w_sapone",
+      "term": "il sapone",
+      "en": "soap",
+      "ru": "мыло",
+      "es": "jabón",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "sapone",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "saponi",
+      "category": "home",
+      "example": {
+        "it": "Lavati le mani con il sapone.",
+        "en": "Wash your hands with soap.",
+        "ru": "Помой руки с мылом.",
+        "es": "Lávate las manos con jabón."
+      }
+    },
+    {
+      "id": "w_calcolatrice",
+      "term": "la calcolatrice",
+      "en": "calculator",
+      "ru": "калькулятор",
+      "es": "calculadora",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "calcolatrice",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "calcolatrici",
+      "category": "school_classroom",
+      "example": {
+        "it": "Uso la calcolatrice per la somma.",
+        "en": "I use the calculator for the sum.",
+        "ru": "Я считаю сумму на калькуляторе.",
+        "es": "Uso la calculadora para la suma."
+      }
+    },
+    {
+      "id": "w_torre",
+      "term": "la torre",
+      "en": "tower",
+      "ru": "башня",
+      "es": "torre",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "torre",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "torri",
+      "category": "city_transport",
+      "example": {
+        "it": "La torre è molto alta.",
+        "en": "The tower is very tall.",
+        "ru": "Башня очень высокая.",
+        "es": "La torre es muy alta."
+      }
+    },
+    {
+      "id": "w_carne",
+      "term": "la carne",
+      "en": "meat",
+      "ru": "мясо",
+      "es": "carne",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "carne",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "carni",
+      "category": "food",
+      "example": {
+        "it": "Non mangio carne, sono vegetariana.",
+        "en": "I don't eat meat, I'm vegetarian.",
+        "ru": "Я не ем мясо, я вегетарианка.",
+        "es": "No como carne, soy vegetariana."
+      }
+    },
+    {
+      "id": "w_pesce",
+      "term": "il pesce",
+      "en": "fish",
+      "ru": "рыба",
+      "es": "pescado; pez",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "pesce",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "pesci",
+      "category": "food",
+      "example": {
+        "it": "Il venerdì mangiamo pesce.",
+        "en": "On Fridays we eat fish.",
+        "ru": "По пятницам мы едим рыбу.",
+        "es": "Los viernes comemos pescado."
+      }
+    },
+    {
+      "id": "w_voce",
+      "term": "la voce",
+      "en": "voice",
+      "ru": "голос",
+      "es": "voz",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "voce",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "voci",
+      "category": "communication",
+      "example": {
+        "it": "Maria ha una bella voce.",
+        "en": "Maria has a beautiful voice.",
+        "ru": "У Марии красивый голос.",
+        "es": "María tiene una voz bonita."
+      }
+    },
+    {
+      "id": "w_cameriere",
+      "term": "il cameriere",
+      "en": "waiter",
+      "ru": "официант",
+      "es": "camarero, mesero",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "cameriere",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "camerieri",
+      "category": "restaurant",
+      "example": {
+        "it": "Il cameriere porta il menù.",
+        "en": "The waiter brings the menu.",
+        "ru": "Официант приносит меню.",
+        "es": "El camarero trae el menú."
+      },
+      "note": "feminine: la cameriera"
+    },
+    {
+      "id": "w_ventilatore",
+      "term": "il ventilatore",
+      "en": "(electric) fan",
+      "ru": "вентилятор",
+      "es": "ventilador",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "ventilatore",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "ventilatori",
+      "category": "home",
+      "example": {
+        "it": "D'estate accendo il ventilatore.",
+        "en": "In summer I turn on the fan.",
+        "ru": "Летом я включаю вентилятор.",
+        "es": "En verano enciendo el ventilador."
+      }
+    },
+    {
+      "id": "w_colazione",
+      "term": "la colazione",
+      "en": "breakfast",
+      "ru": "завтрак",
+      "es": "desayuno",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "colazione",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "colazioni",
+      "category": "food",
+      "example": {
+        "it": "A colazione bevo un cappuccino.",
+        "en": "At breakfast I drink a cappuccino.",
+        "ru": "На завтрак я пью капучино.",
+        "es": "En el desayuno tomo un capuchino."
+      }
+    },
+    {
+      "id": "w_direttrice",
+      "term": "la direttrice",
+      "en": "director, manager, headmistress (female)",
+      "ru": "директор (женщина), директриса",
+      "es": "directora",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "direttrice",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "direttrici",
+      "category": "work_professions",
+      "example": {
+        "it": "La direttrice della scuola è gentile.",
+        "en": "The headmistress of the school is kind.",
+        "ru": "Директор школы очень любезная.",
+        "es": "La directora de la escuela es amable."
+      },
+      "note": "masculine: il direttore"
+    },
+    {
+      "id": "w_immagine",
+      "term": "l'immagine",
+      "en": "picture, image",
+      "ru": "картинка, изображение",
+      "es": "imagen",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "immagine",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "immagini",
+      "category": "school_classroom",
+      "example": {
+        "it": "Guarda l'immagine e rispondi.",
+        "en": "Look at the picture and answer.",
+        "ru": "Посмотри на картинку и ответь.",
+        "es": "Mira la imagen y responde."
+      }
+    },
+    {
+      "id": "w_cellulare",
+      "term": "il cellulare",
+      "en": "mobile phone, cell phone",
+      "ru": "мобильный телефон",
+      "es": "móvil, celular",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "cellulare",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "cellulari",
+      "category": "communication",
+      "example": {
+        "it": "Il mio cellulare è scarico.",
+        "en": "My mobile phone is dead.",
+        "ru": "Мой мобильный разрядился.",
+        "es": "Mi móvil está descargado."
+      }
+    },
+    {
+      "id": "w_cinema",
+      "term": "il cinema",
+      "en": "cinema, movie theater",
+      "ru": "кино, кинотеатр",
+      "es": "cine",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "cinema",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "cinema",
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Andiamo al cinema stasera?",
+        "en": "Shall we go to the cinema tonight?",
+        "ru": "Пойдём сегодня в кино?",
+        "es": "¿Vamos al cine esta noche?"
+      }
+    },
+    {
+      "id": "w_studentessa",
+      "term": "la studentessa",
+      "en": "student (female)",
+      "ru": "студентка, ученица",
+      "es": "estudiante (mujer)",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "studentessa",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "studentesse",
+      "category": "school_classroom",
+      "example": {
+        "it": "Giulia è una studentessa di medicina.",
+        "en": "Giulia is a medical student.",
+        "ru": "Джулия — студентка-медик.",
+        "es": "Giulia es estudiante de medicina."
+      }
+    },
+    {
+      "id": "w_collega",
+      "term": "il/la collega",
+      "en": "colleague",
+      "ru": "коллега",
+      "es": "colega",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "collega",
+      "pos": "noun",
+      "article": "il/la",
+      "gender": "mf",
+      "plural": "colleghi / colleghe",
+      "category": "work_professions",
+      "example": {
+        "it": "La mia collega è di Bari.",
+        "en": "My colleague is from Bari.",
+        "ru": "Моя коллега из Бари.",
+        "es": "Mi colega es de Bari."
+      }
+    },
+    {
+      "id": "w_compagno_di_gruppo",
+      "term": "il compagno di gruppo",
+      "en": "group mate, classmate",
+      "ru": "товарищ по группе",
+      "es": "compañero de grupo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "compagno di gruppo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "compagni di gruppo",
+      "category": "school_classroom",
+      "example": {
+        "it": "Parla con il tuo compagno di gruppo.",
+        "en": "Talk to your group mate.",
+        "ru": "Поговори с товарищем по группе.",
+        "es": "Habla con tu compañero de grupo."
+      },
+      "note": "feminine: la compagna di gruppo"
+    },
+    {
+      "id": "w_straniero_noun",
+      "term": "lo straniero",
+      "en": "foreigner",
+      "ru": "иностранец",
+      "es": "extranjero",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "straniero",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": "stranieri",
+      "category": "people",
+      "example": {
+        "it": "In estate ci sono molti stranieri a Roma.",
+        "en": "In summer there are many foreigners in Rome.",
+        "ru": "Летом в Риме много иностранцев.",
+        "es": "En verano hay muchos extranjeros en Roma."
+      },
+      "note": "feminine: la straniera"
+    },
+    {
+      "id": "w_fontana",
+      "term": "la fontana",
+      "en": "fountain",
+      "ru": "фонтан",
+      "es": "fuente",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "fontana",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "fontane",
+      "category": "city_transport",
+      "example": {
+        "it": "La Fontana di Trevi è a Roma.",
+        "en": "The Trevi Fountain is in Rome.",
+        "ru": "Фонтан Треви находится в Риме.",
+        "es": "La Fontana de Trevi está en Roma."
+      }
+    },
+    {
+      "id": "w_maschile",
+      "term": "maschile",
+      "en": "masculine; male",
+      "ru": "мужской (род)",
+      "es": "masculino",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "maschile",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "\"Libro\" è un nome maschile.",
+        "en": "\"Libro\" is a masculine noun.",
+        "ru": "«Libro» — существительное мужского рода.",
+        "es": "\"Libro\" es un sustantivo masculino."
+      }
+    },
+    {
+      "id": "w_femminile",
+      "term": "femminile",
+      "en": "feminine; female",
+      "ru": "женский (род)",
+      "es": "femenino",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "femminile",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "\"Casa\" è una parola femminile.",
+        "en": "\"Casa\" is a feminine word.",
+        "ru": "«Casa» — слово женского рода.",
+        "es": "\"Casa\" es una palabra femenina."
+      }
+    },
+    {
+      "id": "w_singolare",
+      "term": "singolare",
+      "en": "singular",
+      "ru": "единственный (число)",
+      "es": "singular",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "singolare",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "\"Gatto\" è singolare, \"gatti\" è plurale.",
+        "en": "\"Gatto\" is singular, \"gatti\" is plural.",
+        "ru": "«Gatto» — единственное число, «gatti» — множественное.",
+        "es": "\"Gatto\" es singular, \"gatti\" es plural."
+      }
+    },
+    {
+      "id": "w_plurale",
+      "term": "plurale",
+      "en": "plural",
+      "ru": "множественный (число)",
+      "es": "plural",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "plurale",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "Qual è il plurale di \"uomo\"?",
+        "en": "What is the plural of \"uomo\"?",
+        "ru": "Какое множественное число у «uomo»?",
+        "es": "¿Cuál es el plural de \"uomo\"?"
+      },
+      "note": "also a noun: il plurale"
+    },
+    {
+      "id": "w_sostantivo",
+      "term": "il sostantivo",
+      "en": "noun",
+      "ru": "существительное",
+      "es": "sustantivo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "sostantivo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "sostantivi",
+      "category": "grammar_words",
+      "example": {
+        "it": "\"Tavolo\" è un sostantivo maschile.",
+        "en": "\"Tavolo\" is a masculine noun.",
+        "ru": "«Tavolo» — существительное мужского рода.",
+        "es": "\"Tavolo\" es un sustantivo masculino."
+      }
+    },
+    {
+      "id": "w_frase",
+      "term": "la frase",
+      "en": "sentence, phrase",
+      "ru": "предложение, фраза",
+      "es": "frase, oración",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "frase",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "frasi",
+      "category": "grammar_words",
+      "example": {
+        "it": "Scrivi una frase con questa parola.",
+        "en": "Write a sentence with this word.",
+        "ru": "Напиши предложение с этим словом.",
+        "es": "Escribe una frase con esta palabra."
+      }
+    },
+    {
+      "id": "w_affermativo",
+      "term": "affermativo",
+      "en": "affirmative",
+      "ru": "утвердительный",
+      "es": "afirmativo",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "affermativo",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "Trasforma la frase in forma affermativa.",
+        "en": "Change the sentence into the affirmative form.",
+        "ru": "Преобразуй предложение в утвердительную форму.",
+        "es": "Transforma la frase en forma afirmativa."
+      }
+    },
+    {
+      "id": "w_interrogativo",
+      "term": "interrogativo",
+      "en": "interrogative",
+      "ru": "вопросительный",
+      "es": "interrogativo",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "interrogativo",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "Questa è una frase interrogativa.",
+        "en": "This is an interrogative sentence.",
+        "ru": "Это вопросительное предложение.",
+        "es": "Esta es una frase interrogativa."
+      }
+    },
+    {
+      "id": "w_negativo",
+      "term": "negativo",
+      "en": "negative",
+      "ru": "отрицательный",
+      "es": "negativo",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "negativo",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "Nella frase negativa usiamo \"non\".",
+        "en": "In a negative sentence we use \"non\".",
+        "ru": "В отрицательном предложении мы используем «non».",
+        "es": "En la frase negativa usamos \"non\"."
+      }
+    },
+    {
+      "id": "w_non",
       "term": "non",
       "en": "not",
       "ru": "не",
+      "es": "no",
       "type": {
-        "en": "grammar",
-        "ru": "грамматика",
-        "es": "gramática"
+        "en": "adverb",
+        "ru": "наречие",
+        "es": "adverbio"
       },
-      "es": "no"
+      "lemma": "non",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "Non parlo tedesco.",
+        "en": "I don't speak German.",
+        "ru": "Я не говорю по-немецки.",
+        "es": "No hablo alemán."
+      }
     },
     {
-      "term": "studente",
-      "en": "male student",
-      "ru": "студент",
+      "id": "w_aprire",
+      "term": "aprire",
+      "en": "to open",
+      "ru": "открывать",
+      "es": "abrir",
       "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
       },
-      "es": "estudiante masculino"
+      "lemma": "aprire",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Aprite il libro a pagina dieci.",
+        "en": "Open your books at page ten.",
+        "ru": "Откройте книгу на десятой странице.",
+        "es": "Abran el libro en la página diez."
+      }
     },
     {
-      "term": "studentessa",
-      "en": "female student",
-      "ru": "студентка",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "estudiante"
-    },
-    {
-      "term": "insegnante",
-      "en": "teacher",
-      "ru": "учитель / учительница",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "maestro"
-    },
-    {
-      "term": "collega",
-      "en": "colleague",
-      "ru": "коллега",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "colega"
-    },
-    {
-      "term": "compagno di gruppo",
-      "en": "male groupmate",
-      "ru": "одногруппник",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "compañero de grupo masculino"
-    },
-    {
-      "term": "compagna di gruppo",
-      "en": "female groupmate",
-      "ru": "одногруппница",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "compañera de grupo"
-    },
-    {
-      "term": "ragazzo",
-      "en": "boy",
-      "ru": "мальчик; парень",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "chico"
-    },
-    {
-      "term": "ragazza",
-      "en": "girl",
-      "ru": "девочка; девушка",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "chica"
-    },
-    {
-      "term": "treno",
-      "en": "train",
-      "ru": "поезд",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "tren"
-    },
-    {
-      "term": "macchina",
-      "en": "car",
-      "ru": "машина",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "auto"
-    },
-    {
-      "term": "bicchiere",
-      "en": "glass",
-      "ru": "стакан",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "vaso"
-    },
-    {
-      "term": "pesce",
-      "en": "fish",
-      "ru": "рыба",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "pez"
-    },
-    {
-      "term": "carne",
-      "en": "meat",
-      "ru": "мясо",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "carne"
-    },
-    {
-      "term": "voce",
-      "en": "voice",
-      "ru": "голос",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "voz"
-    },
-    {
-      "term": "cameriere",
-      "en": "waiter",
-      "ru": "официант",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "mesero"
-    },
-    {
-      "term": "ventilatore",
-      "en": "fan",
-      "ru": "вентилятор",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "admirador"
-    },
-    {
-      "term": "colazione",
-      "en": "breakfast",
-      "ru": "завтрак",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "desayuno"
-    },
-    {
-      "term": "direttrice",
-      "en": "female director",
-      "ru": "директор",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "directora"
-    },
-    {
-      "term": "cattedra",
-      "en": "teacher's desk",
-      "ru": "учительский стол",
-      "type": {
-        "en": "classroom noun",
-        "ru": "лексика класса",
-        "es": "aula sustantivo"
-      },
-      "es": "escritorio del profesor"
-    },
-    {
-      "term": "quaderno",
-      "en": "notebook",
-      "ru": "тетрадь",
-      "type": {
-        "en": "classroom noun",
-        "ru": "лексика класса",
-        "es": "aula sustantivo"
-      },
-      "es": "computadora portátil"
-    },
-    {
-      "term": "zaino",
-      "en": "backpack",
-      "ru": "рюкзак",
-      "type": {
-        "en": "classroom noun",
-        "ru": "лексика класса",
-        "es": "aula sustantivo"
-      },
-      "es": "mochila"
-    },
-    {
-      "term": "pennarello",
-      "en": "marker",
-      "ru": "фломастер",
-      "type": {
-        "en": "classroom noun",
-        "ru": "лексика класса",
-        "es": "aula sustantivo"
-      },
-      "es": "marcador"
-    },
-    {
-      "term": "banco",
-      "en": "desk",
-      "ru": "парта",
-      "type": {
-        "en": "classroom noun",
-        "ru": "лексика класса",
-        "es": "aula sustantivo"
-      },
-      "es": "escritorio"
-    },
-    {
-      "term": "righello",
-      "en": "ruler",
-      "ru": "линейка",
-      "type": {
-        "en": "classroom noun",
-        "ru": "лексика класса",
-        "es": "aula sustantivo"
-      },
-      "es": "gobernante"
-    },
-    {
-      "term": "penna",
-      "en": "pen",
-      "ru": "ручка",
-      "type": {
-        "en": "classroom noun",
-        "ru": "лексика класса",
-        "es": "aula sustantivo"
-      },
-      "es": "bolígrafo"
-    },
-    {
-      "term": "gomma",
-      "en": "eraser",
-      "ru": "ластик",
-      "type": {
-        "en": "classroom noun",
-        "ru": "лексика класса",
-        "es": "aula sustantivo"
-      },
-      "es": "borrador"
-    },
-    {
-      "term": "matita",
-      "en": "pencil",
-      "ru": "карандаш",
-      "type": {
-        "en": "classroom noun",
-        "ru": "лексика класса",
-        "es": "aula sustantivo"
-      },
-      "es": "lápiz"
-    },
-    {
-      "term": "lavagna",
-      "en": "board",
-      "ru": "доска",
-      "type": {
-        "en": "classroom noun",
-        "ru": "лексика класса",
-        "es": "aula sustantivo"
-      },
-      "es": "junta"
-    },
-    {
-      "term": "sedia",
-      "en": "chair",
-      "ru": "стул",
-      "type": {
-        "en": "classroom noun",
-        "ru": "лексика класса",
-        "es": "aula sustantivo"
-      },
-      "es": "silla"
-    },
-    {
-      "term": "bicchiere",
-      "en": "glass",
-      "ru": "стакан",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "vaso"
-    },
-    {
-      "term": "televisore",
-      "en": "television",
-      "ru": "телевизор",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "televisión"
-    },
-    {
-      "term": "giornale",
-      "en": "newspaper",
-      "ru": "газета",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "periódico"
-    },
-    {
-      "term": "fiore",
-      "en": "flower",
-      "ru": "цветок",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "flor"
-    },
-    {
-      "term": "cane",
-      "en": "dog",
-      "ru": "собака",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "perro"
-    },
-    {
-      "term": "sapone",
-      "en": "soap",
-      "ru": "мыло",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "jabón"
-    },
-    {
-      "term": "patente",
-      "en": "driver's license",
-      "ru": "водительские права",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "Licencia de conducir"
-    },
-    {
-      "term": "chiave",
-      "en": "key",
-      "ru": "ключ",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "llave"
-    },
-    {
-      "term": "notte",
-      "en": "night",
-      "ru": "ночь",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "noche"
-    },
-    {
-      "term": "calcolatrice",
-      "en": "calculator",
-      "ru": "калькулятор",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "calculadora"
-    },
-    {
-      "term": "torre",
-      "en": "tower",
-      "ru": "башня",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "torre"
-    },
-    {
-      "term": "ciao",
-      "en": "hi; bye",
-      "ru": "привет; пока",
-      "type": {
-        "en": "greeting",
-        "ru": "приветствие",
-        "es": "saludo"
-      },
-      "es": "Hola; adiós"
-    },
-    {
-      "term": "buongiorno",
-      "en": "good morning; good day",
-      "ru": "доброе утро; добрый день",
-      "type": {
-        "en": "greeting",
-        "ru": "приветствие",
-        "es": "saludo"
-      },
-      "es": "buen día; buen día"
-    },
-    {
-      "term": "buonasera",
-      "en": "good evening",
-      "ru": "добрый вечер",
-      "type": {
-        "en": "greeting",
-        "ru": "приветствие",
-        "es": "saludo"
-      },
-      "es": "buenas noches"
-    },
-    {
-      "term": "salve",
-      "en": "hello",
-      "ru": "здравствуйте",
-      "type": {
-        "en": "greeting",
-        "ru": "приветствие",
-        "es": "saludo"
-      },
-      "es": "Hola"
-    },
-    {
-      "term": "arrivederci",
-      "en": "goodbye",
-      "ru": "до свидания",
-      "type": {
-        "en": "greeting",
-        "ru": "приветствие",
-        "es": "saludo"
-      },
-      "es": "adiós"
-    },
-    {
-      "term": "arrivederla",
-      "en": "goodbye (formal)",
-      "ru": "до свидания (формально)",
-      "type": {
-        "en": "greeting",
-        "ru": "приветствие",
-        "es": "saludo"
-      },
-      "es": "adiós (formal)"
-    },
-    {
-      "term": "buona notte",
-      "en": "good night",
-      "ru": "спокойной ночи",
-      "type": {
-        "en": "greeting",
-        "ru": "приветствие",
-        "es": "saludo"
-      },
-      "es": "buenas noches"
-    },
-    {
-      "term": "a presto",
-      "en": "see you soon",
-      "ru": "до скорого",
-      "type": {
-        "en": "greeting",
-        "ru": "приветствие",
-        "es": "saludo"
-      },
-      "es": "nos vemos pronto"
-    },
-    {
+      "id": "w_buona_lezione",
       "term": "buona lezione",
-      "en": "have a good lesson",
+      "en": "enjoy the lesson, have a good class",
       "ru": "хорошего урока",
+      "es": "buena clase",
       "type": {
         "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
+        "ru": "выражение",
+        "es": "expresión"
       },
-      "es": "que tengas una buena lección"
-    },
-    {
-      "term": "buona lezione anche a te",
-      "en": "have a good lesson too",
-      "ru": "и тебе хорошего урока",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "que tengas una buena lección también"
-    },
-    {
-      "term": "tutto a posto",
-      "en": "everything's fine; all good",
-      "ru": "всё в порядке",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "todo está bien; todo está bien"
-    },
-    {
-      "term": "sono stanco/a",
-      "en": "I am tired",
-      "ru": "я устал / я устала",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "estoy cansado"
+      "lemma": "buona lezione",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "greetings",
+      "example": {
+        "it": "Ciao ragazzi, buona lezione!",
+        "en": "Hi guys, enjoy the lesson!",
+        "ru": "Привет, ребята, хорошего урока!",
+        "es": "¡Hola chicos, buena clase!"
+      }
     }
   ],
   "classroom_instructions": [
     {
-      "it": "Completate con essere o/e chiamarsi.",
-      "en": "Complete with 'essere' and/or 'chiamarsi'.",
-      "ru": "Заполните, используя 'essere' и/или 'chiamarsi'.",
-      "es": "Completar con 'essere' y/o 'chiamarsi'."
-    },
-    {
       "it": "Osservate e rispondete.",
-      "en": "Observe and answer.",
+      "en": "Look and answer.",
       "ru": "Посмотрите и ответьте.",
-      "es": "Observa y responde."
+      "es": "Observad y responded."
     },
     {
-      "it": "Secondo me...",
-      "en": "In my opinion...",
-      "ru": "По-моему...",
-      "es": "En mi opinión..."
+      "it": "Motivate.",
+      "en": "Explain why.",
+      "ru": "Объясните почему.",
+      "es": "Justificad la respuesta."
     },
     {
-      "it": "Non lo so.",
-      "en": "I don't know.",
-      "ru": "Не знаю.",
-      "es": "No sé."
+      "it": "Completate.",
+      "en": "Complete.",
+      "ru": "Дополните.",
+      "es": "Completad."
     },
     {
       "it": "Leggete e verificate.",
       "en": "Read and check.",
       "ru": "Прочитайте и проверьте.",
-      "es": "Lee y comprueba."
+      "es": "Leed y comprobad."
     },
     {
       "it": "Mettete in ordine.",
       "en": "Put in order.",
       "ru": "Расставьте по порядку.",
-      "es": "Ordenar."
+      "es": "Poned en orden."
     },
     {
       "it": "Lavorate in coppia.",
       "en": "Work in pairs.",
       "ru": "Работайте в парах.",
-      "es": "Trabajar en parejas."
+      "es": "Trabajad en parejas."
     },
     {
       "it": "Ascoltate e completate.",
       "en": "Listen and complete.",
-      "ru": "Послушайте и заполните.",
-      "es": "Escucha y completa."
+      "ru": "Послушайте и дополните.",
+      "es": "Escuchad y completad."
     },
     {
       "it": "Abbinate.",
       "en": "Match.",
-      "ru": "Сопоставьте.",
-      "es": "Fósforo."
+      "ru": "Соотнесите.",
+      "es": "Relacionad."
     },
     {
-      "it": "Buona lezione!",
-      "en": "Have a good lesson!",
-      "ru": "Хорошего урока!",
-      "es": "¡Que tengas una buena lección!"
+      "it": "Aprite il libro.",
+      "en": "Open the book.",
+      "ru": "Откройте учебник.",
+      "es": "Abrid el libro."
     },
     {
-      "it": "Come? Puoi ripetere, per favore?",
-      "en": "Sorry? Can you repeat, please?",
-      "ru": "Как? Можешь повторить, пожалуйста?",
-      "es": "¿Lo siento? ¿Puedes repetir, por favor?"
+      "it": "Guardate le immagini.",
+      "en": "Look at the pictures.",
+      "ru": "Посмотрите на картинки.",
+      "es": "Mirad las imágenes."
     }
   ],
   "dialogues": [
@@ -884,64 +1832,140 @@
       "title": "Buona lezione!",
       "register": "informal",
       "context": {
-        "en": "Two students greet each other at the start of an Italian class",
-        "ru": "Двое студентов приветствуют друг друга в начале урока итальянского",
-        "es": "Dos estudiantes se saludan al inicio de una clase de italiano"
+        "en": "Two students meet a few minutes before an online Italian lesson. They exchange names, say where they are from and wish each other a good lesson.",
+        "ru": "Двое студентов встречаются за несколько минут до онлайн-урока итальянского. Они знакомятся, говорят, откуда они, и желают друг другу хорошего урока.",
+        "es": "Dos estudiantes se encuentran unos minutos antes de una clase de italiano en línea. Se dicen sus nombres, de dónde son y se desean buena clase."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Anna",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Luca",
+          "gender": "male"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
           "it": "Ciao, mi chiamo Anna.",
           "en": "Hi, my name is Anna.",
           "ru": "Привет, меня зовут Анна.",
-          "es": "Hola, mi nombre es Ana."
+          "es": "Hola, me llamo Anna."
         },
         {
           "speaker": "B",
-          "it": "Ciao, Anna! Mi chiamo Luca. Buona lezione!",
-          "en": "Hi, Anna! My name is Luca. Have a good lesson!",
-          "ru": "Привет, Анна! Меня зовут Лука. Хорошего урока!",
-          "es": "Hola Ana! Mi nombre es Lucas. ¡Que tengas una buena lección!"
+          "it": "Ciao, Anna! Io mi chiamo Luca.",
+          "en": "Hi, Anna! My name is Luca.",
+          "ru": "Привет, Анна! Меня зовут Лука.",
+          "es": "¡Hola, Anna! Yo me llamo Luca."
         },
         {
           "speaker": "A",
-          "it": "Grazie, Luca. Buona lezione anche a te!",
-          "en": "Thanks, Luca. Have a good lesson too!",
-          "ru": "Спасибо, Лука. И тебе хорошего урока!",
-          "es": "Gracias, luca. ¡Que tengas una buena lección también!"
+          "it": "Come? Puoi ripetere, per favore?",
+          "en": "Sorry? Can you repeat, please?",
+          "ru": "Что? Можешь повторить, пожалуйста?",
+          "es": "¿Cómo? ¿Puedes repetir, por favor?"
         },
         {
           "speaker": "B",
-          "it": "Grazie!",
-          "en": "Thanks!",
-          "ru": "Спасибо!",
-          "es": "¡Gracias!"
+          "it": "Luca: elle, u, ci, a.",
+          "en": "Luca: L, u, c, a.",
+          "ru": "Лука: elle, u, ci, a.",
+          "es": "Luca: elle, u, ci, a."
+        },
+        {
+          "speaker": "A",
+          "it": "Ah, Luca! Piacere! Tutto a posto?",
+          "en": "Ah, Luca! Nice to meet you! Everything okay?",
+          "ru": "А, Лука! Приятно познакомиться! Всё в порядке?",
+          "es": "¡Ah, Luca! ¡Mucho gusto! ¿Todo bien?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, tutto a posto, grazie. Tu sei di Milano?",
+          "en": "Yes, everything's fine, thanks. Are you from Milan?",
+          "ru": "Да, всё в порядке, спасибо. Ты из Милана?",
+          "es": "Sí, todo bien, gracias. ¿Tú eres de Milán?"
+        },
+        {
+          "speaker": "A",
+          "it": "No, non sono di Milano. Sono di Torino. E tu?",
+          "en": "No, I'm not from Milan. I'm from Turin. And you?",
+          "ru": "Нет, я не из Милана. Я из Турина. А ты?",
+          "es": "No, no soy de Milán. Soy de Turín. ¿Y tú?"
+        },
+        {
+          "speaker": "B",
+          "it": "Io sono di Bari. Allora, buona lezione, Anna!",
+          "en": "I'm from Bari. Well then, enjoy the lesson, Anna!",
+          "ru": "Я из Бари. Ну что ж, хорошего урока, Анна!",
+          "es": "Yo soy de Bari. ¡Pues buena clase, Anna!"
+        },
+        {
+          "speaker": "A",
+          "it": "Grazie, buona lezione anche a te!",
+          "en": "Thanks, enjoy the lesson too!",
+          "ru": "Спасибо, и тебе хорошего урока!",
+          "es": "¡Gracias, buena clase a ti también!"
         }
       ],
       "practice_prompts": [
         {
           "cue": {
-            "en": "Introduce yourself at the start of a lesson",
-            "ru": "Представьтесь в начале урока",
-            "es": "Preséntese al comienzo de una lección."
+            "en": "Wish a classmate a good lesson",
+            "ru": "Пожелайте одногруппнику хорошего урока",
+            "es": "Desea buena clase a un compañero"
           },
-          "expected_it": "Ciao, mi chiamo [nome]."
+          "expected_it": "Buona lezione!",
+          "accepted_it": [
+            "Buona lezione!",
+            "Buona lezione.",
+            "Allora, buona lezione!"
+          ]
         },
         {
           "cue": {
-            "en": "Wish someone a good lesson",
-            "ru": "Пожелайте кому-то хорошего урока",
-            "es": "desearle a alguien una buena lección"
+            "en": "Return the wish",
+            "ru": "Пожелайте в ответ",
+            "es": "Devuelve el deseo"
           },
-          "expected_it": "Buona lezione!"
+          "expected_it": "Buona lezione anche a te!",
+          "accepted_it": [
+            "Buona lezione anche a te!",
+            "Grazie, buona lezione anche a te!",
+            "Anche a te!",
+            "Grazie, anche a te!"
+          ]
         },
         {
           "cue": {
-            "en": "Wish the same back",
-            "ru": "Ответьте тем же",
-            "es": "Deseo lo mismo de vuelta"
+            "en": "Say that you are not from Milan",
+            "ru": "Скажите, что вы не из Милана",
+            "es": "Di que no eres de Milán"
           },
-          "expected_it": "Buona lezione anche a te!"
+          "expected_it": "Non sono di Milano.",
+          "accepted_it": [
+            "Non sono di Milano.",
+            "No, non sono di Milano.",
+            "Io non sono di Milano."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask a classmate to repeat",
+            "ru": "Попросите одногруппника повторить",
+            "es": "Pide a un compañero que repita"
+          },
+          "expected_it": "Puoi ripetere, per favore?",
+          "accepted_it": [
+            "Puoi ripetere, per favore?",
+            "Come? Puoi ripetere, per favore?",
+            "Puoi ripetere?"
+          ]
         }
       ]
     },
@@ -950,10 +1974,22 @@
       "title": "Sei la mia collega?",
       "register": "informal",
       "context": {
-        "en": "Two students in an Italian course introduce themselves and establish their role",
-        "ru": "Двое студентов на курсе итальянского знакомятся и выясняют свою роль",
-        "es": "Dos estudiantes de un curso de italiano se presentan y establecen su rol"
+        "en": "At a language exchange evening in Rome, Stefano meets Carla and tries to guess who she is. His guesses are wrong, so she corrects him.",
+        "ru": "На вечере языкового обмена в Риме Стефано знакомится с Карлой и пытается угадать, кто она. Он ошибается, и она его поправляет.",
+        "es": "En un intercambio de idiomas en Roma, Stefano conoce a Carla e intenta adivinar quién es. Se equivoca, y ella lo corrige."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Stefano",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Carla",
+          "gender": "female"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
@@ -967,248 +2003,318 @@
           "it": "Mi chiamo Carla. E tu?",
           "en": "My name is Carla. And you?",
           "ru": "Меня зовут Карла. А тебя?",
-          "es": "Mi nombre es Carla. ¿Y tú?"
+          "es": "Me llamo Carla. ¿Y tú?"
         },
         {
           "speaker": "A",
-          "it": "Mi chiamo Stefano. Piacere. Tu sei studentessa d'italiano?",
-          "en": "My name is Stefano. Pleased to meet you. Are you a student of Italian?",
-          "ru": "Меня зовут Стефано. Приятно познакомиться. Ты студентка итальянского?",
-          "es": "Mi nombre es Stefano. Encantado de conocerte. ¿Eres estudiante de italiano?"
+          "it": "Mi chiamo Stefano. Piacere! Tu sei studentessa d'inglese?",
+          "en": "My name is Stefano. Nice to meet you! Are you a student of English?",
+          "ru": "Меня зовут Стефано. Очень приятно! Ты изучаешь английский?",
+          "es": "Me llamo Stefano. ¡Mucho gusto! ¿Eres estudiante de inglés?"
         },
         {
           "speaker": "B",
-          "it": "Sì, e tu sei il mio compagno di gruppo?",
-          "en": "Yes, and are you my groupmate?",
-          "ru": "Да, а ты мой одногруппник?",
-          "es": "Sí, ¿y eres mi compañero de grupo?"
+          "it": "No, non sono studentessa. Sono insegnante d'inglese!",
+          "en": "No, I'm not a student. I'm an English teacher!",
+          "ru": "Нет, я не студентка. Я преподаю английский!",
+          "es": "No, no soy estudiante. ¡Soy profesora de inglés!"
         },
         {
           "speaker": "A",
-          "it": "Sì. Piacere di conoscerti!",
-          "en": "Yes. Nice to meet you!",
-          "ru": "Да. Приятно познакомиться!",
-          "es": "Sí. ¡Encantado de conocerlo!"
+          "it": "Ah, scusa! Allora sei la mia collega! Anch'io sono insegnante.",
+          "en": "Oh, sorry! Then you're my colleague! I'm a teacher too.",
+          "ru": "Ой, извини! Значит, ты моя коллега! Я тоже преподаватель.",
+          "es": "¡Ah, perdona! ¡Entonces eres mi compañera de trabajo! Yo también soy profesor."
+        },
+        {
+          "speaker": "B",
+          "it": "Davvero? Insegnante d'inglese?",
+          "en": "Really? An English teacher?",
+          "ru": "Правда? Преподаватель английского?",
+          "es": "¿De verdad? ¿Profesor de inglés?"
+        },
+        {
+          "speaker": "A",
+          "it": "No, non sono insegnante d'inglese. Sono insegnante di musica.",
+          "en": "No, I'm not an English teacher. I'm a music teacher.",
+          "ru": "Нет, я не преподаю английский. Я преподаю музыку.",
+          "es": "No, no soy profesor de inglés. Soy profesor de música."
+        },
+        {
+          "speaker": "B",
+          "it": "Ah, ho capito! E lui? È il tuo collega?",
+          "en": "Ah, I see! And him? Is he your colleague?",
+          "ru": "А, понятно! А он? Это твой коллега?",
+          "es": "¡Ah, entendido! ¿Y él? ¿Es tu compañero de trabajo?"
+        },
+        {
+          "speaker": "A",
+          "it": "No, lui è Marco, il mio amico. È studente di architettura.",
+          "en": "No, that's Marco, my friend. He's an architecture student.",
+          "ru": "Нет, это Марко, мой друг. Он студент-архитектор.",
+          "es": "No, él es Marco, mi amigo. Es estudiante de arquitectura."
+        },
+        {
+          "speaker": "B",
+          "it": "E la ragazza? È una studentessa?",
+          "en": "And the girl? Is she a student?",
+          "ru": "А девушка? Она студентка?",
+          "es": "¿Y la chica? ¿Es estudiante?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, lei è Giulia, la mia compagna di gruppo. È studentessa di spagnolo.",
+          "en": "Yes, that's Giulia, my group mate. She's a student of Spanish.",
+          "ru": "Да, это Джулия, мы с ней в одной группе. Она изучает испанский.",
+          "es": "Sí, ella es Giulia, mi compañera de grupo. Es estudiante de español."
+        },
+        {
+          "speaker": "B",
+          "it": "Che bello! Piacere di conoscerti, Stefano.",
+          "en": "How nice! Nice to meet you, Stefano.",
+          "ru": "Как здорово! Приятно познакомиться, Стефано.",
+          "es": "¡Qué bien! Encantada de conocerte, Stefano."
+        },
+        {
+          "speaker": "A",
+          "it": "Piacere mio, Carla!",
+          "en": "Nice to meet you too, Carla!",
+          "ru": "Мне тоже, Карла!",
+          "es": "¡El gusto es mío, Carla!"
         }
       ],
       "practice_prompts": [
         {
           "cue": {
-            "en": "Ask if someone is a student of Italian (informal)",
-            "ru": "Спросите, является ли кто-то студентом итальянского (неформально)",
-            "es": "Preguntar si alguien es estudiante de italiano (informal)"
+            "en": "Ask a woman if she is a student of Italian",
+            "ru": "Спросите женщину, изучает ли она итальянский",
+            "es": "Pregunta a una mujer si es estudiante de italiano"
           },
-          "expected_it": "Tu sei studente/studentessa d'italiano?"
+          "expected_it": "Sei studentessa d'italiano?",
+          "accepted_it": [
+            "Sei studentessa d'italiano?",
+            "Tu sei studentessa d'italiano?",
+            "Sei studentessa di italiano?"
+          ]
         },
         {
           "cue": {
-            "en": "Ask if they are your groupmate",
-            "ru": "Спросите, является ли собеседник вашим одногруппником",
-            "es": "Pregúntale si es tu compañero de grupo."
+            "en": "Ask a woman if she is your colleague",
+            "ru": "Спросите женщину, не ваша ли она коллега",
+            "es": "Pregunta a una mujer si es tu compañera de trabajo"
           },
-          "expected_it": "Tu sei il mio compagno/la mia compagna di gruppo?"
+          "expected_it": "Sei la mia collega?",
+          "accepted_it": [
+            "Sei la mia collega?",
+            "Tu sei la mia collega?"
+          ]
         },
         {
           "cue": {
-            "en": "Express pleasure at meeting them (informal)",
-            "ru": "Выразите радость от знакомства (неформально)",
-            "es": "Expresar placer al conocerlos (informal)"
+            "en": "Say that you are not a student, you are a teacher (you are a man)",
+            "ru": "Скажите, что вы не студент, а преподаватель (вы мужчина)",
+            "es": "Di que no eres estudiante, eres profesor (eres un hombre)"
           },
-          "expected_it": "Piacere di conoscerti!"
+          "expected_it": "Non sono studente, sono insegnante.",
+          "accepted_it": [
+            "Non sono studente, sono insegnante.",
+            "No, non sono studente. Sono insegnante.",
+            "No, non sono studente, sono insegnante."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Introduce your friend Marco, an architecture student",
+            "ru": "Представьте своего друга Марко, студента-архитектора",
+            "es": "Presenta a tu amigo Marco, estudiante de arquitectura"
+          },
+          "expected_it": "Lui è Marco, è studente di architettura.",
+          "accepted_it": [
+            "Lui è Marco, è studente di architettura.",
+            "Lui è Marco. È studente di architettura.",
+            "Questo è Marco, è studente di architettura."
+          ]
         }
       ]
     },
     {
-      "id": "D-A1L1-5-03",
-      "title": "Compagni di gruppo",
+      "id": "D-A1L1-5-04",
+      "title": "In classe",
       "register": "informal",
       "context": {
-        "en": "Two students become partners for a class assignment and divide the work.",
-        "ru": "Два студента становятся партнёрами по заданию и распределяют работу.",
-        "es": "Dos estudiantes se convierten en compañeros para una tarea de clase y dividen el trabajo."
+        "en": "Before the lesson, Massimo and Alice tidy up the classroom and find some objects on the desks. Then the teacher arrives.",
+        "ru": "Перед уроком Массимо и Алиса наводят порядок в классе и находят на партах разные вещи. Потом приходит преподавательница.",
+        "es": "Antes de la clase, Massimo y Alice ordenan el aula y encuentran algunos objetos en los pupitres. Luego llega la profesora."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Massimo",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Alice",
+          "gender": "female"
+        },
+        {
+          "id": "C",
+          "name": "Professoressa Conti",
+          "gender": "female"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Ciao, sei la mia compagna di gruppo?",
-          "en": "Hi, are you my group partner?",
-          "ru": "Привет, ты моя напарница?",
-          "es": "Hola, ¿eres mi compañero de grupo?"
+          "it": "Alice, è il tuo libro?",
+          "en": "Alice, is this your book?",
+          "ru": "Алиса, это твоя книга?",
+          "es": "Alice, ¿es tu libro?"
         },
         {
           "speaker": "B",
-          "it": "Sì, credo di sì. Mi chiamo Carla.",
-          "en": "Yes, I think so. My name is Carla.",
-          "ru": "Да, думаю, да. Меня зовут Карла.",
-          "es": "Sí, creo que sí. Mi nombre es Carla."
+          "it": "No, non è il mio libro. Il mio libro è qui.",
+          "en": "No, it isn't my book. My book is here.",
+          "ru": "Нет, это не моя книга. Моя книга здесь.",
+          "es": "No, no es mi libro. Mi libro está aquí."
         },
         {
           "speaker": "A",
-          "it": "Piacere, Carla. Io mi chiamo Stefano.",
-          "en": "Nice to meet you, Carla. My name is Stefano.",
-          "ru": "Приятно познакомиться, Карла. Меня зовут Стефано.",
-          "es": "Encantado de conocerte, Carla. Mi nombre es Stefano."
+          "it": "E questa penna? È la tua penna?",
+          "en": "And this pen? Is it your pen?",
+          "ru": "А эта ручка? Это твоя ручка?",
+          "es": "¿Y este bolígrafo? ¿Es tu bolígrafo?"
         },
         {
           "speaker": "B",
-          "it": "Piacere. Che cosa dobbiamo fare?",
-          "en": "Nice to meet you. What do we have to do?",
-          "ru": "Приятно. Что нам нужно сделать?",
-          "es": "Encantado de conocerlo. ¿Qué tenemos que hacer?"
+          "it": "Sì, grazie! E questo? È uno zaino?",
+          "en": "Yes, thanks! And this? Is it a backpack?",
+          "ru": "Да, спасибо! А это что? Рюкзак?",
+          "es": "¡Sí, gracias! ¿Y esto? ¿Es una mochila?"
         },
         {
           "speaker": "A",
-          "it": "Dobbiamo leggere il testo e scrivere le risposte.",
-          "en": "We have to read the text and write the answers.",
-          "ru": "Нам нужно прочитать текст и написать ответы.",
-          "es": "Tenemos que leer el texto y escribir las respuestas."
+          "it": "Sì, è lo zaino di Marco. E qui: due quaderni e tre matite.",
+          "en": "Yes, it's Marco's backpack. And here: two exercise books and three pencils.",
+          "ru": "Да, это рюкзак Марко. А здесь — две тетради и три карандаша.",
+          "es": "Sí, es la mochila de Marco. Y aquí: dos cuadernos y tres lápices."
         },
         {
           "speaker": "B",
-          "it": "Va bene. Tu leggi la prima parte?",
-          "en": "Okay. Will you read the first part?",
-          "ru": "Хорошо. Ты читаешь первую часть?",
-          "es": "Bueno. ¿Leerás la primera parte?"
+          "it": "Che cos'è questo? Una gomma?",
+          "en": "What's this? An eraser?",
+          "ru": "А это что? Ластик?",
+          "es": "¿Qué es esto? ¿Una goma?"
         },
         {
           "speaker": "A",
-          "it": "Sì, io leggo e prendo appunti.",
-          "en": "Yes, I'll read and take notes.",
-          "ru": "Да, я читаю и делаю заметки.",
-          "es": "Sí, leeré y tomaré notas."
+          "it": "No, non è una gomma. È una calcolatrice!",
+          "en": "No, it isn't an eraser. It's a calculator!",
+          "ru": "Нет, это не ластик. Это калькулятор!",
+          "es": "No, no es una goma. ¡Es una calculadora!"
+        },
+        {
+          "speaker": "C",
+          "it": "Buongiorno, ragazzi! Aprite il libro a pagina dieci.",
+          "en": "Good morning, everyone! Open your books at page ten.",
+          "ru": "Доброе утро, ребята! Откройте учебники на странице десять.",
+          "es": "¡Buenos días, chicos! Abrid el libro por la página diez."
         },
         {
           "speaker": "B",
-          "it": "Io scrivo le risposte nel quaderno.",
-          "en": "I'll write the answers in the notebook.",
-          "ru": "Я пишу ответы в тетради.",
-          "es": "Escribiré las respuestas en el cuaderno."
+          "it": "Scusi, professoressa, pagina dieci o pagina dodici?",
+          "en": "Excuse me, professor, page ten or page twelve?",
+          "ru": "Простите, профессор, страница десять или двенадцать?",
+          "es": "Perdone, profesora, ¿página diez o página doce?"
+        },
+        {
+          "speaker": "C",
+          "it": "Dieci. Esercizio tre: le parole al plurale. Un libro, due...?",
+          "en": "Ten. Exercise three: words in the plural. One book, two...?",
+          "ru": "Десять. Упражнение три: слова во множественном числе. Одна книга, две...?",
+          "es": "Diez. Ejercicio tres: las palabras en plural. Un libro, dos...?"
         },
         {
           "speaker": "A",
-          "it": "Hai una penna?",
-          "en": "Do you have a pen?",
-          "ru": "У тебя есть ручка?",
-          "es": "¿Tienes un bolígrafo?"
+          "it": "Due libri!",
+          "en": "Two books!",
+          "ru": "Две книги!",
+          "es": "¡Dos libros!"
+        },
+        {
+          "speaker": "C",
+          "it": "Bravo! E una sedia, due...?",
+          "en": "Well done! And one chair, two...?",
+          "ru": "Молодец! А один стул, два...?",
+          "es": "¡Muy bien! ¿Y una silla, dos...?"
         },
         {
           "speaker": "B",
-          "it": "Sì, ho due penne. Ne vuoi una?",
-          "en": "Yes, I have two pens. Do you want one?",
-          "ru": "Да, у меня две ручки. Хочешь одну?",
-          "es": "Sí, tengo dos bolígrafos. ¿Quieres uno?"
+          "it": "Due sedie!",
+          "en": "Two chairs!",
+          "ru": "Два стула!",
+          "es": "¡Dos sillas!"
         },
         {
-          "speaker": "A",
-          "it": "Sì, grazie. Io ho solo una matita.",
-          "en": "Yes, thanks. I only have a pencil.",
-          "ru": "Да, спасибо. У меня только карандаш.",
-          "es": "Sí, gracias. Sólo tengo un lápiz."
+          "speaker": "C",
+          "it": "Brava! Tutto a posto, ragazzi.",
+          "en": "Well done! All good, everyone.",
+          "ru": "Молодец! Всё правильно, ребята.",
+          "es": "¡Muy bien! Todo perfecto, chicos."
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Say that it isn't your book",
+            "ru": "Скажите, что это не ваша книга",
+            "es": "Di que no es tu libro"
+          },
+          "expected_it": "Non è il mio libro.",
+          "accepted_it": [
+            "Non è il mio libro.",
+            "No, non è il mio libro.",
+            "Non è il mio libro!"
+          ]
         },
         {
-          "speaker": "B",
-          "it": "Hai il libro?",
-          "en": "Do you have the book?",
-          "ru": "У тебя есть учебник?",
-          "es": "Tienes el libro?"
+          "cue": {
+            "en": "Give the plural: one book, two...",
+            "ru": "Назовите множественное число: одна книга, две...",
+            "es": "Di el plural: un libro, dos..."
+          },
+          "expected_it": "Due libri.",
+          "accepted_it": [
+            "Due libri.",
+            "Due libri!",
+            "Libri."
+          ]
         },
         {
-          "speaker": "A",
-          "it": "Sì, ho il libro, ma non ho il dizionario.",
-          "en": "Yes, I have the book, but I don't have the dictionary.",
-          "ru": "Да, у меня есть учебник, но нет словаря.",
-          "es": "Sí, tengo el libro, pero no tengo el diccionario."
+          "cue": {
+            "en": "Give the plural: one chair, two...",
+            "ru": "Назовите множественное число: один стул, два...",
+            "es": "Di el plural: una silla, dos..."
+          },
+          "expected_it": "Due sedie.",
+          "accepted_it": [
+            "Due sedie.",
+            "Due sedie!",
+            "Sedie."
+          ]
         },
         {
-          "speaker": "B",
-          "it": "Io ho il dizionario.",
-          "en": "I have the dictionary.",
-          "ru": "У меня есть словарь.",
-          "es": "Tengo el diccionario."
-        },
-        {
-          "speaker": "A",
-          "it": "Perfetto. Allora siamo pronti.",
-          "en": "Perfect. Then we're ready.",
-          "ru": "Отлично. Тогда мы готовы.",
-          "es": "Perfecto. Entonces estamos listos."
-        },
-        {
-          "speaker": "B",
-          "it": "Dopo la lezione vuoi studiare ancora?",
-          "en": "After the lesson, do you want to study more?",
-          "ru": "После урока хочешь ещё позаниматься?",
-          "es": "Después de la lección, ¿quieres estudiar más?"
-        },
-        {
-          "speaker": "A",
-          "it": "Sì, vado al bar alle cinque.",
-          "en": "Yes, I'm going to the bar at five.",
-          "ru": "Да, я иду в бар в пять.",
-          "es": "Sí, voy al bar a las cinco."
-        },
-        {
-          "speaker": "B",
-          "it": "Anche io vado al bar.",
-          "en": "I'm going to the bar too.",
-          "ru": "Я тоже иду в бар.",
-          "es": "Yo también voy al bar."
-        },
-        {
-          "speaker": "A",
-          "it": "Che cosa prendi al bar?",
-          "en": "What do you get at the bar?",
-          "ru": "Что ты берёшь в баре?",
-          "es": "¿Qué obtienes en el bar?"
-        },
-        {
-          "speaker": "B",
-          "it": "Prendo un tè e una brioche.",
-          "en": "I get a tea and a brioche.",
-          "ru": "Беру чай и бриошь.",
-          "es": "Tomo un té y un brioche."
-        },
-        {
-          "speaker": "A",
-          "it": "Io prendo un caffè.",
-          "en": "I get a coffee.",
-          "ru": "Я беру кофе.",
-          "es": "Tomo un café."
-        },
-        {
-          "speaker": "B",
-          "it": "Finiamo il compito lì?",
-          "en": "Shall we finish the homework there?",
-          "ru": "Закончим задание там?",
-          "es": "¿Terminamos la tarea allí?"
-        },
-        {
-          "speaker": "A",
-          "it": "Sì, buona idea.",
-          "en": "Yes, good idea.",
-          "ru": "Да, хорошая идея.",
-          "es": "Sí, buena idea."
-        },
-        {
-          "speaker": "B",
-          "it": "Allora ci vediamo alle cinque.",
-          "en": "Then see you at five.",
-          "ru": "Тогда увидимся в пять.",
-          "es": "Entonces nos vemos a las cinco."
-        },
-        {
-          "speaker": "A",
-          "it": "D'accordo.",
-          "en": "Agreed.",
-          "ru": "Договорились.",
-          "es": "Acordado."
-        },
-        {
-          "speaker": "B",
-          "it": "A dopo, Stefano.",
-          "en": "See you later, Stefano.",
-          "ru": "До встречи, Стефано.",
-          "es": "Hasta luego, Stefano."
+          "cue": {
+            "en": "Ask the teacher politely if it is page ten or twelve",
+            "ru": "Вежливо спросите преподавателя: страница десять или двенадцать?",
+            "es": "Pregunta con cortesía a la profesora si es la página diez o la doce"
+          },
+          "expected_it": "Scusi, pagina dieci o pagina dodici?",
+          "accepted_it": [
+            "Scusi, pagina dieci o pagina dodici?",
+            "Scusi, pagina dieci o dodici?",
+            "Pagina dieci o pagina dodici?"
+          ]
         }
       ]
     }
@@ -1219,7 +2325,7 @@
       "translation": {
         "en": "to be",
         "ru": "быть",
-        "es": "ser"
+        "es": "ser, estar"
       },
       "forms": {
         "io": "sono",
@@ -1228,30 +2334,16 @@
         "noi": "siamo",
         "voi": "siete",
         "loro": "sono"
-      }
-    },
-    {
-      "infinitive": "avere",
-      "translation": {
-        "en": "to have",
-        "ru": "иметь",
-        "es": "tener"
       },
-      "forms": {
-        "io": "ho",
-        "tu": "hai",
-        "lui/lei/Lei": "ha",
-        "noi": "abbiamo",
-        "voi": "avete",
-        "loro": "hanno"
-      }
+      "reflexive": false,
+      "irregular": true
     },
     {
       "infinitive": "chiamarsi",
       "translation": {
-        "en": "to be called",
-        "ru": "называться / зваться",
-        "es": "ser llamado"
+        "en": "to be called, to be named",
+        "ru": "называться, зваться",
+        "es": "llamarse"
       },
       "forms": {
         "io": "mi chiamo",
@@ -1260,7 +2352,811 @@
         "noi": "ci chiamiamo",
         "voi": "vi chiamate",
         "loro": "si chiamano"
-      }
+      },
+      "reflexive": true,
+      "irregular": false
+    },
+    {
+      "infinitive": "aprire",
+      "translation": {
+        "en": "to open",
+        "ru": "открывать",
+        "es": "abrir"
+      },
+      "forms": {
+        "io": "apro",
+        "tu": "apri",
+        "lui/lei/Lei": "apre",
+        "noi": "apriamo",
+        "voi": "aprite",
+        "loro": "aprono"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "Irregular past participle: aperto."
     }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L1-5-P01",
+      "it": "Ciao, mi chiamo Anna. Buona lezione!",
+      "en": "Hi, my name is Anna. Enjoy the lesson!",
+      "ru": "Привет, меня зовут Анна. Хорошего урока!",
+      "es": "Hola, me llamo Anna. ¡Buena clase!",
+      "function": {
+        "en": "greeting a classmate and wishing a good lesson",
+        "ru": "поприветствовать одногруппника и пожелать хорошего урока",
+        "es": "saludar a un compañero y desearle buena clase"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L1-5-P02",
+      "it": "Buona lezione anche a te!",
+      "en": "Enjoy the lesson too!",
+      "ru": "И тебе хорошего урока!",
+      "es": "¡Buena clase a ti también!",
+      "function": {
+        "en": "returning the wish",
+        "ru": "пожелать в ответ",
+        "es": "devolver el deseo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L1-5-P03",
+      "it": "Come? Puoi ripetere, per favore?",
+      "en": "Sorry? Can you repeat, please?",
+      "ru": "Что? Можешь повторить, пожалуйста?",
+      "es": "¿Cómo? ¿Puedes repetir, por favor?",
+      "function": {
+        "en": "asking a classmate to repeat",
+        "ru": "попросить одногруппника повторить",
+        "es": "pedir a un compañero que repita"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L1-5-P04",
+      "it": "Tutto a posto.",
+      "en": "Everything's fine.",
+      "ru": "Всё в порядке.",
+      "es": "Todo bien.",
+      "function": {
+        "en": "saying that everything is fine",
+        "ru": "сказать, что всё в порядке",
+        "es": "decir que todo está bien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L1-5-P05",
+      "it": "Che città è? – È Roma.",
+      "en": "Which city is it? – It's Rome.",
+      "ru": "Что это за город? – Это Рим.",
+      "es": "¿Qué ciudad es? – Es Roma.",
+      "function": {
+        "en": "identifying a place from a photo",
+        "ru": "узнать место по фотографии",
+        "es": "identificar un lugar en una foto"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-5-P06",
+      "it": "Secondo me è Venezia.",
+      "en": "I think it's Venice.",
+      "ru": "По-моему, это Венеция.",
+      "es": "Creo que es Venecia.",
+      "function": {
+        "en": "giving your opinion",
+        "ru": "высказать мнение",
+        "es": "dar tu opinión"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-5-P07",
+      "it": "Non lo so.",
+      "en": "I don't know.",
+      "ru": "Не знаю.",
+      "es": "No lo sé.",
+      "function": {
+        "en": "saying you don't know",
+        "ru": "сказать, что не знаете",
+        "es": "decir que no sabes"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-5-P08",
+      "it": "Lui è Gianni.",
+      "en": "This is Gianni. / He is Gianni.",
+      "ru": "Это Джанни.",
+      "es": "Este es Gianni.",
+      "function": {
+        "en": "introducing a third person",
+        "ru": "представить третье лицо",
+        "es": "presentar a una tercera persona"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-5-P09",
+      "it": "Tu sei studentessa d'italiano?",
+      "en": "Are you a student of Italian?",
+      "ru": "Ты изучаешь итальянский?",
+      "es": "¿Eres estudiante de italiano?",
+      "function": {
+        "en": "asking a woman about her role",
+        "ru": "спросить женщину о её роли",
+        "es": "preguntar a una mujer qué hace"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L1-5-P10",
+      "it": "Sei la mia collega?",
+      "en": "Are you my colleague?",
+      "ru": "Ты моя коллега?",
+      "es": "¿Eres mi compañera de trabajo?",
+      "function": {
+        "en": "asking a woman if she is your colleague",
+        "ru": "спросить женщину, не коллега ли она",
+        "es": "preguntar a una mujer si es tu compañera de trabajo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L1-5-P11",
+      "it": "Sei il mio compagno di gruppo?",
+      "en": "Are you my group mate?",
+      "ru": "Ты из моей группы?",
+      "es": "¿Eres mi compañero de grupo?",
+      "function": {
+        "en": "asking a man if he is in your group",
+        "ru": "спросить мужчину, не из вашей ли он группы",
+        "es": "preguntar a un hombre si está en tu grupo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L1-5-P12",
+      "it": "No, non sono studente. Sono insegnante d'italiano.",
+      "en": "No, I'm not a student. I'm an Italian teacher.",
+      "ru": "Нет, я не студент. Я преподаватель итальянского.",
+      "es": "No, no soy estudiante. Soy profesor de italiano.",
+      "function": {
+        "en": "correcting someone and stating your role",
+        "ru": "поправить собеседника и назвать свою роль",
+        "es": "corregir a alguien y decir tu papel"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-5-P13",
+      "it": "Piacere di conoscerti!",
+      "en": "Nice to meet you!",
+      "ru": "Приятно познакомиться!",
+      "es": "¡Encantado de conocerte!",
+      "function": {
+        "en": "saying you are pleased to meet someone",
+        "ru": "сказать, что рады знакомству",
+        "es": "decir que te alegra conocer a alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L1-5-P14",
+      "it": "Il mio nome è Marta, il mio cognome è Russo.",
+      "en": "My first name is Marta, my surname is Russo.",
+      "ru": "Моё имя Марта, фамилия Руссо.",
+      "es": "Mi nombre es Marta y mi apellido es Russo.",
+      "function": {
+        "en": "giving name and surname",
+        "ru": "назвать имя и фамилию",
+        "es": "decir nombre y apellido"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-5-P15",
+      "it": "Che cosa significa \"zaino\"?",
+      "en": "What does \"zaino\" mean?",
+      "ru": "Что значит «zaino»?",
+      "es": "¿Qué significa «zaino»?",
+      "function": {
+        "en": "asking what a word means",
+        "ru": "спросить значение слова",
+        "es": "preguntar qué significa una palabra"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-5-P16",
+      "it": "Aprite il libro.",
+      "en": "Open your books.",
+      "ru": "Откройте учебники.",
+      "es": "Abrid el libro.",
+      "function": {
+        "en": "classroom instruction to the group",
+        "ru": "указание группе на уроке",
+        "es": "instrucción de clase al grupo"
+      },
+      "register": "neutral"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L1-5-01",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Maschile o femminile?",
+        "en": "Masculine or feminine?",
+        "ru": "Мужской или женский род?",
+        "es": "¿Masculino o femenino?"
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "libro",
+          "options": [
+            "maschile",
+            "femminile"
+          ],
+          "answer_it": "maschile"
+        },
+        {
+          "prompt_it": "penna",
+          "options": [
+            "maschile",
+            "femminile"
+          ],
+          "answer_it": "femminile"
+        },
+        {
+          "prompt_it": "chiave",
+          "options": [
+            "maschile",
+            "femminile"
+          ],
+          "answer_it": "femminile"
+        },
+        {
+          "prompt_it": "fiore",
+          "options": [
+            "maschile",
+            "femminile"
+          ],
+          "answer_it": "maschile"
+        },
+        {
+          "prompt_it": "colazione",
+          "options": [
+            "maschile",
+            "femminile"
+          ],
+          "answer_it": "femminile"
+        },
+        {
+          "prompt_it": "cameriere",
+          "options": [
+            "maschile",
+            "femminile"
+          ],
+          "answer_it": "maschile"
+        },
+        {
+          "prompt_it": "televisore",
+          "options": [
+            "maschile",
+            "femminile"
+          ],
+          "answer_it": "maschile"
+        },
+        {
+          "prompt_it": "direttrice",
+          "options": [
+            "maschile",
+            "femminile"
+          ],
+          "answer_it": "femminile"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L1-5-02",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Scrivete il plurale.",
+        "en": "Write the plural.",
+        "ru": "Напишите множественное число.",
+        "es": "Escribid el plural."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "un libro → due ___",
+          "answer_it": "libri",
+          "accepted_it": [
+            "libri"
+          ]
+        },
+        {
+          "prompt_it": "una penna → due ___",
+          "answer_it": "penne",
+          "accepted_it": [
+            "penne"
+          ]
+        },
+        {
+          "prompt_it": "una chiave → tre ___",
+          "answer_it": "chiavi",
+          "accepted_it": [
+            "chiavi"
+          ]
+        },
+        {
+          "prompt_it": "un fiore → quattro ___",
+          "answer_it": "fiori",
+          "accepted_it": [
+            "fiori"
+          ]
+        },
+        {
+          "prompt_it": "una ragazza → due ___",
+          "answer_it": "ragazze",
+          "accepted_it": [
+            "ragazze"
+          ]
+        },
+        {
+          "prompt_it": "uno studente → dieci ___",
+          "answer_it": "studenti",
+          "accepted_it": [
+            "studenti"
+          ]
+        },
+        {
+          "prompt_it": "un quaderno → cinque ___",
+          "answer_it": "quaderni",
+          "accepted_it": [
+            "quaderni"
+          ]
+        },
+        {
+          "prompt_it": "un'immagine → sei ___",
+          "answer_it": "immagini",
+          "accepted_it": [
+            "immagini"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L1-5-03",
+      "type": "match",
+      "instruction": {
+        "it": "Abbinate il maschile al femminile.",
+        "en": "Match the masculine to the feminine.",
+        "ru": "Соотнесите мужской и женский род.",
+        "es": "Relacionad el masculino con el femenino."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "left": "lo studente",
+          "right": "la studentessa"
+        },
+        {
+          "left": "il compagno di gruppo",
+          "right": "la compagna di gruppo"
+        },
+        {
+          "left": "il ragazzo",
+          "right": "la ragazza"
+        },
+        {
+          "left": "il mio collega",
+          "right": "la mia collega"
+        },
+        {
+          "left": "l'amico",
+          "right": "l'amica"
+        },
+        {
+          "left": "il signore",
+          "right": "la signora"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L1-5-04",
+      "type": "reorder",
+      "instruction": {
+        "it": "Mettete in ordine. Attenzione: frase affermativa, interrogativa (?) o negativa?",
+        "en": "Put in order. Careful: statement, question (?) or negative?",
+        "ru": "Расставьте по порядку. Внимание: утверждение, вопрос (?) или отрицание?",
+        "es": "Poned en orden. Atención: ¿afirmativa, interrogativa (?) o negativa?"
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "words": [
+            "non",
+            "italiano",
+            "è",
+            "lui"
+          ],
+          "answer_it": "Lui non è italiano."
+        },
+        {
+          "words": [
+            "siete",
+            "italiani",
+            "voi"
+          ],
+          "answer_it": "Voi siete italiani?"
+        },
+        {
+          "words": [
+            "la",
+            "sei",
+            "collega",
+            "mia"
+          ],
+          "answer_it": "Sei la mia collega?"
+        },
+        {
+          "words": [
+            "non",
+            "studentessa",
+            "sono"
+          ],
+          "answer_it": "Non sono studentessa."
+        },
+        {
+          "words": [
+            "insegnante",
+            "è",
+            "Carla",
+            "d'italiano"
+          ],
+          "answer_it": "Carla è insegnante d'italiano."
+        },
+        {
+          "words": [
+            "di",
+            "non",
+            "Roma",
+            "siamo",
+            "noi"
+          ],
+          "answer_it": "Noi non siamo di Roma."
+        }
+      ]
+    },
+    {
+      "id": "E-A1L1-5-05",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traducete in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведите на итальянский.",
+        "es": "Traducid al italiano."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt": {
+            "en": "He isn't Italian.",
+            "ru": "Он не итальянец.",
+            "es": "Él no es italiano."
+          },
+          "answer_it": "Lui non è italiano.",
+          "accepted_it": [
+            "Lui non è italiano.",
+            "Non è italiano."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Are you my group mate? (to a man)",
+            "ru": "Ты из моей группы? (мужчине)",
+            "es": "¿Eres mi compañero de grupo?"
+          },
+          "answer_it": "Sei il mio compagno di gruppo?",
+          "accepted_it": [
+            "Sei il mio compagno di gruppo?",
+            "Tu sei il mio compagno di gruppo?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I'm not a student, I'm a teacher. (a man speaking)",
+            "ru": "Я не студент, я преподаватель.",
+            "es": "No soy estudiante, soy profesor."
+          },
+          "answer_it": "Non sono studente, sono insegnante.",
+          "accepted_it": [
+            "Non sono studente, sono insegnante.",
+            "Io non sono studente, sono insegnante."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Enjoy the lesson!",
+            "ru": "Хорошего урока!",
+            "es": "¡Buena clase!"
+          },
+          "answer_it": "Buona lezione!",
+          "accepted_it": [
+            "Buona lezione!"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Everything's fine.",
+            "ru": "Всё в порядке.",
+            "es": "Todo bien."
+          },
+          "answer_it": "Tutto a posto.",
+          "accepted_it": [
+            "Tutto a posto."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "two pens and three exercise books",
+            "ru": "две ручки и три тетради",
+            "es": "dos bolígrafos y tres cuadernos"
+          },
+          "answer_it": "due penne e tre quaderni",
+          "accepted_it": [
+            "due penne e tre quaderni"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Open the book. (to the class)",
+            "ru": "Откройте учебник. (группе)",
+            "es": "Abrid el libro."
+          },
+          "answer_it": "Aprite il libro.",
+          "accepted_it": [
+            "Aprite il libro."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L1-5-06",
+      "type": "answer_question",
+      "instruction": {
+        "it": "Rispondete alle domande.",
+        "en": "Answer the questions.",
+        "ru": "Ответьте на вопросы.",
+        "es": "Responded a las preguntas."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "Tu sei studente d'italiano?",
+          "answer_it": "Sì, sono studente d'italiano.",
+          "accepted_it": [
+            "Sì, sono studente d'italiano.",
+            "Sì, sono studentessa d'italiano.",
+            "No, sono insegnante."
+          ]
+        },
+        {
+          "prompt_it": "Sei di Roma?",
+          "answer_it": "No, non sono di Roma. Sono di Madrid.",
+          "accepted_it": [
+            "No, non sono di Roma.",
+            "Sì, sono di Roma.",
+            "No, sono di Mosca."
+          ]
+        },
+        {
+          "prompt_it": "Che città è? (foto: la fontana di Trevi)",
+          "answer_it": "È Roma.",
+          "accepted_it": [
+            "È Roma.",
+            "Secondo me è Roma.",
+            "È Roma, è la fontana di Trevi."
+          ]
+        },
+        {
+          "prompt_it": "Hans è tedesco. Lui è italiano?",
+          "answer_it": "No, lui non è italiano.",
+          "accepted_it": [
+            "No, lui non è italiano.",
+            "No, non è italiano.",
+            "No, è tedesco."
+          ]
+        },
+        {
+          "prompt_it": "Che cos'è? (foto: una penna)",
+          "answer_it": "È una penna.",
+          "accepted_it": [
+            "È una penna.",
+            "Una penna."
+          ]
+        },
+        {
+          "prompt_it": "Sei la mia collega? (Voi non siete colleghi.)",
+          "answer_it": "No, non sono la tua collega.",
+          "accepted_it": [
+            "No, non sono la tua collega.",
+            "No, non sono la tua collega, sono studentessa."
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L1-5-01",
+      "title": {
+        "it": "Sei la mia collega?",
+        "en": "Are you my colleague?",
+        "ru": "Ты моя коллега?",
+        "es": "¿Eres mi compañera de trabajo?"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "The first day at a language school in Rome. Teachers and students meet in the hall. You don't know who is a teacher and who is a student, so you guess.",
+        "ru": "Первый день в языковой школе в Риме. Преподаватели и студенты встречаются в холле. Вы не знаете, кто преподаватель, а кто студент, и пытаетесь угадать.",
+        "es": "El primer día en una escuela de idiomas de Roma. Profesores y estudiantes se encuentran en el vestíbulo. No sabes quién es profesor y quién estudiante, así que intentas adivinarlo."
+      },
+      "ai_role": {
+        "name": "Carla",
+        "gender": "female",
+        "description": {
+          "en": "A young Italian teacher who answers with short sentences, says \"no, non sono...\" when the guess is wrong and asks the learner about their own role.",
+          "ru": "Молодая преподавательница итальянского, которая отвечает короткими фразами, говорит «no, non sono...», если догадка неверна, и спрашивает учащегося о нём самом.",
+          "es": "Una joven profesora de italiano que responde con frases cortas, dice «no, non sono...» cuando la respuesta es incorrecta y pregunta al alumno qué hace él."
+        }
+      },
+      "learner_role": {
+        "en": "A new person at the school who wants to find out who Carla is.",
+        "ru": "Новичок в школе, который хочет понять, кто такая Карла.",
+        "es": "Una persona nueva en la escuela que quiere saber quién es Carla."
+      },
+      "goals": [
+        {
+          "en": "Exchange names",
+          "ru": "Познакомиться и назвать имена",
+          "es": "Intercambiar los nombres"
+        },
+        {
+          "en": "Guess Carla's role with questions like \"Sei studentessa?\"",
+          "ru": "Угадать роль Карлы вопросами вроде «Sei studentessa?»",
+          "es": "Adivinar el papel de Carla con preguntas como «Sei studentessa?»"
+        },
+        {
+          "en": "Answer about your own role, using non if needed",
+          "ru": "Ответить о своей роли, при необходимости с non",
+          "es": "Responder sobre tu papel, con non si hace falta"
+        },
+        {
+          "en": "Close with \"Piacere di conoscerti!\"",
+          "ru": "Завершить фразой «Piacere di conoscerti!»",
+          "es": "Terminar con «Piacere di conoscerti!»"
+        }
+      ],
+      "target_vocabulary": [
+        "studente",
+        "studentessa",
+        "insegnante",
+        "collega",
+        "compagno di gruppo",
+        "compagna di gruppo",
+        "non"
+      ],
+      "target_structures": [
+        "Sei la mia collega?",
+        "Tu sei studentessa d'italiano?",
+        "No, non sono...",
+        "Sono insegnante / studente...",
+        "Piacere di conoscerti!"
+      ],
+      "opening_it": "Ciao! Io sono Carla. E tu, come ti chiami?",
+      "hints_it": [
+        "Mi chiamo...",
+        "Tu sei studentessa d'italiano?",
+        "Sei la mia collega?",
+        "No, non sono insegnante, sono studente.",
+        "Piacere di conoscerti!"
+      ]
+    },
+    {
+      "id": "S-A1L1-5-02",
+      "title": {
+        "it": "Che cos'è? Gli oggetti della classe",
+        "en": "What is it? Classroom objects",
+        "ru": "Что это? Предметы в классе",
+        "es": "¿Qué es? Los objetos de la clase"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "An empty classroom after the lesson. A friendly classmate picks up objects left on the desks and asks you what they are and whose they are.",
+        "ru": "Пустой класс после урока. Дружелюбный одногруппник берёт оставленные на партах вещи и спрашивает, что это и чьё это.",
+        "es": "Un aula vacía después de la clase. Un compañero simpático coge objetos que se han quedado en los pupitres y te pregunta qué son y de quién son."
+      },
+      "ai_role": {
+        "name": "Massimo",
+        "gender": "male",
+        "description": {
+          "en": "A playful classmate who holds up objects one at a time, asks \"Che cos'è?\" and \"È il tuo...?\", and counts things to practise plurals.",
+          "ru": "Весёлый одногруппник, который показывает вещи по одной, спрашивает «Che cos'è?» и «È il tuo...?» и считает предметы, чтобы потренировать множественное число.",
+          "es": "Un compañero bromista que enseña los objetos uno a uno, pregunta «Che cos'è?» y «È il tuo...?» y cuenta cosas para practicar el plural."
+        }
+      },
+      "learner_role": {
+        "en": "A student helping to tidy the classroom.",
+        "ru": "Студент, который помогает навести порядок в классе.",
+        "es": "Un estudiante que ayuda a ordenar el aula."
+      },
+      "goals": [
+        {
+          "en": "Name at least five classroom objects",
+          "ru": "Назвать не меньше пяти предметов в классе",
+          "es": "Nombrar al menos cinco objetos de la clase"
+        },
+        {
+          "en": "Say whether something is yours, using non when it isn't",
+          "ru": "Сказать, ваша ли это вещь, используя non, если нет",
+          "es": "Decir si algo es tuyo, con non si no lo es"
+        },
+        {
+          "en": "Count objects using correct plurals",
+          "ru": "Посчитать предметы, правильно образуя множественное число",
+          "es": "Contar objetos con el plural correcto"
+        }
+      ],
+      "target_vocabulary": [
+        "libro",
+        "penna",
+        "matita",
+        "quaderno",
+        "zaino",
+        "gomma",
+        "sedia",
+        "calcolatrice"
+      ],
+      "target_structures": [
+        "È una penna.",
+        "Non è il mio libro.",
+        "due libri / tre penne",
+        "Che cos'è?"
+      ],
+      "opening_it": "Guarda! Che cos'è questo? È il tuo libro?",
+      "hints_it": [
+        "È un libro.",
+        "No, non è il mio libro.",
+        "Sì, è la mia penna.",
+        "Due quaderni, tre matite.",
+        "Che cosa significa...?"
+      ]
+    }
+  ],
+  "review_vocabulary": [
+    "w_macchina",
+    "w_treno",
+    "w_parola",
+    "w_studente",
+    "w_insegnante",
+    "w_lingua",
+    "w_ragazzo",
+    "w_ragazza",
+    "w_lavagna",
+    "w_pacchetto",
+    "w_nome",
+    "w_amico",
+    "w_cane",
+    "w_italiano_adje",
+    "w_archeologia"
   ]
 }

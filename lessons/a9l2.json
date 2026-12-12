@@ -1,0 +1,2612 @@
+{
+  "lesson_info": {
+    "id": "A1-L9-2",
+    "title": "Al ristorante",
+    "level": "A1",
+    "unit": 9,
+    "session": 2,
+    "unit_title": {
+      "it": "Al ristorante",
+      "en": "At the restaurant",
+      "ru": "В ресторане",
+      "es": "En el restaurante"
+    },
+    "objectives": {
+      "it": [
+        "Ripasso: aggettivi e locali",
+        "Comprensione orale: Andiamo spesso, Trambelcanto",
+        "Prenotare un tavolo al ristorante",
+        "Attività comunicativa: Vorrei prenotare un tavolo"
+      ],
+      "en": [
+        "Review: adjectives and places to eat",
+        "Listening: \"Andiamo spesso\" (We go often) and \"Trambelcanto\"",
+        "Booking a table at a restaurant",
+        "Speaking activity: \"Vorrei prenotare un tavolo\" (I'd like to book a table)"
+      ],
+      "ru": [
+        "Повторение: прилагательные и заведения",
+        "Аудирование: «Andiamo spesso» (Мы часто туда ходим) и «Trambelcanto»",
+        "Бронирование столика в ресторане",
+        "Коммуникативное задание: «Vorrei prenotare un tavolo» (Я хотел бы забронировать столик)"
+      ],
+      "es": [
+        "Repaso: adjetivos y locales",
+        "Comprensión auditiva: «Andiamo spesso» (Vamos a menudo) y «Trambelcanto»",
+        "Reservar una mesa en el restaurante",
+        "Actividad comunicativa: «Vorrei prenotare un tavolo» (Quería reservar una mesa)"
+      ]
+    },
+    "order": 64,
+    "source": {
+      "deck": "L9-2",
+      "note": null
+    }
+  },
+  "language_rules": [
+    {
+      "id": "A1-L9-2-R01",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Booking a table by phone",
+        "ru": "Бронирование столика по телефону",
+        "es": "Reservar una mesa por teléfono"
+      },
+      "description": {
+        "en": "Start politely with Buongiorno / Buonasera, vorrei prenotare un tavolo, then give the day, the number of people and the time. To ask if there is room, say Avete posto? or Avete un tavolo libero? For special wishes use È possibile...? The staff will ask Per quando? Per quante persone? Per che ora? and finally A che nome?",
+        "ru": "Начните вежливо: Buongiorno / Buonasera, vorrei prenotare un tavolo, затем назовите день, количество человек и время. Чтобы спросить, есть ли места, скажите Avete posto? или Avete un tavolo libero? Для особых пожеланий используйте È possibile...? Сотрудник спросит Per quando? (На какой день?), Per quante persone? (На сколько человек?), Per che ora? (На какое время?) и в конце A che nome? (На какое имя?).",
+        "es": "Empieza con cortesía: Buongiorno / Buonasera, vorrei prenotare un tavolo, y luego di el día, el número de personas y la hora. Para preguntar si hay sitio, di Avete posto? o Avete un tavolo libero? Para peticiones especiales usa È possibile...? El personal te preguntará Per quando? (¿Para cuándo?), Per quante persone? (¿Para cuántas personas?), Per che ora? (¿Para qué hora?) y al final A che nome? (¿A nombre de quién?)."
+      },
+      "table": {
+        "headers": [
+          "cliente",
+          "ristorante"
+        ],
+        "rows": [
+          [
+            "Vorrei prenotare un tavolo.",
+            "Per quando?"
+          ],
+          [
+            "Per venerdì prossimo.",
+            "Per quante persone?"
+          ],
+          [
+            "Per quattro persone.",
+            "Per che ora?"
+          ],
+          [
+            "Per le otto. È possibile?",
+            "Sì, c'è posto. Preferisce dentro o fuori?"
+          ],
+          [
+            "Fuori, se possibile.",
+            "Va bene. A che nome?"
+          ],
+          [
+            "Ferri. Grazie, arrivederci.",
+            "Grazie a Lei. Arrivederci."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Buonasera, senta, vorrei prenotare un tavolo per venerdì prossimo.",
+          "en": "Good evening, I'd like to book a table for next Friday.",
+          "ru": "Добрый вечер, послушайте, я хотел бы забронировать столик на следующую пятницу.",
+          "es": "Buenas tardes, oiga, quería reservar una mesa para el viernes que viene."
+        },
+        {
+          "it": "Avete posto per sei persone stasera?",
+          "en": "Do you have room for six people tonight?",
+          "ru": "У вас есть места на шесть человек сегодня вечером?",
+          "es": "¿Tienen sitio para seis personas esta noche?"
+        },
+        {
+          "it": "È possibile avere un tavolo fuori?",
+          "en": "Is it possible to have a table outside?",
+          "ru": "Можно столик на улице?",
+          "es": "¿Es posible tener una mesa fuera?"
+        },
+        {
+          "it": "Mi dispiace, fuori è tutto prenotato, solo dentro.",
+          "en": "I'm sorry, outside is fully booked, only inside.",
+          "ru": "К сожалению, на улице всё занято, есть только внутри.",
+          "es": "Lo siento, fuera está todo reservado, solo dentro."
+        },
+        {
+          "it": "– A che nome? – Ferri.",
+          "en": "– What name is it under? – Ferri.",
+          "ru": "– На какое имя? – Ферри.",
+          "es": "– ¿A nombre de quién? – Ferri."
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-2-R02",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Prepositions for booking",
+        "ru": "Предлоги при бронировании",
+        "es": "Preposiciones para reservar"
+      },
+      "description": {
+        "en": "Use per for the day, the number of people and the time: per venerdì, per quattro persone, per le otto. Meals take a: a pranzo, a cena. Opening hours use dalle ... alle (or a mezzanotte, without article): dalle sette di sera a mezzanotte. The name is a che nome?, a position near something is vicino a (vicino alla finestra), and an address takes in: in Piazza Garibaldi.",
+        "ru": "Per указывает день, количество человек и время: per venerdì, per quattro persone, per le otto. С приёмами пищи — a: a pranzo, a cena. Часы работы — dalle ... alle (или a mezzanotte, без артикля): dalle sette di sera a mezzanotte. Имя — a che nome?, расположение рядом с чем-то — vicino a (vicino alla finestra), а адрес — с in: in Piazza Garibaldi.",
+        "es": "Usa per para el día, el número de personas y la hora: per venerdì, per quattro persone, per le otto. Las comidas llevan a: a pranzo, a cena. El horario se expresa con dalle ... alle (o a mezzanotte, sin artículo): dalle sette di sera a mezzanotte. El nombre es a che nome?, la posición cerca de algo es vicino a (vicino alla finestra) y una dirección lleva in: in Piazza Garibaldi."
+      },
+      "table": {
+        "headers": [
+          "preposizione",
+          "uso",
+          "esempio"
+        ],
+        "rows": [
+          [
+            "per",
+            "giorno",
+            "per venerdì prossimo"
+          ],
+          [
+            "per",
+            "persone",
+            "per quattro persone"
+          ],
+          [
+            "per",
+            "ora",
+            "per le otto e mezza"
+          ],
+          [
+            "a",
+            "pasto",
+            "a pranzo / a cena"
+          ],
+          [
+            "dalle ... alle",
+            "orario",
+            "dalle 19 alle 23"
+          ],
+          [
+            "a",
+            "nome",
+            "a che nome?"
+          ],
+          [
+            "vicino a",
+            "posizione",
+            "vicino alla finestra"
+          ],
+          [
+            "in",
+            "indirizzo",
+            "in Piazza Garibaldi"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Vorrei prenotare un tavolo per sabato, per cinque persone.",
+          "en": "I'd like to book a table for Saturday, for five people.",
+          "ru": "Я хотел бы забронировать столик на субботу на пять человек.",
+          "es": "Quería reservar una mesa para el sábado, para cinco personas."
+        },
+        {
+          "it": "Siete aperti anche a pranzo?",
+          "en": "Are you open at lunchtime too?",
+          "ru": "Вы работаете и в обед?",
+          "es": "¿Abren también a mediodía?"
+        },
+        {
+          "it": "No, solo dalle sette di sera a mezzanotte.",
+          "en": "No, only from seven in the evening to midnight.",
+          "ru": "Нет, только с семи вечера до полуночи.",
+          "es": "No, solo de siete de la tarde a medianoche."
+        },
+        {
+          "it": "Vorrei un tavolo vicino alla finestra.",
+          "en": "I'd like a table near the window.",
+          "ru": "Я бы хотел столик у окна.",
+          "es": "Quería una mesa junto a la ventana."
+        },
+        {
+          "it": "Il ristorante è in Piazza Garibaldi.",
+          "en": "The restaurant is in Piazza Garibaldi.",
+          "ru": "Ресторан находится на площади Гарибальди.",
+          "es": "El restaurante está en la Piazza Garibaldi."
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-2-R03",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Il martedì or martedì?",
+        "ru": "Il martedì или martedì?",
+        "es": "¿Il martedì o martedì?"
+      },
+      "description": {
+        "en": "A day of the week with the article means \"every week, as a habit\": il martedì siamo chiusi = we are closed every Tuesday. Without the article it means the coming day: martedì = this Tuesday. So you book per martedì, but a restaurant is chiuso il martedì.",
+        "ru": "День недели с артиклем означает «каждую неделю, регулярно»: il martedì siamo chiusi — мы закрыты по вторникам. Без артикля — ближайший такой день: martedì — в этот вторник. Поэтому бронируют per martedì, а ресторан закрыт il martedì.",
+        "es": "Un día de la semana con artículo significa «todas las semanas, por costumbre»: il martedì siamo chiusi = cerramos los martes. Sin artículo significa el próximo día: martedì = este martes. Por eso se reserva per martedì, pero un restaurante está chiuso il martedì."
+      },
+      "table": {
+        "headers": [
+          "con l'articolo",
+          "senza articolo"
+        ],
+        "rows": [
+          [
+            "il martedì = ogni martedì",
+            "martedì = questo martedì"
+          ],
+          [
+            "il sabato andiamo in pizzeria",
+            "sabato andiamo in pizzeria"
+          ],
+          [
+            "la domenica siamo chiusi",
+            "domenica siamo chiusi"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "È possibile prenotare un tavolo per martedì?",
+          "en": "Can I book a table for Tuesday?",
+          "ru": "Можно забронировать столик на вторник?",
+          "es": "¿Se puede reservar una mesa para el martes?"
+        },
+        {
+          "it": "Mi dispiace, il martedì siamo chiusi.",
+          "en": "I'm sorry, we're closed on Tuesdays.",
+          "ru": "К сожалению, по вторникам мы закрыты.",
+          "es": "Lo siento, los martes cerramos."
+        },
+        {
+          "it": "La domenica pranziamo sempre in trattoria.",
+          "en": "On Sundays we always have lunch at a trattoria.",
+          "ru": "По воскресеньям мы всегда обедаем в траттории.",
+          "es": "Los domingos siempre comemos en una trattoria."
+        },
+        {
+          "it": "Domenica pranziamo da mia madre.",
+          "en": "On Sunday (this Sunday) we're having lunch at my mother's.",
+          "ru": "В это воскресенье мы обедаем у мамы.",
+          "es": "El domingo comemos en casa de mi madre."
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-2-R04",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Bisogna + infinitive, la gente",
+        "ru": "Bisogna + инфинитив, la gente",
+        "es": "Bisogna + infinitivo, la gente"
+      },
+      "description": {
+        "en": "Bisogna means \"you have to, it is necessary\" (= è necessario) and is followed by an infinitive; it never changes form. La gente (people) is a feminine singular noun, so its verb is singular: la gente va, la gente spende.",
+        "ru": "Bisogna значит «нужно, необходимо» (= è necessario), после него идёт инфинитив; форма не меняется. La gente (люди) — существительное женского рода единственного числа, поэтому глагол при нём стоит в единственном числе: la gente va, la gente spende.",
+        "es": "Bisogna significa «hay que, es necesario» (= è necessario) y va seguido de un infinitivo; nunca cambia de forma. La gente es un sustantivo femenino singular, así que su verbo va en singular: la gente va, la gente spende."
+      },
+      "examples": [
+        {
+          "it": "Bisogna prenotare con molto anticipo?",
+          "en": "Do you need to book well in advance?",
+          "ru": "Нужно бронировать сильно заранее?",
+          "es": "¿Hay que reservar con mucha antelación?"
+        },
+        {
+          "it": "Sì, bisogna prenotare una settimana prima.",
+          "en": "Yes, you need to book a week before.",
+          "ru": "Да, нужно бронировать за неделю.",
+          "es": "Sí, hay que reservar una semana antes."
+        },
+        {
+          "it": "Dove va la gente se vuole spendere poco?",
+          "en": "Where do people go if they want to spend little?",
+          "ru": "Куда ходят люди, если хотят потратить немного?",
+          "es": "¿Adónde va la gente si quiere gastar poco?"
+        },
+        {
+          "it": "Il sabato la gente mangia fuori.",
+          "en": "On Saturdays people eat out.",
+          "ru": "По субботам люди едят вне дома.",
+          "es": "Los sábados la gente come fuera."
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-2-R05",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "Places and occasions",
+        "ru": "Заведения и поводы",
+        "es": "Locales y ocasiones"
+      },
+      "description": {
+        "en": "Choose the place for the occasion: fare uno spuntino (have a snack) at a bar, festeggiare il compleanno (celebrate a birthday) in a pizzeria, a cena di lavoro (business dinner) or a cenetta romantica (romantic dinner) in an elegant restaurant. Useful adjectives: accogliente (welcoming), familiare (homely), ricco (with lots of choice: un menù ricco). You can spendere poco or spendere molto (spend little or a lot).",
+        "ru": "Заведение выбирают по случаю: fare uno spuntino (перекусить) — в баре, festeggiare il compleanno (отметить день рождения) — в пиццерии, cena di lavoro (деловой ужин) или cenetta romantica (романтический ужин) — в элегантном ресторане. Полезные прилагательные: accogliente (уютный, гостеприимный), familiare (домашний), ricco (с большим выбором: un menù ricco). Можно spendere poco или spendere molto (потратить мало или много).",
+        "es": "Elige el local según la ocasión: fare uno spuntino (picar algo) en un bar, festeggiare il compleanno (celebrar el cumpleaños) en una pizzería, una cena di lavoro (cena de trabajo) o una cenetta romantica (cena romántica) en un restaurante elegante. Adjetivos útiles: accogliente (acogedor), familiare (familiar, casero), ricco (con mucha variedad: un menù ricco). Se puede spendere poco o spendere molto (gastar poco o mucho)."
+      },
+      "examples": [
+        {
+          "it": "Per fare uno spuntino vado al bar.",
+          "en": "To have a snack I go to a café.",
+          "ru": "Чтобы перекусить, я хожу в бар.",
+          "es": "Para picar algo voy al bar."
+        },
+        {
+          "it": "Per il mio compleanno festeggio in pizzeria con gli amici.",
+          "en": "For my birthday I celebrate at a pizzeria with friends.",
+          "ru": "Свой день рождения я отмечаю с друзьями в пиццерии.",
+          "es": "Para mi cumpleaños lo celebro en una pizzería con los amigos."
+        },
+        {
+          "it": "Per una cena di lavoro scelgo un ristorante elegante.",
+          "en": "For a business dinner I choose an elegant restaurant.",
+          "ru": "Для делового ужина я выбираю элегантный ресторан.",
+          "es": "Para una cena de trabajo elijo un restaurante elegante."
+        },
+        {
+          "it": "È una trattoria accogliente con un menù ricco.",
+          "en": "It's a welcoming trattoria with lots of choice on the menu.",
+          "ru": "Это уютная траттория с богатым меню.",
+          "es": "Es una trattoria acogedora con un menú muy variado."
+        },
+        {
+          "it": "Nell'ora di pranzo vado alla mensa: spendo poco.",
+          "en": "At lunchtime I go to the canteen: I spend little.",
+          "ru": "В обеденное время я хожу в столовую: трачу немного.",
+          "es": "A la hora de comer voy al comedor: gasto poco."
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-2-R06",
+      "category": {
+        "en": "Pronunciation",
+        "ru": "Произношение",
+        "es": "Pronunciación"
+      },
+      "rule": {
+        "en": "Stress: anticipo, disponibile, libero",
+        "ru": "Ударение: anticipo, disponibile, libero",
+        "es": "El acento: anticipo, disponibile, libero"
+      },
+      "description": {
+        "en": "Many Italian words are stressed on the third-last syllable, and the stress is not written. Learners often get these wrong: antìcipo, disponìbile, lìbero. Other words like this: tàvolo, càmera, mèdico.",
+        "ru": "Многие итальянские слова имеют ударение на третьем слоге от конца, и на письме оно не обозначается. Учащиеся часто ошибаются в таких словах: antìcipo, disponìbile, lìbero. Похожие слова: tàvolo, càmera, mèdico.",
+        "es": "Muchas palabras italianas llevan el acento en la antepenúltima sílaba, y ese acento no se escribe. Los estudiantes suelen equivocarse con estas: antìcipo, disponìbile, lìbero. Otras palabras así: tàvolo, càmera, mèdico."
+      },
+      "examples": [
+        {
+          "it": "Bisogna prenotare con anticipo.",
+          "en": "You need to book in advance.",
+          "ru": "Нужно бронировать заранее.",
+          "es": "Hay que reservar con antelación."
+        },
+        {
+          "it": "Avete un tavolo disponibile?",
+          "en": "Do you have a table available?",
+          "ru": "У вас есть свободный столик?",
+          "es": "¿Tienen una mesa disponible?"
+        },
+        {
+          "it": "Sì, c'è un tavolo libero.",
+          "en": "Yes, there's a free table.",
+          "ru": "Да, есть свободный столик.",
+          "es": "Sí, hay una mesa libre."
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-2-R07",
+      "category": {
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
+      },
+      "rule": {
+        "en": "Eating out in Italy",
+        "ru": "Как ходят в ресторан в Италии",
+        "es": "Comer fuera en Italia"
+      },
+      "description": {
+        "en": "Italians usually book elegant restaurants in advance, while a trattoria is often family-run, informal and generous with traditional food. The name of a place doesn't always tell you the price: an osteria is not necessarily cheaper than a ristorante, so check the menu displayed outside. A traditional meal has antipasto, primo, secondo and contorno, but you can also ask for a mezza porzione (half portion) of pasta.",
+        "ru": "В элегантные рестораны итальянцы обычно бронируют столик заранее, а траттория — это часто семейное, неформальное заведение с щедрыми порциями традиционной еды. Название не всегда говорит о ценах: остерия не обязательно дешевле ресторана, поэтому стоит посмотреть меню, вывешенное у входа. Традиционная трапеза включает antipasto (закуску), primo (первое), secondo (второе) и contorno (гарнир), но можно попросить и mezza porzione (полпорции) пасты.",
+        "es": "Los italianos suelen reservar con antelación en los restaurantes elegantes, mientras que una trattoria suele ser familiar, informal y generosa con la comida tradicional. El nombre del local no siempre indica el precio: una osteria no es necesariamente más barata que un ristorante, así que conviene mirar la carta expuesta fuera. Una comida tradicional tiene antipasto, primo, secondo y contorno, pero también se puede pedir una mezza porzione (media ración) de pasta."
+      },
+      "examples": [
+        {
+          "it": "In questa trattoria l'atmosfera è familiare.",
+          "en": "This trattoria has a homely atmosphere.",
+          "ru": "В этой траттории домашняя атмосфера.",
+          "es": "En esta trattoria el ambiente es familiar."
+        },
+        {
+          "it": "Prima di entrare guardiamo il menù fuori.",
+          "en": "Before going in we look at the menu outside.",
+          "ru": "Перед тем как войти, мы смотрим меню у входа.",
+          "es": "Antes de entrar miramos la carta de fuera."
+        },
+        {
+          "it": "Per me una mezza porzione di lasagne, per favore.",
+          "en": "A half portion of lasagne for me, please.",
+          "ru": "Мне полпорции лазаньи, пожалуйста.",
+          "es": "Para mí media ración de lasaña, por favor."
+        },
+        {
+          "it": "Prendiamo un antipasto, un primo e un secondo con contorno.",
+          "en": "We'll have a starter, a first course and a main course with a side dish.",
+          "ru": "Мы возьмём закуску, первое и второе с гарниром.",
+          "es": "Tomamos un entrante, un primero y un segundo con guarnición."
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-2-R08",
+      "category": {
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
+      },
+      "rule": {
+        "en": "The bill: coperto, servizio, mancia",
+        "ru": "Счёт: coperto, servizio, mancia",
+        "es": "La cuenta: coperto, servizio, mancia"
+      },
+      "description": {
+        "en": "An Italian bill (il conto) may include il coperto, a small charge per person for bread and table setting, and sometimes il servizio (service charge). La mancia (tip) is optional. By law restaurants must give you a ricevuta fiscale (official receipt), and customers should ask for it.",
+        "ru": "В итальянском счёте (il conto) может быть il coperto — небольшая плата с человека за хлеб и сервировку, а иногда и il servizio (плата за обслуживание). La mancia (чаевые) необязательны. По закону ресторан обязан выдать ricevuta fiscale (официальный чек), и клиенту стоит её попросить.",
+        "es": "Una cuenta italiana (il conto) puede incluir il coperto, un pequeño cargo por persona por el pan y el servicio de mesa, y a veces il servizio (cargo por servicio). La mancia (propina) es opcional. Por ley, los restaurantes deben entregar una ricevuta fiscale (recibo oficial), y los clientes deben pedirla."
+      },
+      "examples": [
+        {
+          "it": "Il conto, per favore.",
+          "en": "The bill, please.",
+          "ru": "Счёт, пожалуйста.",
+          "es": "La cuenta, por favor."
+        },
+        {
+          "it": "Il coperto costa due euro a persona.",
+          "en": "The cover charge is two euros per person.",
+          "ru": "Плата за сервировку — два евро с человека.",
+          "es": "El cubierto cuesta dos euros por persona."
+        },
+        {
+          "it": "Il servizio è compreso?",
+          "en": "Is service included?",
+          "ru": "Обслуживание включено?",
+          "es": "¿El servicio está incluido?"
+        },
+        {
+          "it": "Lasciamo la mancia al cameriere?",
+          "en": "Shall we leave a tip for the waiter?",
+          "ru": "Оставим официанту чаевые?",
+          "es": "¿Le dejamos propina al camarero?"
+        },
+        {
+          "it": "Scusi, mi può dare la ricevuta?",
+          "en": "Excuse me, can you give me the receipt?",
+          "ru": "Извините, можно чек?",
+          "es": "Perdone, ¿me puede dar el recibo?"
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "w_centro_benessere",
+      "term": "il centro benessere",
+      "en": "spa, wellness centre",
+      "ru": "спа-центр, оздоровительный центр",
+      "es": "spa, centro de bienestar",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "centro benessere",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "centri benessere",
+      "category": "travel_holidays",
+      "example": {
+        "it": "L'albergo ha un centro benessere.",
+        "en": "The hotel has a spa.",
+        "ru": "В отеле есть спа-центр.",
+        "es": "El hotel tiene un spa."
+      }
+    },
+    {
+      "id": "w_avventura",
+      "term": "l'avventura",
+      "en": "adventure",
+      "ru": "приключение",
+      "es": "aventura",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "avventura",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "avventure",
+      "category": "travel_holidays",
+      "example": {
+        "it": "Questo viaggio è una vera avventura.",
+        "en": "This trip is a real adventure.",
+        "ru": "Это путешествие — настоящее приключение.",
+        "es": "Este viaje es una verdadera aventura."
+      }
+    },
+    {
+      "id": "w_ristorante_elegante",
+      "term": "il ristorante elegante",
+      "en": "elegant restaurant",
+      "ru": "элегантный ресторан",
+      "es": "restaurante elegante",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "ristorante elegante",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "ristoranti eleganti",
+      "category": "restaurant",
+      "example": {
+        "it": "Per l'anniversario scegliamo un ristorante elegante.",
+        "en": "For our anniversary we choose an elegant restaurant.",
+        "ru": "На годовщину мы выбираем элегантный ресторан.",
+        "es": "Para el aniversario elegimos un restaurante elegante."
+      }
+    },
+    {
+      "id": "w_bisogna_expr",
+      "term": "bisogna",
+      "en": "it is necessary, one must",
+      "ru": "нужно, надо",
+      "es": "hay que, es necesario",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "bisogna",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Bisogna prenotare il tavolo in anticipo.",
+        "en": "You need to book the table in advance.",
+        "ru": "Столик нужно бронировать заранее.",
+        "es": "Hay que reservar la mesa con antelación."
+      },
+      "note": "Impersonal form of bisognare (= è necessario)."
+    },
+    {
+      "id": "w_spendere_poco",
+      "term": "spendere poco",
+      "en": "to spend little",
+      "ru": "мало тратить",
+      "es": "gastar poco",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "spendere poco",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "shopping_clothes",
+      "example": {
+        "it": "In questa trattoria si spende poco.",
+        "en": "In this trattoria you don't spend much.",
+        "ru": "В этой траттории тратишь немного.",
+        "es": "En esta trattoria se gasta poco."
+      }
+    },
+    {
+      "id": "w_spendere_molto",
+      "term": "spendere molto",
+      "en": "to spend a lot",
+      "ru": "много тратить",
+      "es": "gastar mucho",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "spendere molto",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Non voglio spendere molto per la cena.",
+        "en": "I don't want to spend a lot on dinner.",
+        "ru": "Я не хочу много тратить на ужин.",
+        "es": "No quiero gastar mucho en la cena."
+      }
+    },
+    {
+      "id": "w_ricco",
+      "term": "ricco",
+      "en": "rich, varied (of a menu)",
+      "ru": "богатый, разнообразный",
+      "es": "rico, variado",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "ricco",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Questo ristorante ha un menù molto ricco.",
+        "en": "This restaurant has a very varied menu.",
+        "ru": "В этом ресторане очень богатое меню.",
+        "es": "Este restaurante tiene un menú muy variado."
+      }
+    },
+    {
+      "id": "w_accogliente",
+      "term": "accogliente",
+      "en": "welcoming, cosy",
+      "ru": "уютный, гостеприимный",
+      "es": "acogedor",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "accogliente",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "La trattoria è piccola ma accogliente.",
+        "en": "The trattoria is small but cosy.",
+        "ru": "Траттория маленькая, но уютная.",
+        "es": "La trattoria es pequeña pero acogedora."
+      }
+    },
+    {
+      "id": "w_familiare",
+      "term": "familiare",
+      "en": "homely, family-style, familiar",
+      "ru": "домашний, семейный, знакомый",
+      "es": "familiar, casero",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "familiare",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "In questo locale c'è un'atmosfera familiare.",
+        "en": "This place has a homely atmosphere.",
+        "ru": "В этом заведении домашняя атмосфера.",
+        "es": "En este local hay un ambiente familiar."
+      }
+    },
+    {
+      "id": "w_menu",
+      "term": "il menù",
+      "en": "menu",
+      "ru": "меню",
+      "es": "menú, carta",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "menù",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "menù",
+      "category": "restaurant",
+      "example": {
+        "it": "Posso vedere il menù, per favore?",
+        "en": "Can I see the menu, please?",
+        "ru": "Можно посмотреть меню, пожалуйста?",
+        "es": "¿Puedo ver la carta, por favor?"
+      },
+      "note": "Also spelled menu."
+    },
+    {
+      "id": "w_cena_di_lavoro",
+      "term": "la cena di lavoro",
+      "en": "business dinner",
+      "ru": "деловой ужин",
+      "es": "cena de trabajo, cena de negocios",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "cena di lavoro",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "cene di lavoro",
+      "category": "restaurant",
+      "example": {
+        "it": "Stasera ho una cena di lavoro.",
+        "en": "Tonight I have a business dinner.",
+        "ru": "Сегодня вечером у меня деловой ужин.",
+        "es": "Esta noche tengo una cena de trabajo."
+      }
+    },
+    {
+      "id": "w_cenetta_romantica",
+      "term": "la cenetta romantica",
+      "en": "romantic dinner (for two)",
+      "ru": "романтический ужин",
+      "es": "cena romántica",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "cenetta romantica",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "cenette romantiche",
+      "category": "restaurant",
+      "example": {
+        "it": "Sabato organizzo una cenetta romantica.",
+        "en": "On Saturday I'm organising a romantic dinner.",
+        "ru": "В субботу я устраиваю романтический ужин.",
+        "es": "El sábado organizo una cena romántica."
+      }
+    },
+    {
+      "id": "w_disponibile",
+      "term": "disponibile",
+      "en": "available",
+      "ru": "свободный, доступный",
+      "es": "disponible",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "disponibile",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Avete un tavolo disponibile per stasera?",
+        "en": "Do you have a table available for tonight?",
+        "ru": "У вас есть свободный столик на сегодняшний вечер?",
+        "es": "¿Tienen una mesa disponible para esta noche?"
+      }
+    },
+    {
+      "id": "w_prenotato",
+      "term": "prenotato",
+      "en": "booked, reserved",
+      "ru": "забронированный",
+      "es": "reservado",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "prenotato",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "restaurant",
+      "example": {
+        "it": "Mi dispiace, questo tavolo è prenotato.",
+        "en": "I'm sorry, this table is reserved.",
+        "ru": "К сожалению, этот столик забронирован.",
+        "es": "Lo siento, esta mesa está reservada."
+      }
+    },
+    {
+      "id": "w_dentro_adve",
+      "term": "dentro",
+      "en": "inside",
+      "ru": "внутри",
+      "es": "dentro",
+      "type": {
+        "en": "adverb",
+        "ru": "наречие",
+        "es": "adverbio"
+      },
+      "lemma": "dentro",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "Preferite mangiare dentro o fuori?",
+        "en": "Do you prefer to eat inside or outside?",
+        "ru": "Вы хотите поесть внутри или на улице?",
+        "es": "¿Prefieren comer dentro o fuera?"
+      }
+    },
+    {
+      "id": "w_fuori",
+      "term": "fuori",
+      "en": "outside, out",
+      "ru": "снаружи, на улице",
+      "es": "fuera, afuera",
+      "type": {
+        "en": "adverb",
+        "ru": "наречие",
+        "es": "adverbio"
+      },
+      "lemma": "fuori",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "Oggi fa caldo, ceniamo fuori.",
+        "en": "It's hot today, let's have dinner outside.",
+        "ru": "Сегодня жарко, поужинаем на улице.",
+        "es": "Hoy hace calor, cenamos fuera."
+      }
+    },
+    {
+      "id": "w_anticipo",
+      "term": "l'anticipo",
+      "en": "advance (in anticipo = early, in advance)",
+      "ru": "аванс (in anticipo = заранее, раньше)",
+      "es": "anticipo (in anticipo = con antelación, temprano)",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "anticipo",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "anticipi",
+      "category": "time_calendar",
+      "example": {
+        "it": "Arrivo sempre in anticipo.",
+        "en": "I always arrive early.",
+        "ru": "Я всегда прихожу заранее.",
+        "es": "Siempre llego temprano."
+      },
+      "note": "Mostly used in the phrases in anticipo / con anticipo."
+    },
+    {
+      "id": "w_mangiare_fuori",
+      "term": "mangiare fuori",
+      "en": "to eat out",
+      "ru": "есть вне дома, ходить в ресторан",
+      "es": "comer fuera",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "mangiare fuori",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "restaurant",
+      "example": {
+        "it": "Il sabato sera mangiamo fuori.",
+        "en": "On Saturday evenings we eat out.",
+        "ru": "По субботам вечером мы едим в ресторане.",
+        "es": "Los sábados por la noche comemos fuera."
+      }
+    },
+    {
+      "id": "w_accomodarsi",
+      "term": "accomodarsi",
+      "en": "to take a seat, to make oneself comfortable",
+      "ru": "садиться, располагаться",
+      "es": "sentarse, ponerse cómodo",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "accomodarsi",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "restaurant",
+      "example": {
+        "it": "Prego, si accomodi qui.",
+        "en": "Please, take a seat here.",
+        "ru": "Пожалуйста, присаживайтесь сюда.",
+        "es": "Por favor, siéntese aquí."
+      },
+      "note": "Si accomodi / si accomodino = please sit down (formal)."
+    },
+    {
+      "id": "w_contorno",
+      "term": "il contorno",
+      "en": "side dish",
+      "ru": "гарнир",
+      "es": "guarnición, acompañamiento",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "contorno",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "contorni",
+      "category": "restaurant",
+      "example": {
+        "it": "Come contorno prendo le patate.",
+        "en": "As a side dish I'll have potatoes.",
+        "ru": "На гарнир я возьму картофель.",
+        "es": "De guarnición tomo patatas."
+      }
+    },
+    {
+      "id": "w_coperto_noun",
+      "term": "il coperto",
+      "en": "cover charge",
+      "ru": "плата за куверт (за обслуживание стола)",
+      "es": "cubierto (cargo por servicio de mesa)",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "coperto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "coperti",
+      "category": "restaurant",
+      "example": {
+        "it": "Il coperto costa due euro a persona.",
+        "en": "The cover charge is two euros per person.",
+        "ru": "Плата за куверт — два евро с человека.",
+        "es": "El cubierto cuesta dos euros por persona."
+      }
+    },
+    {
+      "id": "w_mancia",
+      "term": "la mancia",
+      "en": "tip",
+      "ru": "чаевые",
+      "es": "propina",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "mancia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "mance",
+      "category": "restaurant",
+      "example": {
+        "it": "Lasciamo una mancia al cameriere.",
+        "en": "Let's leave a tip for the waiter.",
+        "ru": "Оставим официанту чаевые.",
+        "es": "Dejemos una propina al camarero."
+      }
+    },
+    {
+      "id": "w_ricevuta_fiscale",
+      "term": "la ricevuta fiscale",
+      "en": "official receipt",
+      "ru": "фискальный чек, квитанция",
+      "es": "recibo, ticket fiscal",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "ricevuta fiscale",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "ricevute fiscali",
+      "category": "restaurant",
+      "example": {
+        "it": "Mi può dare la ricevuta fiscale?",
+        "en": "Can you give me the receipt?",
+        "ru": "Можно мне чек?",
+        "es": "¿Me puede dar el recibo?"
+      }
+    },
+    {
+      "id": "w_mezza_porzione",
+      "term": "la mezza porzione",
+      "en": "half portion",
+      "ru": "полпорции",
+      "es": "media ración",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "mezza porzione",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "mezze porzioni",
+      "category": "restaurant",
+      "example": {
+        "it": "Per il bambino una mezza porzione, per favore.",
+        "en": "A half portion for the child, please.",
+        "ru": "Для ребёнка полпорции, пожалуйста.",
+        "es": "Para el niño media ración, por favor."
+      }
+    },
+    {
+      "id": "w_pasto_completo",
+      "term": "il pasto completo",
+      "en": "full meal (several courses)",
+      "ru": "полноценный обед (из нескольких блюд)",
+      "es": "comida completa",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "pasto completo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "pasti completi",
+      "category": "restaurant",
+      "example": {
+        "it": "Oggi faccio un pasto completo, con primo e secondo.",
+        "en": "Today I'm having a full meal, with a first and main course.",
+        "ru": "Сегодня у меня полноценный обед: первое и второе.",
+        "es": "Hoy hago una comida completa, con primero y segundo."
+      }
+    }
+  ],
+  "classroom_instructions": [
+    {
+      "it": "Guarda le foto e rispondi alle domande.",
+      "en": "Look at the photos and answer the questions.",
+      "ru": "Посмотрите на фотографии и ответьте на вопросы.",
+      "es": "Mira las fotos y responde a las preguntas."
+    },
+    {
+      "it": "Ascolta e cerchia il locale.",
+      "en": "Listen and circle the place.",
+      "ru": "Послушайте и обведите заведение.",
+      "es": "Escucha y rodea el local."
+    },
+    {
+      "it": "Rispondi.",
+      "en": "Answer.",
+      "ru": "Ответьте.",
+      "es": "Responde."
+    },
+    {
+      "it": "Completa, ascolta e verifica.",
+      "en": "Complete, listen and check.",
+      "ru": "Дополните, послушайте и проверьте.",
+      "es": "Completa, escucha y comprueba."
+    },
+    {
+      "it": "Collega.",
+      "en": "Match.",
+      "ru": "Соедините.",
+      "es": "Relaciona."
+    },
+    {
+      "it": "Sottolinea.",
+      "en": "Underline.",
+      "ru": "Подчеркните.",
+      "es": "Subraya."
+    },
+    {
+      "it": "Completa.",
+      "en": "Complete.",
+      "ru": "Дополните.",
+      "es": "Completa."
+    },
+    {
+      "it": "Rimetti in ordine.",
+      "en": "Put back in order.",
+      "ru": "Восстановите порядок.",
+      "es": "Vuelve a ordenar."
+    },
+    {
+      "it": "Crea un dialogo con il lessico della lezione.",
+      "en": "Create a dialogue with the vocabulary of the lesson.",
+      "ru": "Составьте диалог, используя лексику урока.",
+      "es": "Crea un diálogo con el vocabulario de la lección."
+    },
+    {
+      "it": "Forma 9 coppie di contrari.",
+      "en": "Make 9 pairs of opposites.",
+      "ru": "Составьте 9 пар антонимов.",
+      "es": "Forma 9 parejas de contrarios."
+    },
+    {
+      "it": "Formula le domande.",
+      "en": "Write the questions.",
+      "ru": "Сформулируйте вопросы.",
+      "es": "Formula las preguntas."
+    },
+    {
+      "it": "Ascolta e completa.",
+      "en": "Listen and complete.",
+      "ru": "Послушайте и дополните.",
+      "es": "Escucha y completa."
+    },
+    {
+      "it": "Metti in ordine.",
+      "en": "Put in order.",
+      "ru": "Расставьте в правильном порядке.",
+      "es": "Ordena."
+    },
+    {
+      "it": "Leggi e rispondi.",
+      "en": "Read and answer.",
+      "ru": "Прочитайте и ответьте.",
+      "es": "Lee y responde."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "D-A1L9-2-01",
+      "title": "Una telefonata al ristorante",
+      "register": "formal",
+      "context": {
+        "en": "Mr Ferri calls a restaurant to book a table for his family on Saturday evening.",
+        "ru": "Синьор Ферри звонит в ресторан, чтобы забронировать столик для семьи на вечер субботы.",
+        "es": "El señor Ferri llama a un restaurante para reservar una mesa para su familia el sábado por la noche."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Cameriera",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Signor Ferri",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Ristorante \"Da Michele\", buonasera!",
+          "en": "\"Da Michele\" restaurant, good evening!",
+          "ru": "Ресторан «Да Микеле», добрый вечер!",
+          "es": "¡Restaurante «Da Michele», buenas noches!"
+        },
+        {
+          "speaker": "B",
+          "it": "Buonasera. Senta, vorrei prenotare un tavolo per sabato prossimo.",
+          "en": "Good evening. I'd like to book a table for next Saturday.",
+          "ru": "Добрый вечер. Послушайте, я хотел бы забронировать столик на следующую субботу.",
+          "es": "Buenas noches. Oiga, quería reservar una mesa para el sábado que viene."
+        },
+        {
+          "speaker": "A",
+          "it": "Certo. Per quante persone?",
+          "en": "Of course. For how many people?",
+          "ru": "Конечно. На сколько человек?",
+          "es": "Claro. ¿Para cuántas personas?"
+        },
+        {
+          "speaker": "B",
+          "it": "Per sei: due adulti, due nonni e due bambini.",
+          "en": "For six: two adults, two grandparents and two children.",
+          "ru": "На шестерых: двое взрослых, бабушка с дедушкой и двое детей.",
+          "es": "Para seis: dos adultos, dos abuelos y dos niños."
+        },
+        {
+          "speaker": "A",
+          "it": "E per che ora?",
+          "en": "And for what time?",
+          "ru": "А на какое время?",
+          "es": "¿Y para qué hora?"
+        },
+        {
+          "speaker": "B",
+          "it": "Per le otto e mezza. È possibile?",
+          "en": "For half past eight. Is it possible?",
+          "ru": "На половину девятого. Это возможно?",
+          "es": "Para las ocho y media. ¿Es posible?"
+        },
+        {
+          "speaker": "A",
+          "it": "Mi dispiace, alle otto e mezza è tutto prenotato. Le va bene alle nove?",
+          "en": "I'm sorry, at half past eight we're fully booked. Is nine all right for you?",
+          "ru": "К сожалению, на половину девятого всё занято. Вам подойдёт в девять?",
+          "es": "Lo siento, a las ocho y media está todo reservado. ¿Le va bien a las nueve?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, va bene. Avete un tavolo fuori, in giardino?",
+          "en": "Yes, that's fine. Do you have a table outside, in the garden?",
+          "ru": "Да, хорошо. У вас есть столик на улице, в саду?",
+          "es": "Sí, de acuerdo. ¿Tienen una mesa fuera, en el jardín?"
+        },
+        {
+          "speaker": "A",
+          "it": "No, fuori è tutto prenotato, solo dentro. Ma c'è un bel tavolo vicino alla finestra.",
+          "en": "No, outside is fully booked, only inside. But there's a nice table near the window.",
+          "ru": "Нет, на улице всё занято, только внутри. Но есть хороший столик у окна.",
+          "es": "No, fuera está todo reservado, solo dentro. Pero hay una mesa bonita junto a la ventana."
+        },
+        {
+          "speaker": "B",
+          "it": "Perfetto, va benissimo.",
+          "en": "Perfect, that's great.",
+          "ru": "Отлично, прекрасно.",
+          "es": "Perfecto, me va muy bien."
+        },
+        {
+          "speaker": "A",
+          "it": "A che nome?",
+          "en": "What name is it under?",
+          "ru": "На какое имя?",
+          "es": "¿A nombre de quién?"
+        },
+        {
+          "speaker": "B",
+          "it": "Ferri. Ah, scusi, siete aperti anche la domenica a pranzo?",
+          "en": "Ferri. Oh, excuse me, are you also open for Sunday lunch?",
+          "ru": "Ферри. Ах да, извините, вы работаете и в воскресенье в обед?",
+          "es": "Ferri. Ah, perdone, ¿abren también los domingos a mediodía?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, la domenica siamo aperti dalle dodici alle tre. Il lunedì invece siamo chiusi.",
+          "en": "Yes, on Sundays we're open from twelve to three. On Mondays, though, we're closed.",
+          "ru": "Да, по воскресеньям мы работаем с двенадцати до трёх. А по понедельникам закрыты.",
+          "es": "Sí, los domingos abrimos de doce a tres. Los lunes, en cambio, cerramos."
+        },
+        {
+          "speaker": "B",
+          "it": "Grazie mille. Arrivederci.",
+          "en": "Thank you very much. Goodbye.",
+          "ru": "Большое спасибо. До свидания.",
+          "es": "Muchas gracias. Adiós."
+        },
+        {
+          "speaker": "A",
+          "it": "Grazie a Lei. A sabato!",
+          "en": "Thank you. See you on Saturday!",
+          "ru": "Вам спасибо. До субботы!",
+          "es": "Gracias a usted. ¡Hasta el sábado!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Say you'd like to book a table for next Saturday",
+            "ru": "Скажите, что хотите забронировать столик на следующую субботу",
+            "es": "Di que quieres reservar una mesa para el sábado que viene"
+          },
+          "expected_it": "Vorrei prenotare un tavolo per sabato prossimo.",
+          "accepted_it": [
+            "Vorrei prenotare un tavolo per sabato prossimo.",
+            "Vorrei prenotare un tavolo per sabato.",
+            "Buonasera, vorrei prenotare un tavolo per sabato prossimo."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask if they have a table outside",
+            "ru": "Спросите, есть ли столик на улице",
+            "es": "Pregunta si tienen una mesa fuera"
+          },
+          "expected_it": "Avete un tavolo fuori?",
+          "accepted_it": [
+            "Avete un tavolo fuori?",
+            "È possibile avere un tavolo fuori?",
+            "C'è un tavolo fuori?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask (to the restaurant) if they are open at lunchtime on Sundays",
+            "ru": "Спросите, работает ли ресторан в воскресенье в обед",
+            "es": "Pregunta si abren los domingos a mediodía"
+          },
+          "expected_it": "Siete aperti la domenica a pranzo?",
+          "accepted_it": [
+            "Siete aperti la domenica a pranzo?",
+            "Siete aperti anche la domenica a pranzo?",
+            "La domenica siete aperti a pranzo?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "As the waitress, ask what name the booking is under",
+            "ru": "В роли официантки спросите, на какое имя бронь",
+            "es": "Como camarera, pregunta a nombre de quién es la reserva"
+          },
+          "expected_it": "A che nome?",
+          "accepted_it": [
+            "A che nome?",
+            "A che nome è la prenotazione?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L9-2-02",
+      "title": "Dove festeggiamo?",
+      "register": "informal",
+      "context": {
+        "en": "Gianni and Alice are organising a surprise birthday dinner for their friend Carla.",
+        "ru": "Джанни и Алиса устраивают для подруги Карлы ужин-сюрприз на день рождения.",
+        "es": "Gianni y Alice organizan una cena sorpresa para el cumpleaños de su amiga Carla."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Gianni",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Alice",
+          "gender": "female"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Alice, dove festeggiamo il compleanno di Carla?",
+          "en": "Alice, where shall we celebrate Carla's birthday?",
+          "ru": "Алиса, где отметим день рождения Карлы?",
+          "es": "Alice, ¿dónde celebramos el cumpleaños de Carla?"
+        },
+        {
+          "speaker": "B",
+          "it": "Siamo in quindici... Secondo me, una pizzeria è perfetta: è informale e spendiamo poco.",
+          "en": "There are fifteen of us... In my opinion, a pizzeria is perfect: it's informal and we spend little.",
+          "ru": "Нас пятнадцать человек... По-моему, пиццерия — идеальный вариант: неформально, и мы потратим немного.",
+          "es": "Somos quince... En mi opinión, una pizzería es perfecta: es informal y gastamos poco."
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, ma Carla ama la cucina tradizionale. Che ne dici di una trattoria?",
+          "en": "Yes, but Carla loves traditional food. What about a trattoria?",
+          "ru": "Да, но Карла любит традиционную кухню. Как насчёт траттории?",
+          "es": "Sí, pero a Carla le encanta la cocina tradicional. ¿Qué te parece una trattoria?"
+        },
+        {
+          "speaker": "B",
+          "it": "Buona idea! Conosco la trattoria \"Al Vecchio Forno\": è accogliente e il menù è ricco.",
+          "en": "Good idea! I know the \"Al Vecchio Forno\" trattoria: it's welcoming and there's lots of choice on the menu.",
+          "ru": "Хорошая идея! Я знаю тратторию «Аль Веккьо Форно»: она уютная, и меню богатое.",
+          "es": "¡Buena idea! Conozco la trattoria «Al Vecchio Forno»: es acogedora y el menú es muy variado."
+        },
+        {
+          "speaker": "A",
+          "it": "È cara?",
+          "en": "Is it expensive?",
+          "ru": "Там дорого?",
+          "es": "¿Es cara?"
+        },
+        {
+          "speaker": "B",
+          "it": "No, la gente va lì proprio perché è economica e la qualità è buona.",
+          "en": "No, people go there precisely because it's cheap and the quality is good.",
+          "ru": "Нет, люди ходят туда именно потому, что там недорого и качество хорошее.",
+          "es": "No, la gente va precisamente porque es barata y la calidad es buena."
+        },
+        {
+          "speaker": "A",
+          "it": "Bisogna prenotare con molto anticipo?",
+          "en": "Do we need to book well in advance?",
+          "ru": "Нужно бронировать сильно заранее?",
+          "es": "¿Hay que reservar con mucha antelación?"
+        },
+        {
+          "speaker": "B",
+          "it": "Per quindici persone sì, almeno una settimana prima.",
+          "en": "For fifteen people, yes, at least a week before.",
+          "ru": "На пятнадцать человек — да, минимум за неделю.",
+          "es": "Para quince personas, sí, al menos una semana antes."
+        },
+        {
+          "speaker": "A",
+          "it": "Il compleanno di Carla è venerdì 12. Il venerdì sono aperti?",
+          "en": "Carla's birthday is on Friday the 12th. Are they open on Fridays?",
+          "ru": "День рождения Карлы в пятницу, двенадцатого. По пятницам они работают?",
+          "es": "El cumpleaños de Carla es el viernes 12. ¿Abren los viernes?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, sono chiusi solo il lunedì.",
+          "en": "Yes, they're only closed on Mondays.",
+          "ru": "Да, у них выходной только по понедельникам.",
+          "es": "Sí, solo cierran los lunes."
+        },
+        {
+          "speaker": "A",
+          "it": "Allora telefono domani e prenoto un tavolo per venerdì.",
+          "en": "Then I'll call tomorrow and book a table for Friday.",
+          "ru": "Тогда я завтра позвоню и забронирую столик на пятницу.",
+          "es": "Entonces llamo mañana y reservo una mesa para el viernes."
+        },
+        {
+          "speaker": "B",
+          "it": "Perfetto! Puoi chiedere un tavolo fuori, se è possibile?",
+          "en": "Perfect! Can you ask for a table outside, if possible?",
+          "ru": "Отлично! Можешь попросить столик на улице, если получится?",
+          "es": "¡Perfecto! ¿Puedes pedir una mesa fuera, si es posible?"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask where you are going to celebrate Carla's birthday",
+            "ru": "Спросите, где вы будете отмечать день рождения Карлы",
+            "es": "Pregunta dónde vais a celebrar el cumpleaños de Carla"
+          },
+          "expected_it": "Dove festeggiamo il compleanno di Carla?",
+          "accepted_it": [
+            "Dove festeggiamo il compleanno di Carla?",
+            "Dove festeggiamo il compleanno di Carla, Alice?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask if you need to book well in advance",
+            "ru": "Спросите, нужно ли бронировать сильно заранее",
+            "es": "Pregunta si hay que reservar con mucha antelación"
+          },
+          "expected_it": "Bisogna prenotare con molto anticipo?",
+          "accepted_it": [
+            "Bisogna prenotare con molto anticipo?",
+            "Bisogna prenotare con anticipo?",
+            "È necessario prenotare con molto anticipo?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that the restaurant is closed only on Mondays",
+            "ru": "Скажите, что ресторан закрыт только по понедельникам",
+            "es": "Di que el restaurante solo cierra los lunes"
+          },
+          "expected_it": "Sono chiusi solo il lunedì.",
+          "accepted_it": [
+            "Sono chiusi solo il lunedì.",
+            "Il ristorante è chiuso solo il lunedì.",
+            "Sono chiusi soltanto il lunedì."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L9-2-03",
+      "title": "Ho un tavolo prenotato",
+      "register": "formal",
+      "context": {
+        "en": "Mrs Conti arrives at a restaurant with her friends. She has booked a table.",
+        "ru": "Синьора Конти приходит в ресторан с друзьями. Она забронировала столик.",
+        "es": "La señora Conti llega a un restaurante con sus amigos. Ha reservado una mesa."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Signora Conti",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Cameriere",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Buonasera, ho un tavolo prenotato.",
+          "en": "Good evening, I have a table booked.",
+          "ru": "Добрый вечер, у меня забронирован столик.",
+          "es": "Buenas noches, tengo una mesa reservada."
+        },
+        {
+          "speaker": "B",
+          "it": "Buonasera. A che nome?",
+          "en": "Good evening. What name is it under?",
+          "ru": "Добрый вечер. На какое имя?",
+          "es": "Buenas noches. ¿A nombre de quién?"
+        },
+        {
+          "speaker": "A",
+          "it": "Conti, per quattro persone.",
+          "en": "Conti, for four people.",
+          "ru": "Конти, на четыре человека.",
+          "es": "Conti, para cuatro personas."
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, ecco: Conti, quattro persone, alle otto. Il tavolo è in veranda.",
+          "en": "Yes, here it is: Conti, four people, at eight. The table is on the veranda.",
+          "ru": "Да, вот: Конти, четыре человека, в восемь. Столик на веранде.",
+          "es": "Sí, aquí está: Conti, cuatro personas, a las ocho. La mesa está en la terraza."
+        },
+        {
+          "speaker": "A",
+          "it": "Ah, è possibile avere un tavolo dentro? Stasera fuori è un po' freddo.",
+          "en": "Oh, is it possible to have a table inside? It's a bit cold outside tonight.",
+          "ru": "Ой, а можно столик внутри? Сегодня на улице прохладно.",
+          "es": "Ah, ¿es posible tener una mesa dentro? Esta noche fuera hace un poco de frío."
+        },
+        {
+          "speaker": "B",
+          "it": "Certo, c'è un tavolo libero vicino alla finestra. Prego, si accomodino.",
+          "en": "Of course, there's a free table near the window. Please, take a seat.",
+          "ru": "Конечно, есть свободный столик у окна. Прошу, присаживайтесь.",
+          "es": "Claro, hay una mesa libre junto a la ventana. Por favor, siéntense."
+        },
+        {
+          "speaker": "A",
+          "it": "Grazie. Scusi, il coperto quanto costa?",
+          "en": "Thank you. Excuse me, how much is the cover charge?",
+          "ru": "Спасибо. Извините, сколько стоит плата за сервировку?",
+          "es": "Gracias. Perdone, ¿cuánto cuesta el cubierto?"
+        },
+        {
+          "speaker": "B",
+          "it": "Due euro a persona. Il servizio invece è compreso.",
+          "en": "Two euros per person. Service, on the other hand, is included.",
+          "ru": "Два евро с человека. А обслуживание включено.",
+          "es": "Dos euros por persona. El servicio, en cambio, está incluido."
+        },
+        {
+          "speaker": "A",
+          "it": "Va bene. E per la mia amica è possibile una mezza porzione di pasta?",
+          "en": "All right. And for my friend, is a half portion of pasta possible?",
+          "ru": "Хорошо. А моей подруге можно полпорции пасты?",
+          "es": "De acuerdo. ¿Y para mi amiga es posible media ración de pasta?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, nessun problema. Ecco il menù!",
+          "en": "Yes, no problem. Here's the menu!",
+          "ru": "Да, без проблем. Вот меню!",
+          "es": "Sí, ningún problema. ¡Aquí tienen la carta!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Say that you have a table booked",
+            "ru": "Скажите, что у вас забронирован столик",
+            "es": "Di que tienes una mesa reservada"
+          },
+          "expected_it": "Ho un tavolo prenotato.",
+          "accepted_it": [
+            "Ho un tavolo prenotato.",
+            "Buonasera, ho un tavolo prenotato."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask if it's possible to have a table inside",
+            "ru": "Спросите, можно ли столик внутри",
+            "es": "Pregunta si es posible tener una mesa dentro"
+          },
+          "expected_it": "È possibile avere un tavolo dentro?",
+          "accepted_it": [
+            "È possibile avere un tavolo dentro?",
+            "Avete un tavolo dentro?",
+            "C'è un tavolo dentro?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask how much the cover charge is",
+            "ru": "Спросите, сколько стоит плата за сервировку",
+            "es": "Pregunta cuánto cuesta el cubierto"
+          },
+          "expected_it": "Quanto costa il coperto?",
+          "accepted_it": [
+            "Quanto costa il coperto?",
+            "Il coperto quanto costa?",
+            "Scusi, quanto costa il coperto?"
+          ]
+        }
+      ]
+    }
+  ],
+  "verb_tables": [
+    {
+      "infinitive": "prenotare",
+      "translation": {
+        "en": "to book, to reserve",
+        "ru": "бронировать, заказывать",
+        "es": "reservar"
+      },
+      "forms": {
+        "io": "prenoto",
+        "tu": "prenoti",
+        "lui/lei/Lei": "prenota",
+        "noi": "prenotiamo",
+        "voi": "prenotate",
+        "loro": "prenotano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "spendere",
+      "translation": {
+        "en": "to spend",
+        "ru": "тратить",
+        "es": "gastar"
+      },
+      "forms": {
+        "io": "spendo",
+        "tu": "spendi",
+        "lui/lei/Lei": "spende",
+        "noi": "spendiamo",
+        "voi": "spendete",
+        "loro": "spendono"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "festeggiare",
+      "translation": {
+        "en": "to celebrate",
+        "ru": "праздновать",
+        "es": "celebrar, festejar"
+      },
+      "forms": {
+        "io": "festeggio",
+        "tu": "festeggi",
+        "lui/lei/Lei": "festeggia",
+        "noi": "festeggiamo",
+        "voi": "festeggiate",
+        "loro": "festeggiano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "accomodarsi",
+      "translation": {
+        "en": "to make oneself comfortable, to take a seat",
+        "ru": "располагаться, садиться",
+        "es": "acomodarse, ponerse cómodo"
+      },
+      "forms": {
+        "io": "mi accomodo",
+        "tu": "ti accomodi",
+        "lui/lei/Lei": "si accomoda",
+        "noi": "ci accomodiamo",
+        "voi": "vi accomodate",
+        "loro": "si accomodano"
+      },
+      "reflexive": true,
+      "irregular": false,
+      "note": "Common polite form: \"Si accomodi!\" (Please, have a seat / come in)."
+    }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L9-2-P01",
+      "it": "Buongiorno, senta, vorrei prenotare un tavolo.",
+      "en": "Good morning, I'd like to book a table.",
+      "ru": "Добрый день, послушайте, я хотел бы забронировать столик.",
+      "es": "Buenos días, oiga, quería reservar una mesa.",
+      "function": {
+        "en": "opening a phone call to book",
+        "ru": "начать телефонный разговор о брони",
+        "es": "empezar una llamada para reservar"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L9-2-P02",
+      "it": "Vorrei prenotare un tavolo per quattro persone.",
+      "en": "I'd like to book a table for four people.",
+      "ru": "Я хотел бы забронировать столик на четыре человека.",
+      "es": "Quería reservar una mesa para cuatro personas.",
+      "function": {
+        "en": "booking a table for a number of people",
+        "ru": "забронировать столик на определённое число людей",
+        "es": "reservar una mesa para varias personas"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-2-P03",
+      "it": "Vorrei prenotare un tavolo per venerdì prossimo.",
+      "en": "I'd like to book a table for next Friday.",
+      "ru": "Я хотел бы забронировать столик на следующую пятницу.",
+      "es": "Quería reservar una mesa para el viernes que viene.",
+      "function": {
+        "en": "booking a table for a day",
+        "ru": "забронировать столик на определённый день",
+        "es": "reservar una mesa para un día"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-2-P04",
+      "it": "Avete posto?",
+      "en": "Do you have room?",
+      "ru": "У вас есть места?",
+      "es": "¿Tienen sitio?",
+      "function": {
+        "en": "asking if there is room",
+        "ru": "спросить, есть ли места",
+        "es": "preguntar si hay sitio"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-2-P05",
+      "it": "Avete un tavolo libero?",
+      "en": "Do you have a free table?",
+      "ru": "У вас есть свободный столик?",
+      "es": "¿Tienen una mesa libre?",
+      "function": {
+        "en": "asking for an available table",
+        "ru": "спросить о свободном столике",
+        "es": "pedir una mesa disponible"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-2-P06",
+      "it": "È possibile avere un tavolo fuori?",
+      "en": "Is it possible to have a table outside?",
+      "ru": "Можно столик на улице?",
+      "es": "¿Es posible tener una mesa fuera?",
+      "function": {
+        "en": "asking for an outside table",
+        "ru": "попросить столик на улице",
+        "es": "pedir una mesa fuera"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-2-P07",
+      "it": "Siete aperti anche a pranzo?",
+      "en": "Are you open at lunchtime too?",
+      "ru": "Вы работаете и в обед?",
+      "es": "¿Abren también a mediodía?",
+      "function": {
+        "en": "asking about opening hours",
+        "ru": "спросить о часах работы",
+        "es": "preguntar por el horario"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-2-P08",
+      "it": "Per quando?",
+      "en": "For when?",
+      "ru": "На какой день?",
+      "es": "¿Para cuándo?",
+      "function": {
+        "en": "staff asking for the date",
+        "ru": "сотрудник спрашивает дату",
+        "es": "el personal pregunta la fecha"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-2-P09",
+      "it": "Per quante persone?",
+      "en": "For how many people?",
+      "ru": "На сколько человек?",
+      "es": "¿Para cuántas personas?",
+      "function": {
+        "en": "staff asking for the number of people",
+        "ru": "сотрудник спрашивает число людей",
+        "es": "el personal pregunta el número de personas"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-2-P10",
+      "it": "Per che ora?",
+      "en": "For what time?",
+      "ru": "На какое время?",
+      "es": "¿Para qué hora?",
+      "function": {
+        "en": "staff asking for the time",
+        "ru": "сотрудник спрашивает время",
+        "es": "el personal pregunta la hora"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-2-P11",
+      "it": "A che nome?",
+      "en": "What name is it under?",
+      "ru": "На какое имя?",
+      "es": "¿A nombre de quién?",
+      "function": {
+        "en": "staff asking for the name",
+        "ru": "сотрудник спрашивает имя",
+        "es": "el personal pregunta el nombre"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-2-P12",
+      "it": "Mi dispiace, il martedì siamo chiusi.",
+      "en": "I'm sorry, we're closed on Tuesdays.",
+      "ru": "К сожалению, по вторникам мы закрыты.",
+      "es": "Lo siento, los martes cerramos.",
+      "function": {
+        "en": "refusing a booking: closed that day",
+        "ru": "отказать: в этот день закрыто",
+        "es": "rechazar una reserva: ese día cierran"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-2-P13",
+      "it": "Fuori è tutto prenotato, solo dentro.",
+      "en": "Outside is fully booked, only inside.",
+      "ru": "На улице всё занято, есть только внутри.",
+      "es": "Fuera está todo reservado, solo dentro.",
+      "function": {
+        "en": "saying only indoor tables are available",
+        "ru": "сказать, что есть места только внутри",
+        "es": "decir que solo hay mesas dentro"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-2-P14",
+      "it": "Sì, c'è posto. Preferisce un tavolo dentro o fuori?",
+      "en": "Yes, there's room. Would you prefer a table inside or outside?",
+      "ru": "Да, места есть. Вы предпочитаете столик внутри или на улице?",
+      "es": "Sí, hay sitio. ¿Prefiere una mesa dentro o fuera?",
+      "function": {
+        "en": "staff confirming and offering seating",
+        "ru": "сотрудник подтверждает и предлагает место",
+        "es": "el personal confirma y ofrece mesa"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L9-2-P15",
+      "it": "Bisogna prenotare con molto anticipo?",
+      "en": "Do you need to book well in advance?",
+      "ru": "Нужно бронировать сильно заранее?",
+      "es": "¿Hay que reservar con mucha antelación?",
+      "function": {
+        "en": "asking if one needs to book far ahead",
+        "ru": "спросить, нужно ли бронировать заранее",
+        "es": "preguntar si hay que reservar con antelación"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-2-P16",
+      "it": "Buonasera, ho un tavolo prenotato.",
+      "en": "Good evening, I have a table booked.",
+      "ru": "Добрый вечер, у меня забронирован столик.",
+      "es": "Buenas noches, tengo una mesa reservada.",
+      "function": {
+        "en": "arriving at a restaurant with a booking",
+        "ru": "прийти в ресторан по брони",
+        "es": "llegar al restaurante con reserva"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-2-P17",
+      "it": "Prego, si accomodino.",
+      "en": "Please, take a seat.",
+      "ru": "Прошу, присаживайтесь.",
+      "es": "Por favor, siéntense.",
+      "function": {
+        "en": "waiter inviting customers to sit (formal plural)",
+        "ru": "официант приглашает гостей сесть (вежливо, мн. ч.)",
+        "es": "el camarero invita a sentarse a los clientes (formal plural)"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L9-2-P18",
+      "it": "Grazie a Lei. Arrivederci.",
+      "en": "Thank you. Goodbye.",
+      "ru": "Вам спасибо. До свидания.",
+      "es": "Gracias a usted. Adiós.",
+      "function": {
+        "en": "closing a formal call",
+        "ru": "закончить официальный разговор",
+        "es": "terminar una llamada formal"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L9-2-P19",
+      "it": "Dove ti piace andare a mangiare la domenica a pranzo?",
+      "en": "Where do you like to go for Sunday lunch?",
+      "ru": "Куда ты любишь ходить обедать по воскресеньям?",
+      "es": "¿Adónde te gusta ir a comer los domingos a mediodía?",
+      "function": {
+        "en": "asking where someone likes to eat",
+        "ru": "спросить, где человек любит есть",
+        "es": "preguntar dónde le gusta comer a alguien"
+      },
+      "register": "informal"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L9-2-01",
+      "type": "match",
+      "instruction": {
+        "it": "Collega la domanda alla risposta.",
+        "en": "Match the question to the answer.",
+        "ru": "Соедините вопрос с ответом.",
+        "es": "Relaciona la pregunta con la respuesta."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "left": "Per quando?",
+          "right": "Per sabato sera."
+        },
+        {
+          "left": "Per quante persone?",
+          "right": "Per tre persone."
+        },
+        {
+          "left": "Per che ora?",
+          "right": "Per le nove."
+        },
+        {
+          "left": "A che nome?",
+          "right": "Rossi."
+        },
+        {
+          "left": "Siete aperti a pranzo?",
+          "right": "No, solo dalle sette a mezzanotte."
+        },
+        {
+          "left": "Avete un tavolo fuori?",
+          "right": "Mi dispiace, fuori è tutto prenotato."
+        },
+        {
+          "left": "Bisogna prenotare con anticipo?",
+          "right": "Sì, una settimana prima."
+        }
+      ]
+    },
+    {
+      "id": "E-A1L9-2-02",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Scegli la preposizione giusta.",
+        "en": "Choose the right preposition.",
+        "ru": "Выберите правильный предлог.",
+        "es": "Elige la preposición correcta."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Vorrei prenotare un tavolo ___ venerdì prossimo.",
+          "options": [
+            "per",
+            "a",
+            "in"
+          ],
+          "answer_it": "per"
+        },
+        {
+          "prompt_it": "Siete aperti anche ___ pranzo?",
+          "options": [
+            "a",
+            "per",
+            "in"
+          ],
+          "answer_it": "a"
+        },
+        {
+          "prompt_it": "Siamo aperti dalle sette ___ mezzanotte.",
+          "options": [
+            "a",
+            "alla",
+            "per"
+          ],
+          "answer_it": "a"
+        },
+        {
+          "prompt_it": "___ che nome è la prenotazione?",
+          "options": [
+            "A",
+            "Per",
+            "Di"
+          ],
+          "answer_it": "A"
+        },
+        {
+          "prompt_it": "Vorrei un tavolo vicino ___ finestra.",
+          "options": [
+            "alla",
+            "della",
+            "nella"
+          ],
+          "answer_it": "alla"
+        },
+        {
+          "prompt_it": "Il ristorante è ___ Piazza Garibaldi.",
+          "options": [
+            "in",
+            "a",
+            "su"
+          ],
+          "answer_it": "in"
+        },
+        {
+          "prompt_it": "Un tavolo ___ quattro persone, per favore.",
+          "options": [
+            "per",
+            "di",
+            "a"
+          ],
+          "answer_it": "per"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L9-2-03",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Con o senza articolo? Completa con il giorno.",
+        "en": "With or without the article? Complete with the day.",
+        "ru": "С артиклем или без? Дополните днём недели.",
+        "es": "¿Con o sin artículo? Completa con el día."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "(ogni martedì) Mi dispiace, ___ siamo chiusi.",
+          "answer_it": "il martedì",
+          "accepted_it": [
+            "il martedì"
+          ]
+        },
+        {
+          "prompt_it": "(questo venerdì) Vorrei prenotare un tavolo per ___.",
+          "answer_it": "venerdì",
+          "accepted_it": [
+            "venerdì"
+          ]
+        },
+        {
+          "prompt_it": "(ogni domenica) ___ pranziamo dai nonni.",
+          "answer_it": "La domenica",
+          "accepted_it": [
+            "La domenica",
+            "la domenica"
+          ]
+        },
+        {
+          "prompt_it": "(questo sabato) ___ festeggiamo il compleanno di Luca in pizzeria.",
+          "answer_it": "Sabato",
+          "accepted_it": [
+            "Sabato",
+            "sabato"
+          ]
+        },
+        {
+          "prompt_it": "(ogni lunedì) Il ristorante è chiuso ___.",
+          "answer_it": "il lunedì",
+          "accepted_it": [
+            "il lunedì"
+          ]
+        },
+        {
+          "prompt_it": "(questo giovedì) È possibile prenotare per ___ sera?",
+          "answer_it": "giovedì",
+          "accepted_it": [
+            "giovedì"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L9-2-04",
+      "type": "reorder",
+      "instruction": {
+        "it": "Metti in ordine le parole.",
+        "en": "Put the words in order.",
+        "ru": "Расставьте слова в правильном порядке.",
+        "es": "Ordena las palabras."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "words": [
+            "vorrei",
+            "un",
+            "tavolo",
+            "prenotare"
+          ],
+          "answer_it": "Vorrei prenotare un tavolo."
+        },
+        {
+          "words": [
+            "per",
+            "persone",
+            "quante",
+            "?"
+          ],
+          "answer_it": "Per quante persone?"
+        },
+        {
+          "words": [
+            "avere",
+            "è",
+            "un",
+            "tavolo",
+            "possibile",
+            "fuori",
+            "?"
+          ],
+          "answer_it": "È possibile avere un tavolo fuori?"
+        },
+        {
+          "words": [
+            "anche",
+            "aperti",
+            "siete",
+            "a",
+            "pranzo",
+            "?"
+          ],
+          "answer_it": "Siete aperti anche a pranzo?"
+        },
+        {
+          "words": [
+            "il",
+            "chiusi",
+            "siamo",
+            "martedì"
+          ],
+          "answer_it": "Il martedì siamo chiusi."
+        },
+        {
+          "words": [
+            "un",
+            "ho",
+            "prenotato",
+            "tavolo"
+          ],
+          "answer_it": "Ho un tavolo prenotato."
+        }
+      ]
+    },
+    {
+      "id": "E-A1L9-2-05",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traduci in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведите на итальянский.",
+        "es": "Traduce al italiano."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt": {
+            "en": "I'd like to book a table for two people for Friday.",
+            "ru": "Я хотел бы забронировать столик на двоих на пятницу.",
+            "es": "Quería reservar una mesa para dos personas para el viernes."
+          },
+          "answer_it": "Vorrei prenotare un tavolo per due persone per venerdì.",
+          "accepted_it": [
+            "Vorrei prenotare un tavolo per due persone per venerdì.",
+            "Vorrei prenotare un tavolo per venerdì per due persone.",
+            "Vorrei prenotare un tavolo per due per venerdì."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Do you have a free table?",
+            "ru": "У вас есть свободный столик?",
+            "es": "¿Tienen una mesa libre?"
+          },
+          "answer_it": "Avete un tavolo libero?",
+          "accepted_it": [
+            "Avete un tavolo libero?",
+            "Avete un tavolo disponibile?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I'm sorry, we're closed on Mondays.",
+            "ru": "К сожалению, по понедельникам мы закрыты.",
+            "es": "Lo siento, los lunes cerramos."
+          },
+          "answer_it": "Mi dispiace, il lunedì siamo chiusi.",
+          "accepted_it": [
+            "Mi dispiace, il lunedì siamo chiusi.",
+            "Mi dispiace, siamo chiusi il lunedì."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Do you need to book in advance?",
+            "ru": "Нужно бронировать заранее?",
+            "es": "¿Hay que reservar con antelación?"
+          },
+          "answer_it": "Bisogna prenotare con anticipo?",
+          "accepted_it": [
+            "Bisogna prenotare con anticipo?",
+            "Bisogna prenotare prima?",
+            "È necessario prenotare con anticipo?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where do people go if they want to spend little?",
+            "ru": "Куда ходят люди, если хотят потратить немного?",
+            "es": "¿Adónde va la gente si quiere gastar poco?"
+          },
+          "answer_it": "Dove va la gente se vuole spendere poco?",
+          "accepted_it": [
+            "Dove va la gente se vuole spendere poco?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Good evening, I have a table booked.",
+            "ru": "Добрый вечер, у меня забронирован столик.",
+            "es": "Buenas noches, tengo una mesa reservada."
+          },
+          "answer_it": "Buonasera, ho un tavolo prenotato.",
+          "accepted_it": [
+            "Buonasera, ho un tavolo prenotato."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L9-2-06",
+      "type": "answer_question",
+      "instruction": {
+        "it": "Dove vai? Rispondi con frasi complete.",
+        "en": "Where do you go? Answer in full sentences.",
+        "ru": "Куда вы ходите? Ответьте полными предложениями.",
+        "es": "¿Adónde vas? Responde con frases completas."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "Dove vai per fare uno spuntino?",
+          "answer_it": "Per fare uno spuntino vado al bar.",
+          "accepted_it": [
+            "Per fare uno spuntino vado al bar.",
+            "Vado al bar.",
+            "Vado in pasticceria."
+          ]
+        },
+        {
+          "prompt_it": "Dove festeggi il tuo compleanno?",
+          "answer_it": "Festeggio il mio compleanno in pizzeria con gli amici.",
+          "accepted_it": [
+            "Festeggio il mio compleanno in pizzeria con gli amici.",
+            "In pizzeria.",
+            "A casa con la mia famiglia."
+          ]
+        },
+        {
+          "prompt_it": "Dove vai a pranzo nella pausa di lavoro?",
+          "answer_it": "Nella pausa pranzo vado alla mensa.",
+          "accepted_it": [
+            "Nella pausa pranzo vado alla mensa.",
+            "Vado alla tavola calda.",
+            "Mangio un panino al bar."
+          ]
+        },
+        {
+          "prompt_it": "Dove vai per una cenetta romantica?",
+          "answer_it": "Per una cenetta romantica vado in un ristorante elegante.",
+          "accepted_it": [
+            "Per una cenetta romantica vado in un ristorante elegante.",
+            "In un ristorante tranquillo.",
+            "In una trattoria in campagna."
+          ]
+        },
+        {
+          "prompt_it": "Dove ti piace andare a mangiare la domenica a pranzo?",
+          "answer_it": "La domenica a pranzo mi piace andare in trattoria.",
+          "accepted_it": [
+            "La domenica a pranzo mi piace andare in trattoria.",
+            "Mi piace mangiare dai miei genitori.",
+            "Vado in un agriturismo."
+          ]
+        },
+        {
+          "prompt_it": "Nel tuo Paese bisogna prenotare con molto anticipo?",
+          "answer_it": "Dipende: per i ristoranti eleganti bisogna prenotare una settimana prima.",
+          "accepted_it": [
+            "Dipende: per i ristoranti eleganti bisogna prenotare una settimana prima.",
+            "No, non bisogna prenotare.",
+            "Sì, il sabato bisogna prenotare."
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L9-2-01",
+      "title": {
+        "it": "Vorrei prenotare un tavolo",
+        "en": "I'd like to book a table",
+        "ru": "Я хотел бы забронировать столик",
+        "es": "Quería reservar una mesa"
+      },
+      "register": "formal",
+      "setting": {
+        "en": "A phone call to the restaurant \"Il Goloso\" in Verona on Wednesday afternoon. The learner wants a table for a family dinner, but the restaurant has some limits.",
+        "ru": "Телефонный звонок в ресторан «Иль Голозо» в Вероне в среду днём. Учащийся хочет забронировать столик для семейного ужина, но у ресторана есть ограничения.",
+        "es": "Una llamada al restaurante «Il Goloso» de Verona un miércoles por la tarde. El estudiante quiere una mesa para una cena familiar, pero el restaurante tiene algunas limitaciones."
+      },
+      "ai_role": {
+        "name": "Rosa",
+        "gender": "female",
+        "description": {
+          "en": "A polite restaurant employee who uses Lei, asks the usual booking questions and says the restaurant is closed on Mondays and the terrace is full at eight.",
+          "ru": "Вежливая сотрудница ресторана, которая обращается на Lei, задаёт обычные вопросы о брони и сообщает, что по понедельникам ресторан закрыт, а на террасе в восемь всё занято.",
+          "es": "Una empleada educada del restaurante que trata de Lei, hace las preguntas habituales de la reserva y dice que el restaurante cierra los lunes y que la terraza está llena a las ocho."
+        }
+      },
+      "learner_role": {
+        "en": "A customer booking a table by phone.",
+        "ru": "Клиент, который бронирует столик по телефону.",
+        "es": "Un cliente que reserva una mesa por teléfono."
+      },
+      "goals": [
+        {
+          "en": "Give the day, the number of people and the time",
+          "ru": "Назовите день, количество человек и время",
+          "es": "Di el día, el número de personas y la hora"
+        },
+        {
+          "en": "Ask for a table outside and accept an alternative",
+          "ru": "Попросите столик на улице и согласитесь на другой вариант",
+          "es": "Pide una mesa fuera y acepta una alternativa"
+        },
+        {
+          "en": "Ask about opening hours",
+          "ru": "Спросите о часах работы",
+          "es": "Pregunta por el horario"
+        },
+        {
+          "en": "Give your name and close the call politely",
+          "ru": "Назовите своё имя и вежливо закончите разговор",
+          "es": "Da tu nombre y termina la llamada con educación"
+        }
+      ],
+      "target_vocabulary": [
+        "prenotare",
+        "tavolo",
+        "prenotazione",
+        "posto",
+        "libero",
+        "dentro",
+        "fuori",
+        "aperto",
+        "chiuso",
+        "a pranzo"
+      ],
+      "target_structures": [
+        "Vorrei prenotare un tavolo per...",
+        "È possibile...?",
+        "Avete posto?",
+        "Siete aperti anche a pranzo?",
+        "il lunedì / lunedì"
+      ],
+      "opening_it": "Ristorante \"Il Goloso\", buongiorno!",
+      "hints_it": [
+        "Buongiorno, vorrei prenotare un tavolo.",
+        "Per sabato, per quattro persone.",
+        "È possibile avere un tavolo fuori?",
+        "Siete aperti anche a pranzo?",
+        "Grazie a Lei. Arrivederci."
+      ]
+    },
+    {
+      "id": "S-A1L9-2-02",
+      "title": {
+        "it": "Dove vai a...?",
+        "en": "Where do you go to...?",
+        "ru": "Куда ты ходишь, чтобы...?",
+        "es": "¿Adónde vas a...?"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A coffee break at an Italian language school in Siena. A classmate asks where you go for different occasions in your city.",
+        "ru": "Перерыв на кофе в языковой школе в Сиене. Однокурсница спрашивает, куда вы ходите в разных случаях в своём городе.",
+        "es": "Una pausa para el café en una escuela de idiomas de Siena. Una compañera te pregunta adónde vas en tu ciudad según la ocasión."
+      },
+      "ai_role": {
+        "name": "Giulia",
+        "gender": "female",
+        "description": {
+          "en": "A chatty classmate who describes her favourite places and asks about yours.",
+          "ru": "Разговорчивая однокурсница, которая рассказывает о своих любимых заведениях и расспрашивает о ваших.",
+          "es": "Una compañera habladora que describe sus locales favoritos y pregunta por los tuyos."
+        }
+      },
+      "learner_role": {
+        "en": "A student talking about the places they choose for different occasions.",
+        "ru": "Учащийся, который рассказывает, какие заведения выбирает в разных случаях.",
+        "es": "Un estudiante que habla de los locales que elige según la ocasión."
+      },
+      "goals": [
+        {
+          "en": "Say where you go for a snack, a birthday and a romantic dinner",
+          "ru": "Скажите, куда вы ходите перекусить, отметить день рождения и на романтический ужин",
+          "es": "Di adónde vas a picar algo, a celebrar un cumpleaños y a una cena romántica"
+        },
+        {
+          "en": "Describe one place with at least two adjectives",
+          "ru": "Опишите одно заведение как минимум двумя прилагательными",
+          "es": "Describe un local con al menos dos adjetivos"
+        },
+        {
+          "en": "Say whether you need to book there",
+          "ru": "Скажите, нужно ли там бронировать",
+          "es": "Di si hay que reservar allí"
+        }
+      ],
+      "target_vocabulary": [
+        "spuntino",
+        "compleanno",
+        "cena di lavoro",
+        "cenetta romantica",
+        "spendere poco",
+        "accogliente",
+        "elegante",
+        "bisogna"
+      ],
+      "target_structures": [
+        "Per fare uno spuntino vado...",
+        "Secondo me...",
+        "Bisogna prenotare.",
+        "la gente + verbo singolare"
+      ],
+      "opening_it": "Io per fare uno spuntino vado sempre in pasticceria! E tu, dove vai?",
+      "hints_it": [
+        "Per fare uno spuntino vado al bar.",
+        "Per il mio compleanno festeggio in pizzeria.",
+        "È un locale accogliente.",
+        "Bisogna prenotare con anticipo."
+      ]
+    }
+  ],
+  "review_vocabulary": [
+    "w_mare",
+    "w_sera",
+    "w_formale",
+    "w_informale",
+    "w_nome",
+    "w_libero",
+    "w_notte",
+    "w_posto",
+    "w_povero",
+    "w_caldo_adje",
+    "w_freddo_adje",
+    "w_montagna",
+    "w_ristorante",
+    "w_tavolo",
+    "w_elegante",
+    "w_mattina",
+    "w_fast_food",
+    "w_giorno",
+    "w_vacanza",
+    "w_pizzeria",
+    "w_mensa",
+    "w_trattoria",
+    "w_pasticceria",
+    "w_mezzanotte",
+    "w_tardi",
+    "w_presto",
+    "w_pranzo",
+    "w_spuntino",
+    "w_finire",
+    "w_ora_di_pranzo",
+    "w_festeggiare",
+    "w_compleanno",
+    "w_finestra",
+    "w_conto",
+    "w_caro",
+    "w_dolce_adje",
+    "w_amaro_adje",
+    "w_atmosfera",
+    "w_cominciare",
+    "w_economico",
+    "w_gelateria",
+    "w_lago",
+    "w_birreria",
+    "w_prossimo",
+    "w_chiuso",
+    "w_spendere",
+    "w_aperto",
+    "w_antipasto",
+    "w_prenotare",
+    "w_agriturismo",
+    "w_gente",
+    "w_tradizionale",
+    "w_qualita",
+    "w_citta_darte",
+    "w_semplice",
+    "w_servizio",
+    "w_osteria",
+    "w_primo_noun",
+    "w_secondo_noun",
+    "w_prenotazione"
+  ]
+}

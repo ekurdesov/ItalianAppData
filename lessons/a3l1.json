@@ -3,163 +3,289 @@
     "id": "A1-L3-1",
     "title": "I vicini di casa",
     "level": "A1",
+    "unit": 3,
+    "session": 1,
+    "unit_title": {
+      "it": "I vicini di casa",
+      "en": "The neighbours",
+      "ru": "Соседи",
+      "es": "Los vecinos"
+    },
     "objectives": {
       "it": [
         "Comprensione orale: Alla festa di Chiara",
-        "Grammatica: preposizioni di, a, in",
+        "Grammatica: le preposizioni di, a, in",
         "Chiedere e dire la residenza"
       ],
       "en": [
-        "Listening comprehension: At Chiara's party",
-        "Grammar: prepositions di, a, in",
-        "Asking and saying where you live"
+        "Listening: \"Alla festa di Chiara\"",
+        "Grammar: the prepositions di, a, in",
+        "Asking and saying where someone lives"
       ],
       "ru": [
-        "Аудирование: Alla festa di Chiara",
+        "Аудирование: «Alla festa di Chiara»",
         "Грамматика: предлоги di, a, in",
-        "Спрашивать и говорить о месте жительства"
+        "Как спросить и сказать, где живёшь"
       ],
       "es": [
-        "Comprensión auditiva: En la fiesta de Chiara",
-        "Gramática: preposiciones di, a, in",
-        "Preguntar y decir donde vives"
+        "Comprensión auditiva: «Alla festa di Chiara»",
+        "Gramática: las preposiciones di, a, in",
+        "Preguntar y decir dónde vive alguien"
       ]
+    },
+    "order": 14,
+    "source": {
+      "deck": "L3-1",
+      "note": null
     }
   },
   "language_rules": [
     {
+      "id": "A1-L3-1-R01",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "Origin with di + city",
-        "ru": "Происхождение с di + город",
-        "es": "Origen con di + ciudad"
+        "en": "di, a, in: where you are from and where you live",
+        "ru": "di, a, in: откуда ты и где живёшь",
+        "es": "di, a, in: de dónde eres y dónde vives"
       },
       "description": {
-        "en": "To say where a person is from, Italian commonly uses 'essere di' followed by a city.",
-        "ru": "Чтобы сказать, откуда человек родом, в итальянском обычно используется конструкция 'essere di' с названием города.",
-        "es": "Para decir de dónde es una persona, el italiano suele utilizar \"essere di\" seguido de una ciudad."
+        "en": "Di + city tells where someone comes from (origin): Sono di Napoli. A + city tells where someone lives or is: Abito a Roma. In + country, region or continent does the same for bigger places: Abito in Italia, in Toscana, in Europa. So the question Di dove sei? asks for origin, and Dove abiti? asks for residence.",
+        "ru": "Di + город указывает, откуда человек родом: Sono di Napoli. A + город — где он живёт или находится: Abito a Roma. In + страна, регион или континент — то же самое для больших мест: Abito in Italia, in Toscana, in Europa. Вопрос Di dove sei? — о происхождении, Dove abiti? — о месте жительства.",
+        "es": "Di + ciudad indica de dónde es alguien (origen): Sono di Napoli. A + ciudad indica dónde vive o está: Abito a Roma. In + país, región o continente hace lo mismo con lugares más grandes: Abito in Italia, in Toscana, in Europa. La pregunta Di dove sei? pide el origen, y Dove abiti?, la residencia."
+      },
+      "table": {
+        "headers": [
+          "",
+          "domanda",
+          "preposizione",
+          "esempio"
+        ],
+        "rows": [
+          [
+            "provenienza",
+            "Di dove sei?",
+            "di + città",
+            "Sono di Napoli."
+          ],
+          [
+            "residenza",
+            "Dove abiti?",
+            "a + città",
+            "Abito a Roma."
+          ],
+          [
+            "residenza",
+            "Dove abiti?",
+            "in + paese, regione, continente",
+            "Abito in Italia, in Toscana, in Europa."
+          ]
+        ]
       },
       "examples": [
         {
-          "it": "Sono di Casinalbo.",
-          "en": "I am from Casinalbo.",
-          "ru": "Я из Казинальбо.",
-          "es": "Soy de Casinalbo."
+          "it": "Sono di Londra.",
+          "en": "I'm from London.",
+          "ru": "Я из Лондона.",
+          "es": "Soy de Londres."
         },
         {
-          "it": "Stefi è di Prato.",
-          "en": "Stefi is from Prato.",
-          "ru": "Стефи из Прато.",
-          "es": "Stefi es de Prato."
+          "it": "Abito a Londra.",
+          "en": "I live in London.",
+          "ru": "Я живу в Лондоне.",
+          "es": "Vivo en Londres."
         },
         {
-          "it": "Di dov'è Alexia?",
-          "en": "Where is Alexia from?",
-          "ru": "Откуда Алексия?",
-          "es": "¿De dónde es Alexia?"
+          "it": "Abito in Inghilterra.",
+          "en": "I live in England.",
+          "ru": "Я живу в Англии.",
+          "es": "Vivo en Inglaterra."
+        },
+        {
+          "it": "Abito a Pisa, in Toscana, in Italia.",
+          "en": "I live in Pisa, in Tuscany, in Italy.",
+          "ru": "Я живу в Пизе, в Тоскане, в Италии.",
+          "es": "Vivo en Pisa, en Toscana, en Italia."
+        },
+        {
+          "it": "Di dove sei? – Sono di Prato.",
+          "en": "Where are you from? – I'm from Prato.",
+          "ru": "Откуда ты? – Я из Прато.",
+          "es": "¿De dónde eres? – Soy de Prato.",
+          "context": "informal"
         }
       ]
     },
     {
+      "id": "A1-L3-1-R02",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "Residence with a + city",
-        "ru": "Место жительства с a + город",
-        "es": "Residencia con una + ciudad"
+        "en": "a or in? And ad before a vowel",
+        "ru": "a или in? И ad перед гласной",
+        "es": "¿a o in? Y ad delante de vocal"
       },
       "description": {
-        "en": "To say where someone lives, Italian uses 'abitare a' with cities.",
-        "ru": "Чтобы сказать, где кто-то живёт, в итальянском используется 'abitare a' с названиями городов.",
-        "es": "Para decir dónde vive alguien, el italiano usa 'abitare a' con ciudades."
+        "en": "Use a with cities and towns (a Venezia, a Mosca) and in with countries, regions and continents (in Russia, in Veneto, in Africa). The same rule works with abitare, vivere, stare and essere. Before a city that starts with a vowel, especially a, a usually becomes ad: ad Arezzo, ad Agrigento.",
+        "ru": "A используется с городами (a Venezia, a Mosca), in — со странами, регионами и континентами (in Russia, in Veneto, in Africa). Правило работает с глаголами abitare, vivere, stare и essere. Перед названием города на гласную, особенно на a, предлог a обычно превращается в ad: ad Arezzo, ad Agrigento.",
+        "es": "Se usa a con ciudades y pueblos (a Venezia, a Mosca) e in con países, regiones y continentes (in Russia, in Veneto, in Africa). La regla vale con abitare, vivere, stare y essere. Delante de una ciudad que empieza por vocal, sobre todo por a, a suele convertirse en ad: ad Arezzo, ad Agrigento."
+      },
+      "table": {
+        "headers": [
+          "a / ad + città",
+          "in + paese / regione / continente"
+        ],
+        "rows": [
+          [
+            "a Venezia",
+            "in Italia"
+          ],
+          [
+            "a Parigi",
+            "in Francia"
+          ],
+          [
+            "a Napoli",
+            "in Campania"
+          ],
+          [
+            "ad Arezzo",
+            "in Toscana"
+          ],
+          [
+            "a Mosca",
+            "in Europa"
+          ]
+        ]
       },
       "examples": [
         {
-          "it": "Abito a Firenze.",
-          "en": "I live in Florence.",
-          "ru": "Я живу во Флоренции.",
-          "es": "Vivo en Florencia."
+          "it": "Vivo a Mosca, in Russia.",
+          "en": "I live in Moscow, in Russia.",
+          "ru": "Я живу в Москве, в России.",
+          "es": "Vivo en Moscú, en Rusia."
         },
         {
-          "it": "Paolo abita a Roma.",
-          "en": "Paolo lives in Rome.",
-          "ru": "Паоло живёт в Риме.",
-          "es": "Paolo vive en Roma."
+          "it": "Hans abita in Germania.",
+          "en": "Hans lives in Germany.",
+          "ru": "Ханс живёт в Германии.",
+          "es": "Hans vive en Alemania."
+        },
+        {
+          "it": "Oggi Stefano è ad Arezzo.",
+          "en": "Today Stefano is in Arezzo.",
+          "ru": "Сегодня Стефано в Ареццо.",
+          "es": "Hoy Stefano está en Arezzo."
+        },
+        {
+          "it": "Loro sono ad Agrigento, in Sicilia.",
+          "en": "They're in Agrigento, in Sicily.",
+          "ru": "Они в Агридженто, на Сицилии.",
+          "es": "Están en Agrigento, en Sicilia."
+        },
+        {
+          "it": "In Spagna vivono quaranta milioni di persone.",
+          "en": "Forty million people live in Spain.",
+          "ru": "В Испании живут сорок миллионов человек.",
+          "es": "En España viven cuarenta millones de personas."
+        }
+      ]
+    },
+    {
+      "id": "A1-L3-1-R03",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Regular -are verbs: abitare, studiare",
+        "ru": "Правильные глаголы на -are: abitare, studiare",
+        "es": "Verbos regulares en -are: abitare, studiare"
+      },
+      "description": {
+        "en": "Most Italian verbs ending in -are follow one pattern: remove -are and add -o, -i, -a, -iamo, -ate, -ano. If the stem already ends in i, as in studiare, don't double it: tu studi, noi studiamo. The loro form keeps the stress of the io form: àbitano like àbito.",
+        "ru": "Большинство глаголов на -are спрягаются одинаково: отбросьте -are и добавьте -o, -i, -a, -iamo, -ate, -ano. Если основа уже кончается на i, как в studiare, i не удваивается: tu studi, noi studiamo. В форме loro ударение такое же, как в форме io: àbitano, как àbito.",
+        "es": "La mayoría de los verbos en -are siguen un modelo: quita -are y añade -o, -i, -a, -iamo, -ate, -ano. Si la raíz ya termina en i, como en studiare, no se duplica: tu studi, noi studiamo. La forma loro mantiene el acento de la forma io: àbitano como àbito."
+      },
+      "table": {
+        "headers": [
+          "",
+          "abitare",
+          "studiare"
+        ],
+        "rows": [
+          [
+            "io",
+            "abito",
+            "studio"
+          ],
+          [
+            "tu",
+            "abiti",
+            "studi"
+          ],
+          [
+            "lui / lei / Lei",
+            "abita",
+            "studia"
+          ],
+          [
+            "noi",
+            "abitiamo",
+            "studiamo"
+          ],
+          [
+            "voi",
+            "abitate",
+            "studiate"
+          ],
+          [
+            "loro",
+            "abitano",
+            "studiano"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Paolo abita a Roma, in Italia.",
+          "en": "Paolo lives in Rome, in Italy.",
+          "ru": "Паоло живёт в Риме, в Италии.",
+          "es": "Paolo vive en Roma, en Italia."
+        },
+        {
+          "it": "Voi abitate in Francia, a Parigi?",
+          "en": "Do you live in France, in Paris?",
+          "ru": "Вы живёте во Франции, в Париже?",
+          "es": "¿Vivís en Francia, en París?"
         },
         {
           "it": "Patrick e John abitano a Londra.",
           "en": "Patrick and John live in London.",
           "ru": "Патрик и Джон живут в Лондоне.",
           "es": "Patrick y John viven en Londres."
+        },
+        {
+          "it": "Che cosa studi? – Studio economia.",
+          "en": "What do you study? – I study economics.",
+          "ru": "Что ты изучаешь? – Я изучаю экономику.",
+          "es": "¿Qué estudias? – Estudio economía.",
+          "context": "informal"
+        },
+        {
+          "it": "Noi studiamo matematica.",
+          "en": "We study maths.",
+          "ru": "Мы изучаем математику.",
+          "es": "Estudiamos matemáticas."
         }
-      ]
-    },
-    {
-      "category": {
-        "en": "Grammar",
-        "ru": "Грамматика",
-        "es": "Gramática"
-      },
-      "rule": {
-        "en": "Residence with in + country, region, continent",
-        "ru": "Место жительства с in + страна, регион, континент",
-        "es": "Residencia con en + país, región, continente"
-      },
-      "description": {
-        "en": "Use 'in' with countries, regions and continents.",
-        "ru": "Предлог 'in' употребляется со странами, регионами и континентами.",
-        "es": "Utilice 'in' con países, regiones y continentes."
-      },
-      "examples": [
-        {
-          "it": "Abito in Italia.",
-          "en": "I live in Italy.",
-          "ru": "Я живу в Италии.",
-          "es": "Vivo en Italia."
-        },
-        {
-          "it": "Abito in Toscana.",
-          "en": "I live in Tuscany.",
-          "ru": "Я живу в Тоскане.",
-          "es": "Vivo en la Toscana."
-        },
-        {
-          "it": "Vivo in Africa.",
-          "en": "I live in Africa.",
-          "ru": "Я живу в Африке.",
-          "es": "Vivo en África."
-        },
-        {
-          "it": "In Inghilterra piove molto.",
-          "en": "In England it rains a lot.",
-          "ru": "В Англии много дождей.",
-          "es": "En Inglaterra llueve mucho."
-        }
-      ]
-    },
-    {
-      "category": {
-        "en": "Grammar",
-        "ru": "Грамматика",
-        "es": "Gramática"
-      },
-      "rule": {
-        "en": "Present tense of abitare",
-        "ru": "Настоящее время глагола abitare",
-        "es": "Tiempo presente de abitare"
-      },
-      "description": {
-        "en": "The verb 'abitare' means 'to live' or 'to reside'.",
-        "ru": "Глагол 'abitare' означает 'жить', 'проживать'.",
-        "es": "El verbo abitare significa vivir o residir."
-      },
+      ],
       "conjugations": {
         "io": "abito",
         "tu": "abiti",
@@ -170,442 +296,1155 @@
       }
     },
     {
+      "id": "A1-L3-1-R04",
       "category": {
-        "en": "Pragmatics",
-        "ru": "Прагматика",
-        "es": "Pragmática"
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
       },
       "rule": {
-        "en": "Asking and stating residence",
-        "ru": "Как спросить и сказать, где человек живёт",
-        "es": "Preguntar y declarar residencia"
+        "en": "ma or e: origin and residence in one sentence",
+        "ru": "ma или e: происхождение и место жительства в одной фразе",
+        "es": "ma o e: origen y residencia en una frase"
       },
       "description": {
-        "en": "Italian uses 'Dove abiti?' and related forms to ask where someone lives. Answers can include city, region and country.",
-        "ru": "В итальянском для вопроса о месте жительства используются формы 'Dove abiti?' и похожие конструкции. В ответ можно назвать город, регион и страну.",
-        "es": "El italiano utiliza 'Dove abiti?' y formularios relacionados para preguntar dónde vive alguien. Las respuestas pueden incluir ciudad, región y país."
+        "en": "When the place you are from and the place you live are different, join them with ma (but). When they are the same, use e (and). This is the easiest way to introduce yourself or someone else: name, nationality, origin and residence.",
+        "ru": "Если место рождения и место жительства разные, соедините их союзом ma (но). Если одинаковые — союзом e (и). Так проще всего представить себя или другого: имя, национальность, происхождение и место жительства.",
+        "es": "Cuando el lugar de origen y el lugar donde vives son distintos, únelos con ma (pero). Cuando son el mismo, usa e (y). Es la forma más fácil de presentarte o presentar a alguien: nombre, nacionalidad, origen y residencia."
       },
       "examples": [
         {
-          "context": "informal",
-          "it": "Dove abiti?",
-          "en": "Where do you live?",
-          "ru": "Где ты живёшь?",
-          "es": "¿Dónde vive?"
+          "it": "Sono di Lione ma abito a Parigi.",
+          "en": "I'm from Lyon but I live in Paris.",
+          "ru": "Я из Лиона, но живу в Париже.",
+          "es": "Soy de Lyon, pero vivo en París."
         },
         {
-          "context": "formal",
-          "it": "Dove abita?",
-          "en": "Where do you live? (formal)",
-          "ru": "Где Вы живёте?",
-          "es": "¿Dónde vive? (formal)"
+          "it": "Sono di Lione e abito a Lione.",
+          "en": "I'm from Lyon and I live in Lyon.",
+          "ru": "Я из Лиона и живу в Лионе.",
+          "es": "Soy de Lyon y vivo en Lyon."
         },
         {
-          "context": "answer",
-          "it": "Abito a Pisa, in Toscana, in Italia.",
-          "en": "I live in Pisa, in Tuscany, in Italy.",
-          "ru": "Я живу в Пизе, в Тоскане, в Италии.",
-          "es": "Vivo en Pisa, en Toscana, en Italia."
+          "it": "Ti presento un'amica: si chiama Sophie, è francese, di Lione, ma abita a Firenze.",
+          "en": "Let me introduce a friend: her name is Sophie, she's French, from Lyon, but she lives in Florence.",
+          "ru": "Познакомься с моей подругой: её зовут Софи, она француженка из Лиона, но живёт во Флоренции.",
+          "es": "Te presento a una amiga: se llama Sophie, es francesa, de Lyon, pero vive en Florencia.",
+          "context": "informal"
+        },
+        {
+          "it": "Lui si chiama Hans, è tedesco, di Monaco, e abita a Monaco.",
+          "en": "His name is Hans, he's German, from Munich, and he lives in Munich.",
+          "ru": "Его зовут Ханс, он немец из Мюнхена и живёт в Мюнхене.",
+          "es": "Se llama Hans, es alemán, de Múnich, y vive en Múnich."
+        }
+      ]
+    },
+    {
+      "id": "A1-L3-1-R05",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "da + time: how long",
+        "ru": "da + время: как долго",
+        "es": "da + tiempo: desde hace cuánto"
+      },
+      "description": {
+        "en": "To say how long something has been going on, Italian uses the present tense + da + a period of time: Abito a Firenze da due anni (I have lived in Florence for two years). The question is Da quanto tempo...?",
+        "ru": "Чтобы сказать, как долго что-то продолжается, в итальянском используют настоящее время + da + отрезок времени: Abito a Firenze da due anni (я живу во Флоренции два года). Вопрос: Da quanto tempo...?",
+        "es": "Para decir cuánto tiempo lleva algo, el italiano usa el presente + da + un periodo de tiempo: Abito a Firenze da due anni (vivo en Florencia desde hace dos años). La pregunta es Da quanto tempo...?"
+      },
+      "examples": [
+        {
+          "it": "Da quanto tempo sei a Firenze?",
+          "en": "How long have you been in Florence?",
+          "ru": "Как долго ты во Флоренции?",
+          "es": "¿Cuánto tiempo llevas en Florencia?",
+          "context": "informal"
+        },
+        {
+          "it": "Sono in Italia da un mese.",
+          "en": "I've been in Italy for a month.",
+          "ru": "Я в Италии уже месяц.",
+          "es": "Estoy en Italia desde hace un mes."
+        },
+        {
+          "it": "Abito a Firenze da due anni.",
+          "en": "I've lived in Florence for two years.",
+          "ru": "Я живу во Флоренции два года.",
+          "es": "Vivo en Florencia desde hace dos años."
+        },
+        {
+          "it": "Studio italiano da sei mesi.",
+          "en": "I've been studying Italian for six months.",
+          "ru": "Я учу итальянский полгода.",
+          "es": "Estudio italiano desde hace seis meses."
+        }
+      ]
+    },
+    {
+      "id": "A1-L3-1-R06",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Come stai? More answers than sto bene",
+        "ru": "Come stai? Не только sto bene",
+        "es": "Come stai? Más respuestas que sto bene"
+      },
+      "description": {
+        "en": "Italians answer Come stai? in many ways, from very good to very bad. Some are colloquial (alla grande, da Dio). Ho visto giorni migliori (\"I've seen better days\") is a fixed expression: learn it as a whole.",
+        "ru": "На вопрос Come stai? итальянцы отвечают по-разному — от «отлично» до «очень плохо». Некоторые выражения разговорные (alla grande, da Dio). Ho visto giorni migliori («бывали дни и получше») — устойчивое выражение: запомните его целиком.",
+        "es": "Los italianos responden a Come stai? de muchas maneras, de muy bien a muy mal. Algunas son coloquiales (alla grande, da Dio). Ho visto giorni migliori («he tenido días mejores») es una expresión fija: apréndela entera."
+      },
+      "table": {
+        "headers": [
+          "bene",
+          "così così",
+          "male"
+        ],
+        "rows": [
+          [
+            "benissimo",
+            "non c'è male",
+            "non molto bene"
+          ],
+          [
+            "alla grande",
+            "così così",
+            "male"
+          ],
+          [
+            "tutto a posto",
+            "si tira avanti",
+            "proprio male"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Come stai? – Benissimo!",
+          "en": "How are you? – Very well!",
+          "ru": "Как дела? – Отлично!",
+          "es": "¿Cómo estás? – ¡Muy bien!",
+          "context": "informal"
+        },
+        {
+          "it": "Tutto a posto, grazie.",
+          "en": "All good, thanks.",
+          "ru": "Всё в порядке, спасибо.",
+          "es": "Todo bien, gracias."
+        },
+        {
+          "it": "Non c'è male.",
+          "en": "Not bad.",
+          "ru": "Неплохо.",
+          "es": "No me va mal."
+        },
+        {
+          "it": "Così così.",
+          "en": "So-so.",
+          "ru": "Так себе.",
+          "es": "Así así."
+        },
+        {
+          "it": "Si tira avanti.",
+          "en": "Getting by.",
+          "ru": "Потихоньку.",
+          "es": "Ahí vamos."
+        },
+        {
+          "it": "Ho visto giorni migliori...",
+          "en": "I've seen better days...",
+          "ru": "Бывали дни и получше...",
+          "es": "He tenido días mejores..."
+        }
+      ]
+    },
+    {
+      "id": "A1-L3-1-R07",
+      "category": {
+        "en": "Pronunciation",
+        "ru": "Произношение",
+        "es": "Pronunciación"
+      },
+      "rule": {
+        "en": "Stress: àbito, Nàpoli, Mòdena",
+        "ru": "Ударение: àbito, Nàpoli, Mòdena",
+        "es": "Acento: àbito, Nàpoli, Mòdena"
+      },
+      "description": {
+        "en": "Many learners say abìto, but the forms of abitare are stressed on the first syllable: àbito, àbiti, àbita, àbitano (only noi abitiamo and voi abitate move the stress). Many city names are also stressed on the third-to-last syllable: Nàpoli, Mòdena, Mònaco. The accent marks here only show the stress.",
+        "ru": "Многие говорят abìto, но формы abitare имеют ударение на первом слоге: àbito, àbiti, àbita, àbitano (ударение сдвигается только в abitiamo и abitate). Многие названия городов тоже с ударением на третьем слоге от конца: Nàpoli, Mòdena, Mònaco. Значки здесь только показывают ударение.",
+        "es": "Muchos estudiantes dicen abìto, pero las formas de abitare llevan el acento en la primera sílaba: àbito, àbiti, àbita, àbitano (solo abitiamo y abitate lo desplazan). Muchos nombres de ciudades también son esdrújulos: Nàpoli, Mòdena, Mònaco. Las tildes aquí solo marcan el acento."
+      },
+      "examples": [
+        {
+          "it": "àbito, àbiti, àbita, àbitano",
+          "en": "I live, you live, he/she lives, they live",
+          "ru": "живу, живёшь, живёт, живут",
+          "es": "vivo, vives, vive, viven"
+        },
+        {
+          "it": "Nàpoli, Mòdena, Mònaco",
+          "en": "Naples, Modena, Munich",
+          "ru": "Неаполь, Модена, Мюнхен",
+          "es": "Nápoles, Módena, Múnich"
+        },
+        {
+          "it": "Àbitano a Mòdena.",
+          "en": "They live in Modena.",
+          "ru": "Они живут в Модене.",
+          "es": "Viven en Módena."
+        },
+        {
+          "it": "Vìvono a Nàpoli.",
+          "en": "They live in Naples.",
+          "ru": "Они живут в Неаполе.",
+          "es": "Viven en Nápoles."
+        }
+      ]
+    },
+    {
+      "id": "A1-L3-1-R08",
+      "category": {
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
+      },
+      "rule": {
+        "en": "Regions, provinces and people of a city",
+        "ru": "Регионы, провинции и жители городов",
+        "es": "Regiones, provincias y habitantes de una ciudad"
+      },
+      "description": {
+        "en": "Italy is divided into 20 regions (for example Toscana, Veneto, Sicilia), and each region into provinces. A small town belongs to the province of a bigger city: Casinalbo is in the province of Modena. Italian also has special adjectives for the people of a city: romano, milanese, fiorentino, veneziano, londinese, moscovita.",
+        "ru": "Италия делится на 20 регионов (например, Тоскана, Венето, Сицилия), а каждый регион — на провинции. Маленький город относится к провинции большого: Казинальбо — в провинции Модена. В итальянском есть особые прилагательные для жителей городов: romano, milanese, fiorentino, veneziano, londinese, moscovita.",
+        "es": "Italia se divide en 20 regiones (por ejemplo Toscana, Véneto, Sicilia), y cada región en provincias. Un pueblo pequeño pertenece a la provincia de una ciudad más grande: Casinalbo está en la provincia de Módena. El italiano tiene adjetivos especiales para los habitantes de una ciudad: romano, milanese, fiorentino, veneziano, londinese, moscovita."
+      },
+      "table": {
+        "headers": [
+          "città",
+          "abitante"
+        ],
+        "rows": [
+          [
+            "Roma",
+            "romano / romana"
+          ],
+          [
+            "Milano",
+            "milanese"
+          ],
+          [
+            "Firenze",
+            "fiorentino / fiorentina"
+          ],
+          [
+            "Venezia",
+            "veneziano / veneziana"
+          ],
+          [
+            "Londra",
+            "londinese"
+          ],
+          [
+            "Mosca",
+            "moscovita"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Sono di Casinalbo, vicino a Modena.",
+          "en": "I'm from Casinalbo, near Modena.",
+          "ru": "Я из Казинальбо, это рядом с Моденой.",
+          "es": "Soy de Casinalbo, cerca de Módena."
+        },
+        {
+          "it": "Sono romano: sono di Roma.",
+          "en": "I'm Roman: I'm from Rome.",
+          "ru": "Я римлянин: я из Рима.",
+          "es": "Soy romano: soy de Roma."
+        },
+        {
+          "it": "Lei è milanese.",
+          "en": "She's from Milan.",
+          "ru": "Она из Милана.",
+          "es": "Ella es milanesa."
+        },
+        {
+          "it": "Lui è moscovita.",
+          "en": "He's a Muscovite.",
+          "ru": "Он москвич.",
+          "es": "Él es moscovita."
+        },
+        {
+          "it": "Firenze è in Toscana.",
+          "en": "Florence is in Tuscany.",
+          "ru": "Флоренция находится в Тоскане.",
+          "es": "Florencia está en Toscana."
         }
       ]
     }
   ],
   "flashcards": [
     {
-      "term": "festa",
-      "en": "party",
-      "ru": "вечеринка",
-      "type": {
-        "en": "vocabulary",
-        "ru": "лексика",
-        "es": "vocabulario"
-      },
-      "es": "fiesta"
-    },
-    {
-      "term": "facoltà",
-      "en": "university faculty, department",
+      "id": "w_facolta",
+      "term": "la facoltà",
+      "en": "faculty, university department",
       "ru": "факультет",
+      "es": "facultad",
       "type": {
-        "en": "education",
-        "ru": "образование",
-        "es": "educación"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "facultad universitaria, departamento"
+      "lemma": "facoltà",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "facoltà",
+      "category": "school_classroom",
+      "example": {
+        "it": "Studio alla facoltà di Lettere.",
+        "en": "I study at the Faculty of Humanities.",
+        "ru": "Я учусь на филологическом факультете.",
+        "es": "Estudio en la Facultad de Letras."
+      }
     },
     {
-      "term": "economia",
-      "en": "economics",
+      "id": "w_economia",
+      "term": "l'economia",
+      "en": "economics, economy",
       "ru": "экономика",
+      "es": "economía",
       "type": {
-        "en": "education",
-        "ru": "образование",
-        "es": "educación"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "ciencias económicas"
+      "lemma": "economia",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "economie",
+      "category": "school_classroom",
+      "example": {
+        "it": "Mio fratello studia economia.",
+        "en": "My brother studies economics.",
+        "ru": "Мой брат изучает экономику.",
+        "es": "Mi hermano estudia economía."
+      }
     },
     {
-      "term": "matematica",
-      "en": "mathematics",
+      "id": "w_matematica",
+      "term": "la matematica",
+      "en": "mathematics, maths",
       "ru": "математика",
+      "es": "matemáticas",
       "type": {
-        "en": "education",
-        "ru": "образование",
-        "es": "educación"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "matemáticas"
+      "lemma": "matematica",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": null,
+      "category": "school_classroom",
+      "example": {
+        "it": "La matematica è difficile per me.",
+        "en": "Maths is difficult for me.",
+        "ru": "Математика для меня трудная.",
+        "es": "Las matemáticas son difíciles para mí."
+      }
     },
     {
-      "term": "residenza",
-      "en": "residence",
+      "id": "w_medicina",
+      "term": "la medicina",
+      "en": "medicine",
+      "ru": "медицина, лекарство",
+      "es": "medicina",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "medicina",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "medicine",
+      "category": "school_classroom",
+      "example": {
+        "it": "Mia figlia studia medicina.",
+        "en": "My daughter studies medicine.",
+        "ru": "Моя дочь изучает медицину.",
+        "es": "Mi hija estudia medicina."
+      },
+      "note": "Both the field of study and a drug."
+    },
+    {
+      "id": "w_storia_moderna",
+      "term": "la storia moderna",
+      "en": "modern history",
+      "ru": "новая история",
+      "es": "historia moderna",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "storia moderna",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": null,
+      "category": "school_classroom",
+      "example": {
+        "it": "Il professore insegna storia moderna.",
+        "en": "The professor teaches modern history.",
+        "ru": "Профессор преподаёт новую историю.",
+        "es": "El profesor enseña historia moderna."
+      }
+    },
+    {
+      "id": "w_informatica",
+      "term": "l'informatica",
+      "en": "computer science",
+      "ru": "информатика",
+      "es": "informática",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "informatica",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": null,
+      "category": "school_classroom",
+      "example": {
+        "it": "Studio informatica all'università.",
+        "en": "I study computer science at university.",
+        "ru": "Я изучаю информатику в университете.",
+        "es": "Estudio informática en la universidad."
+      }
+    },
+    {
+      "id": "w_storia_dellarte",
+      "term": "la storia dell'arte",
+      "en": "art history",
+      "ru": "история искусства",
+      "es": "historia del arte",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "storia dell'arte",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": null,
+      "category": "school_classroom",
+      "example": {
+        "it": "Laura studia storia dell'arte a Firenze.",
+        "en": "Laura studies art history in Florence.",
+        "ru": "Лаура изучает историю искусства во Флоренции.",
+        "es": "Laura estudia historia del arte en Florencia."
+      }
+    },
+    {
+      "id": "w_universita",
+      "term": "l'università",
+      "en": "university",
+      "ru": "университет",
+      "es": "universidad",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "università",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "università",
+      "category": "school_classroom",
+      "example": {
+        "it": "L'università è vicino alla stazione.",
+        "en": "The university is near the station.",
+        "ru": "Университет находится рядом с вокзалом.",
+        "es": "La universidad está cerca de la estación."
+      }
+    },
+    {
+      "id": "w_provincia",
+      "term": "la provincia",
+      "en": "province",
+      "ru": "провинция",
+      "es": "provincia",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "provincia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "province",
+      "category": "countries_places",
+      "example": {
+        "it": "Abito in provincia di Torino.",
+        "en": "I live in the province of Turin.",
+        "ru": "Я живу в провинции Турин.",
+        "es": "Vivo en la provincia de Turín."
+      }
+    },
+    {
+      "id": "w_residenza",
+      "term": "la residenza",
+      "en": "residence, place of residence",
       "ru": "место жительства",
+      "es": "residencia, domicilio",
       "type": {
-        "en": "grammar vocabulary",
-        "ru": "грамматическая лексика",
-        "es": "vocabulario de gramática"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "residencia"
+      "lemma": "residenza",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "residenze",
+      "category": "countries_places",
+      "example": {
+        "it": "Qual è la tua residenza?",
+        "en": "What is your place of residence?",
+        "ru": "Где твоё место жительства?",
+        "es": "¿Cuál es tu residencia?"
+      }
     },
     {
-      "term": "provenienza",
-      "en": "origin",
-      "ru": "происхождение; откуда родом",
+      "id": "w_continente",
+      "term": "il continente",
+      "en": "continent",
+      "ru": "континент, материк",
+      "es": "continente",
       "type": {
-        "en": "grammar vocabulary",
-        "ru": "грамматическая лексика",
-        "es": "vocabulario de gramática"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "origen"
+      "lemma": "continente",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "continenti",
+      "category": "countries_places",
+      "example": {
+        "it": "L'Asia è il continente più grande.",
+        "en": "Asia is the largest continent.",
+        "ru": "Азия — самый большой континент.",
+        "es": "Asia es el continente más grande."
+      }
     },
     {
-      "term": "di",
-      "en": "from, of",
-      "ru": "из; от; о",
+      "id": "w_abitante",
+      "term": "l'abitante",
+      "en": "inhabitant",
+      "ru": "житель",
+      "es": "habitante",
       "type": {
-        "en": "preposition",
-        "ru": "предлог",
-        "es": "preposición"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "de, de"
+      "lemma": "abitante",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "mf",
+      "plural": "abitanti",
+      "category": "countries_places",
+      "example": {
+        "it": "Il mio paese ha mille abitanti.",
+        "en": "My village has a thousand inhabitants.",
+        "ru": "В моём посёлке тысяча жителей.",
+        "es": "Mi pueblo tiene mil habitantes."
+      },
+      "note": "Gender corrected to mf (l'abitante for both)."
     },
     {
-      "term": "a",
-      "en": "in, to, at",
-      "ru": "в; к; на",
+      "id": "w_milione",
+      "term": "il milione",
+      "en": "million",
+      "ru": "миллион",
+      "es": "millón",
       "type": {
-        "en": "preposition",
-        "ru": "предлог",
-        "es": "preposición"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "en, a, en"
+      "lemma": "milione",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "milioni",
+      "category": "numbers",
+      "example": {
+        "it": "Roma ha quasi tre milioni di abitanti.",
+        "en": "Rome has almost three million inhabitants.",
+        "ru": "В Риме почти три миллиона жителей.",
+        "es": "Roma tiene casi tres millones de habitantes."
+      },
+      "note": "un milione di... = a million..."
     },
     {
-      "term": "in",
-      "en": "in",
-      "ru": "в",
+      "id": "w_mezzo",
+      "term": "mezzo",
+      "en": "half",
+      "ru": "половина, пол-",
+      "es": "medio",
       "type": {
-        "en": "preposition",
-        "ru": "предлог",
-        "es": "preposición"
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
       },
-      "es": "en"
+      "lemma": "mezzo",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Sono le tre e mezzo.",
+        "en": "It's half past three.",
+        "ru": "Сейчас половина четвёртого.",
+        "es": "Son las tres y media."
+      },
+      "note": "e mezzo / e mezza = half past."
     },
     {
+      "id": "w_cinquantotto",
+      "term": "cinquantotto",
+      "en": "fifty-eight",
+      "ru": "пятьдесят восемь",
+      "es": "cincuenta y ocho",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "cinquantotto",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Mia madre ha cinquantotto anni.",
+        "en": "My mother is fifty-eight.",
+        "ru": "Моей маме пятьдесят восемь лет.",
+        "es": "Mi madre tiene cincuenta y ocho años."
+      }
+    },
+    {
+      "id": "w_piovere",
+      "term": "piovere",
+      "en": "to rain",
+      "ru": "идти (о дожде)",
+      "es": "llover",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "piovere",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "weather_seasons",
+      "example": {
+        "it": "Oggi piove, prendo l'ombrello.",
+        "en": "It's raining today, I'll take the umbrella.",
+        "ru": "Сегодня идёт дождь, я возьму зонт.",
+        "es": "Hoy llueve, cojo el paraguas."
+      },
+      "note": "piove = it rains / it's raining."
+    },
+    {
+      "id": "w_abitare",
       "term": "abitare",
       "en": "to live, to reside",
       "ru": "жить, проживать",
+      "es": "vivir, habitar",
       "type": {
         "en": "verb",
         "ru": "глагол",
         "es": "verbo"
       },
-      "es": "vivir, residir"
+      "lemma": "abitare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "home",
+      "example": {
+        "it": "Abito a Bologna con mia sorella.",
+        "en": "I live in Bologna with my sister.",
+        "ru": "Я живу в Болонье с сестрой.",
+        "es": "Vivo en Bolonia con mi hermana."
+      }
     },
     {
+      "id": "w_vivere",
       "term": "vivere",
       "en": "to live",
       "ru": "жить",
+      "es": "vivir",
       "type": {
         "en": "verb",
         "ru": "глагол",
         "es": "verbo"
       },
-      "es": "vivir"
+      "lemma": "vivere",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Vivo in Italia da tre anni.",
+        "en": "I have been living in Italy for three years.",
+        "ru": "Я живу в Италии три года.",
+        "es": "Vivo en Italia desde hace tres años."
+      }
     },
     {
-      "term": "studiare",
-      "en": "to study",
-      "ru": "учиться, изучать",
-      "type": {
-        "en": "verb",
-        "ru": "глагол",
-        "es": "verbo"
-      },
-      "es": "estudiar"
-    },
-    {
-      "term": "università",
-      "en": "university",
-      "ru": "университет",
-      "type": {
-        "en": "education",
-        "ru": "образование",
-        "es": "educación"
-      },
-      "es": "universidad"
-    },
-    {
-      "term": "vicino all'università",
-      "en": "near the university",
-      "ru": "рядом с университетом",
+      "id": "w_essere_nato",
+      "term": "essere nato",
+      "en": "to be born",
+      "ru": "родиться",
+      "es": "nacer",
       "type": {
         "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
+        "ru": "выражение",
+        "es": "expresión"
       },
-      "es": "cerca de la universidad"
+      "lemma": "essere nato",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "people",
+      "example": {
+        "it": "Sono nato a Napoli nel 1990.",
+        "en": "I was born in Naples in 1990.",
+        "ru": "Я родился в Неаполе в 1990 году.",
+        "es": "Nací en Nápoles en 1990."
+      },
+      "note": "Feminine: essere nata."
     },
     {
-      "term": "da un mese",
-      "en": "for one month",
-      "ru": "уже месяц",
+      "id": "w_vicino_a",
+      "term": "vicino a",
+      "en": "near, close to",
+      "ru": "рядом с, около",
+      "es": "cerca de",
       "type": {
-        "en": "time expression",
-        "ru": "выражение времени",
-        "es": "expresión de tiempo"
+        "en": "preposition",
+        "ru": "предлог",
+        "es": "preposición"
       },
-      "es": "por un mes"
+      "lemma": "vicino a",
+      "pos": "preposition",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "Abito vicino alla stazione.",
+        "en": "I live near the station.",
+        "ru": "Я живу рядом с вокзалом.",
+        "es": "Vivo cerca de la estación."
+      }
     },
     {
-      "term": "da un anno",
-      "en": "for one year",
-      "ru": "уже год",
-      "type": {
-        "en": "time expression",
-        "ru": "выражение времени",
-        "es": "expresión de tiempo"
-      },
-      "es": "por un año"
-    },
-    {
+      "id": "w_qua",
       "term": "qua",
       "en": "here",
-      "ru": "здесь",
+      "ru": "здесь, сюда",
+      "es": "aquí, acá",
       "type": {
         "en": "adverb",
         "ru": "наречие",
         "es": "adverbio"
       },
-      "es": "aquí"
-    },
-    {
-      "term": "non proprio",
-      "en": "not exactly, not really",
-      "ru": "не совсем; не совсем так",
-      "type": {
-        "en": "expression",
-        "ru": "выражение",
-        "es": "expresión"
+      "lemma": "qua",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "Vieni qua, per favore!",
+        "en": "Come here, please!",
+        "ru": "Иди сюда, пожалуйста!",
+        "es": "¡Ven aquí, por favor!"
       },
-      "es": "no exactamente, no realmente"
+      "note": "Synonym of qui."
     },
     {
-      "term": "anche tu?",
-      "en": "you too?",
-      "ru": "ты тоже?",
+      "id": "w_milanese",
+      "term": "milanese",
+      "en": "from Milan, Milanese",
+      "ru": "миланский",
+      "es": "milanés",
       "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
       },
-      "es": "¿tú también?"
+      "lemma": "milanese",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Il risotto alla milanese è giallo.",
+        "en": "Milanese risotto is yellow.",
+        "ru": "Ризотто по-милански жёлтое.",
+        "es": "El risotto a la milanesa es amarillo."
+      },
+      "note": "Same form for m and f (pl. milanesi)."
     },
     {
-      "term": "Firenze",
-      "en": "Florence",
-      "ru": "Флоренция",
+      "id": "w_londinese",
+      "term": "londinese",
+      "en": "from London, Londoner",
+      "ru": "лондонский",
+      "es": "londinense",
       "type": {
-        "en": "city",
-        "ru": "город",
-        "es": "ciudad"
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
       },
-      "es": "Florencia"
+      "lemma": "londinese",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Il mio collega è londinese.",
+        "en": "My colleague is from London.",
+        "ru": "Мой коллега — лондонец.",
+        "es": "Mi colega es londinense."
+      },
+      "note": "Same form for m and f (pl. londinesi)."
     },
     {
-      "term": "Prato",
-      "en": "Prato",
-      "ru": "Прато",
+      "id": "w_veneziano",
+      "term": "veneziano",
+      "en": "Venetian",
+      "ru": "венецианский",
+      "es": "veneciano",
       "type": {
-        "en": "city",
-        "ru": "город",
-        "es": "ciudad"
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
       },
-      "es": "Prato"
+      "lemma": "veneziano",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Ho comprato una maschera veneziana.",
+        "en": "I bought a Venetian mask.",
+        "ru": "Я купил венецианскую маску.",
+        "es": "Compré una máscara veneciana."
+      }
     },
     {
-      "term": "Casinalbo",
-      "en": "Casinalbo",
-      "ru": "Казинальбо",
+      "id": "w_moscovita",
+      "term": "moscovita",
+      "en": "Muscovite, from Moscow",
+      "ru": "московский",
+      "es": "moscovita",
       "type": {
-        "en": "city",
-        "ru": "город",
-        "es": "ciudad"
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
       },
-      "es": "Casinalbo"
+      "lemma": "moscovita",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Irina è moscovita.",
+        "en": "Irina is from Moscow.",
+        "ru": "Ирина — москвичка.",
+        "es": "Irina es moscovita."
+      },
+      "note": "Same form for m and f in the singular; pl. moscoviti (m), moscovite (f)."
     },
     {
-      "term": "Londra",
-      "en": "London",
-      "ru": "Лондон",
-      "type": {
-        "en": "city",
-        "ru": "город",
-        "es": "ciudad"
-      },
-      "es": "Londres"
-    },
-    {
-      "term": "Roma",
-      "en": "Rome",
-      "ru": "Рим",
-      "type": {
-        "en": "city",
-        "ru": "город",
-        "es": "ciudad"
-      },
-      "es": "Roma"
-    },
-    {
-      "term": "Parigi",
-      "en": "Paris",
-      "ru": "Париж",
-      "type": {
-        "en": "city",
-        "ru": "город",
-        "es": "ciudad"
-      },
-      "es": "París"
-    },
-    {
-      "term": "Berlino",
-      "en": "Berlin",
-      "ru": "Берлин",
-      "type": {
-        "en": "city",
-        "ru": "город",
-        "es": "ciudad"
-      },
-      "es": "Berlina"
-    },
-    {
-      "term": "Italia",
-      "en": "Italy",
-      "ru": "Италия",
-      "type": {
-        "en": "country",
-        "ru": "страна",
-        "es": "país"
-      },
-      "es": "Italia"
-    },
-    {
-      "term": "Inghilterra",
-      "en": "England",
-      "ru": "Англия",
-      "type": {
-        "en": "country",
-        "ru": "страна",
-        "es": "país"
-      },
-      "es": "Inglaterra"
-    },
-    {
+      "id": "w_spagna_prop",
       "term": "Spagna",
       "en": "Spain",
       "ru": "Испания",
+      "es": "España",
       "type": {
-        "en": "country",
-        "ru": "страна",
-        "es": "país"
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
       },
-      "es": "España"
+      "lemma": "Spagna",
+      "pos": "proper_noun",
+      "article": "la",
+      "gender": "f",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "La Spagna confina con la Francia.",
+        "en": "Spain borders France.",
+        "ru": "Испания граничит с Францией.",
+        "es": "España limita con Francia."
+      }
     },
     {
-      "term": "Francia",
-      "en": "France",
-      "ru": "Франция",
-      "type": {
-        "en": "country",
-        "ru": "страна",
-        "es": "país"
-      },
-      "es": "Francia"
-    },
-    {
+      "id": "w_toscana",
       "term": "Toscana",
       "en": "Tuscany",
       "ru": "Тоскана",
+      "es": "Toscana",
       "type": {
-        "en": "region",
-        "ru": "регион",
-        "es": "región"
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
       },
-      "es": "toscana"
+      "lemma": "Toscana",
+      "pos": "proper_noun",
+      "article": "la",
+      "gender": "f",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "Firenze è in Toscana.",
+        "en": "Florence is in Tuscany.",
+        "ru": "Флоренция находится в Тоскане.",
+        "es": "Florencia está en la Toscana."
+      }
     },
     {
-      "term": "Europa",
-      "en": "Europe",
-      "ru": "Европа",
+      "id": "w_londra",
+      "term": "Londra",
+      "en": "London",
+      "ru": "Лондон",
+      "es": "Londres",
       "type": {
-        "en": "continent",
-        "ru": "континент",
-        "es": "continente"
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
       },
-      "es": "Europa"
+      "lemma": "Londra",
+      "pos": "proper_noun",
+      "article": null,
+      "gender": "f",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "Mio fratello lavora a Londra.",
+        "en": "My brother works in London.",
+        "ru": "Мой брат работает в Лондоне.",
+        "es": "Mi hermano trabaja en Londres."
+      }
     },
     {
-      "term": "Africa",
-      "en": "Africa",
-      "ru": "Африка",
+      "id": "w_parigi",
+      "term": "Parigi",
+      "en": "Paris",
+      "ru": "Париж",
+      "es": "París",
       "type": {
-        "en": "continent",
-        "ru": "континент",
-        "es": "continente"
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
       },
-      "es": "África"
+      "lemma": "Parigi",
+      "pos": "proper_noun",
+      "article": null,
+      "gender": "f",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "Parigi è la capitale della Francia.",
+        "en": "Paris is the capital of France.",
+        "ru": "Париж — столица Франции.",
+        "es": "París es la capital de Francia."
+      }
     },
     {
-      "term": "piove",
-      "en": "it rains",
-      "ru": "идёт дождь",
+      "id": "w_mosca",
+      "term": "Mosca",
+      "en": "Moscow",
+      "ru": "Москва",
+      "es": "Moscú",
       "type": {
-        "en": "verb form",
-        "ru": "форма глагола",
-        "es": "forma verbal"
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
       },
-      "es": "Llueve"
+      "lemma": "Mosca",
+      "pos": "proper_noun",
+      "article": null,
+      "gender": "f",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "D'inverno a Mosca fa freddo.",
+        "en": "In winter it's cold in Moscow.",
+        "ru": "Зимой в Москве холодно.",
+        "es": "En invierno hace frío en Moscú."
+      },
+      "note": "Also the common noun mosca = fly (insect)."
     },
     {
-      "term": "milione",
-      "en": "million",
-      "ru": "миллион",
+      "id": "w_firenze",
+      "term": "Firenze",
+      "en": "Florence",
+      "ru": "Флоренция",
+      "es": "Florencia",
       "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
       },
-      "es": "millón"
+      "lemma": "Firenze",
+      "pos": "proper_noun",
+      "article": null,
+      "gender": "f",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "Firenze è una città bellissima.",
+        "en": "Florence is a very beautiful city.",
+        "ru": "Флоренция — очень красивый город.",
+        "es": "Florencia es una ciudad preciosa."
+      }
     },
     {
-      "term": "mezzo",
-      "en": "half",
-      "ru": "половина",
+      "id": "w_venezia",
+      "term": "Venezia",
+      "en": "Venice",
+      "ru": "Венеция",
+      "es": "Venecia",
       "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
       },
-      "es": "medio"
+      "lemma": "Venezia",
+      "pos": "proper_noun",
+      "article": null,
+      "gender": "f",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "A Venezia ci sono tanti canali.",
+        "en": "In Venice there are many canals.",
+        "ru": "В Венеции много каналов.",
+        "es": "En Venecia hay muchos canales."
+      }
+    },
+    {
+      "id": "w_napoli",
+      "term": "Napoli",
+      "en": "Naples",
+      "ru": "Неаполь",
+      "es": "Nápoles",
+      "type": {
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
+      },
+      "lemma": "Napoli",
+      "pos": "proper_noun",
+      "article": null,
+      "gender": "f",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "La pizza di Napoli è famosa.",
+        "en": "The pizza from Naples is famous.",
+        "ru": "Неаполитанская пицца знаменита.",
+        "es": "La pizza de Nápoles es famosa."
+      }
+    },
+    {
+      "id": "w_torino",
+      "term": "Torino",
+      "en": "Turin",
+      "ru": "Турин",
+      "es": "Turín",
+      "type": {
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
+      },
+      "lemma": "Torino",
+      "pos": "proper_noun",
+      "article": null,
+      "gender": "f",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "Torino è nel nord dell'Italia.",
+        "en": "Turin is in the north of Italy.",
+        "ru": "Турин находится на севере Италии.",
+        "es": "Turín está en el norte de Italia."
+      }
+    },
+    {
+      "id": "w_monaco",
+      "term": "Monaco",
+      "en": "Munich, Monaco",
+      "ru": "Мюнхен, Монако",
+      "es": "Múnich, Mónaco",
+      "type": {
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
+      },
+      "lemma": "Monaco",
+      "pos": "proper_noun",
+      "article": null,
+      "gender": "f",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "Vado all'Oktoberfest a Monaco.",
+        "en": "I'm going to the Oktoberfest in Munich.",
+        "ru": "Я еду на Октоберфест в Мюнхен.",
+        "es": "Voy al Oktoberfest en Múnich."
+      },
+      "note": "Monaco (di Baviera) = Munich; Monaco (il Principato di Monaco) = Monaco."
     }
   ],
   "classroom_instructions": [
@@ -613,43 +1452,43 @@
       "it": "Ascoltate e completate.",
       "en": "Listen and complete.",
       "ru": "Послушайте и дополните.",
-      "es": "Escucha y completa."
+      "es": "Escuchad y completad."
     },
     {
       "it": "Rimettete in ordine e verificate.",
-      "en": "Put in order and check.",
-      "ru": "Расположите по порядку и проверьте.",
-      "es": "Poner en orden y comprobar."
+      "en": "Put back in order and check.",
+      "ru": "Восстановите порядок и проверьте.",
+      "es": "Ordenad y comprobad."
     },
     {
       "it": "Completate con a o in.",
-      "en": "Complete with 'a' or 'in'.",
-      "ru": "Дополните предлогами 'a' или 'in'.",
-      "es": "Complete con 'a' o 'in'."
+      "en": "Complete with a or in.",
+      "ru": "Дополните предлогом a или in.",
+      "es": "Completad con a o in."
     },
     {
       "it": "Completate con a o in e abbinate.",
-      "en": "Complete with 'a' or 'in' and match.",
-      "ru": "Дополните предлогами 'a' или 'in' и сопоставьте.",
-      "es": "Complete con 'a' o 'in' y combine."
+      "en": "Complete with a or in and match.",
+      "ru": "Дополните предлогом a или in и соотнесите.",
+      "es": "Completad con a o in y relacionad."
     },
     {
       "it": "Costruite le frasi.",
       "en": "Build the sentences.",
       "ru": "Составьте предложения.",
-      "es": "Construye las oraciones."
+      "es": "Construid las frases."
     },
     {
       "it": "Seguite il modello.",
       "en": "Follow the model.",
       "ru": "Следуйте образцу.",
-      "es": "Sigue el modelo."
+      "es": "Seguid el modelo."
     },
     {
       "it": "Completate.",
       "en": "Complete.",
       "ru": "Дополните.",
-      "es": "Completo."
+      "es": "Completad."
     }
   ],
   "dialogues": [
@@ -658,104 +1497,212 @@
       "title": "Alla festa di Chiara",
       "register": "informal",
       "context": {
-        "en": "Two students meet at Chiara's party and talk about origin, university subject and where they live.",
-        "ru": "Два студента знакомятся на вечеринке у Кьяры и говорят о происхождении, предмете учёбы и месте жительства.",
-        "es": "Dos estudiantes se encuentran en la fiesta de Chiara y hablan sobre su origen, su carrera universitaria y el lugar donde viven."
+        "en": "At a friend's party two university students meet and talk about where they are from, where they live and what they study.",
+        "ru": "На вечеринке у подруги знакомятся двое студентов и говорят о том, откуда они, где живут и что изучают.",
+        "es": "En la fiesta de una amiga, dos estudiantes universitarios se conocen y hablan de dónde son, dónde viven y qué estudian."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Davide",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Irene",
+          "gender": "female"
+        },
+        {
+          "id": "C",
+          "name": "Chiara",
+          "gender": "female"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Ciao, io sono Claudio. Tu come ti chiami?",
-          "en": "Hi, I'm Claudio. What is your name?",
-          "ru": "Привет, я Клаудио. Как тебя зовут?",
-          "es": "Hola soy Claudio. ¿Cómo te llamas?"
+          "it": "Ciao! Sei un'amica di Chiara?",
+          "en": "Hi! Are you a friend of Chiara's?",
+          "ru": "Привет! Ты подруга Кьяры?",
+          "es": "¡Hola! ¿Eres amiga de Chiara?"
         },
         {
           "speaker": "B",
-          "it": "Stefi. Piacere.",
-          "en": "Stefi. Nice to meet you.",
-          "ru": "Стефи. Очень приятно.",
-          "es": "Estefi. Encantado de conocerlo."
+          "it": "Sì, siamo compagne di università. Io sono Irene. E tu, come ti chiami?",
+          "en": "Yes, we're classmates at university. I'm Irene. And you, what's your name?",
+          "ru": "Да, мы вместе учимся в университете. Я Ирене. А тебя как зовут?",
+          "es": "Sí, somos compañeras de universidad. Yo soy Irene. ¿Y tú cómo te llamas?"
         },
         {
           "speaker": "A",
-          "it": "Che cosa studi?",
-          "en": "What do you study?",
-          "ru": "Что ты изучаешь?",
-          "es": "¿Qué estudias?"
+          "it": "Davide, piacere. Di dove sei, Irene?",
+          "en": "Davide, nice to meet you. Where are you from, Irene?",
+          "ru": "Давиде, очень приятно. Откуда ты, Ирене?",
+          "es": "Davide, encantado. ¿De dónde eres, Irene?"
         },
         {
           "speaker": "B",
-          "it": "Economia. E tu?",
-          "en": "Economics. And you?",
-          "ru": "Экономику. А ты?",
-          "es": "Ciencias económicas. ¿Y tú?"
+          "it": "Sono di Lucca, ma abito a Firenze. E tu?",
+          "en": "I'm from Lucca, but I live in Florence. And you?",
+          "ru": "Я из Лукки, но живу во Флоренции. А ты?",
+          "es": "Soy de Lucca, pero vivo en Florencia. ¿Y tú?"
         },
         {
           "speaker": "A",
-          "it": "Matematica. Di dove sei?",
-          "en": "Mathematics. Where are you from?",
-          "ru": "Математику. Откуда ты?",
-          "es": "Matemáticas. ¿De dónde eres?"
+          "it": "Io sono di Pescara, in Abruzzo. Abito a Firenze da due anni.",
+          "en": "I'm from Pescara, in Abruzzo. I've lived in Florence for two years.",
+          "ru": "Я из Пескары, это в Абруццо. Живу во Флоренции два года.",
+          "es": "Yo soy de Pescara, en los Abruzos. Vivo en Florencia desde hace dos años."
         },
         {
           "speaker": "B",
-          "it": "Sono di Prato. E tu?",
-          "en": "I am from Prato. And you?",
-          "ru": "Я из Прато. А ты?",
-          "es": "Soy de Prato. ¿Y tú?"
+          "it": "E che cosa studi?",
+          "en": "And what do you study?",
+          "ru": "А что ты изучаешь?",
+          "es": "¿Y qué estudias?"
         },
         {
           "speaker": "A",
-          "it": "Sono di Casinalbo, ma abito a Firenze, in Italia.",
-          "en": "I am from Casinalbo, but I live in Florence, in Italy.",
-          "ru": "Я из Казинальбо, но живу во Флоренции, в Италии.",
-          "es": "Soy de Casinalbo, pero vivo en Florencia, Italia."
+          "it": "Studio informatica. E tu?",
+          "en": "I study computer science. And you?",
+          "ru": "Информатику. А ты?",
+          "es": "Estudio informática. ¿Y tú?"
+        },
+        {
+          "speaker": "B",
+          "it": "Io studio storia dell'arte.",
+          "en": "I study art history.",
+          "ru": "Я изучаю историю искусства.",
+          "es": "Yo estudio historia del arte."
+        },
+        {
+          "speaker": "A",
+          "it": "Bello! E abiti vicino a Chiara?",
+          "en": "Nice! And do you live near Chiara?",
+          "ru": "Здорово! А ты живёшь рядом с Кьярой?",
+          "es": "¡Qué bien! ¿Y vives cerca de Chiara?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, abito qua vicino, con due amiche spagnole.",
+          "en": "Yes, I live near here, with two Spanish friends.",
+          "ru": "Да, я живу здесь рядом, с двумя подругами-испанками.",
+          "es": "Sí, vivo aquí cerca, con dos amigas españolas."
+        },
+        {
+          "speaker": "A",
+          "it": "Spagnole? Di dove sono?",
+          "en": "Spanish? Where are they from?",
+          "ru": "Испанками? Откуда они?",
+          "es": "¿Españolas? ¿De dónde son?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sono di Siviglia. Studiano medicina.",
+          "en": "They're from Seville. They study medicine.",
+          "ru": "Из Севильи. Они изучают медицину.",
+          "es": "Son de Sevilla. Estudian medicina."
+        },
+        {
+          "speaker": "A",
+          "it": "Io abito con un ragazzo tedesco. Lui studia economia.",
+          "en": "I live with a German guy. He studies economics.",
+          "ru": "А я живу с одним немцем. Он изучает экономику.",
+          "es": "Yo vivo con un chico alemán. Él estudia economía."
+        },
+        {
+          "speaker": "B",
+          "it": "Ecco Chiara! Ciao, Chiara!",
+          "en": "Here's Chiara! Hi, Chiara!",
+          "ru": "А вот и Кьяра! Привет, Кьяра!",
+          "es": "¡Aquí está Chiara! ¡Hola, Chiara!"
+        },
+        {
+          "speaker": "C",
+          "it": "Ciao, ragazzi! Tutto a posto?",
+          "en": "Hi, guys! Everything OK?",
+          "ru": "Привет, ребята! Всё в порядке?",
+          "es": "¡Hola, chicos! ¿Todo bien?"
+        },
+        {
+          "speaker": "A",
+          "it": "Benissimo! Bella festa!",
+          "en": "Great! Lovely party!",
+          "ru": "Отлично! Классная вечеринка!",
+          "es": "¡Muy bien! ¡Qué buena fiesta!"
         }
       ],
       "practice_prompts": [
         {
           "cue": {
-            "en": "Ask where someone is from",
-            "ru": "Спросить, откуда человек",
-            "es": "Preguntar de dónde es alguien"
+            "en": "Say you are from Lucca, but you live in Florence",
+            "ru": "Скажите, что вы из Лукки, но живёте во Флоренции",
+            "es": "Di que eres de Lucca, pero vives en Florencia"
           },
-          "expected_it": "Di dove sei?"
+          "expected_it": "Sono di Lucca, ma abito a Firenze.",
+          "accepted_it": [
+            "Sono di Lucca, ma abito a Firenze.",
+            "Sono di Lucca ma abito a Firenze.",
+            "Io sono di Lucca, ma abito a Firenze."
+          ]
         },
         {
           "cue": {
-            "en": "Say where you are from",
-            "ru": "Сказать, откуда вы",
-            "es": "Di de donde eres"
+            "en": "Ask what he studies",
+            "ru": "Спросите, что он изучает",
+            "es": "Pregúntale qué estudia"
           },
-          "expected_it": "Sono di [città]."
+          "expected_it": "Che cosa studi?",
+          "accepted_it": [
+            "Che cosa studi?",
+            "Cosa studi?",
+            "Che studi?",
+            "E tu, che cosa studi?"
+          ]
         },
         {
           "cue": {
-            "en": "Say where you live",
-            "ru": "Сказать, где вы живёте",
-            "es": "Di donde vives"
+            "en": "Say you have lived in Florence for two years",
+            "ru": "Скажите, что живёте во Флоренции два года",
+            "es": "Di que vives en Florencia desde hace dos años"
           },
-          "expected_it": "Abito a [città], in [Paese/regione]."
+          "expected_it": "Abito a Firenze da due anni.",
+          "accepted_it": [
+            "Abito a Firenze da due anni.",
+            "Io abito a Firenze da due anni.",
+            "Sono a Firenze da due anni."
+          ]
         }
       ]
     },
     {
       "id": "D-A1L3-1-02",
       "title": "Dove abiti?",
-      "register": "neutral",
+      "register": "informal",
       "context": {
-        "en": "Practising city, region and country in a short exchange.",
-        "ru": "Короткий диалог для практики города, региона и страны.",
-        "es": "Practicando ciudad, región y país en un corto intercambio."
+        "en": "A French student and an Italian student meet at the university canteen in Pisa and talk about where they come from and where they live.",
+        "ru": "Студентка-француженка и студент-итальянец знакомятся в университетской столовой в Пизе и говорят, откуда они и где живут.",
+        "es": "Una estudiante francesa y un estudiante italiano se conocen en el comedor de la universidad de Pisa y hablan de dónde son y dónde viven."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Marco",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Sophie",
+          "gender": "female"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Dove abiti?",
-          "en": "Where do you live?",
-          "ru": "Где ты живёшь?",
-          "es": "¿Dónde vive?"
+          "it": "Ciao! Dove abiti?",
+          "en": "Hi! Where do you live?",
+          "ru": "Привет! Где ты живёшь?",
+          "es": "¡Hola! ¿Dónde vives?"
         },
         {
           "speaker": "B",
@@ -766,508 +1713,288 @@
         },
         {
           "speaker": "A",
-          "it": "E di dove sei?",
-          "en": "And where are you from?",
-          "ru": "А откуда ты?",
-          "es": "¿Y tú de dónde eres?"
+          "it": "Sì, anch'io! Ma di dove sei?",
+          "en": "Yes, me too! But where are you from?",
+          "ru": "Да, я тоже! А откуда ты?",
+          "es": "¡Sí, yo también! Pero ¿de dónde eres?"
         },
         {
           "speaker": "B",
-          "it": "Sono di Lione, ma adesso abito a Firenze.",
-          "en": "I am from Lyon, but now I live in Florence.",
-          "ru": "Я из Лиона, но сейчас живу во Флоренции.",
-          "es": "Soy de Lyon, pero ahora vivo en Florencia."
+          "it": "Sono di Lione, ma adesso abito a Pisa.",
+          "en": "I'm from Lyon, but now I live in Pisa.",
+          "ru": "Я из Лиона, но сейчас живу в Пизе.",
+          "es": "Soy de Lyon, pero ahora vivo en Pisa."
+        },
+        {
+          "speaker": "A",
+          "it": "Ah, sei francese! Da quanto tempo sei in Italia?",
+          "en": "Ah, you're French! How long have you been in Italy?",
+          "ru": "А, ты француженка! Как давно ты в Италии?",
+          "es": "¡Ah, eres francesa! ¿Cuánto tiempo llevas en Italia?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sono in Italia da un anno. E tu, di dove sei?",
+          "en": "I've been in Italy for a year. And you, where are you from?",
+          "ru": "Я в Италии уже год. А ты откуда?",
+          "es": "Llevo un año en Italia. ¿Y tú de dónde eres?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sono di Napoli, ma abito a Pisa da sei mesi.",
+          "en": "I'm from Naples, but I've lived in Pisa for six months.",
+          "ru": "Я из Неаполя, но живу в Пизе полгода.",
+          "es": "Soy de Nápoles, pero vivo en Pisa desde hace seis meses."
+        },
+        {
+          "speaker": "B",
+          "it": "E lavori qua?",
+          "en": "And do you work here?",
+          "ru": "А работаешь здесь?",
+          "es": "¿Y trabajas aquí?"
+        },
+        {
+          "speaker": "A",
+          "it": "No, studio. Studio medicina.",
+          "en": "No, I study. I study medicine.",
+          "ru": "Нет, учусь. Я изучаю медицину.",
+          "es": "No, estudio. Estudio medicina."
+        },
+        {
+          "speaker": "B",
+          "it": "Anch'io studio! Studio italiano.",
+          "en": "I'm studying too! I study Italian.",
+          "ru": "Я тоже учусь! Учу итальянский.",
+          "es": "¡Yo también estudio! Estudio italiano."
+        },
+        {
+          "speaker": "A",
+          "it": "Brava, parli molto bene!",
+          "en": "Well done, you speak very well!",
+          "ru": "Молодец, ты очень хорошо говоришь!",
+          "es": "¡Muy bien, hablas muy bien!"
+        },
+        {
+          "speaker": "B",
+          "it": "Grazie! Ma ho ancora paura di sbagliare.",
+          "en": "Thanks! But I'm still afraid of making mistakes.",
+          "ru": "Спасибо! Но я всё ещё боюсь ошибиться.",
+          "es": "¡Gracias! Pero todavía tengo miedo de equivocarme."
+        },
+        {
+          "speaker": "A",
+          "it": "Ma no, è normale!",
+          "en": "Oh no, that's normal!",
+          "ru": "Да ладно, это нормально!",
+          "es": "¡Que no, es normal!"
         }
       ],
       "practice_prompts": [
         {
           "cue": {
             "en": "Ask where someone lives",
-            "ru": "Спросить, где человек живёт",
-            "es": "Preguntar dónde vive alguien"
+            "ru": "Спросите, где человек живёт",
+            "es": "Pregunta dónde vive alguien"
           },
-          "expected_it": "Dove abiti?"
+          "expected_it": "Dove abiti?",
+          "accepted_it": [
+            "Dove abiti?",
+            "Tu dove abiti?",
+            "E tu, dove abiti?"
+          ]
         },
         {
           "cue": {
-            "en": "Answer with city, region and country",
-            "ru": "Ответить с городом, регионом и страной",
-            "es": "Responder con ciudad, región y país."
+            "en": "Answer with city, region and country: Pisa, Tuscany, Italy",
+            "ru": "Ответьте с городом, регионом и страной: Пиза, Тоскана, Италия",
+            "es": "Responde con ciudad, región y país: Pisa, Toscana, Italia"
           },
-          "expected_it": "Abito a [città], in [regione], in [Paese]."
+          "expected_it": "Abito a Pisa, in Toscana, in Italia.",
+          "accepted_it": [
+            "Abito a Pisa, in Toscana, in Italia.",
+            "Abito a Pisa, in Toscana.",
+            "Io abito a Pisa, in Toscana, in Italia."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask how long she has been in Italy",
+            "ru": "Спросите, как долго она в Италии",
+            "es": "Pregúntale cuánto tiempo lleva en Italia"
+          },
+          "expected_it": "Da quanto tempo sei in Italia?",
+          "accepted_it": [
+            "Da quanto tempo sei in Italia?",
+            "Da quanto tempo abiti in Italia?",
+            "Da quanto sei in Italia?"
+          ]
         }
       ]
     },
     {
-      "id": "D-A1L3-1-03",
-      "title": "Dove abiti?",
+      "id": "D-A1L3-1-05",
+      "title": "Dove sei?",
       "register": "informal",
       "context": {
-        "en": "Two neighbors meet and exchange address, floor, and personal details.",
-        "ru": "Два соседа знакомятся и обмениваются адресами, этажами и личными данными.",
-        "es": "Dos vecinos se encuentran e intercambian dirección, piso y datos personales."
+        "en": "A summer phone call: two friends on holiday in different parts of Italy check where everybody is.",
+        "ru": "Летний телефонный звонок: двое друзей отдыхают в разных частях Италии и выясняют, кто где.",
+        "es": "Una llamada en verano: dos amigos de vacaciones en distintas partes de Italia comprueban dónde está cada uno."
       },
-      "turns": [
+      "speakers": [
         {
-          "speaker": "A",
-          "it": "Ciao, sei nuovo nel palazzo?",
-          "en": "Hi, are you new in the building?",
-          "ru": "Привет, ты новенький в доме?",
-          "es": "Hola, ¿eres nuevo en el edificio?"
+          "id": "A",
+          "name": "Tommaso",
+          "gender": "male"
         },
         {
-          "speaker": "B",
-          "it": "Sì, mi chiamo Matteo.",
-          "en": "Yes, my name is Matteo.",
-          "ru": "Да, меня зовут Маттео.",
-          "es": "Sí, mi nombre es Matteo."
-        },
-        {
-          "speaker": "A",
-          "it": "Piacere, Matteo. Io sono Chiara.",
-          "en": "Nice to meet you, Matteo. I'm Chiara.",
-          "ru": "Приятно познакомиться, Маттео. Я Кьяра.",
-          "es": "Encantado de conocerte, Mateo. Soy Chiara."
-        },
-        {
-          "speaker": "B",
-          "it": "Piacere, Chiara. Tu abiti qui?",
-          "en": "Nice to meet you, Chiara. Do you live here?",
-          "ru": "Приятно, Кьяра. Ты здесь живёшь?",
-          "es": "Encantado de conocerte, Chiara. ¿Vives aquí?"
-        },
-        {
-          "speaker": "A",
-          "it": "Sì, abito al terzo piano.",
-          "en": "Yes, I live on the third floor.",
-          "ru": "Да, живу на третьем этаже.",
-          "es": "Sí, vivo en el tercer piso."
-        },
-        {
-          "speaker": "B",
-          "it": "Io abito al secondo piano.",
-          "en": "I live on the second floor.",
-          "ru": "Я живу на втором этаже.",
-          "es": "Vivo en el segundo piso."
-        },
-        {
-          "speaker": "A",
-          "it": "Qual è il tuo interno?",
-          "en": "What's your apartment number?",
-          "ru": "Какой у тебя номер квартиры?",
-          "es": "¿Cuál es el número de tu apartamento?"
-        },
-        {
-          "speaker": "B",
-          "it": "Interno quattro. E il tuo?",
-          "en": "Apartment four. And yours?",
-          "ru": "Квартира четыре. А твой?",
-          "es": "Apartamento cuatro. ¿Y el tuyo?"
-        },
-        {
-          "speaker": "A",
-          "it": "Interno sette.",
-          "en": "Apartment seven.",
-          "ru": "Квартира семь.",
-          "es": "Apartamento siete."
-        },
-        {
-          "speaker": "B",
-          "it": "Allora siamo vicini di casa.",
-          "en": "Then we're neighbors.",
-          "ru": "Тогда мы соседи.",
-          "es": "Entonces somos vecinos."
-        },
-        {
-          "speaker": "A",
-          "it": "Sì. Qual è il tuo indirizzo completo?",
-          "en": "Yes. What's your full address?",
-          "ru": "Да. Какой у тебя полный адрес?",
-          "es": "Sí. ¿Cuál es tu dirección completa?"
-        },
-        {
-          "speaker": "B",
-          "it": "Via Garibaldi, numero quindici.",
-          "en": "Via Garibaldi, number fifteen.",
-          "ru": "Улица Гарибальди, номер пятнадцать.",
-          "es": "Via Garibaldi, número quince."
-        },
-        {
-          "speaker": "A",
-          "it": "Anche il mio. Da quanto tempo abiti qui?",
-          "en": "Mine too. How long have you lived here?",
-          "ru": "У меня тоже. Как давно ты здесь живёшь?",
-          "es": "El mío también. ¿Cuánto tiempo llevas viviendo aquí?"
-        },
-        {
-          "speaker": "B",
-          "it": "Da una settimana.",
-          "en": "For a week.",
-          "ru": "Неделю.",
-          "es": "Por una semana."
-        },
-        {
-          "speaker": "A",
-          "it": "Ti piace il quartiere?",
-          "en": "Do you like the neighborhood?",
-          "ru": "Тебе нравится район?",
-          "es": "¿Te gusta el barrio?"
-        },
-        {
-          "speaker": "B",
-          "it": "Sì, mi piace molto.",
-          "en": "Yes, I like it a lot.",
-          "ru": "Да, мне очень нравится.",
-          "es": "Sí, me gusta mucho."
-        },
-        {
-          "speaker": "A",
-          "it": "Qui vicino c'è un bar buono.",
-          "en": "There's a good bar nearby.",
-          "ru": "Рядом есть хороший бар.",
-          "es": "Hay un buen bar cerca."
-        },
-        {
-          "speaker": "B",
-          "it": "Davvero? Dov'è?",
-          "en": "Really? Where is it?",
-          "ru": "Правда? Где он?",
-          "es": "¿En realidad? ¿Dónde está?"
-        },
-        {
-          "speaker": "A",
-          "it": "È in piazza, vicino alla farmacia.",
-          "en": "It's in the square, near the pharmacy.",
-          "ru": "На площади, рядом с аптекой.",
-          "es": "Está en la plaza, cerca de la farmacia."
-        },
-        {
-          "speaker": "B",
-          "it": "C'è anche una libreria?",
-          "en": "Is there also a bookshop?",
-          "ru": "Там ещё есть книжный?",
-          "es": "¿También hay una librería?"
-        },
-        {
-          "speaker": "A",
-          "it": "Sì, c'è una libreria piccola.",
-          "en": "Yes, there's a small bookshop.",
-          "ru": "Да, есть маленький книжный.",
-          "es": "Sí, hay una pequeña librería."
-        },
-        {
-          "speaker": "B",
-          "it": "Perfetto. Io studio italiano.",
-          "en": "Perfect. I'm studying Italian.",
-          "ru": "Отлично. Я учу итальянский.",
-          "es": "Perfecto. Estoy estudiando italiano."
-        },
-        {
-          "speaker": "A",
-          "it": "Anch'io studio italiano.",
-          "en": "I'm studying Italian too.",
-          "ru": "Я тоже учу итальянский.",
-          "es": "Yo también estoy estudiando italiano."
-        },
-        {
-          "speaker": "B",
-          "it": "Sei sposata?",
-          "en": "Are you married?",
-          "ru": "Ты замужем?",
-          "es": "¿Está casado?"
-        },
-        {
-          "speaker": "A",
-          "it": "No, sono single. E tu?",
-          "en": "No, I'm single. And you?",
-          "ru": "Нет, я не замужем. А ты?",
-          "es": "No, estoy soltero. ¿Y tú?"
-        },
-        {
-          "speaker": "B",
-          "it": "Anch'io sono single.",
-          "en": "I'm single too.",
-          "ru": "Я тоже не женат.",
-          "es": "Yo también estoy soltera."
-        },
-        {
-          "speaker": "A",
-          "it": "Vuoi prendere un caffè domani?",
-          "en": "Do you want to get a coffee tomorrow?",
-          "ru": "Хочешь выпить кофе завтра?",
-          "es": "¿Quieres tomar un café mañana?"
-        },
-        {
-          "speaker": "B",
-          "it": "Sì, volentieri.",
-          "en": "Yes, gladly.",
-          "ru": "Да, с удовольствием.",
-          "es": "Sí, con mucho gusto."
-        },
-        {
-          "speaker": "A",
-          "it": "Allora ci vediamo alle dieci.",
-          "en": "Then see you at ten.",
-          "ru": "Тогда увидимся в десять.",
-          "es": "Entonces nos vemos a las diez."
-        },
-        {
-          "speaker": "B",
-          "it": "Perfetto, a domani.",
-          "en": "Perfect, see you tomorrow.",
-          "ru": "Отлично, до завтра.",
-          "es": "Perfecto, nos vemos mañana."
+          "id": "B",
+          "name": "Sara",
+          "gender": "female"
         }
-      ]
-    },
-    {
-      "id": "D-A1L3-1-04",
-      "title": "Alla festa di Chiara",
-      "register": "informal",
-      "context": {
-        "en": "Two guests meet at a party, identify people, and decide whom to greet.",
-        "ru": "Двое гостей знакомятся на вечеринке, определяют людей и решают, к кому подойти.",
-        "es": "Dos invitados se encuentran en una fiesta, identifican a las personas y deciden a quién saludar."
-      },
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Ciao, sei alla festa di Chiara?",
-          "en": "Hi, are you at Chiara's party?",
-          "ru": "Привет, ты на вечеринке Кьяры?",
-          "es": "Hola, ¿estás en la fiesta de Chiara?"
+          "it": "Pronto, Sara? Dove sei?",
+          "en": "Hello, Sara? Where are you?",
+          "ru": "Алло, Сара? Ты где?",
+          "es": "¿Diga? ¿Sara? ¿Dónde estás?"
         },
         {
           "speaker": "B",
-          "it": "Sì, sono un amico di Chiara.",
-          "en": "Yes, I'm a friend of Chiara's.",
-          "ru": "Да, я друг Кьяры.",
-          "es": "Sí, soy amiga de Chiara."
+          "it": "Ciao, Tommaso! Sono a Perugia, in Umbria.",
+          "en": "Hi, Tommaso! I'm in Perugia, in Umbria.",
+          "ru": "Привет, Томмазо! Я в Перудже, в Умбрии.",
+          "es": "¡Hola, Tommaso! Estoy en Perugia, en Umbría."
         },
         {
           "speaker": "A",
-          "it": "Piacere, io sono Laura.",
-          "en": "Nice to meet you, I'm Laura.",
-          "ru": "Приятно познакомиться, я Лаура.",
-          "es": "Encantado de conocerte, soy Laura."
+          "it": "A Perugia? E Luca dov'è?",
+          "en": "In Perugia? And where's Luca?",
+          "ru": "В Перудже? А Лука где?",
+          "es": "¿En Perugia? ¿Y dónde está Luca?"
         },
         {
           "speaker": "B",
-          "it": "Piacere, Laura. Io sono Paolo.",
-          "en": "Nice to meet you, Laura. I'm Paolo.",
-          "ru": "Приятно, Лаура. Я Паоло.",
-          "es": "Encantado de conocerte, Laura. Soy Pablo."
+          "it": "Luca è ad Assisi con Giulia.",
+          "en": "Luca is in Assisi with Giulia.",
+          "ru": "Лука в Ассизи с Джулией.",
+          "es": "Luca está en Asís con Giulia."
         },
         {
           "speaker": "A",
-          "it": "C'è molta gente qui.",
-          "en": "There are a lot of people here.",
-          "ru": "Здесь много людей.",
-          "es": "Hay mucha gente aquí."
+          "it": "E Marta e Paolo?",
+          "en": "And Marta and Paolo?",
+          "ru": "А Марта и Паоло?",
+          "es": "¿Y Marta y Paolo?"
         },
         {
           "speaker": "B",
-          "it": "Sì, ci sono molti studenti.",
-          "en": "Yes, there are many students.",
-          "ru": "Да, много студентов.",
-          "es": "Sí, hay muchos estudiantes."
+          "it": "Sono a Orvieto. E tu, dove sei?",
+          "en": "They're in Orvieto. And you, where are you?",
+          "ru": "Они в Орвьето. А ты где?",
+          "es": "Están en Orvieto. ¿Y tú dónde estás?"
         },
         {
           "speaker": "A",
-          "it": "Conosci Chiara?",
-          "en": "Do you know Chiara?",
-          "ru": "Ты знаешь Кьяру?",
-          "es": "¿Conoces a Chiara?"
+          "it": "Io sono a Lecce, in Puglia. Che caldo!",
+          "en": "I'm in Lecce, in Apulia. It's so hot!",
+          "ru": "Я в Лечче, в Апулии. Ну и жара!",
+          "es": "Yo estoy en Lecce, en Apulia. ¡Qué calor!"
         },
         {
           "speaker": "B",
-          "it": "Non ancora. Com'è?",
-          "en": "Not yet. What does she look like?",
-          "ru": "Ещё нет. Как она выглядит?",
-          "es": "Aún no. ¿Cómo es ella?"
+          "it": "Lecce è bellissima! E Anna?",
+          "en": "Lecce is beautiful! And Anna?",
+          "ru": "Лечче — чудесный город! А Анна?",
+          "es": "¡Lecce es preciosa! ¿Y Anna?"
         },
         {
           "speaker": "A",
-          "it": "È alta, mora e molto simpatica.",
-          "en": "She's tall, dark-haired, and very nice.",
-          "ru": "Она высокая, тёмноволосая и очень приятная.",
-          "es": "Es alta, morena y muy simpática."
+          "it": "Anna è a Bari da una settimana. Lavora in un albergo.",
+          "en": "Anna has been in Bari for a week. She's working in a hotel.",
+          "ru": "Анна уже неделю в Бари. Работает в гостинице.",
+          "es": "Anna lleva una semana en Bari. Trabaja en un hotel."
         },
         {
           "speaker": "B",
-          "it": "Ha un vestito blu?",
-          "en": "Is she wearing a blue dress?",
-          "ru": "На ней синее платье?",
-          "es": "¿Lleva un vestido azul?"
+          "it": "E Matteo? È ad Ancona?",
+          "en": "And Matteo? Is he in Ancona?",
+          "ru": "А Маттео? Он в Анконе?",
+          "es": "¿Y Matteo? ¿Está en Ancona?"
         },
         {
           "speaker": "A",
-          "it": "Sì, ha un vestito blu.",
-          "en": "Yes, she's wearing a blue dress.",
-          "ru": "Да, на ней синее платье.",
-          "es": "Sí, lleva un vestido azul."
+          "it": "No, Matteo è ad Alberobello, vicino a Bari.",
+          "en": "No, Matteo is in Alberobello, near Bari.",
+          "ru": "Нет, Маттео в Альберобелло, рядом с Бари.",
+          "es": "No, Matteo está en Alberobello, cerca de Bari."
         },
         {
           "speaker": "B",
-          "it": "Allora è la ragazza vicino alla finestra?",
-          "en": "Then is she the girl near the window?",
-          "ru": "Тогда это девушка у окна?",
-          "es": "¿Entonces es ella la chica que está cerca de la ventana?"
+          "it": "Che bello! Allora buone vacanze!",
+          "en": "How lovely! Have a good holiday, then!",
+          "ru": "Как здорово! Тогда хорошего отпуска!",
+          "es": "¡Qué bien! ¡Entonces buenas vacaciones!"
         },
         {
           "speaker": "A",
-          "it": "Sì, è lei.",
-          "en": "Yes, that's her.",
-          "ru": "Да, это она.",
-          "es": "Sí, esa es ella."
+          "it": "Grazie, anche a te! Ciao!",
+          "en": "Thanks, you too! Bye!",
+          "ru": "Спасибо, и тебе! Пока!",
+          "es": "¡Gracias, igualmente! ¡Adiós!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask your friend where she is",
+            "ru": "Спросите подругу, где она",
+            "es": "Pregunta a tu amiga dónde está"
+          },
+          "expected_it": "Dove sei?",
+          "accepted_it": [
+            "Dove sei?",
+            "Sara, dove sei?",
+            "Dove sei adesso?"
+          ]
         },
         {
-          "speaker": "B",
-          "it": "Andiamo a salutarla?",
-          "en": "Shall we go say hi to her?",
-          "ru": "Пойдём поздороваемся?",
-          "es": "¿Vamos a saludarla?"
+          "cue": {
+            "en": "Say you are in Lecce, in Apulia",
+            "ru": "Скажите, что вы в Лечче, в Апулии",
+            "es": "Di que estás en Lecce, en Apulia"
+          },
+          "expected_it": "Sono a Lecce, in Puglia.",
+          "accepted_it": [
+            "Sono a Lecce, in Puglia.",
+            "Io sono a Lecce, in Puglia.",
+            "Sono a Lecce."
+          ]
         },
         {
-          "speaker": "A",
-          "it": "Certo, ma prima vuoi qualcosa da bere?",
-          "en": "Sure, but first do you want something to drink?",
-          "ru": "Конечно, но сначала хочешь что-нибудь выпить?",
-          "es": "Claro, pero primero ¿quieres algo de beber?"
-        },
-        {
-          "speaker": "B",
-          "it": "Sì, grazie. C'è acqua?",
-          "en": "Yes, thanks. Is there water?",
-          "ru": "Да, спасибо. Есть вода?",
-          "es": "Sí, gracias. ¿Hay agua?"
-        },
-        {
-          "speaker": "A",
-          "it": "Sì, c'è acqua in cucina.",
-          "en": "Yes, there's water in the kitchen.",
-          "ru": "Да, вода на кухне.",
-          "es": "Sí, hay agua en la cocina."
-        },
-        {
-          "speaker": "B",
-          "it": "Ci sono anche succhi?",
-          "en": "Are there juices too?",
-          "ru": "Соки тоже есть?",
-          "es": "¿Hay jugos también?"
-        },
-        {
-          "speaker": "A",
-          "it": "Sì, ci sono succo d'arancia e succo di mela.",
-          "en": "Yes, there's orange juice and apple juice.",
-          "ru": "Да, есть апельсиновый и яблочный сок.",
-          "es": "Sí, hay jugo de naranja y jugo de manzana."
-        },
-        {
-          "speaker": "B",
-          "it": "Prendo un succo d'arancia.",
-          "en": "I'll have an orange juice.",
-          "ru": "Возьму апельсиновый сок.",
-          "es": "Tomaré un jugo de naranja."
-        },
-        {
-          "speaker": "A",
-          "it": "Io prendo acqua.",
-          "en": "I'll have water.",
-          "ru": "Я возьму воду.",
-          "es": "Tomaré agua."
-        },
-        {
-          "speaker": "B",
-          "it": "Dopo parliamo con Chiara?",
-          "en": "Then shall we talk to Chiara?",
-          "ru": "Потом поговорим с Кьярой?",
-          "es": "¿Entonces hablamos con Chiara?"
-        },
-        {
-          "speaker": "A",
-          "it": "Sì. Lei studia italiano con noi.",
-          "en": "Yes. She studies Italian with us.",
-          "ru": "Да. Она учит итальянский с нами.",
-          "es": "Sí. Ella estudia italiano con nosotros."
-        },
-        {
-          "speaker": "B",
-          "it": "Perfetto. Voglio presentarmi.",
-          "en": "Perfect. I want to introduce myself.",
-          "ru": "Отлично. Хочу представиться.",
-          "es": "Perfecto. Quiero presentarme."
-        },
-        {
-          "speaker": "A",
-          "it": "Ti presento io.",
-          "en": "I'll introduce you.",
-          "ru": "Я тебя представлю.",
-          "es": "Te lo presentaré."
-        },
-        {
-          "speaker": "B",
-          "it": "Grazie, sei gentile.",
-          "en": "Thanks, you're kind.",
-          "ru": "Спасибо, ты добрая.",
-          "es": "Gracias, eres amable."
-        },
-        {
-          "speaker": "A",
-          "it": "Andiamo in cucina?",
-          "en": "Shall we go to the kitchen?",
-          "ru": "Пойдём на кухню?",
-          "es": "¿Vamos a la cocina?"
-        },
-        {
-          "speaker": "B",
-          "it": "Sì, andiamo.",
-          "en": "Yes, let's go.",
-          "ru": "Да, пойдём.",
-          "es": "Sí, vámonos."
+          "cue": {
+            "en": "Say that Luca is in Assisi",
+            "ru": "Скажите, что Лука в Ассизи",
+            "es": "Di que Luca está en Asís"
+          },
+          "expected_it": "Luca è ad Assisi.",
+          "accepted_it": [
+            "Luca è ad Assisi.",
+            "È ad Assisi.",
+            "Luca è ad Assisi con Giulia."
+          ]
         }
       ]
     }
   ],
   "verb_tables": [
     {
-      "infinitive": "essere",
-      "translation": {
-        "en": "to be",
-        "ru": "быть",
-        "es": "ser"
-      },
-      "forms": {
-        "io": "sono",
-        "tu": "sei",
-        "lui/lei/Lei": "è",
-        "noi": "siamo",
-        "voi": "siete",
-        "loro": "sono"
-      }
-    },
-    {
-      "infinitive": "avere",
-      "translation": {
-        "en": "to have",
-        "ru": "иметь",
-        "es": "tener"
-      },
-      "forms": {
-        "io": "ho",
-        "tu": "hai",
-        "lui/lei/Lei": "ha",
-        "noi": "abbiamo",
-        "voi": "avete",
-        "loro": "hanno"
-      }
-    },
-    {
       "infinitive": "abitare",
       "translation": {
-        "en": "to live / to reside",
-        "ru": "жить / проживать",
-        "es": "vivir / residir"
+        "en": "to live, to reside",
+        "ru": "жить, проживать",
+        "es": "vivir, habitar"
       },
       "forms": {
         "io": "abito",
@@ -1276,29 +2003,15 @@
         "noi": "abitiamo",
         "voi": "abitate",
         "loro": "abitano"
-      }
-    },
-    {
-      "infinitive": "chiamarsi",
-      "translation": {
-        "en": "to be called",
-        "ru": "называться / зваться",
-        "es": "ser llamado"
       },
-      "forms": {
-        "io": "mi chiamo",
-        "tu": "ti chiami",
-        "lui/lei/Lei": "si chiama",
-        "noi": "ci chiamiamo",
-        "voi": "vi chiamate",
-        "loro": "si chiamano"
-      }
+      "reflexive": false,
+      "irregular": false
     },
     {
       "infinitive": "studiare",
       "translation": {
         "en": "to study",
-        "ru": "учиться / изучать",
+        "ru": "учиться, изучать",
         "es": "estudiar"
       },
       "forms": {
@@ -1308,7 +2021,1050 @@
         "noi": "studiamo",
         "voi": "studiate",
         "loro": "studiano"
-      }
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "essere",
+      "translation": {
+        "en": "to be",
+        "ru": "быть",
+        "es": "ser, estar"
+      },
+      "forms": {
+        "io": "sono",
+        "tu": "sei",
+        "lui/lei/Lei": "è",
+        "noi": "siamo",
+        "voi": "siete",
+        "loro": "sono"
+      },
+      "reflexive": false,
+      "irregular": true
+    },
+    {
+      "infinitive": "chiamarsi",
+      "translation": {
+        "en": "to be called, to be named",
+        "ru": "называться, зваться",
+        "es": "llamarse"
+      },
+      "forms": {
+        "io": "mi chiamo",
+        "tu": "ti chiami",
+        "lui/lei/Lei": "si chiama",
+        "noi": "ci chiamiamo",
+        "voi": "vi chiamate",
+        "loro": "si chiamano"
+      },
+      "reflexive": true,
+      "irregular": false
+    },
+    {
+      "infinitive": "avere",
+      "translation": {
+        "en": "to have",
+        "ru": "иметь",
+        "es": "tener, haber"
+      },
+      "forms": {
+        "io": "ho",
+        "tu": "hai",
+        "lui/lei/Lei": "ha",
+        "noi": "abbiamo",
+        "voi": "avete",
+        "loro": "hanno"
+      },
+      "reflexive": false,
+      "irregular": true,
+      "note": "Also the auxiliary verb of the passato prossimo for most transitive verbs."
     }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L3-1-P01",
+      "it": "Come stai? – Benissimo! / Così così.",
+      "en": "How are you? – Very well! / So-so.",
+      "ru": "Как дела? – Отлично! / Так себе.",
+      "es": "¿Cómo estás? – ¡Muy bien! / Así así.",
+      "function": {
+        "en": "asking and saying how you are",
+        "ru": "спросить и сказать, как дела",
+        "es": "preguntar y decir cómo estás"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-1-P02",
+      "it": "Non c'è male.",
+      "en": "Not bad.",
+      "ru": "Неплохо.",
+      "es": "No me va mal.",
+      "function": {
+        "en": "saying you are not bad",
+        "ru": "сказать «неплохо»",
+        "es": "decir que no te va mal"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-1-P03",
+      "it": "Di dove sei?",
+      "en": "Where are you from?",
+      "ru": "Откуда ты?",
+      "es": "¿De dónde eres?",
+      "function": {
+        "en": "asking where someone is from",
+        "ru": "спросить, откуда человек",
+        "es": "preguntar de dónde es alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-1-P04",
+      "it": "Sono di Firenze.",
+      "en": "I'm from Florence.",
+      "ru": "Я из Флоренции.",
+      "es": "Soy de Florencia.",
+      "function": {
+        "en": "saying where you are from",
+        "ru": "сказать, откуда ты",
+        "es": "decir de dónde eres"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-1-P05",
+      "it": "Dove abiti?",
+      "en": "Where do you live?",
+      "ru": "Где ты живёшь?",
+      "es": "¿Dónde vives?",
+      "function": {
+        "en": "asking where someone lives",
+        "ru": "спросить, где человек живёт",
+        "es": "preguntar dónde vive alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-1-P06",
+      "it": "Dove abita?",
+      "en": "Where do you live?",
+      "ru": "Где вы живёте?",
+      "es": "¿Dónde vive (usted)?",
+      "function": {
+        "en": "asking where someone lives politely",
+        "ru": "вежливо спросить, где человек живёт",
+        "es": "preguntar dónde vive alguien con cortesía"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L3-1-P07",
+      "it": "Abito a Pisa, in Toscana, in Italia.",
+      "en": "I live in Pisa, in Tuscany, in Italy.",
+      "ru": "Я живу в Пизе, в Тоскане, в Италии.",
+      "es": "Vivo en Pisa, en Toscana, en Italia.",
+      "function": {
+        "en": "saying where you live: city, region, country",
+        "ru": "сказать, где живёшь: город, регион, страна",
+        "es": "decir dónde vives: ciudad, región, país"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-1-P08",
+      "it": "Sono di Lione ma abito a Parigi.",
+      "en": "I'm from Lyon but I live in Paris.",
+      "ru": "Я из Лиона, но живу в Париже.",
+      "es": "Soy de Lyon, pero vivo en París.",
+      "function": {
+        "en": "contrasting origin and residence",
+        "ru": "противопоставить происхождение и место жительства",
+        "es": "contrastar origen y residencia"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-1-P09",
+      "it": "Che cosa studi?",
+      "en": "What do you study?",
+      "ru": "Что ты изучаешь?",
+      "es": "¿Qué estudias?",
+      "function": {
+        "en": "asking what someone studies",
+        "ru": "спросить, что человек изучает",
+        "es": "preguntar qué estudia alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-1-P10",
+      "it": "Studio economia.",
+      "en": "I study economics.",
+      "ru": "Я изучаю экономику.",
+      "es": "Estudio economía.",
+      "function": {
+        "en": "saying what you study",
+        "ru": "сказать, что изучаешь",
+        "es": "decir qué estudias"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-1-P11",
+      "it": "Anche tu?",
+      "en": "You too?",
+      "ru": "Ты тоже?",
+      "es": "¿Tú también?",
+      "function": {
+        "en": "asking if something is true for the other person too",
+        "ru": "спросить, верно ли это и для собеседника",
+        "es": "preguntar si al otro le pasa lo mismo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-1-P12",
+      "it": "Da quanto tempo sei a Firenze?",
+      "en": "How long have you been in Florence?",
+      "ru": "Как долго ты во Флоренции?",
+      "es": "¿Cuánto tiempo llevas en Florencia?",
+      "function": {
+        "en": "asking how long someone has been somewhere",
+        "ru": "спросить, как долго человек где-то находится",
+        "es": "preguntar cuánto tiempo lleva alguien en un lugar"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-1-P13",
+      "it": "Abito a Firenze da due anni.",
+      "en": "I've lived in Florence for two years.",
+      "ru": "Я живу во Флоренции два года.",
+      "es": "Vivo en Florencia desde hace dos años.",
+      "function": {
+        "en": "saying how long you have lived somewhere",
+        "ru": "сказать, как долго где-то живёшь",
+        "es": "decir cuánto tiempo llevas viviendo en un lugar"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-1-P14",
+      "it": "Come, scusa?",
+      "en": "Sorry, what?",
+      "ru": "Прости, как?",
+      "es": "¿Cómo, perdona?",
+      "function": {
+        "en": "asking someone to repeat",
+        "ru": "попросить повторить",
+        "es": "pedir que alguien repita"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-1-P15",
+      "it": "Ti presento un'amica.",
+      "en": "Let me introduce a friend.",
+      "ru": "Познакомься с моей подругой.",
+      "es": "Te presento a una amiga.",
+      "function": {
+        "en": "introducing someone",
+        "ru": "представить кого-то",
+        "es": "presentar a alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-1-P16",
+      "it": "Lui si chiama Hans, è tedesco, di Monaco, ma abita a Roma.",
+      "en": "His name is Hans, he's German, from Munich, but he lives in Rome.",
+      "ru": "Его зовут Ханс, он немец из Мюнхена, но живёт в Риме.",
+      "es": "Se llama Hans, es alemán, de Múnich, pero vive en Roma.",
+      "function": {
+        "en": "presenting a third person",
+        "ru": "рассказать о третьем лице",
+        "es": "presentar a una tercera persona"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-1-P17",
+      "it": "Dove sei? – Sono a Palermo.",
+      "en": "Where are you? – I'm in Palermo.",
+      "ru": "Ты где? – Я в Палермо.",
+      "es": "¿Dónde estás? – Estoy en Palermo.",
+      "function": {
+        "en": "asking and saying where someone is now",
+        "ru": "спросить и сказать, где кто-то сейчас",
+        "es": "preguntar y decir dónde está alguien ahora"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-1-P18",
+      "it": "È chiaro?",
+      "en": "Is it clear?",
+      "ru": "Понятно?",
+      "es": "¿Está claro?",
+      "function": {
+        "en": "checking understanding",
+        "ru": "проверить понимание",
+        "es": "comprobar si se ha entendido"
+      },
+      "register": "neutral"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L3-1-01",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con a, ad o in.",
+        "en": "Complete with a, ad or in.",
+        "ru": "Дополните предлогом a, ad или in.",
+        "es": "Completad con a, ad o in."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Abito ___ Roma.",
+          "answer_it": "a",
+          "accepted_it": [
+            "a"
+          ]
+        },
+        {
+          "prompt_it": "Sono ___ Italia da un mese.",
+          "answer_it": "in",
+          "accepted_it": [
+            "in"
+          ]
+        },
+        {
+          "prompt_it": "Vivo ___ Toscana.",
+          "answer_it": "in",
+          "accepted_it": [
+            "in"
+          ]
+        },
+        {
+          "prompt_it": "Stefano è ___ Arezzo.",
+          "answer_it": "ad",
+          "accepted_it": [
+            "ad"
+          ]
+        },
+        {
+          "prompt_it": "Patrick abita ___ Inghilterra.",
+          "answer_it": "in",
+          "accepted_it": [
+            "in"
+          ]
+        },
+        {
+          "prompt_it": "Mosca è ___ Russia.",
+          "answer_it": "in",
+          "accepted_it": [
+            "in"
+          ]
+        },
+        {
+          "prompt_it": "Loro sono ___ Agrigento.",
+          "answer_it": "ad",
+          "accepted_it": [
+            "ad"
+          ]
+        },
+        {
+          "prompt_it": "Lavoro ___ Parigi.",
+          "answer_it": "a",
+          "accepted_it": [
+            "a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-1-02",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Scegliete la parola giusta.",
+        "en": "Choose the right word.",
+        "ru": "Выберите нужное слово.",
+        "es": "Elegid la palabra correcta."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Sono ___ Firenze, ma abito a Milano.",
+          "options": [
+            "di",
+            "a",
+            "in"
+          ],
+          "answer_it": "di"
+        },
+        {
+          "prompt_it": "Di dove sei? – Sono ___ Napoli.",
+          "options": [
+            "di",
+            "a",
+            "in"
+          ],
+          "answer_it": "di"
+        },
+        {
+          "prompt_it": "Abito ___ Spagna.",
+          "options": [
+            "di",
+            "a",
+            "in"
+          ],
+          "answer_it": "in"
+        },
+        {
+          "prompt_it": "Paolo abita ___ Venezia.",
+          "options": [
+            "di",
+            "a",
+            "in"
+          ],
+          "answer_it": "a"
+        },
+        {
+          "prompt_it": "Sono di Lione ___ abito a Parigi.",
+          "options": [
+            "ma",
+            "e"
+          ],
+          "answer_it": "ma"
+        },
+        {
+          "prompt_it": "Sono di Torino ___ abito a Torino.",
+          "options": [
+            "ma",
+            "e"
+          ],
+          "answer_it": "e"
+        },
+        {
+          "prompt_it": "Abito a Firenze ___ due anni.",
+          "options": [
+            "da",
+            "di",
+            "in"
+          ],
+          "answer_it": "da"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-1-03",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con il verbo al presente.",
+        "en": "Complete with the verb in the present tense.",
+        "ru": "Дополните глаголом в настоящем времени.",
+        "es": "Completad con el verbo en presente."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Voi ___ (abitare) in Francia?",
+          "answer_it": "abitate",
+          "accepted_it": [
+            "abitate"
+          ]
+        },
+        {
+          "prompt_it": "Tu che cosa ___ (studiare)?",
+          "answer_it": "studi",
+          "accepted_it": [
+            "studi"
+          ]
+        },
+        {
+          "prompt_it": "Noi ___ (studiare) economia.",
+          "answer_it": "studiamo",
+          "accepted_it": [
+            "studiamo"
+          ]
+        },
+        {
+          "prompt_it": "Patrick e John ___ (abitare) a Londra.",
+          "answer_it": "abitano",
+          "accepted_it": [
+            "abitano"
+          ]
+        },
+        {
+          "prompt_it": "Come ti ___ (chiamarsi)?",
+          "answer_it": "chiami",
+          "accepted_it": [
+            "chiami"
+          ]
+        },
+        {
+          "prompt_it": "Lei ___ (chiamarsi) Sophie.",
+          "answer_it": "si chiama",
+          "accepted_it": [
+            "si chiama"
+          ]
+        },
+        {
+          "prompt_it": "Io ___ (essere) di Prato.",
+          "answer_it": "sono",
+          "accepted_it": [
+            "sono"
+          ]
+        },
+        {
+          "prompt_it": "Marco ___ (abitare) a Roma da un mese.",
+          "answer_it": "abita",
+          "accepted_it": [
+            "abita"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-1-04",
+      "type": "match",
+      "instruction": {
+        "it": "Abbinate la città all'abitante.",
+        "en": "Match each city to its inhabitant.",
+        "ru": "Соотнесите город и жителя.",
+        "es": "Relacionad cada ciudad con su habitante."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "left": "Roma",
+          "right": "romano"
+        },
+        {
+          "left": "Milano",
+          "right": "milanese"
+        },
+        {
+          "left": "Firenze",
+          "right": "fiorentino"
+        },
+        {
+          "left": "Venezia",
+          "right": "veneziano"
+        },
+        {
+          "left": "Londra",
+          "right": "londinese"
+        },
+        {
+          "left": "Mosca",
+          "right": "moscovita"
+        },
+        {
+          "left": "Parigi",
+          "right": "parigino"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-1-05",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traducete in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведите на итальянский.",
+        "es": "Traducid al italiano."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt": {
+            "en": "I'm from Florence, but I live in Rome.",
+            "ru": "Я из Флоренции, но живу в Риме.",
+            "es": "Soy de Florencia, pero vivo en Roma."
+          },
+          "answer_it": "Sono di Firenze, ma abito a Roma.",
+          "accepted_it": [
+            "Sono di Firenze, ma abito a Roma.",
+            "Sono di Firenze ma abito a Roma.",
+            "Io sono di Firenze, ma abito a Roma.",
+            "Sono di Firenze, ma vivo a Roma."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where do you live? (formal)",
+            "ru": "Где вы живёте?",
+            "es": "¿Dónde vive usted?"
+          },
+          "answer_it": "Dove abita?",
+          "accepted_it": [
+            "Dove abita?",
+            "Lei dove abita?",
+            "Dove vive?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "We live in Italy, in Tuscany.",
+            "ru": "Мы живём в Италии, в Тоскане.",
+            "es": "Vivimos en Italia, en Toscana."
+          },
+          "answer_it": "Abitiamo in Italia, in Toscana.",
+          "accepted_it": [
+            "Abitiamo in Italia, in Toscana.",
+            "Noi abitiamo in Italia, in Toscana.",
+            "Viviamo in Italia, in Toscana."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you study? (informal)",
+            "ru": "Что ты изучаешь?",
+            "es": "¿Qué estudias?"
+          },
+          "answer_it": "Che cosa studi?",
+          "accepted_it": [
+            "Che cosa studi?",
+            "Cosa studi?",
+            "Che studi?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I've lived in Milan for two years.",
+            "ru": "Я живу в Милане два года.",
+            "es": "Vivo en Milán desde hace dos años."
+          },
+          "answer_it": "Abito a Milano da due anni.",
+          "accepted_it": [
+            "Abito a Milano da due anni.",
+            "Vivo a Milano da due anni.",
+            "Io abito a Milano da due anni."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "They're in Arezzo.",
+            "ru": "Они в Ареццо.",
+            "es": "Están en Arezzo."
+          },
+          "answer_it": "Sono ad Arezzo.",
+          "accepted_it": [
+            "Sono ad Arezzo.",
+            "Loro sono ad Arezzo."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "How are you? – So-so.",
+            "ru": "Как дела? – Так себе.",
+            "es": "¿Cómo estás? – Así así."
+          },
+          "answer_it": "Come stai? – Così così.",
+          "accepted_it": [
+            "Come stai? – Così così.",
+            "Come stai? Così così."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-1-06",
+      "type": "answer_question",
+      "instruction": {
+        "it": "Rispondete alle domande.",
+        "en": "Answer the questions.",
+        "ru": "Ответьте на вопросы.",
+        "es": "Responded a las preguntas."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "Come ti chiami?",
+          "answer_it": "Mi chiamo Elena.",
+          "accepted_it": [
+            "Mi chiamo Elena.",
+            "Sono Elena."
+          ]
+        },
+        {
+          "prompt_it": "Di dove sei?",
+          "answer_it": "Sono di Madrid.",
+          "accepted_it": [
+            "Sono di Madrid.",
+            "Sono di Mosca.",
+            "Sono di Londra."
+          ]
+        },
+        {
+          "prompt_it": "Dove abiti?",
+          "answer_it": "Abito a Valencia, in Spagna.",
+          "accepted_it": [
+            "Abito a Valencia, in Spagna.",
+            "Abito a San Pietroburgo, in Russia.",
+            "Abito a Chicago, in America."
+          ]
+        },
+        {
+          "prompt_it": "Che cosa studi?",
+          "answer_it": "Studio italiano e informatica.",
+          "accepted_it": [
+            "Studio italiano.",
+            "Studio economia.",
+            "Studio medicina."
+          ]
+        },
+        {
+          "prompt_it": "Da quanto tempo studi italiano?",
+          "answer_it": "Studio italiano da tre mesi.",
+          "accepted_it": [
+            "Studio italiano da tre mesi.",
+            "Da un anno.",
+            "Da sei mesi."
+          ]
+        },
+        {
+          "prompt_it": "Come stai oggi?",
+          "answer_it": "Non c'è male, grazie.",
+          "accepted_it": [
+            "Benissimo!",
+            "Così così.",
+            "Tutto a posto, grazie."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-1-07",
+      "type": "reorder",
+      "instruction": {
+        "it": "Rimettete in ordine le parole.",
+        "en": "Put the words back in order.",
+        "ru": "Расставьте слова по порядку.",
+        "es": "Ordenad las palabras."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "words": [
+            "abito",
+            "Lione",
+            "ma",
+            "di",
+            "Sono",
+            "Parigi",
+            "a"
+          ],
+          "answer_it": "Sono di Lione ma abito a Parigi."
+        },
+        {
+          "words": [
+            "abiti",
+            "Dove"
+          ],
+          "answer_it": "Dove abiti?"
+        },
+        {
+          "words": [
+            "da",
+            "a",
+            "Abito",
+            "anni",
+            "Firenze",
+            "due"
+          ],
+          "answer_it": "Abito a Firenze da due anni."
+        },
+        {
+          "words": [
+            "Toscana",
+            "Pisa",
+            "in",
+            "Abitiamo",
+            "a"
+          ],
+          "answer_it": "Abitiamo a Pisa in Toscana."
+        },
+        {
+          "words": [
+            "studi",
+            "cosa",
+            "Che"
+          ],
+          "answer_it": "Che cosa studi?"
+        },
+        {
+          "words": [
+            "è",
+            "Stefano",
+            "Arezzo",
+            "ad"
+          ],
+          "answer_it": "Stefano è ad Arezzo."
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L3-1-01",
+      "title": {
+        "it": "Alla festa",
+        "en": "At the party",
+        "ru": "На вечеринке",
+        "es": "En la fiesta"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A friend's birthday party in a flat in Bologna. You don't know many people, and a friendly guest comes to talk to you.",
+        "ru": "День рождения подруги в квартире в Болонье. Вы почти никого не знаете, и к вам подходит дружелюбный гость.",
+        "es": "La fiesta de cumpleaños de una amiga en un piso de Bolonia. No conoces a mucha gente y un invitado simpático se acerca a hablar contigo."
+      },
+      "ai_role": {
+        "name": "Matteo",
+        "gender": "male",
+        "description": {
+          "en": "A friendly university student from Bari who lives in Bologna and asks where you are from, where you live and what you study.",
+          "ru": "Дружелюбный студент из Бари, который живёт в Болонье и спрашивает, откуда вы, где живёте и что изучаете.",
+          "es": "Un estudiante simpático de Bari que vive en Bolonia y te pregunta de dónde eres, dónde vives y qué estudias."
+        }
+      },
+      "learner_role": {
+        "en": "A guest at the party.",
+        "ru": "Гость на вечеринке.",
+        "es": "Un invitado de la fiesta."
+      },
+      "goals": [
+        {
+          "en": "Say your name, where you are from and where you live, using ma or e",
+          "ru": "Назвать имя, откуда вы и где живёте, с ma или e",
+          "es": "Decir tu nombre, de dónde eres y dónde vives, con ma o e"
+        },
+        {
+          "en": "Say what you study or what you do",
+          "ru": "Сказать, что вы изучаете или чем занимаетесь",
+          "es": "Decir qué estudias o a qué te dedicas"
+        },
+        {
+          "en": "Say how long you have lived in your city with da",
+          "ru": "Сказать с da, как давно живёте в своём городе",
+          "es": "Decir con da cuánto tiempo llevas en tu ciudad"
+        },
+        {
+          "en": "Ask him at least two questions",
+          "ru": "Задать ему хотя бы два вопроса",
+          "es": "Hacerle al menos dos preguntas"
+        }
+      ],
+      "target_vocabulary": [
+        "festa",
+        "città",
+        "università",
+        "abitare",
+        "studiare"
+      ],
+      "target_structures": [
+        "Di dove sei?",
+        "Sono di... ma/e abito a...",
+        "Che cosa studi?",
+        "Studio...",
+        "da + tempo",
+        "E tu?"
+      ],
+      "opening_it": "Ciao! Bella festa, eh? Io sono Matteo. E tu, come ti chiami?",
+      "hints_it": [
+        "Mi chiamo...",
+        "Sono di..., ma abito a...",
+        "Studio...",
+        "Abito a... da... anni.",
+        "E tu, di dove sei?"
+      ]
+    },
+    {
+      "id": "S-A1L3-1-02",
+      "title": {
+        "it": "Ti presento un amico",
+        "en": "Let me introduce a friend",
+        "ru": "Познакомься с моим другом",
+        "es": "Te presento a un amigo"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A café after class. You want to introduce a friend of yours (real or imaginary) to an Italian classmate.",
+        "ru": "Кафе после урока. Вы хотите рассказать итальянской одногруппнице о своём друге или подруге (реальном или придуманном).",
+        "es": "Una cafetería después de clase. Quieres presentar a un amigo tuyo (real o imaginario) a una compañera italiana."
+      },
+      "ai_role": {
+        "name": "Lucia",
+        "gender": "female",
+        "description": {
+          "en": "A curious classmate who asks about your friend: name, nationality, city, residence and studies.",
+          "ru": "Любопытная одногруппница, которая расспрашивает о вашем друге: имя, национальность, город, место жительства и учёба.",
+          "es": "Una compañera curiosa que pregunta por tu amigo: nombre, nacionalidad, ciudad, residencia y estudios."
+        }
+      },
+      "learner_role": {
+        "en": "A student presenting a friend.",
+        "ru": "Студент, который рассказывает о друге.",
+        "es": "Un estudiante que presenta a un amigo."
+      },
+      "goals": [
+        {
+          "en": "Present your friend with si chiama, è, di, abita a",
+          "ru": "Представить друга с si chiama, è, di, abita a",
+          "es": "Presentar a tu amigo con si chiama, è, di, abita a"
+        },
+        {
+          "en": "Use ma or e correctly",
+          "ru": "Правильно использовать ma или e",
+          "es": "Usar ma o e correctamente"
+        },
+        {
+          "en": "Use a with the city and in with the country",
+          "ru": "Использовать a с городом и in со страной",
+          "es": "Usar a con la ciudad e in con el país"
+        }
+      ],
+      "target_vocabulary": [
+        "amico",
+        "amica",
+        "città",
+        "paese",
+        "abitare",
+        "studiare"
+      ],
+      "target_structures": [
+        "Ti presento...",
+        "Si chiama...",
+        "È... (nazionalità)",
+        "È di... ma/e abita a...",
+        "Studia..."
+      ],
+      "opening_it": "Ciao! Chi è il tuo amico? Come si chiama?",
+      "hints_it": [
+        "Ti presento un amico / un'amica.",
+        "Si chiama...",
+        "È francese, di Lione.",
+        "Ma abita a Milano.",
+        "Studia economia."
+      ]
+    },
+    {
+      "id": "S-A1L3-1-03",
+      "title": {
+        "it": "Un'intervista per strada",
+        "en": "A street interview",
+        "ru": "Интервью на улице",
+        "es": "Una entrevista en la calle"
+      },
+      "register": "formal",
+      "setting": {
+        "en": "A square in Florence. A man doing a short survey for a tourism office stops you and asks a few questions.",
+        "ru": "Площадь во Флоренции. Мужчина, который проводит короткий опрос для туристического бюро, останавливает вас и задаёт несколько вопросов.",
+        "es": "Una plaza de Florencia. Un señor que hace una breve encuesta para una oficina de turismo te para y te hace unas preguntas."
+      },
+      "ai_role": {
+        "name": "signor Conti",
+        "gender": "male",
+        "description": {
+          "en": "A polite interviewer who uses Lei and asks about origin, residence and how long you have been in Italy.",
+          "ru": "Вежливый интервьюер, который обращается на Lei и спрашивает о происхождении, месте жительства и о том, как долго вы в Италии.",
+          "es": "Un entrevistador educado que trata de usted y pregunta por el origen, la residencia y cuánto tiempo llevas en Italia."
+        }
+      },
+      "learner_role": {
+        "en": "A visitor or a foreign resident in Florence.",
+        "ru": "Турист или иностранец, живущий во Флоренции.",
+        "es": "Un visitante o un residente extranjero en Florencia."
+      },
+      "goals": [
+        {
+          "en": "Say where you are from with di + city",
+          "ru": "Сказать, откуда вы, с di + город",
+          "es": "Decir de dónde eres con di + ciudad"
+        },
+        {
+          "en": "Say where you live with a + city and in + country",
+          "ru": "Сказать, где живёте, с a + город и in + страна",
+          "es": "Decir dónde vives con a + ciudad e in + país"
+        },
+        {
+          "en": "Say how long you have been in Italy with da",
+          "ru": "Сказать с da, как давно вы в Италии",
+          "es": "Decir con da cuánto tiempo llevas en Italia"
+        }
+      ],
+      "target_vocabulary": [
+        "città",
+        "paese",
+        "regione",
+        "residenza",
+        "provenienza"
+      ],
+      "target_structures": [
+        "Sono di...",
+        "Abito a..., in...",
+        "Sono in Italia da...",
+        "Dove abita?"
+      ],
+      "opening_it": "Buongiorno! Scusi, una domanda veloce: Lei di dov'è?",
+      "hints_it": [
+        "Sono di...",
+        "Abito a..., in...",
+        "Sono in Italia da una settimana.",
+        "Come, scusi?"
+      ]
+    }
+  ],
+  "review_vocabulary": [
+    "w_studiare",
+    "w_cosi_cosi",
+    "w_chiamarsi",
+    "w_citta",
+    "w_festa",
+    "w_nome",
+    "w_argentino",
+    "w_americano",
+    "w_spagnolo_adje",
+    "w_appartamento",
+    "w_persona",
+    "w_fiorentino",
+    "w_romano",
+    "w_caldo_noun",
+    "w_italia_prop",
+    "w_regione",
+    "w_paese",
+    "w_provenienza",
+    "w_francia_prop",
+    "w_russia",
+    "w_germania_prop",
+    "w_brasile_prop",
+    "w_inghilterra_prop",
+    "w_francese_adje",
+    "w_russo",
+    "w_tedesco_adje",
+    "w_inglese_adje",
+    "w_stare",
+    "w_bene",
+    "w_male",
+    "w_benissimo",
+    "w_non_ce_male",
+    "w_proprio_male",
+    "w_non_molto_bene",
+    "w_tutto_a_posto",
+    "w_alla_grande",
+    "w_ho_visto_giorni_migliori",
+    "w_si_tira_avanti",
+    "w_da_dio",
+    "w_ventuno",
+    "w_ventitre",
+    "w_quaranta",
+    "w_sessanta"
   ]
 }

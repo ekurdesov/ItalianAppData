@@ -1,0 +1,2277 @@
+{
+  "lesson_info": {
+    "id": "A1-L9-8",
+    "title": "Al ristorante",
+    "level": "A1",
+    "unit": 9,
+    "session": 8,
+    "unit_title": {
+      "it": "Al ristorante",
+      "en": "At the restaurant",
+      "ru": "В ресторане",
+      "es": "En el restaurante"
+    },
+    "objectives": {
+      "it": [
+        "Ripasso: E a te? A me no!",
+        "Comprensione orale: Italia&italiani",
+        "Grammatica: sapere vs conoscere",
+        "Attività comunicativa: Che buon odorino!"
+      ],
+      "en": [
+        "Review: \"E a te? A me no!\"",
+        "Listening: \"Italia&italiani\"",
+        "Grammar: sapere vs conoscere",
+        "Speaking activity: \"Che buon odorino!\" (What a lovely smell!)"
+      ],
+      "ru": [
+        "Повторение: «E a te? A me no!»",
+        "Аудирование: «Italia&italiani»",
+        "Грамматика: sapere и conoscere",
+        "Коммуникативное задание: «Che buon odorino!» («Как вкусно пахнет!»)"
+      ],
+      "es": [
+        "Repaso: «E a te? A me no!»",
+        "Comprensión auditiva: «Italia&italiani»",
+        "Gramática: sapere o conoscere",
+        "Actividad comunicativa: «Che buon odorino!» («¡Qué bien huele!»)"
+      ]
+    },
+    "order": 70,
+    "source": {
+      "deck": "L9-8",
+      "note": null
+    }
+  },
+  "language_rules": [
+    {
+      "id": "A1-L9-8-R01",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Sapere or conoscere?",
+        "ru": "Sapere или conoscere?",
+        "es": "¿Sapere o conoscere?"
+      },
+      "description": {
+        "en": "Both verbs mean \"to know\". Use sapere with an infinitive for a skill you have learnt (So nuotare) and with a question word (dove, quando, chi, che cosa, se...) or che for a piece of information (Sai dove vive Angela?). Use conoscere with a noun: to know a person or a place, or to know a subject well through study and experience (Conosco la storia di Roma).",
+        "ru": "Оба глагола значат «знать». Sapere используют с инфинитивом, когда речь об умении (So nuotare — я умею плавать), и с вопросительным словом (dove, quando, chi, che cosa, se...) или che, когда речь об информации (Sai dove vive Angela?). Conoscere используют с существительным: знать человека или место, или хорошо знать предмет благодаря учёбе и опыту (Conosco la storia di Roma).",
+        "es": "Los dos verbos significan saber o conocer. Usa sapere con un infinitivo para una habilidad aprendida (So nuotare) y con una palabra interrogativa (dove, quando, chi, che cosa, se...) o che para una información (Sai dove vive Angela?). Usa conoscere con un sustantivo: conocer a una persona o un lugar, o conocer bien un tema por estudio y experiencia (Conosco la storia di Roma)."
+      },
+      "table": {
+        "headers": [
+          "verbo",
+          "uso",
+          "esempio"
+        ],
+        "rows": [
+          [
+            "sapere + infinito",
+            "un'abilità",
+            "So nuotare. Sai cucinare?"
+          ],
+          [
+            "sapere + dove, chi, che cosa, se...",
+            "un'informazione",
+            "Sai dove vive Angela?"
+          ],
+          [
+            "conoscere + persona",
+            "conoscere qualcuno",
+            "Conosci mio fratello?"
+          ],
+          [
+            "conoscere + luogo / cosa",
+            "conoscenza di luoghi e argomenti",
+            "Conosco Napoli. Conosco la cucina toscana."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "So sciare e so anche nuotare molto bene.",
+          "en": "I can ski and I can also swim very well.",
+          "ru": "Я умею кататься на лыжах и ещё очень хорошо плаваю.",
+          "es": "Sé esquiar y también sé nadar muy bien."
+        },
+        {
+          "it": "Sappiamo dove vive Angela.",
+          "en": "We know where Angela lives.",
+          "ru": "Мы знаем, где живёт Анджела.",
+          "es": "Sabemos dónde vive Angela."
+        },
+        {
+          "it": "Conosci la moglie di Enrico? – No, non conosco sua moglie.",
+          "en": "Do you know Enrico's wife? – No, I don't know his wife.",
+          "ru": "Ты знаком с женой Энрико? – Нет, я не знаю его жену.",
+          "es": "¿Conoces a la mujer de Enrico? – No, no conozco a su mujer."
+        },
+        {
+          "it": "Conosco bene la storia di Roma.",
+          "en": "I know the history of Rome well.",
+          "ru": "Я хорошо знаю историю Рима.",
+          "es": "Conozco bien la historia de Roma."
+        },
+        {
+          "it": "Non so se Marco viene a cena.",
+          "en": "I don't know if Marco is coming to dinner.",
+          "ru": "Не знаю, придёт ли Марко на ужин.",
+          "es": "No sé si Marco viene a cenar."
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-8-R02",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Present tense of sapere and conoscere",
+        "ru": "Настоящее время sapere и conoscere",
+        "es": "Presente de sapere y conoscere"
+      },
+      "description": {
+        "en": "Sapere is irregular: so, sai, sa, sappiamo, sapete, sanno. Conoscere is a regular -ere verb, but watch the sound: before o the sc is hard [sk] (conosco, conoscono), before i and e it is soft [ʃ] (conosci, conosce, conosciamo, conoscete).",
+        "ru": "Sapere — неправильный глагол: so, sai, sa, sappiamo, sapete, sanno. Conoscere — правильный глагол на -ere, но обратите внимание на звук: перед o сочетание sc звучит твёрдо [ск] (conosco, conoscono), а перед i и e — мягко [ш] (conosci, conosce, conosciamo, conoscete).",
+        "es": "Sapere es irregular: so, sai, sa, sappiamo, sapete, sanno. Conoscere es un verbo regular en -ere, pero atención al sonido: delante de o, sc suena duro [sk] (conosco, conoscono); delante de i y e suena suave [ʃ] (conosci, conosce, conosciamo, conoscete)."
+      },
+      "table": {
+        "headers": [
+          "",
+          "sapere",
+          "conoscere"
+        ],
+        "rows": [
+          [
+            "io",
+            "so",
+            "conosco"
+          ],
+          [
+            "tu",
+            "sai",
+            "conosci"
+          ],
+          [
+            "lui / lei / Lei",
+            "sa",
+            "conosce"
+          ],
+          [
+            "noi",
+            "sappiamo",
+            "conosciamo"
+          ],
+          [
+            "voi",
+            "sapete",
+            "conoscete"
+          ],
+          [
+            "loro",
+            "sanno",
+            "conoscono"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Marta, sai suonare la chitarra?",
+          "en": "Marta, can you play the guitar?",
+          "ru": "Марта, ты умеешь играть на гитаре?",
+          "es": "Marta, ¿sabes tocar la guitarra?"
+        },
+        {
+          "it": "Loro sanno ballare il tango.",
+          "en": "They can dance the tango.",
+          "ru": "Они умеют танцевать танго.",
+          "es": "Ellos saben bailar tango."
+        },
+        {
+          "it": "Ragazzi, conoscete mio fratello?",
+          "en": "Guys, do you know my brother?",
+          "ru": "Ребята, вы знакомы с моим братом?",
+          "es": "Chicos, ¿conocéis a mi hermano?"
+        },
+        {
+          "it": "Conosco un ristorante fantastico.",
+          "en": "I know a fantastic restaurant.",
+          "ru": "Я знаю потрясающий ресторан.",
+          "es": "Conozco un restaurante fantástico."
+        }
+      ],
+      "conjugations": {
+        "io": "so",
+        "tu": "sai",
+        "lui/lei/Lei": "sa",
+        "noi": "sappiamo",
+        "voi": "sapete",
+        "loro": "sanno"
+      }
+    },
+    {
+      "id": "A1-L9-8-R03",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Review: piacere and indirect pronouns",
+        "ru": "Повторение: piacere и косвенные местоимения",
+        "es": "Repaso: piacere y los pronombres indirectos"
+      },
+      "description": {
+        "en": "Use piace with a singular noun or an infinitive and piacciono with a plural noun. In the answer, change the pronoun to fit the person: ti → mi, vi → ci, a Mario → gli, a Claudia → le, Le (formal) → mi.",
+        "ru": "Piace используют с существительным в единственном числе или с инфинитивом, а piacciono — с существительным во множественном числе. В ответе меняйте местоимение по лицу: ti → mi, vi → ci, a Mario → gli, a Claudia → le, Le (вежливое) → mi.",
+        "es": "Usa piace con un sustantivo singular o un infinitivo y piacciono con un sustantivo plural. En la respuesta cambia el pronombre según la persona: ti → mi, vi → ci, a Mario → gli, a Claudia → le, Le (cortesía) → mi."
+      },
+      "table": {
+        "headers": [
+          "domanda",
+          "risposta"
+        ],
+        "rows": [
+          [
+            "Ti piace...?",
+            "Sì, mi piace. / No, non mi piace."
+          ],
+          [
+            "Vi piacciono...?",
+            "Sì, ci piacciono. / No, non ci piacciono."
+          ],
+          [
+            "A Mario piace...?",
+            "Sì, gli piace."
+          ],
+          [
+            "A Claudia piacciono...?",
+            "Sì, le piacciono."
+          ],
+          [
+            "Signora, Le piace...?",
+            "Sì, mi piace molto."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "– Ti piace Firenze? – Sì, mi piace molto.",
+          "en": "– Do you like Florence? – Yes, I like it a lot.",
+          "ru": "– Тебе нравится Флоренция? – Да, очень.",
+          "es": "– ¿Te gusta Florencia? – Sí, me gusta mucho."
+        },
+        {
+          "it": "– Ti piacciono le canzoni di Sting? – Sì, mi piacciono molto.",
+          "en": "– Do you like Sting's songs? – Yes, I like them a lot.",
+          "ru": "– Тебе нравятся песни Стинга? – Да, очень.",
+          "es": "– ¿Te gustan las canciones de Sting? – Sí, me gustan mucho."
+        },
+        {
+          "it": "– Vi piace il teatro? – Sì, ci piace molto.",
+          "en": "– Do you like the theatre? – Yes, we like it a lot.",
+          "ru": "– Вам нравится театр? – Да, очень.",
+          "es": "– ¿Os gusta el teatro? – Sí, nos gusta mucho."
+        },
+        {
+          "it": "– A Mario piace sciare? – No, non gli piace per niente.",
+          "en": "– Does Mario like skiing? – No, he doesn't like it at all.",
+          "ru": "– Марио любит кататься на лыжах? – Нет, совсем не любит.",
+          "es": "– ¿A Mario le gusta esquiar? – No, no le gusta nada."
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-8-R04",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Review: agreeing and disagreeing",
+        "ru": "Повторение: согласие и несогласие",
+        "es": "Repaso: estar de acuerdo o no"
+      },
+      "description": {
+        "en": "With ordinary verbs use subject pronouns: Anch'io / Io no for a positive sentence, Neanch'io (Nemmeno io, Neppure io) / Io sì for a negative one. With piacere use a + stressed pronoun: Anche a me / A me no, Neanche a me (Nemmeno a me, Neppure a me) / A me sì.",
+        "ru": "С обычными глаголами используют личные местоимения: Anch'io / Io no в ответ на утверждение, Neanch'io (Nemmeno io, Neppure io) / Io sì в ответ на отрицание. С piacere — a + ударное местоимение: Anche a me / A me no, Neanche a me (Nemmeno a me, Neppure a me) / A me sì.",
+        "es": "Con verbos normales se usan los pronombres sujeto: Anch'io / Io no ante una frase afirmativa, Neanch'io (Nemmeno io, Neppure io) / Io sì ante una negativa. Con piacere, a + pronombre tónico: Anche a me / A me no, Neanche a me (Nemmeno a me, Neppure a me) / A me sì."
+      },
+      "table": {
+        "headers": [
+          "",
+          "frase positiva",
+          "frase negativa"
+        ],
+        "rows": [
+          [
+            "verbi normali",
+            "Anch'io. / Io no.",
+            "Neanch'io. / Io sì."
+          ],
+          [
+            "piacere",
+            "Anche a me. / A me no.",
+            "Neanche a me. / A me sì."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "– Ho fame. – Anch'io.",
+          "en": "– I'm hungry. – Me too.",
+          "ru": "– Я голоден. – Я тоже.",
+          "es": "– Tengo hambre. – Yo también."
+        },
+        {
+          "it": "– Non so sciare. – Io sì.",
+          "en": "– I can't ski. – I can.",
+          "ru": "– Я не умею кататься на лыжах. – А я умею.",
+          "es": "– No sé esquiar. – Yo sí."
+        },
+        {
+          "it": "– Non mi piace la maionese. – Neanche a me.",
+          "en": "– I don't like mayonnaise. – Neither do I.",
+          "ru": "– Я не люблю майонез. – Я тоже.",
+          "es": "– No me gusta la mayonesa. – A mí tampoco."
+        },
+        {
+          "it": "– Mi piacciono i mirtilli. – A me no.",
+          "en": "– I like blueberries. – I don't.",
+          "ru": "– Мне нравится черника. – А мне нет.",
+          "es": "– Me gustan los arándanos. – A mí no."
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-8-R05",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Review: expressions of place",
+        "ru": "Повторение: выражения места",
+        "es": "Repaso: expresiones de lugar"
+      },
+      "description": {
+        "en": "Remember the expressions of place and how their preposition joins the article: davanti al cestino, vicino alla finestra, lontano dal tavolo. With dentro and sopra you can also use the articulated forms of in and su: dentro il cestino = nel cestino, sopra il cestino = sul cestino.",
+        "ru": "Вспомните выражения места и то, как их предлог сливается с артиклем: davanti al cestino, vicino alla finestra, lontano dal tavolo. Вместо dentro и sopra можно использовать слитные формы in и su: dentro il cestino = nel cestino, sopra il cestino = sul cestino.",
+        "es": "Recuerda las expresiones de lugar y cómo su preposición se une al artículo: davanti al cestino, vicino alla finestra, lontano dal tavolo. Con dentro y sopra también puedes usar las formas articuladas de in y su: dentro il cestino = nel cestino, sopra il cestino = sul cestino."
+      },
+      "table": {
+        "headers": [
+          "espressione",
+          "= preposizione articolata"
+        ],
+        "rows": [
+          [
+            "dentro il cestino",
+            "nel cestino"
+          ],
+          [
+            "sopra il tavolo",
+            "sul tavolo"
+          ],
+          [
+            "davanti a + il cestino",
+            "davanti al cestino"
+          ],
+          [
+            "lontano da + la finestra",
+            "lontano dalla finestra"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Le banane sono nel cestino.",
+          "en": "The bananas are in the basket.",
+          "ru": "Бананы в корзинке.",
+          "es": "Los plátanos están en la cesta."
+        },
+        {
+          "it": "Le banane sono sotto il cestino.",
+          "en": "The bananas are under the basket.",
+          "ru": "Бананы под корзинкой.",
+          "es": "Los plátanos están debajo de la cesta."
+        },
+        {
+          "it": "Le banane sono davanti al cestino.",
+          "en": "The bananas are in front of the basket.",
+          "ru": "Бананы перед корзинкой.",
+          "es": "Los plátanos están delante de la cesta."
+        },
+        {
+          "it": "Le fragole sono sul tavolo, accanto ai lamponi.",
+          "en": "The strawberries are on the table, next to the raspberries.",
+          "ru": "Клубника на столе, рядом с малиной.",
+          "es": "Las fresas están en la mesa, al lado de las frambuesas."
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-8-R06",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "How food is cooked",
+        "ru": "Как приготовлена еда",
+        "es": "Cómo se cocina la comida"
+      },
+      "description": {
+        "en": "To describe food use crudo (raw) or cotto (cooked), fritto (fried), alla griglia (grilled) and al forno (baked or roasted). A meal can be leggero (light) or pesante (heavy). A steak can be al sangue (rare), di cottura media (medium) or ben cotta (well done).",
+        "ru": "Чтобы описать еду, используйте crudo (сырой) или cotto (приготовленный), fritto (жареный во фритюре), alla griglia (на гриле) и al forno (запечённый). Еда бывает leggero (лёгкой) или pesante (тяжёлой, сытной). Стейк может быть al sangue (с кровью), di cottura media (средней прожарки) или ben cotta (хорошо прожаренный).",
+        "es": "Para describir la comida usa crudo (crudo) o cotto (cocinado), fritto (frito), alla griglia (a la parrilla) y al forno (al horno). Una comida puede ser leggera (ligera) o pesante (pesada). Un filete puede estar al sangue (poco hecho), di cottura media (al punto) o ben cotta (muy hecho)."
+      },
+      "examples": [
+        {
+          "it": "La mia cena è sempre leggera.",
+          "en": "My dinner is always light.",
+          "ru": "Мой ужин всегда лёгкий.",
+          "es": "Mi cena es siempre ligera."
+        },
+        {
+          "it": "Come preferisci la bistecca? – Al sangue.",
+          "en": "How do you like your steak? – Rare.",
+          "ru": "Какой стейк ты предпочитаешь? – С кровью.",
+          "es": "¿Cómo prefieres el filete? – Poco hecho."
+        },
+        {
+          "it": "Non mi piace il pesce crudo.",
+          "en": "I don't like raw fish.",
+          "ru": "Я не люблю сырую рыбу.",
+          "es": "No me gusta el pescado crudo."
+        },
+        {
+          "it": "Le verdure alla griglia sono leggere, le patate fritte sono pesanti.",
+          "en": "Grilled vegetables are light, chips are heavy.",
+          "ru": "Овощи на гриле лёгкие, а картошка фри тяжёлая.",
+          "es": "Las verduras a la parrilla son ligeras; las patatas fritas, pesadas."
+        },
+        {
+          "it": "I miei frutti di bosco preferiti sono i lamponi e le more.",
+          "en": "My favourite berries are raspberries and blackberries.",
+          "ru": "Мои любимые ягоды — малина и ежевика.",
+          "es": "Mis frutos del bosque favoritos son las frambuesas y las moras."
+        }
+      ]
+    },
+    {
+      "id": "A1-L9-8-R07",
+      "category": {
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
+      },
+      "rule": {
+        "en": "How Italians eat",
+        "ru": "Как едят итальянцы",
+        "es": "Cómo comen los italianos"
+      },
+      "description": {
+        "en": "Italians usually drink cappuccino at breakfast, not after meals, and breakfast is sweet, light and quick rather than savoury. Lunch is traditionally the main meal of the day. Merenda, a snack, is typical for children and teenagers. In the south of Italy people tend to eat a little later than in the north.",
+        "ru": "Итальянцы обычно пьют капучино на завтрак, а не после еды, и завтрак у них сладкий, лёгкий и быстрый, а не солёный. Обед по традиции — главный приём пищи. Merenda, перекус, типична для детей и подростков. На юге Италии едят немного позже, чем на севере.",
+        "es": "Los italianos suelen tomar el capuchino en el desayuno, no después de comer, y el desayuno es dulce, ligero y rápido, no salado. La comida del mediodía es tradicionalmente la principal del día. La merenda, un tentempié, es típica de niños y adolescentes. En el sur de Italia se come un poco más tarde que en el norte."
+      },
+      "examples": [
+        {
+          "it": "A colazione prendo un cappuccino e un cornetto.",
+          "en": "For breakfast I have a cappuccino and a croissant.",
+          "ru": "На завтрак я беру капучино и круассан.",
+          "es": "Para desayunar tomo un capuchino y un cruasán."
+        },
+        {
+          "it": "Il pranzo è il pasto principale.",
+          "en": "Lunch is the main meal.",
+          "ru": "Обед — главный приём пищи.",
+          "es": "La comida es la principal del día."
+        },
+        {
+          "it": "I ragazzi mangiano la merenda dopo la scuola.",
+          "en": "Kids have a snack after school.",
+          "ru": "Дети полдничают после школы.",
+          "es": "Los chicos meriendan después del colegio."
+        },
+        {
+          "it": "A Palermo cenano più tardi che a Milano.",
+          "en": "In Palermo they have dinner later than in Milan.",
+          "ru": "В Палермо ужинают позже, чем в Милане.",
+          "es": "En Palermo cenan más tarde que en Milán."
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "w_mirtillo",
+      "term": "il mirtillo",
+      "en": "blueberry",
+      "ru": "черника",
+      "es": "arándano",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "mirtillo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "mirtilli",
+      "category": "food",
+      "example": {
+        "it": "Mi piace lo yogurt ai mirtilli.",
+        "en": "I like blueberry yoghurt.",
+        "ru": "Я люблю черничный йогурт.",
+        "es": "Me gusta el yogur de arándanos."
+      }
+    },
+    {
+      "id": "w_lampone",
+      "term": "il lampone",
+      "en": "raspberry",
+      "ru": "малина",
+      "es": "frambuesa",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "lampone",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "lamponi",
+      "category": "food",
+      "example": {
+        "it": "Compro un cestino di lamponi.",
+        "en": "I'm buying a basket of raspberries.",
+        "ru": "Я покупаю корзинку малины.",
+        "es": "Compro una cesta de frambuesas."
+      }
+    },
+    {
+      "id": "w_mora",
+      "term": "la mora",
+      "en": "blackberry",
+      "ru": "ежевика",
+      "es": "mora",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "mora",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "more",
+      "category": "food",
+      "example": {
+        "it": "In agosto raccogliamo le more.",
+        "en": "In August we pick blackberries.",
+        "ru": "В августе мы собираем ежевику.",
+        "es": "En agosto recogemos moras."
+      }
+    },
+    {
+      "id": "w_banana",
+      "term": "la banana",
+      "en": "banana",
+      "ru": "банан",
+      "es": "plátano, banana",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "banana",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "banane",
+      "category": "food",
+      "example": {
+        "it": "Mangio una banana dopo la palestra.",
+        "en": "I eat a banana after the gym.",
+        "ru": "Я ем банан после спортзала.",
+        "es": "Como un plátano después del gimnasio."
+      }
+    },
+    {
+      "id": "w_cestino",
+      "term": "il cestino",
+      "en": "basket, small basket",
+      "ru": "корзинка",
+      "es": "cesta, cesto",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "cestino",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "cestini",
+      "category": "home",
+      "example": {
+        "it": "Il pane è nel cestino.",
+        "en": "The bread is in the basket.",
+        "ru": "Хлеб в корзинке.",
+        "es": "El pan está en la cesta."
+      }
+    },
+    {
+      "id": "w_pasto_principale",
+      "term": "il pasto principale",
+      "en": "main meal",
+      "ru": "основной приём пищи",
+      "es": "comida principal",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "pasto principale",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "pasti principali",
+      "category": "food",
+      "example": {
+        "it": "Per noi la cena è il pasto principale.",
+        "en": "For us dinner is the main meal.",
+        "ru": "Для нас ужин — основной приём пищи.",
+        "es": "Para nosotros la cena es la comida principal."
+      }
+    },
+    {
+      "id": "w_crudo",
+      "term": "crudo",
+      "en": "raw",
+      "ru": "сырой",
+      "es": "crudo",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "crudo",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Non mi piace il pesce crudo.",
+        "en": "I don't like raw fish.",
+        "ru": "Я не люблю сырую рыбу.",
+        "es": "No me gusta el pescado crudo."
+      }
+    },
+    {
+      "id": "w_cotto",
+      "term": "cotto",
+      "en": "cooked",
+      "ru": "варёный, приготовленный",
+      "es": "cocido",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "cotto",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Preferisco le verdure cotte.",
+        "en": "I prefer cooked vegetables.",
+        "ru": "Я предпочитаю варёные овощи.",
+        "es": "Prefiero las verduras cocidas."
+      }
+    },
+    {
+      "id": "w_alla_griglia",
+      "term": "alla griglia",
+      "en": "grilled",
+      "ru": "на гриле",
+      "es": "a la parrilla",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "alla griglia",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "restaurant",
+      "example": {
+        "it": "Prendo il pesce alla griglia.",
+        "en": "I'll have the grilled fish.",
+        "ru": "Я возьму рыбу на гриле.",
+        "es": "Tomo el pescado a la parrilla."
+      }
+    },
+    {
+      "id": "w_al_forno",
+      "term": "al forno",
+      "en": "baked, roasted",
+      "ru": "запечённый, в духовке",
+      "es": "al horno",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "al forno",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "restaurant",
+      "example": {
+        "it": "La domenica mangiamo le lasagne al forno.",
+        "en": "On Sundays we eat baked lasagne.",
+        "ru": "По воскресеньям мы едим запечённую лазанью.",
+        "es": "Los domingos comemos lasaña al horno."
+      }
+    },
+    {
+      "id": "w_saltare_il_primo",
+      "term": "saltare il primo",
+      "en": "to skip the first course",
+      "ru": "пропустить первое блюдо",
+      "es": "saltarse el primer plato",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "saltare il primo",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "restaurant",
+      "example": {
+        "it": "Oggi salto il primo e prendo solo il secondo.",
+        "en": "Today I'll skip the first course and just have the main.",
+        "ru": "Сегодня я пропущу первое и возьму только второе.",
+        "es": "Hoy me salto el primer plato y tomo solo el segundo."
+      }
+    },
+    {
+      "id": "w_prenotare_un_tavolo",
+      "term": "prenotare un tavolo",
+      "en": "to book a table",
+      "ru": "забронировать столик",
+      "es": "reservar una mesa",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "prenotare un tavolo",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "restaurant",
+      "example": {
+        "it": "Vorrei prenotare un tavolo per due.",
+        "en": "I'd like to book a table for two.",
+        "ru": "Я бы хотел забронировать столик на двоих.",
+        "es": "Quisiera reservar una mesa para dos."
+      }
+    },
+    {
+      "id": "w_cenare_fuori",
+      "term": "cenare fuori",
+      "en": "to eat out (for dinner)",
+      "ru": "ужинать вне дома",
+      "es": "cenar fuera",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "cenare fuori",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "restaurant",
+      "example": {
+        "it": "Il sabato ceniamo fuori.",
+        "en": "On Saturdays we eat out.",
+        "ru": "По субботам мы ужинаем в ресторане.",
+        "es": "Los sábados cenamos fuera."
+      }
+    },
+    {
+      "id": "w_clima",
+      "term": "il clima",
+      "en": "climate",
+      "ru": "климат",
+      "es": "clima",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "clima",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "climi",
+      "category": "weather_seasons",
+      "example": {
+        "it": "In Sicilia il clima è caldo.",
+        "en": "In Sicily the climate is hot.",
+        "ru": "На Сицилии жаркий климат.",
+        "es": "En Sicilia el clima es cálido."
+      }
+    },
+    {
+      "id": "w_poesia",
+      "term": "la poesia",
+      "en": "poem, poetry",
+      "ru": "стихотворение, поэзия",
+      "es": "poema, poesía",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "poesia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "poesie",
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Leggo una poesia di Montale.",
+        "en": "I'm reading a poem by Montale.",
+        "ru": "Я читаю стихотворение Монтале.",
+        "es": "Leo un poema de Montale."
+      }
+    },
+    {
+      "id": "w_cantautore",
+      "term": "il cantautore",
+      "en": "singer-songwriter",
+      "ru": "автор-исполнитель",
+      "es": "cantautor",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "cantautore",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "cantautori",
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Lucio Dalla è un famoso cantautore.",
+        "en": "Lucio Dalla is a famous singer-songwriter.",
+        "ru": "Лучо Далла — известный автор-исполнитель.",
+        "es": "Lucio Dalla es un cantautor famoso."
+      },
+      "note": "feminine: cantautrice"
+    },
+    {
+      "id": "w_film_giallo",
+      "term": "il film giallo",
+      "en": "crime film, thriller",
+      "ru": "детективный фильм",
+      "es": "película policíaca",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "film giallo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "film gialli",
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Stasera guardiamo un film giallo.",
+        "en": "Tonight we're watching a crime film.",
+        "ru": "Сегодня вечером мы смотрим детектив.",
+        "es": "Esta noche vemos una película policíaca."
+      }
+    },
+    {
+      "id": "w_romanzo_rosa",
+      "term": "il romanzo rosa",
+      "en": "romance novel",
+      "ru": "любовный роман",
+      "es": "novela rosa",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "romanzo rosa",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "romanzi rosa",
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Mia nonna legge romanzi rosa.",
+        "en": "My grandmother reads romance novels.",
+        "ru": "Моя бабушка читает любовные романы.",
+        "es": "Mi abuela lee novelas rosas."
+      }
+    },
+    {
+      "id": "w_novella",
+      "term": "la novella",
+      "en": "short story, novella",
+      "ru": "новелла, рассказ",
+      "es": "novela corta, cuento",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "novella",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "novelle",
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Questa novella è breve e divertente.",
+        "en": "This short story is short and fun.",
+        "ru": "Эта новелла короткая и смешная.",
+        "es": "Este cuento es breve y divertido."
+      }
+    },
+    {
+      "id": "w_ballare_il_tango",
+      "term": "ballare il tango",
+      "en": "to dance the tango",
+      "ru": "танцевать танго",
+      "es": "bailar tango",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "ballare il tango",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Sai ballare il tango?",
+        "en": "Can you dance the tango?",
+        "ru": "Ты умеешь танцевать танго?",
+        "es": "¿Sabes bailar tango?"
+      }
+    },
+    {
+      "id": "w_usare_il_computer",
+      "term": "usare il computer",
+      "en": "to use the computer",
+      "ru": "пользоваться компьютером",
+      "es": "usar la computadora",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "usare il computer",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Mio nonno non sa usare il computer.",
+        "en": "My grandfather can't use the computer.",
+        "ru": "Мой дедушка не умеет пользоваться компьютером.",
+        "es": "Mi abuelo no sabe usar la computadora."
+      }
+    },
+    {
+      "id": "w_leggere_e_scrivere",
+      "term": "leggere e scrivere",
+      "en": "to read and write",
+      "ru": "читать и писать",
+      "es": "leer y escribir",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "leggere e scrivere",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "school_classroom",
+      "example": {
+        "it": "A sei anni so leggere e scrivere.",
+        "en": "At six I can read and write.",
+        "ru": "В шесть лет я умею читать и писать.",
+        "es": "A los seis años sé leer y escribir."
+      }
+    },
+    {
+      "id": "w_rettore",
+      "term": "il rettore",
+      "en": "(university) rector, vice-chancellor",
+      "ru": "ректор",
+      "es": "rector",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "rettore",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "rettori",
+      "category": "work_professions",
+      "example": {
+        "it": "Il rettore parla agli studenti.",
+        "en": "The rector speaks to the students.",
+        "ru": "Ректор выступает перед студентами.",
+        "es": "El rector habla a los estudiantes."
+      }
+    }
+  ],
+  "classroom_instructions": [
+    {
+      "it": "Completate.",
+      "en": "Complete.",
+      "ru": "Дополните.",
+      "es": "Completad."
+    },
+    {
+      "it": "Rispondi secondo il modello.",
+      "en": "Answer following the model.",
+      "ru": "Ответьте по образцу.",
+      "es": "Responde según el modelo."
+    },
+    {
+      "it": "Guarda il disegno e completa.",
+      "en": "Look at the picture and complete.",
+      "ru": "Посмотрите на рисунок и дополните.",
+      "es": "Mira el dibujo y completa."
+    },
+    {
+      "it": "Fai il quiz. Guarda il video e verifica.",
+      "en": "Do the quiz. Watch the video and check.",
+      "ru": "Пройдите тест. Посмотрите видео и проверьте.",
+      "es": "Haz el test. Mira el vídeo y comprueba."
+    },
+    {
+      "it": "Vero o falso?",
+      "en": "True or false?",
+      "ru": "Верно или неверно?",
+      "es": "¿Verdadero o falso?"
+    },
+    {
+      "it": "Osserva.",
+      "en": "Look.",
+      "ru": "Посмотрите.",
+      "es": "Observa."
+    },
+    {
+      "it": "Completa le frasi.",
+      "en": "Complete the sentences.",
+      "ru": "Дополните предложения.",
+      "es": "Completa las frases."
+    },
+    {
+      "it": "Completa con sapere o conoscere.",
+      "en": "Complete with sapere or conoscere.",
+      "ru": "Дополните глаголом sapere или conoscere.",
+      "es": "Completa con sapere o conoscere."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "D-A1L9-8-01",
+      "title": "Che buon odorino!",
+      "register": "informal",
+      "context": {
+        "en": "Gianni drops in on Carla while she is cooking for some friends. They talk about cooking and about who is coming to dinner.",
+        "ru": "Джанни заходит к Карле, когда она готовит для друзей. Они говорят о кулинарии и о том, кто придёт на ужин.",
+        "es": "Gianni pasa por casa de Carla mientras ella cocina para unos amigos. Hablan de cocina y de quién viene a cenar."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Gianni",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Carla",
+          "gender": "female"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Ciao, Carla! Mmm, che buon odorino! Che cosa cucini?",
+          "en": "Hi, Carla! Mmm, what a lovely smell! What are you cooking?",
+          "ru": "Привет, Карла! Ммм, как вкусно пахнет! Что готовишь?",
+          "es": "¡Hola, Carla! Mmm, ¡qué bien huele! ¿Qué cocinas?"
+        },
+        {
+          "speaker": "B",
+          "it": "Le orecchiette con i broccoli, una ricetta della Puglia. Conosci questa ricetta?",
+          "en": "Orecchiette with broccoli, a recipe from Apulia. Do you know this recipe?",
+          "ru": "Орекьетте с брокколи, рецепт из Апулии. Знаешь этот рецепт?",
+          "es": "Orecchiette con brócoli, una receta de Apulia. ¿Conoces esta receta?"
+        },
+        {
+          "speaker": "A",
+          "it": "No, non conosco la cucina pugliese. Ma tu sai cucinare benissimo!",
+          "en": "No, I don't know Apulian cooking. But you really know how to cook!",
+          "ru": "Нет, я не знаю апулийскую кухню. А ты отлично готовишь!",
+          "es": "No, no conozco la cocina de Apulia. ¡Pero tú sabes cocinar muy bien!"
+        },
+        {
+          "speaker": "B",
+          "it": "Grazie! Mia nonna è di Bari e conosce un sacco di ricette. E tu, sai cucinare?",
+          "en": "Thanks! My grandmother is from Bari and knows loads of recipes. And you, can you cook?",
+          "ru": "Спасибо! Моя бабушка из Бари и знает кучу рецептов. А ты умеешь готовить?",
+          "es": "¡Gracias! Mi abuela es de Bari y conoce un montón de recetas. ¿Y tú sabes cocinar?"
+        },
+        {
+          "speaker": "A",
+          "it": "Io so fare solo la pasta al pomodoro e la bistecca.",
+          "en": "I can only make pasta with tomato sauce and steak.",
+          "ru": "Я умею готовить только пасту с томатным соусом и стейк.",
+          "es": "Yo solo sé hacer pasta con tomate y filete."
+        },
+        {
+          "speaker": "B",
+          "it": "E come preferisci la bistecca?",
+          "en": "And how do you like your steak?",
+          "ru": "А какой стейк ты любишь?",
+          "es": "¿Y cómo prefieres el filete?"
+        },
+        {
+          "speaker": "A",
+          "it": "Al sangue! Non mi piace la carne troppo cotta.",
+          "en": "Rare! I don't like overcooked meat.",
+          "ru": "С кровью! Не люблю пережаренное мясо.",
+          "es": "¡Poco hecho! No me gusta la carne demasiado hecha."
+        },
+        {
+          "speaker": "B",
+          "it": "A me, invece, piace ben cotta. Senti, sai se viene anche Angela stasera?",
+          "en": "I like it well done, on the other hand. Listen, do you know if Angela is coming tonight too?",
+          "ru": "А я, наоборот, люблю хорошо прожаренный. Слушай, ты не знаешь, Анджела сегодня тоже придёт?",
+          "es": "A mí, en cambio, me gusta muy hecho. Oye, ¿sabes si viene también Angela esta noche?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, viene con il suo ragazzo, Enrico.",
+          "en": "Yes, she's coming with her boyfriend, Enrico.",
+          "ru": "Да, она придёт со своим парнем, Энрико.",
+          "es": "Sí, viene con su novio, Enrico."
+        },
+        {
+          "speaker": "B",
+          "it": "Enrico? Non conosco Enrico. Com'è?",
+          "en": "Enrico? I don't know Enrico. What's he like?",
+          "ru": "Энрико? Я не знаю Энрико. Какой он?",
+          "es": "¿Enrico? No conozco a Enrico. ¿Cómo es?"
+        },
+        {
+          "speaker": "A",
+          "it": "È simpatico. È francese, ma conosce bene l'Italia e sa parlare italiano benissimo.",
+          "en": "He's nice. He's French, but he knows Italy well and speaks Italian very well.",
+          "ru": "Он симпатичный. Он француз, но хорошо знает Италию и отлично говорит по-итальянски.",
+          "es": "Es simpático. Es francés, pero conoce bien Italia y habla italiano muy bien."
+        },
+        {
+          "speaker": "B",
+          "it": "Perfetto. Sai a che ora arrivano?",
+          "en": "Perfect. Do you know what time they're arriving?",
+          "ru": "Отлично. Ты знаешь, во сколько они придут?",
+          "es": "Perfecto. ¿Sabes a qué hora llegan?"
+        },
+        {
+          "speaker": "A",
+          "it": "Verso le otto. Ma non so se Enrico mangia la carne...",
+          "en": "Around eight. But I don't know if Enrico eats meat...",
+          "ru": "Около восьми. Но я не знаю, ест ли Энрико мясо...",
+          "es": "Hacia las ocho. Pero no sé si Enrico come carne..."
+        },
+        {
+          "speaker": "B",
+          "it": "Nessun problema: le orecchiette sono con la verdura!",
+          "en": "No problem: the orecchiette are with vegetables!",
+          "ru": "Не проблема: орекьетте с овощами!",
+          "es": "¡No hay problema: las orecchiette llevan verdura!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Say that something smells lovely.",
+            "ru": "Скажите, что вкусно пахнет.",
+            "es": "Di que algo huele muy bien."
+          },
+          "expected_it": "Che buon odorino!",
+          "accepted_it": [
+            "Che buon odorino!",
+            "Mmm, che buon odorino!"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask your friend if he can cook.",
+            "ru": "Спросите друга, умеет ли он готовить.",
+            "es": "Pregunta a tu amigo si sabe cocinar."
+          },
+          "expected_it": "Sai cucinare?",
+          "accepted_it": [
+            "Sai cucinare?",
+            "Tu sai cucinare?",
+            "E tu, sai cucinare?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that you don't know Enrico.",
+            "ru": "Скажите, что не знакомы с Энрико.",
+            "es": "Di que no conoces a Enrico."
+          },
+          "expected_it": "Non conosco Enrico.",
+          "accepted_it": [
+            "Non conosco Enrico.",
+            "Io non conosco Enrico."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask your friend if he knows what time they are arriving.",
+            "ru": "Спросите друга, знает ли он, во сколько они придут.",
+            "es": "Pregunta a tu amigo si sabe a qué hora llegan."
+          },
+          "expected_it": "Sai a che ora arrivano?",
+          "accepted_it": [
+            "Sai a che ora arrivano?",
+            "Sai quando arrivano?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L9-8-02",
+      "title": "Gli italiani a tavola",
+      "register": "formal",
+      "context": {
+        "en": "A journalist interviews a woman in the street in Naples about her eating habits.",
+        "ru": "Журналистка на улице в Неаполе расспрашивает женщину о её привычках в еде.",
+        "es": "Una periodista entrevista a una señora por la calle en Nápoles sobre sus costumbres a la hora de comer."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Giulia",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Lucia Greco",
+          "gender": "female"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Buongiorno, signora! Posso farLe qualche domanda sulle Sue abitudini a tavola?",
+          "en": "Good morning, madam! May I ask you a few questions about your eating habits?",
+          "ru": "Здравствуйте, синьора! Можно задать вам несколько вопросов о ваших привычках в еде?",
+          "es": "¡Buenos días, señora! ¿Puedo hacerle unas preguntas sobre sus costumbres en la mesa?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, certo.",
+          "en": "Yes, of course.",
+          "ru": "Да, конечно.",
+          "es": "Sí, claro."
+        },
+        {
+          "speaker": "A",
+          "it": "Che cosa mangia a colazione?",
+          "en": "What do you have for breakfast?",
+          "ru": "Что вы едите на завтрак?",
+          "es": "¿Qué desayuna?"
+        },
+        {
+          "speaker": "B",
+          "it": "Di solito un cappuccino e un cornetto al bar. Una colazione dolce e veloce.",
+          "en": "Usually a cappuccino and a croissant at the café. A sweet, quick breakfast.",
+          "ru": "Обычно капучино и круассан в баре. Сладкий и быстрый завтрак.",
+          "es": "Normalmente un capuchino y un cruasán en el bar. Un desayuno dulce y rápido."
+        },
+        {
+          "speaker": "A",
+          "it": "E qual è il Suo pasto principale?",
+          "en": "And what's your main meal?",
+          "ru": "А какой у вас главный приём пищи?",
+          "es": "¿Y cuál es su comida principal?"
+        },
+        {
+          "speaker": "B",
+          "it": "Il pranzo. Mangio un primo e a volte anche un secondo con il contorno.",
+          "en": "Lunch. I have a first course and sometimes a main course with a side dish too.",
+          "ru": "Обед. Я ем первое, а иногда ещё второе с гарниром.",
+          "es": "La comida. Tomo un primero y a veces también un segundo con guarnición."
+        },
+        {
+          "speaker": "A",
+          "it": "A che ora pranza?",
+          "en": "What time do you have lunch?",
+          "ru": "Во сколько вы обедаете?",
+          "es": "¿A qué hora come?"
+        },
+        {
+          "speaker": "B",
+          "it": "All'una e mezza. Sono di Napoli: al Sud mangiamo un po' più tardi che al Nord.",
+          "en": "At half past one. I'm from Naples: in the south we eat a little later than in the north.",
+          "ru": "В половине второго. Я из Неаполя: на юге мы едим немного позже, чем на севере.",
+          "es": "A la una y media. Soy de Nápoles: en el sur comemos un poco más tarde que en el norte."
+        },
+        {
+          "speaker": "A",
+          "it": "E la cena? È leggera o pesante?",
+          "en": "And dinner? Is it light or heavy?",
+          "ru": "А ужин? Лёгкий или сытный?",
+          "es": "¿Y la cena? ¿Es ligera o pesada?"
+        },
+        {
+          "speaker": "B",
+          "it": "Leggera: un po' di verdura, il pesce alla griglia o un'insalata.",
+          "en": "Light: some vegetables, grilled fish or a salad.",
+          "ru": "Лёгкий: немного овощей, рыба на гриле или салат.",
+          "es": "Ligera: un poco de verdura, pescado a la parrilla o una ensalada."
+        },
+        {
+          "speaker": "A",
+          "it": "Quando cena fuori, prenota sempre un tavolo?",
+          "en": "When you eat out in the evening, do you always book a table?",
+          "ru": "Когда вы ужинаете вне дома, вы всегда бронируете столик?",
+          "es": "Cuando cena fuera, ¿siempre reserva mesa?"
+        },
+        {
+          "speaker": "B",
+          "it": "Il sabato sì, perché i ristoranti sono sempre pieni.",
+          "en": "On Saturdays I do, because the restaurants are always full.",
+          "ru": "По субботам — да, потому что рестораны всегда полные.",
+          "es": "Los sábados sí, porque los restaurantes siempre están llenos."
+        },
+        {
+          "speaker": "A",
+          "it": "Un'ultima domanda: Le piace il fast food?",
+          "en": "One last question: do you like fast food?",
+          "ru": "Последний вопрос: вам нравится фастфуд?",
+          "es": "Una última pregunta: ¿le gusta la comida rápida?"
+        },
+        {
+          "speaker": "B",
+          "it": "No, per niente! Quando ho fretta, preferisco un panino o un pezzo di pizza.",
+          "en": "No, not at all! When I'm in a hurry, I prefer a sandwich or a slice of pizza.",
+          "ru": "Нет, совсем нет! Когда я тороплюсь, предпочитаю бутерброд или кусок пиццы.",
+          "es": "¡No, nada! Cuando tengo prisa, prefiero un bocadillo o un trozo de pizza."
+        },
+        {
+          "speaker": "A",
+          "it": "Grazie mille, signora, e buona giornata!",
+          "en": "Thank you very much, madam, and have a nice day!",
+          "ru": "Большое спасибо, синьора, хорошего дня!",
+          "es": "¡Muchas gracias, señora, y buen día!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask formally what she has for breakfast.",
+            "ru": "Вежливо спросите, что она ест на завтрак.",
+            "es": "Pregunta de forma cortés qué desayuna."
+          },
+          "expected_it": "Che cosa mangia a colazione?",
+          "accepted_it": [
+            "Che cosa mangia a colazione?",
+            "Cosa mangia a colazione?",
+            "Che cosa prende a colazione?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask formally whether her dinner is light or heavy.",
+            "ru": "Вежливо спросите, лёгкий у неё ужин или сытный.",
+            "es": "Pregunta de forma cortés si su cena es ligera o pesada."
+          },
+          "expected_it": "La Sua cena è leggera o pesante?",
+          "accepted_it": [
+            "La Sua cena è leggera o pesante?",
+            "La cena è leggera o pesante?",
+            "E la cena? È leggera o pesante?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that when you're in a hurry you prefer a sandwich.",
+            "ru": "Скажите, что когда вы торопитесь, предпочитаете бутерброд.",
+            "es": "Di que cuando tienes prisa prefieres un bocadillo."
+          },
+          "expected_it": "Quando ho fretta, preferisco un panino.",
+          "accepted_it": [
+            "Quando ho fretta, preferisco un panino.",
+            "Quando ho fretta preferisco un panino.",
+            "Se ho fretta, preferisco un panino."
+          ]
+        }
+      ]
+    }
+  ],
+  "verb_tables": [
+    {
+      "infinitive": "sapere",
+      "translation": {
+        "en": "to know, to know how to",
+        "ru": "знать, уметь",
+        "es": "saber"
+      },
+      "forms": {
+        "io": "so",
+        "tu": "sai",
+        "lui/lei/Lei": "sa",
+        "noi": "sappiamo",
+        "voi": "sapete",
+        "loro": "sanno"
+      },
+      "reflexive": false,
+      "irregular": true
+    },
+    {
+      "infinitive": "conoscere",
+      "translation": {
+        "en": "to know (people or places), to meet",
+        "ru": "знать, знакомиться",
+        "es": "conocer"
+      },
+      "forms": {
+        "io": "conosco",
+        "tu": "conosci",
+        "lui/lei/Lei": "conosce",
+        "noi": "conosciamo",
+        "voi": "conoscete",
+        "loro": "conoscono"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "Past participle: conosciuto. In the passato prossimo it often means 'to meet for the first time'."
+    },
+    {
+      "infinitive": "piacere",
+      "translation": {
+        "en": "to like, to be pleasing",
+        "ru": "нравиться",
+        "es": "gustar"
+      },
+      "forms": {
+        "io": "piaccio",
+        "tu": "piaci",
+        "lui/lei/Lei": "piace",
+        "noi": "piacciamo",
+        "voi": "piacete",
+        "loro": "piacciono"
+      },
+      "reflexive": false,
+      "irregular": true,
+      "note": "A1 uses mostly piace/piacciono with indirect pronouns (mi piace, ti piacciono)"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L9-8-P01",
+      "it": "Che buon odorino!",
+      "en": "What a lovely smell!",
+      "ru": "Как вкусно пахнет!",
+      "es": "¡Qué bien huele!",
+      "function": {
+        "en": "saying that something smells good",
+        "ru": "сказать, что вкусно пахнет",
+        "es": "decir que algo huele bien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L9-8-P02",
+      "it": "Quali sono i tuoi frutti di bosco preferiti?",
+      "en": "What are your favourite berries?",
+      "ru": "Какие твои любимые ягоды?",
+      "es": "¿Cuáles son tus frutos del bosque favoritos?",
+      "function": {
+        "en": "asking about favourites",
+        "ru": "спросить о любимом",
+        "es": "preguntar por los favoritos"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L9-8-P03",
+      "it": "Quanto spesso mangi i frutti di bosco?",
+      "en": "How often do you eat berries?",
+      "ru": "Как часто ты ешь ягоды?",
+      "es": "¿Cada cuánto comes frutos del bosque?",
+      "function": {
+        "en": "asking how often someone eats something",
+        "ru": "спросить, как часто человек что-то ест",
+        "es": "preguntar con qué frecuencia alguien come algo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L9-8-P04",
+      "it": "Sì, mi piace molto. / Sì, mi piacciono molto.",
+      "en": "Yes, I like it a lot. / Yes, I like them a lot.",
+      "ru": "Да, мне очень нравится. / Да, мне очень нравятся.",
+      "es": "Sí, me gusta mucho. / Sí, me gustan mucho.",
+      "function": {
+        "en": "answering with the right form of piacere",
+        "ru": "ответить правильной формой piacere",
+        "es": "responder con la forma correcta de piacere"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-8-P05",
+      "it": "Anche a me. / A me no.",
+      "en": "So do I. / I don't.",
+      "ru": "Мне тоже. / А мне нет.",
+      "es": "A mí también. / A mí no.",
+      "function": {
+        "en": "agreeing / disagreeing about a liking",
+        "ru": "согласиться / не согласиться о том, что нравится",
+        "es": "coincidir o no en un gusto"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-8-P06",
+      "it": "Neanch'io. / Io sì.",
+      "en": "Neither do I. / I do.",
+      "ru": "Я тоже нет. / А я да.",
+      "es": "Yo tampoco. / Yo sí.",
+      "function": {
+        "en": "agreeing / disagreeing with a negative statement",
+        "ru": "согласиться / не согласиться с отрицанием",
+        "es": "estar o no de acuerdo con una frase negativa"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-8-P07",
+      "it": "La tua cena è leggera o pesante?",
+      "en": "Is your dinner light or heavy?",
+      "ru": "Твой ужин лёгкий или сытный?",
+      "es": "¿Tu cena es ligera o pesada?",
+      "function": {
+        "en": "asking about eating habits",
+        "ru": "спросить о привычках в еде",
+        "es": "preguntar por los hábitos alimentarios"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L9-8-P08",
+      "it": "Come preferisci la bistecca?",
+      "en": "How do you like your steak?",
+      "ru": "Какой стейк ты предпочитаешь?",
+      "es": "¿Cómo prefieres el filete?",
+      "function": {
+        "en": "asking how someone likes food cooked",
+        "ru": "спросить, как приготовить еду",
+        "es": "preguntar cómo prefiere alguien la comida"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L9-8-P09",
+      "it": "Al sangue / Di cottura media / Ben cotta, per favore.",
+      "en": "Rare / Medium / Well done, please.",
+      "ru": "С кровью / Средней прожарки / Хорошо прожаренный, пожалуйста.",
+      "es": "Poco hecho / Al punto / Muy hecho, por favor.",
+      "function": {
+        "en": "saying how you want your steak",
+        "ru": "сказать, какую прожарку хочешь",
+        "es": "decir cómo quieres el filete"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L9-8-P10",
+      "it": "Prenoti sempre un tavolo?",
+      "en": "Do you always book a table?",
+      "ru": "Ты всегда бронируешь столик?",
+      "es": "¿Siempre reservas mesa?",
+      "function": {
+        "en": "asking about booking habits",
+        "ru": "спросить о привычке бронировать",
+        "es": "preguntar si alguien suele reservar"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L9-8-P11",
+      "it": "Conosci la moglie di Enrico?",
+      "en": "Do you know Enrico's wife?",
+      "ru": "Ты знаком с женой Энрико?",
+      "es": "¿Conoces a la mujer de Enrico?",
+      "function": {
+        "en": "asking if someone knows a person",
+        "ru": "спросить, знаком ли человек с кем-то",
+        "es": "preguntar si alguien conoce a una persona"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L9-8-P12",
+      "it": "Sai dove vive Angela?",
+      "en": "Do you know where Angela lives?",
+      "ru": "Ты знаешь, где живёт Анджела?",
+      "es": "¿Sabes dónde vive Angela?",
+      "function": {
+        "en": "asking for information with sapere",
+        "ru": "спросить информацию с помощью sapere",
+        "es": "pedir una información con sapere"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L9-8-P13",
+      "it": "Sai cucinare?",
+      "en": "Can you cook?",
+      "ru": "Ты умеешь готовить?",
+      "es": "¿Sabes cocinar?",
+      "function": {
+        "en": "asking about a skill",
+        "ru": "спросить об умении",
+        "es": "preguntar por una habilidad"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L9-8-P14",
+      "it": "Non so se viene.",
+      "en": "I don't know if he's coming.",
+      "ru": "Не знаю, придёт ли он.",
+      "es": "No sé si viene.",
+      "function": {
+        "en": "saying you don't know something",
+        "ru": "сказать, что не знаешь",
+        "es": "decir que no sabes algo"
+      },
+      "register": "neutral"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L9-8-01",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completa con sapere o conoscere al presente.",
+        "en": "Complete with sapere or conoscere in the present tense.",
+        "ru": "Вставьте sapere или conoscere в настоящем времени.",
+        "es": "Completa con sapere o conoscere en presente."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Marta, ___ (sapere) suonare la chitarra?",
+          "answer_it": "sai",
+          "accepted_it": [
+            "sai"
+          ]
+        },
+        {
+          "prompt_it": "Loro ___ (sapere) ballare il tango.",
+          "answer_it": "sanno",
+          "accepted_it": [
+            "sanno"
+          ]
+        },
+        {
+          "prompt_it": "Ragazzi, ___ (conoscere) mio fratello?",
+          "answer_it": "conoscete",
+          "accepted_it": [
+            "conoscete"
+          ]
+        },
+        {
+          "prompt_it": "Io non ___ (sapere) nuotare.",
+          "answer_it": "so",
+          "accepted_it": [
+            "so"
+          ]
+        },
+        {
+          "prompt_it": "Noi ___ (conoscere) un ristorante fantastico in centro.",
+          "answer_it": "conosciamo",
+          "accepted_it": [
+            "conosciamo"
+          ]
+        },
+        {
+          "prompt_it": "Voi ___ (sapere) dove vive Angela?",
+          "answer_it": "sapete",
+          "accepted_it": [
+            "sapete"
+          ]
+        },
+        {
+          "prompt_it": "Mia nonna ___ (conoscere) tutte le ricette della Puglia.",
+          "answer_it": "conosce",
+          "accepted_it": [
+            "conosce"
+          ]
+        },
+        {
+          "prompt_it": "Noi non ___ (sapere) cucinare il pesce.",
+          "answer_it": "sappiamo",
+          "accepted_it": [
+            "sappiamo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L9-8-02",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Sapere o conoscere? Scegli.",
+        "en": "Sapere or conoscere? Choose.",
+        "ru": "Sapere или conoscere? Выберите.",
+        "es": "¿Sapere o conoscere? Elige."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Non ___ la moglie di Enrico.",
+          "options": [
+            "so",
+            "conosco"
+          ],
+          "answer_it": "conosco"
+        },
+        {
+          "prompt_it": "___ sciare molto bene.",
+          "options": [
+            "So",
+            "Conosco"
+          ],
+          "answer_it": "So"
+        },
+        {
+          "prompt_it": "Non ___ dove abita Paolo.",
+          "options": [
+            "so",
+            "conosco"
+          ],
+          "answer_it": "so"
+        },
+        {
+          "prompt_it": "___ bene la storia di Roma.",
+          "options": [
+            "So",
+            "Conosco"
+          ],
+          "answer_it": "Conosco"
+        },
+        {
+          "prompt_it": "___ un buon ristorante qui vicino?",
+          "options": [
+            "Sai",
+            "Conosci"
+          ],
+          "answer_it": "Conosci"
+        },
+        {
+          "prompt_it": "___ a che ora apre il museo?",
+          "options": [
+            "Sai",
+            "Conosci"
+          ],
+          "answer_it": "Sai"
+        },
+        {
+          "prompt_it": "Mio figlio ___ già leggere e scrivere.",
+          "options": [
+            "sa",
+            "conosce"
+          ],
+          "answer_it": "sa"
+        },
+        {
+          "prompt_it": "Ora gli studenti ___ le abitudini degli italiani a tavola.",
+          "options": [
+            "sanno",
+            "conoscono"
+          ],
+          "answer_it": "conoscono"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L9-8-03",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Rispondi secondo il modello: completa con pronome + piace / piacciono.",
+        "en": "Answer following the model: complete with pronoun + piace / piacciono.",
+        "ru": "Ответьте по образцу: вставьте местоимение + piace / piacciono.",
+        "es": "Responde según el modelo: completa con pronombre + piace / piacciono."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Ti piace Firenze? – Sì, ___ molto.",
+          "answer_it": "mi piace",
+          "accepted_it": [
+            "mi piace"
+          ]
+        },
+        {
+          "prompt_it": "Ti piacciono le canzoni di Sting? – Sì, ___ molto.",
+          "answer_it": "mi piacciono",
+          "accepted_it": [
+            "mi piacciono"
+          ]
+        },
+        {
+          "prompt_it": "Vi piace il teatro? – Sì, ___ molto.",
+          "answer_it": "ci piace",
+          "accepted_it": [
+            "ci piace"
+          ]
+        },
+        {
+          "prompt_it": "A Mario piacciono le macchine? – Sì, ___ molto.",
+          "answer_it": "gli piacciono",
+          "accepted_it": [
+            "gli piacciono"
+          ]
+        },
+        {
+          "prompt_it": "A Claudia piace sciare? – No, non ___ per niente.",
+          "answer_it": "le piace",
+          "accepted_it": [
+            "le piace"
+          ]
+        },
+        {
+          "prompt_it": "Vi piacciono i romanzi rosa? – No, non ___ per niente.",
+          "answer_it": "ci piacciono",
+          "accepted_it": [
+            "ci piacciono"
+          ]
+        },
+        {
+          "prompt_it": "Signora, Le piace la poesia? – Sì, ___ molto.",
+          "answer_it": "mi piace",
+          "accepted_it": [
+            "mi piace"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L9-8-04",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completa con la preposizione articolata.",
+        "en": "Complete with the articulated preposition.",
+        "ru": "Вставьте слитный предлог.",
+        "es": "Completa con la preposición articulada."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Le banane sono ___ cestino. (in)",
+          "answer_it": "nel",
+          "accepted_it": [
+            "nel"
+          ]
+        },
+        {
+          "prompt_it": "Il gatto dorme ___ cestino. (su)",
+          "answer_it": "sul",
+          "accepted_it": [
+            "sul"
+          ]
+        },
+        {
+          "prompt_it": "Le fragole sono davanti ___ bicchiere.",
+          "answer_it": "al",
+          "accepted_it": [
+            "al"
+          ]
+        },
+        {
+          "prompt_it": "Il latte è ___ frigorifero. (in)",
+          "answer_it": "nel",
+          "accepted_it": [
+            "nel"
+          ]
+        },
+        {
+          "prompt_it": "La bottiglia è vicino ___ piatti.",
+          "answer_it": "ai",
+          "accepted_it": [
+            "ai"
+          ]
+        },
+        {
+          "prompt_it": "Il tavolo è lontano ___ finestra.",
+          "answer_it": "dalla",
+          "accepted_it": [
+            "dalla"
+          ]
+        },
+        {
+          "prompt_it": "I mirtilli sono a destra ___ lamponi.",
+          "answer_it": "dei",
+          "accepted_it": [
+            "dei"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L9-8-05",
+      "type": "match",
+      "instruction": {
+        "it": "Abbina il piatto alla descrizione.",
+        "en": "Match the dish with the description.",
+        "ru": "Соотнесите блюдо с описанием.",
+        "es": "Relaciona el plato con la descripción."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "left": "la bistecca al sangue",
+          "right": "poco cotta"
+        },
+        {
+          "left": "la bistecca ben cotta",
+          "right": "cotta molto"
+        },
+        {
+          "left": "il pesce crudo",
+          "right": "non cotto"
+        },
+        {
+          "left": "le patate fritte",
+          "right": "cotte nell'olio"
+        },
+        {
+          "left": "le verdure alla griglia",
+          "right": "cotte sulla griglia"
+        },
+        {
+          "left": "il pollo al forno",
+          "right": "cotto nel forno"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L9-8-06",
+      "type": "answer_question",
+      "instruction": {
+        "it": "E tu? Rispondi alle domande.",
+        "en": "And you? Answer the questions.",
+        "ru": "А вы? Ответьте на вопросы.",
+        "es": "¿Y tú? Responde a las preguntas."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "La tua cena è leggera o pesante?",
+          "answer_it": "Di solito la mia cena è leggera.",
+          "accepted_it": [
+            "Di solito la mia cena è leggera.",
+            "La mia cena è leggera.",
+            "La mia cena è pesante.",
+            "Di solito è leggera."
+          ]
+        },
+        {
+          "prompt_it": "Come preferisci la bistecca?",
+          "answer_it": "Preferisco la bistecca ben cotta.",
+          "accepted_it": [
+            "Preferisco la bistecca ben cotta.",
+            "Al sangue.",
+            "Ben cotta.",
+            "Di cottura media.",
+            "Preferisco la bistecca al sangue."
+          ]
+        },
+        {
+          "prompt_it": "Quando mangi fuori, prenoti sempre un tavolo?",
+          "answer_it": "Il sabato prenoto sempre un tavolo.",
+          "accepted_it": [
+            "Il sabato prenoto sempre un tavolo.",
+            "Sì, prenoto sempre un tavolo.",
+            "No, non prenoto mai.",
+            "Ogni tanto prenoto un tavolo."
+          ]
+        },
+        {
+          "prompt_it": "Sai cucinare?",
+          "answer_it": "Sì, so cucinare la pasta e il risotto.",
+          "accepted_it": [
+            "Sì, so cucinare la pasta e il risotto.",
+            "Sì, so cucinare.",
+            "No, non so cucinare.",
+            "So cucinare solo la pasta."
+          ]
+        },
+        {
+          "prompt_it": "Conosci un buon ristorante italiano nella tua città?",
+          "answer_it": "Sì, conosco un ristorante italiano vicino a casa mia.",
+          "accepted_it": [
+            "Sì, conosco un ristorante italiano vicino a casa mia.",
+            "Sì, conosco un buon ristorante italiano.",
+            "No, non conosco ristoranti italiani.",
+            "Sì, conosco una pizzeria in centro."
+          ]
+        },
+        {
+          "prompt_it": "Quali sono i tuoi frutti di bosco preferiti?",
+          "answer_it": "I miei frutti di bosco preferiti sono i lamponi.",
+          "accepted_it": [
+            "I miei frutti di bosco preferiti sono i lamponi.",
+            "Preferisco le fragole.",
+            "Mi piacciono i mirtilli.",
+            "I miei preferiti sono le more."
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L9-8-01",
+      "title": {
+        "it": "Che buon odorino!",
+        "en": "What a lovely smell!",
+        "ru": "Как вкусно пахнет!",
+        "es": "¡Qué bien huele!"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A food quiz night in a small Italian restaurant. The host spins a wheel of question cards about Italian food and asks you the questions.",
+        "ru": "Вечер викторины о еде в небольшом итальянском ресторане. Ведущий крутит колесо с карточками вопросов об итальянской кухне и задаёт вам вопросы.",
+        "es": "Una noche de concurso sobre comida en un pequeño restaurante italiano. El presentador gira una ruleta de tarjetas con preguntas sobre la comida italiana y te las hace."
+      },
+      "ai_role": {
+        "name": "Rosario",
+        "gender": "male",
+        "description": {
+          "en": "A lively quiz host who asks questions with sapere and conoscere (Conosci...? Sai...?) and gives a point for each good answer.",
+          "ru": "Энергичный ведущий, который задаёт вопросы с sapere и conoscere (Conosci...? Sai...?) и даёт очко за каждый хороший ответ.",
+          "es": "Un presentador animado que hace preguntas con sapere y conoscere (Conosci...? Sai...?) y da un punto por cada buena respuesta."
+        }
+      },
+      "learner_role": {
+        "en": "A contestant who answers with so / non so and conosco / non conosco and names dishes and drinks.",
+        "ru": "Участник, который отвечает so / non so и conosco / non conosco и называет блюда и напитки.",
+        "es": "Un concursante que responde con so / non so y conosco / non conosco y nombra platos y bebidas."
+      },
+      "goals": [
+        {
+          "en": "Answer at least four questions with sapere or conoscere",
+          "ru": "Ответить хотя бы на четыре вопроса с sapere или conoscere",
+          "es": "Responder al menos a cuatro preguntas con sapere o conoscere"
+        },
+        {
+          "en": "Name three types of pasta and two Italian drinks",
+          "ru": "Назвать три вида пасты и два итальянских напитка",
+          "es": "Nombrar tres tipos de pasta y dos bebidas italianas"
+        },
+        {
+          "en": "Say which Italian dishes you know and which you can cook",
+          "ru": "Сказать, какие итальянские блюда вы знаете и какие умеете готовить",
+          "es": "Decir qué platos italianos conoces y cuáles sabes cocinar"
+        }
+      ],
+      "target_vocabulary": [
+        "sapere",
+        "conoscere",
+        "cucina italiana",
+        "pasta",
+        "cappuccino",
+        "cucinare"
+      ],
+      "target_structures": [
+        "Conosco...",
+        "Non conosco...",
+        "So cucinare...",
+        "Non so...",
+        "Sì, so che..."
+      ],
+      "opening_it": "Benvenuti alla serata quiz! Giro la ruota... Prima domanda: conosci i nomi di tre tipi di pasta?",
+      "hints_it": [
+        "Sì, conosco...",
+        "Non so.",
+        "So cucinare...",
+        "Il caffè corretto è..."
+      ]
+    },
+    {
+      "id": "S-A1L9-8-02",
+      "title": {
+        "it": "E tu?",
+        "en": "And you?",
+        "ru": "А ты?",
+        "es": "¿Y tú?"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A language exchange in a café. An Italian student is writing a school project on eating habits around the world and interviews you.",
+        "ru": "Языковой обмен в кафе. Итальянская студентка пишет школьный проект о привычках в еде в разных странах и берёт у вас интервью.",
+        "es": "Un intercambio de idiomas en una cafetería. Una estudiante italiana prepara un trabajo para el colegio sobre los hábitos alimentarios en el mundo y te entrevista."
+      },
+      "ai_role": {
+        "name": "Martina",
+        "gender": "female",
+        "description": {
+          "en": "A friendly student who asks about meals, how you like food cooked, skipping courses and booking tables, and reacts with anche a me / a me no.",
+          "ru": "Дружелюбная студентка, которая спрашивает о приёмах пищи, о том, как вы любите, чтобы еда была приготовлена, о пропуске блюд и бронировании столиков, и реагирует фразами anche a me / a me no.",
+          "es": "Una estudiante simpática que pregunta por las comidas, cómo te gusta la comida cocinada, si te saltas platos y si reservas mesa, y reacciona con anche a me / a me no."
+        }
+      },
+      "learner_role": {
+        "en": "A learner describing their own eating habits and preferences.",
+        "ru": "Учащийся, который рассказывает о своих привычках в еде и предпочтениях.",
+        "es": "Un estudiante que describe sus hábitos alimentarios y sus preferencias."
+      },
+      "goals": [
+        {
+          "en": "Say what you eat at lunch and dinner",
+          "ru": "Рассказать, что вы едите на обед и ужин",
+          "es": "Decir qué comes en la comida y en la cena"
+        },
+        {
+          "en": "Say how you like your steak and your vegetables cooked",
+          "ru": "Сказать, как вы любите стейк и овощи",
+          "es": "Decir cómo te gusta el filete y la verdura"
+        },
+        {
+          "en": "Say whether you skip courses and book tables at restaurants",
+          "ru": "Сказать, пропускаете ли вы блюда и бронируете ли столики",
+          "es": "Decir si te saltas platos y si reservas mesa en los restaurantes"
+        }
+      ],
+      "target_vocabulary": [
+        "pranzo",
+        "cena",
+        "leggero",
+        "pesante",
+        "al sangue",
+        "ben cotto",
+        "alla griglia",
+        "prenotare un tavolo",
+        "saltare il primo"
+      ],
+      "target_structures": [
+        "A pranzo mangio...",
+        "La mia cena è leggera / pesante.",
+        "Preferisco la bistecca...",
+        "Di solito salto il primo.",
+        "Prenoto sempre un tavolo."
+      ],
+      "opening_it": "Ciao! Grazie per l'intervista. Allora, prima domanda: che cosa mangi di solito a pranzo?",
+      "hints_it": [
+        "A pranzo mangio...",
+        "La mia cena è...",
+        "Preferisco...",
+        "Non prenoto mai un tavolo."
+      ]
+    }
+  ],
+  "review_vocabulary": [
+    "w_macchina",
+    "w_storia",
+    "w_cappuccino",
+    "w_lingua",
+    "w_sapere",
+    "w_pesce",
+    "w_colazione",
+    "w_canzone",
+    "w_scarpe",
+    "w_teatro",
+    "w_fragola",
+    "w_frutti_di_bosco",
+    "w_opera_darte",
+    "w_montagna",
+    "w_conoscere",
+    "w_fast_food",
+    "w_nuotare",
+    "w_cucinare",
+    "w_fare_sport_expr",
+    "w_fare_yoga",
+    "w_piscina",
+    "w_pranzo",
+    "w_succo_di_frutta",
+    "w_fritto",
+    "w_leggero",
+    "w_salato",
+    "w_suonare_la_chitarra",
+    "w_giocare_a_scacchi",
+    "w_sciare",
+    "w_cena",
+    "w_veloce",
+    "w_antipasto",
+    "w_sciopero",
+    "w_abitudine",
+    "w_pesante",
+    "w_cioccolatino",
+    "w_primo_noun",
+    "w_contorno",
+    "w_bistecca",
+    "w_verdura",
+    "w_cucina_italiana",
+    "w_fusilli",
+    "w_merenda",
+    "w_rigatoni"
+  ]
+}

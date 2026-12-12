@@ -183,8 +183,8 @@ def load_index_lessons(path="index.json"):
     return out
 
 
-def build_plan(order, index_lessons, place_before):
-    """Every lesson: from decks, plus published lessons that have no deck."""
+def build_plan(order, index_lessons, place_before, retired=()):
+    """Every lesson: from decks, plus published lessons that have no deck (except retired ones)."""
     plan = {}
     for k in order:
         u, s, b = split_key(k)
@@ -192,7 +192,7 @@ def build_plan(order, index_lessons, place_before):
                               "old": lesson_file(k) if os.path.exists(os.path.join("lessons", lesson_file(k))) else None}
     for l in index_lessons:
         m = re.fullmatch(r"A1-L(\d+)-(\d+)(b?)", l["id"])
-        if not m or l["id"] in plan:
+        if not m or l["id"] in plan or l["id"] in retired:
             continue
         k = f"L{m[1]}-{m[2]}{m[3]}"
         plan[l["id"]] = {"deck": None, "id": l["id"], "file": l.get("file") or lesson_file(k),
@@ -233,7 +233,7 @@ def main():
             f.write(f"{k}\t{r['decks'][k][1]}\n")
     with open(os.path.join(a.work, "order.txt"), "w", encoding="utf-8") as f:
         f.write("\n".join(order) + "\n")
-    plan = build_plan(order, load_index_lessons(), config.get("place_before", {}))
+    plan = build_plan(order, load_index_lessons(), config.get("place_before", {}), config.get("retired_lessons", {}))
     with open(os.path.join(a.work, "lessons_plan.json"), "w", encoding="utf-8") as f:
         json.dump(plan, f, ensure_ascii=False, indent=1)
         f.write("\n")

@@ -3,6 +3,14 @@
     "id": "A1-L4-3",
     "title": "Un incontro",
     "level": "A1",
+    "unit": 4,
+    "session": 3,
+    "unit_title": {
+      "it": "Un incontro",
+      "en": "A meeting",
+      "ru": "Встреча",
+      "es": "Un encuentro"
+    },
     "objectives": {
       "it": [
         "Ripasso: Perché vai al bar?",
@@ -11,93 +19,106 @@
         "Attività comunicativa: E tu che cosa prendi?"
       ],
       "en": [
-        "Review: Why do you go to the bar?",
+        "Review: «Perché vai al bar?» (Why do you go to the bar?)",
         "Vocabulary: drinks and snacks",
-        "Listening comprehension: At the bar",
-        "Communicative activity: And what are you having?"
+        "Listening: «Al bar»",
+        "Speaking activity: «E tu che cosa prendi?» (And what are you having?)"
       ],
       "ru": [
-        "Повторение: Perché vai al bar?",
-        "Лексика: bevande e spuntini",
-        "Аудирование: Al bar",
-        "Коммуникативное задание: E tu che cosa prendi?"
+        "Повторение: «Perché vai al bar?» (Зачем ты ходишь в бар?)",
+        "Лексика: напитки и закуски",
+        "Аудирование: «Al bar»",
+        "Коммуникативное задание: «E tu che cosa prendi?» (А ты что возьмёшь?)"
       ],
       "es": [
-        "Reseña: ¿Por qué vas al bar?",
-        "Vocabulario: bebidas y snacks.",
-        "Comprensión auditiva: en el bar",
-        "Actividad comunicativa: ¿Y tú qué estás tomando?"
+        "Repaso: «Perché vai al bar?» (¿Para qué vas al bar?)",
+        "Vocabulario: bebidas y tentempiés",
+        "Comprensión auditiva: «Al bar»",
+        "Actividad comunicativa: «E tu che cosa prendi?» (¿Y tú qué tomas?)"
       ]
+    },
+    "order": 25,
+    "source": {
+      "deck": "L4-3",
+      "note": null
     }
   },
   "language_rules": [
     {
+      "id": "A1-L4-3-R01",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "Verbs in -ire with -isc- infix",
-        "ru": "Глаголы на -ire с суффиксом -isc-",
-        "es": "Verbos en -ire con -isc- infijo"
+        "en": "Prendere: ordering at the bar",
+        "ru": "Prendere: заказ в баре",
+        "es": "Prendere: pedir en el bar"
       },
       "description": {
-        "en": "Some -ire verbs insert -isc- between the stem and the ending in all singular forms and the 3rd person plural. Common examples: preferire, capire, finire, pulire.",
-        "ru": "Некоторые глаголы на -ire вставляют -isc- между основой и окончанием во всех формах единственного числа и в 3-м лице множественного. Примеры: preferire, capire, finire, pulire.",
-        "es": "Algunos verbos -ire insertan -isc- entre la raíz y la terminación en todas las formas singulares y en la tercera persona del plural. Ejemplos comunes: preferire, capire, finire, pulire."
+        "en": "Prendere literally means «to take», but at the bar it means «to have» something to eat or drink. It is a regular -ere verb. To order, say «Io prendo...» or «Per me...»; to ask others, «Che cosa prendi?» (a friend), «Che cosa prendete?» (a group), «Che cosa prende?» (polite Lei).",
+        "ru": "Prendere буквально значит «брать», а в баре — «взять, заказать» еду или напиток. Это правильный глагол на -ere. Чтобы заказать, скажите «Io prendo...» или «Per me...»; чтобы спросить других — «Che cosa prendi?» (другу), «Che cosa prendete?» (группе), «Che cosa prende?» (вежливо, на Lei).",
+        "es": "Prendere significa literalmente «coger», pero en el bar significa «tomar» algo de comer o de beber. Es un verbo regular en -ere. Para pedir, di «Io prendo...» o «Per me...»; para preguntar a otros, «Che cosa prendi?» (a un amigo), «Che cosa prendete?» (a un grupo), «Che cosa prende?» (con el Lei de cortesía)."
       },
-      "conjugations": {
-        "io": "preferisco",
-        "tu": "preferisci",
-        "lui/lei/Lei": "preferisce",
-        "noi": "preferiamo",
-        "voi": "preferite",
-        "loro": "preferiscono"
+      "table": {
+        "headers": [
+          "",
+          "prendere"
+        ],
+        "rows": [
+          [
+            "io",
+            "prendo"
+          ],
+          [
+            "tu",
+            "prendi"
+          ],
+          [
+            "lui / lei / Lei",
+            "prende"
+          ],
+          [
+            "noi",
+            "prendiamo"
+          ],
+          [
+            "voi",
+            "prendete"
+          ],
+          [
+            "loro",
+            "prendono"
+          ]
+        ]
       },
       "examples": [
         {
-          "it": "Preferisci un succo di frutta o una spremuta d'arancia?",
-          "en": "Do you prefer a fruit juice or a fresh orange juice?",
-          "ru": "Ты предпочитаешь фруктовый сок или свежевыжатый апельсиновый?",
-          "es": "¿Prefieres un zumo de frutas o un zumo de naranja natural?"
+          "it": "Allora ragazzi, che cosa prendete?",
+          "en": "So guys, what are you having?",
+          "ru": "Ну что, ребята, что вы возьмёте?",
+          "es": "Bueno, chicos, ¿qué tomáis?"
         },
         {
-          "it": "I miei amici preferiscono andare in discoteca.",
-          "en": "My friends prefer going to the disco.",
-          "ru": "Мои друзья предпочитают ходить на дискотеку.",
-          "es": "Mis amigos prefieren ir a la discoteca."
+          "it": "Io prendo un tramezzino.",
+          "en": "I'll have a tramezzino.",
+          "ru": "Я возьму трамеццино.",
+          "es": "Yo tomo un tramezzino."
         },
         {
-          "it": "A che ora finisce la lezione?",
-          "en": "What time does the lesson finish?",
-          "ru": "В котором часу заканчивается урок?",
-          "es": "¿A qué hora termina la lección?"
+          "it": "Laura prende un cappuccino e un cornetto.",
+          "en": "Laura is having a cappuccino and a croissant.",
+          "ru": "Лаура берёт капучино и круассан.",
+          "es": "Laura toma un capuchino y un cruasán."
         },
         {
-          "it": "Non capisco questa parola.",
-          "en": "I don't understand this word.",
-          "ru": "Я не понимаю это слово.",
-          "es": "No entiendo esta palabra."
+          "it": "Signora, che cosa prende?",
+          "en": "What will you have, madam?",
+          "ru": "Синьора, что вы будете?",
+          "es": "Señora, ¿qué toma?"
         }
-      ]
-    },
-    {
-      "category": {
-        "en": "Grammar",
-        "ru": "Грамматика",
-        "es": "Gramática"
-      },
-      "rule": {
-        "en": "Review: prendere at the bar",
-        "ru": "Повторение: prendere в баре",
-        "es": "Reseña: prendere en el bar"
-      },
-      "description": {
-        "en": "The verb 'prendere' is the standard way to order at a bar in Italian.",
-        "ru": "Глагол «prendere» — стандартный способ сделать заказ в итальянском баре.",
-        "es": "El verbo 'prendere' es la forma estándar de pedir en un bar en italiano."
-      },
+      ],
       "conjugations": {
         "io": "prendo",
         "tu": "prendi",
@@ -105,428 +126,1345 @@
         "noi": "prendiamo",
         "voi": "prendete",
         "loro": "prendono"
+      }
+    },
+    {
+      "id": "A1-L4-3-R02",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "-ire verbs with -isc-: preferire, finire, capire, pulire",
+        "ru": "Глаголы на -ire с суффиксом -isc-: preferire, finire, capire, pulire",
+        "es": "Verbos en -ire con -isc-: preferire, finire, capire, pulire"
+      },
+      "description": {
+        "en": "Many -ire verbs add -isc- between the stem and the ending in the io, tu, lui / lei and loro forms, but not in noi and voi: preferisco, preferisci, preferisce, preferiamo, preferite, preferiscono. Verbs like dormire, partire and aprire do not add it. There is no strict rule, so learn each verb with its io form: «capire – capisco», «dormire – dormo».",
+        "ru": "Многие глаголы на -ire добавляют -isc- между основой и окончанием в формах io, tu, lui / lei и loro, но не в noi и voi: preferisco, preferisci, preferisce, preferiamo, preferite, preferiscono. Глаголы вроде dormire, partire и aprire так не делают. Строгого правила нет, поэтому учите каждый глагол вместе с формой для io: «capire – capisco», «dormire – dormo».",
+        "es": "Muchos verbos en -ire añaden -isc- entre la raíz y la terminación en las formas de io, tu, lui / lei y loro, pero no en noi y voi: preferisco, preferisci, preferisce, preferiamo, preferite, preferiscono. Verbos como dormire, partire y aprire no lo añaden. No hay una regla fija, así que aprende cada verbo con su forma de io: «capire – capisco», «dormire – dormo»."
+      },
+      "table": {
+        "headers": [
+          "",
+          "preferire",
+          "finire",
+          "capire",
+          "dormire"
+        ],
+        "rows": [
+          [
+            "io",
+            "preferisco",
+            "finisco",
+            "capisco",
+            "dormo"
+          ],
+          [
+            "tu",
+            "preferisci",
+            "finisci",
+            "capisci",
+            "dormi"
+          ],
+          [
+            "lui / lei / Lei",
+            "preferisce",
+            "finisce",
+            "capisce",
+            "dorme"
+          ],
+          [
+            "noi",
+            "preferiamo",
+            "finiamo",
+            "capiamo",
+            "dormiamo"
+          ],
+          [
+            "voi",
+            "preferite",
+            "finite",
+            "capite",
+            "dormite"
+          ],
+          [
+            "loro",
+            "preferiscono",
+            "finiscono",
+            "capiscono",
+            "dormono"
+          ]
+        ]
       },
       "examples": [
         {
-          "it": "Allora ragazzi, che cosa prendete?",
-          "en": "So, what will you all have?",
-          "ru": "Ну что, ребята, что будете?",
-          "es": "Entonces, ¿qué tendrán todos ustedes?"
+          "it": "Preferisci un succo di frutta o una spremuta d'arancia?",
+          "en": "Would you prefer a fruit juice or a fresh orange juice?",
+          "ru": "Ты будешь фруктовый сок или свежевыжатый апельсиновый?",
+          "es": "¿Prefieres un zumo de frutas o un zumo de naranja natural?"
         },
         {
-          "it": "Io prendo un tramezzino.",
-          "en": "I'll have a triangular sandwich.",
-          "ru": "Я возьму треугольный бутерброд.",
-          "es": "Tomaré un sándwich triangular."
+          "it": "A che ora finisce la lezione?",
+          "en": "What time does the lesson end?",
+          "ru": "Во сколько заканчивается занятие?",
+          "es": "¿A qué hora termina la clase?"
         },
         {
-          "it": "Tu, Stefano, che cosa prendi?",
-          "en": "Stefano, what will you have?",
-          "ru": "Стефано, что ты будешь?",
-          "es": "Stefano, ¿qué quieres?"
+          "it": "Non capisco questa parola.",
+          "en": "I don't understand this word.",
+          "ru": "Я не понимаю это слово.",
+          "es": "No entiendo esta palabra."
+        },
+        {
+          "it": "Il sabato puliamo la casa.",
+          "en": "On Saturdays we clean the house.",
+          "ru": "По субботам мы убираем квартиру.",
+          "es": "Los sábados limpiamos la casa."
+        },
+        {
+          "it": "I bambini dormono, ma noi finiamo il film.",
+          "en": "The children are sleeping, but we're finishing the film.",
+          "ru": "Дети спят, а мы досматриваем фильм.",
+          "es": "Los niños duermen, pero nosotros terminamos la película."
+        }
+      ],
+      "conjugations": {
+        "io": "preferisco",
+        "tu": "preferisci",
+        "lui/lei/Lei": "preferisce",
+        "noi": "preferiamo",
+        "voi": "preferite",
+        "loro": "preferiscono"
+      }
+    },
+    {
+      "id": "A1-L4-3-R03",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Informal tu and polite Lei",
+        "ru": "Неформальное tu и вежливое Lei",
+        "es": "El tu informal y el Lei de cortesía"
+      },
+      "description": {
+        "en": "With friends, family and children you use tu and the second-person verb: «Preferisci il mare o la montagna?». With strangers, older people and in formal situations you use Lei with the third-person singular verb: «Preferisce il mare o la montagna?». To return the question: «e tu?» or «e Lei?». In writing, Lei is often capitalised.",
+        "ru": "С друзьями, родственниками и детьми говорят на tu и используют глагол во втором лице: «Preferisci il mare o la montagna?» («Ты предпочитаешь море или горы?»). С незнакомыми, пожилыми людьми и в официальной обстановке говорят на Lei с глаголом в третьем лице единственного числа: «Preferisce il mare o la montagna?» («Вы предпочитаете...?»). Чтобы вернуть вопрос: «e tu?» или «e Lei?». На письме Lei часто пишут с заглавной буквы.",
+        "es": "Con amigos, familia y niños se usa tu y el verbo en segunda persona: «Preferisci il mare o la montagna?». Con desconocidos, personas mayores y en situaciones formales se usa Lei con el verbo en tercera persona del singular, como el «usted» español: «Preferisce il mare o la montagna?». Para devolver la pregunta: «e tu?» o «e Lei?». Por escrito, Lei se escribe a menudo con mayúscula."
+      },
+      "table": {
+        "headers": [
+          "",
+          "informale (tu)",
+          "formale (Lei)"
+        ],
+        "rows": [
+          [
+            "preferire",
+            "Preferisci il tè o il caffè?",
+            "Preferisce il tè o il caffè?"
+          ],
+          [
+            "prendere",
+            "Che cosa prendi?",
+            "Che cosa prende?"
+          ],
+          [
+            "lavorare",
+            "Dove lavori?",
+            "Dove lavora?"
+          ],
+          [
+            "dormire",
+            "Quante ore dormi?",
+            "Quante ore dorme?"
+          ],
+          [
+            "rispondere",
+            "Preferisco il caffè, e tu?",
+            "Preferisco il caffè, e Lei?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Preferisci il mare o la montagna? – Preferisco il mare, e tu?",
+          "en": "Do you prefer the sea or the mountains? – I prefer the sea, and you?",
+          "ru": "Ты больше любишь море или горы? – Море, а ты?",
+          "es": "¿Prefieres el mar o la montaña? – Prefiero el mar, ¿y tú?"
+        },
+        {
+          "it": "Preferisce il mare o la montagna? – Preferisco la montagna, e Lei?",
+          "en": "Do you prefer the sea or the mountains? – I prefer the mountains, and you?",
+          "ru": "Вы больше любите море или горы? – Горы, а вы?",
+          "es": "¿Prefiere el mar o la montaña? – Prefiero la montaña, ¿y usted?"
+        },
+        {
+          "it": "Cosa prendi la mattina?",
+          "en": "What do you have in the morning?",
+          "ru": "Что ты берёшь утром?",
+          "es": "¿Qué tomas por la mañana?"
+        },
+        {
+          "it": "Quante ore dorme in media?",
+          "en": "How many hours do you sleep on average?",
+          "ru": "Сколько часов вы в среднем спите?",
+          "es": "¿Cuántas horas duerme de media?"
         }
       ]
     },
     {
+      "id": "A1-L4-3-R04",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Spelling: -care / -gare and -iare verbs",
+        "ru": "Орфография: глаголы на -care / -gare и на -iare",
+        "es": "Ortografía: verbos en -care / -gare y en -iare"
+      },
+      "description": {
+        "en": "Verbs in -care and -gare add an h before endings that start with i, to keep the hard sound: navigare → navighi, navighiamo (but naviga, navigano). Verbs in -iare do not double the i: mangiare → mangi, mangiamo; viaggiare → viaggi, viaggiamo.",
+        "ru": "Глаголы на -care и -gare добавляют h перед окончаниями на i, чтобы сохранить твёрдое звучание: navigare → navighi, navighiamo (но naviga, navigano). Глаголы на -iare не удваивают i: mangiare → mangi, mangiamo; viaggiare → viaggi, viaggiamo.",
+        "es": "Los verbos en -care y -gare añaden una h delante de las terminaciones que empiezan por i, para mantener el sonido duro: navigare → navighi, navighiamo (pero naviga, navigano). Los verbos en -iare no duplican la i: mangiare → mangi, mangiamo; viaggiare → viaggi, viaggiamo."
+      },
+      "table": {
+        "headers": [
+          "",
+          "navigare",
+          "mangiare",
+          "viaggiare"
+        ],
+        "rows": [
+          [
+            "io",
+            "navigo",
+            "mangio",
+            "viaggio"
+          ],
+          [
+            "tu",
+            "navighi",
+            "mangi",
+            "viaggi"
+          ],
+          [
+            "lui / lei / Lei",
+            "naviga",
+            "mangia",
+            "viaggia"
+          ],
+          [
+            "noi",
+            "navighiamo",
+            "mangiamo",
+            "viaggiamo"
+          ],
+          [
+            "voi",
+            "navigate",
+            "mangiate",
+            "viaggiate"
+          ],
+          [
+            "loro",
+            "navigano",
+            "mangiano",
+            "viaggiano"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Navighi spesso in Internet?",
+          "en": "Do you often surf the Internet?",
+          "ru": "Ты часто сидишь в интернете?",
+          "es": "¿Navegas a menudo por internet?"
+        },
+        {
+          "it": "La sera navighiamo in Internet e riposiamo.",
+          "en": "In the evening we surf the Internet and rest.",
+          "ru": "Вечером мы сидим в интернете и отдыхаем.",
+          "es": "Por la noche navegamos por internet y descansamos."
+        },
+        {
+          "it": "Mangi al bar a pranzo?",
+          "en": "Do you eat at the bar at lunchtime?",
+          "ru": "Ты обедаешь в баре?",
+          "es": "¿Comes en el bar a mediodía?"
+        },
+        {
+          "it": "Viaggi molto per lavoro?",
+          "en": "Do you travel a lot for work?",
+          "ru": "Ты много ездишь по работе?",
+          "es": "¿Viajas mucho por trabajo?"
+        }
+      ],
+      "conjugations": {
+        "io": "navigo",
+        "tu": "navighi",
+        "lui/lei/Lei": "naviga",
+        "noi": "navighiamo",
+        "voi": "navigate",
+        "loro": "navigano"
+      }
+    },
+    {
+      "id": "A1-L4-3-R05",
       "category": {
         "en": "Vocabulary",
         "ru": "Лексика",
         "es": "Vocabulario"
       },
       "rule": {
-        "en": "Identifying the odd one out: l'intruso",
-        "ru": "Найди лишнее: l'intruso",
-        "es": "Identificar al extraño: l'intruso"
+        "en": "More drinks and snacks",
+        "ru": "Ещё напитки и закуски",
+        "es": "Más bebidas y tentempiés"
       },
       "description": {
-        "en": "A vocabulary exercise where students identify which word does not belong to a category and explain why.",
-        "ru": "Лексическое упражнение: студенты определяют, какое слово не подходит к группе, и объясняют почему.",
-        "es": "Un ejercicio de vocabulario donde los estudiantes identifican qué palabra no pertenece a una categoría y explican por qué."
+        "en": "Drinks: il succo di frutta (fruit juice), la spremuta d'arancia / di pompelmo (fresh orange / grapefruit juice), l'aranciata, la coca-cola, il latte caldo, la cioccolata (hot chocolate), un bicchiere d'acqua minerale (a glass of mineral water). A drink can be alcolica or analcolica (non-alcoholic). Snacks: il panino, il tramezzino, il toast, la piadina, il cornetto, la pizza.",
+        "ru": "Напитки: il succo di frutta (фруктовый сок), la spremuta d'arancia / di pompelmo (свежевыжатый апельсиновый / грейпфрутовый сок), l'aranciata (апельсиновая газировка), la coca-cola, il latte caldo (горячее молоко), la cioccolata (горячий шоколад), un bicchiere d'acqua minerale (стакан минеральной воды). Напиток бывает alcolica (алкогольный) или analcolica (безалкогольный). Закуски: il panino, il tramezzino, il toast, la piadina, il cornetto, la pizza.",
+        "es": "Bebidas: il succo di frutta (zumo de frutas), la spremuta d'arancia / di pompelmo (zumo natural de naranja / de pomelo), l'aranciata (naranjada), la coca-cola, il latte caldo (leche caliente), la cioccolata (chocolate caliente), un bicchiere d'acqua minerale (un vaso de agua mineral). Una bebida puede ser alcolica o analcolica (sin alcohol). Tentempiés: il panino, il tramezzino, il toast, la piadina, il cornetto, la pizza."
       },
       "examples": [
         {
-          "it": "caffè - tè - panino - acqua - coca-cola - cappuccino",
-          "en": "L'intruso è panino perché è uno spuntino, non una bevanda.",
-          "ru": "Лишнее — panino, потому что это закуска, а не напиток.",
-          "es": "L'intruso è panino perché è uno spuntino, non una bevanda."
+          "it": "Un bicchiere d'acqua minerale, per favore.",
+          "en": "A glass of mineral water, please.",
+          "ru": "Стакан минеральной воды, пожалуйста.",
+          "es": "Un vaso de agua mineral, por favor."
         },
         {
-          "it": "tè - panino - piadina - tramezzino - toast",
-          "en": "L'intruso è tè perché è una bevanda, non uno spuntino.",
-          "ru": "Лишнее — tè, потому что это напиток, а не закуска.",
-          "es": "L'intruso è tè perché è una bevanda, non uno spuntino."
+          "it": "Per me una spremuta di pompelmo.",
+          "en": "A fresh grapefruit juice for me.",
+          "ru": "Мне свежевыжатый грейпфрутовый сок.",
+          "es": "Para mí un zumo de pomelo natural."
+        },
+        {
+          "it": "La mia bevanda analcolica preferita è l'aranciata.",
+          "en": "My favourite soft drink is orange soda.",
+          "ru": "Мой любимый безалкогольный напиток — апельсиновая газировка.",
+          "es": "Mi bebida sin alcohol preferida es la naranjada."
+        },
+        {
+          "it": "Il mio spuntino preferito è la piadina.",
+          "en": "My favourite snack is piadina.",
+          "ru": "Моя любимая закуска — пьядина.",
+          "es": "Mi tentempié preferido es la piadina."
+        },
+        {
+          "it": "D'inverno prendo una cioccolata calda.",
+          "en": "In winter I have a hot chocolate.",
+          "ru": "Зимой я беру горячий шоколад.",
+          "es": "En invierno tomo un chocolate caliente."
         }
       ]
     },
     {
+      "id": "A1-L4-3-R06",
       "category": {
-        "en": "Pragmatics",
-        "ru": "Прагматика",
-        "es": "Pragmática"
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
       },
       "rule": {
-        "en": "Expressing preferences: Preferisci…?",
-        "ru": "Выражение предпочтений: Preferisci…?",
-        "es": "Expresar preferencias: Preferisci…?"
+        "en": "Agreeing, contrasting and finding the odd one out",
+        "ru": "Согласие, противопоставление и «лишнее слово»",
+        "es": "Estar de acuerdo, contrastar y encontrar el intruso"
       },
       "description": {
-        "en": "Use 'preferire' to ask and state preferences between two options.",
-        "ru": "Глагол «preferire» используется для вопросов и ответов о предпочтениях между двумя вариантами.",
-        "es": "Utilice 'preferire' para preguntar e indicar preferencias entre dos opciones."
+        "en": "To say «me too», use «Anch'io!»; to contrast, use «Io invece...» (I, on the other hand...). To talk about favourites: «Qual è la tua bevanda preferita?» – «La mia bevanda preferita è...». In the odd-one-out game, give a reason with perché: «L'intruso è il panino, perché non è una bevanda».",
+        "ru": "Чтобы сказать «я тоже», используйте «Anch'io!»; чтобы противопоставить — «Io invece...» («А я...»). О любимом: «Qual è la tua bevanda preferita?» («Какой твой любимый напиток?») – «La mia bevanda preferita è...». В игре «найди лишнее» объясните причину с perché: «L'intruso è il panino, perché non è una bevanda» («Лишнее — панино, потому что это не напиток»).",
+        "es": "Para decir «yo también», usa «Anch'io!»; para contrastar, «Io invece...» («Yo, en cambio...»). Para hablar de lo que más te gusta: «Qual è la tua bevanda preferita?» – «La mia bevanda preferita è...». En el juego del intruso, explica el motivo con perché: «L'intruso è il panino, perché non è una bevanda»."
       },
       "examples": [
         {
-          "context": "question",
-          "it": "Preferisci il mare o la montagna?",
-          "en": "Do you prefer the sea or the mountains?",
-          "ru": "Ты предпочитаешь море или горы?",
-          "es": "¿Prefieres el mar o la montaña?"
+          "it": "Preferisco il mare. – Anch'io!",
+          "en": "I prefer the sea. – Me too!",
+          "ru": "Я больше люблю море. – Я тоже!",
+          "es": "Prefiero el mar. – ¡Yo también!"
         },
         {
-          "context": "answer",
-          "it": "Preferisco il mare.",
-          "en": "I prefer the sea.",
-          "ru": "Я предпочитаю море.",
-          "es": "Prefiero el mar."
-        },
-        {
-          "context": "agreement",
-          "it": "Anch'io!",
-          "en": "Me too!",
-          "ru": "Я тоже!",
-          "es": "¡Yo también!"
-        },
-        {
-          "context": "disagreement",
           "it": "Io invece preferisco la montagna.",
-          "en": "I on the other hand prefer the mountains.",
-          "ru": "А я, наоборот, предпочитаю горы.",
-          "es": "Yo en cambio prefiero la montaña."
+          "en": "I, on the other hand, prefer the mountains.",
+          "ru": "А я больше люблю горы.",
+          "es": "Yo, en cambio, prefiero la montaña."
+        },
+        {
+          "it": "Qual è il tuo spuntino preferito?",
+          "en": "What's your favourite snack?",
+          "ru": "Какая твоя любимая закуска?",
+          "es": "¿Cuál es tu tentempié preferido?"
+        },
+        {
+          "it": "L'intruso è la birra, perché è un alcolico.",
+          "en": "The odd one out is beer, because it's alcoholic.",
+          "ru": "Лишнее — пиво, потому что это алкоголь.",
+          "es": "El intruso es la cerveza, porque tiene alcohol."
         }
       ]
     },
     {
+      "id": "A1-L4-3-R07",
       "category": {
         "en": "Vocabulary",
         "ru": "Лексика",
         "es": "Vocabulario"
       },
       "rule": {
-        "en": "Daily routine verbs",
-        "ru": "Глаголы повседневной жизни",
-        "es": "Verbos de rutina diaria"
+        "en": "Plans for tomorrow",
+        "ru": "Планы на завтра",
+        "es": "Planes para mañana"
       },
       "description": {
-        "en": "Common verbs used to describe a daily routine, from the homework solutions slide.",
-        "ru": "Распространённые глаголы для описания распорядка дня.",
-        "es": "Verbos comunes utilizados para describir una rutina diaria, de la diapositiva de soluciones a las tareas."
+        "en": "To describe your day, use the present with la mattina (in the morning), il pomeriggio (in the afternoon) and la sera (in the evening): «La mattina lavoro, il pomeriggio faccio sport, la sera riposo». Useful verbs: lavorare, studiare, riposare, navigare in Internet, guardare la TV, ascoltare musica, vedere gli amici, restare a casa.",
+        "ru": "Чтобы рассказать о своём дне, используйте настоящее время с la mattina (утром), il pomeriggio (днём) и la sera (вечером): «La mattina lavoro, il pomeriggio faccio sport, la sera riposo» («Утром работаю, днём занимаюсь спортом, вечером отдыхаю»). Полезные глаголы: lavorare (работать), studiare (учиться), riposare (отдыхать), navigare in Internet (сидеть в интернете), guardare la TV (смотреть телевизор), ascoltare musica (слушать музыку), vedere gli amici (видеться с друзьями), restare a casa (оставаться дома).",
+        "es": "Para describir tu día, usa el presente con la mattina (por la mañana), il pomeriggio (por la tarde) y la sera (por la noche): «La mattina lavoro, il pomeriggio faccio sport, la sera riposo». Verbos útiles: lavorare (trabajar), studiare (estudiar), riposare (descansar), navigare in Internet (navegar por internet), guardare la TV (ver la tele), ascoltare musica (escuchar música), vedere gli amici (ver a los amigos), restare a casa (quedarse en casa)."
       },
       "examples": [
         {
-          "it": "Lavoro, torno, dormo, guardo, leggo, navigo, mangio, viaggio.",
-          "en": "I work, I return, I sleep, I watch, I read, I browse, I eat, I travel.",
-          "ru": "Я работаю, возвращаюсь, сплю, смотрю, читаю, сижу в интернете, ем, путешествую.",
-          "es": "Trabajo, regreso, duermo, miro, leo, navego, como, viajo."
+          "it": "Che programmi avete per domani?",
+          "en": "What are your plans for tomorrow?",
+          "ru": "Какие у вас планы на завтра?",
+          "es": "¿Qué planes tenéis para mañana?"
+        },
+        {
+          "it": "La mattina lavoro e il pomeriggio studio.",
+          "en": "In the morning I work and in the afternoon I study.",
+          "ru": "Утром я работаю, а днём учусь.",
+          "es": "Por la mañana trabajo y por la tarde estudio."
+        },
+        {
+          "it": "La sera mangio, navigo in Internet e riposo.",
+          "en": "In the evening I eat, surf the Internet and rest.",
+          "ru": "Вечером я ужинаю, сижу в интернете и отдыхаю.",
+          "es": "Por la noche ceno, navego por internet y descanso."
+        },
+        {
+          "it": "Domani resto a casa.",
+          "en": "Tomorrow I'm staying at home.",
+          "ru": "Завтра я останусь дома.",
+          "es": "Mañana me quedo en casa."
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-3-R08",
+      "category": {
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
+      },
+      "rule": {
+        "en": "Snacks at the Italian bar",
+        "ru": "Закуски в итальянском баре",
+        "es": "Tentempiés en el bar italiano"
+      },
+      "description": {
+        "en": "Italian bars sell light snacks all day. The tramezzino is a triangular sandwich of soft white bread with fillings like tuna or ham; the panino is a bread roll; the toast is a hot sandwich with ham and cheese; the piadina is a flatbread from Romagna. Among drinks, a spremuta is squeezed fresh in front of you, while a succo di frutta comes from a bottle.",
+        "ru": "В итальянских барах весь день продают лёгкие закуски. Tramezzino — треугольный сэндвич из мягкого белого хлеба с начинкой, например с тунцом или ветчиной; panino — булочка с начинкой; toast — горячий сэндвич с ветчиной и сыром; piadina — лепёшка из Романьи. Из напитков spremuta выжимают прямо при вас, а succo di frutta — сок из бутылки.",
+        "es": "Los bares italianos venden tentempiés todo el día. El tramezzino es un sándwich triangular de pan de molde blando con rellenos como atún o jamón; el panino es un bocadillo de pan; el toast es un sándwich caliente de jamón y queso; la piadina es un pan plano de la Romaña. Entre las bebidas, la spremuta se exprime al momento delante de ti, mientras que el succo di frutta es de botella."
+      },
+      "examples": [
+        {
+          "it": "Un tramezzino al tonno, per favore.",
+          "en": "A tuna tramezzino, please.",
+          "ru": "Трамеццино с тунцом, пожалуйста.",
+          "es": "Un tramezzino de atún, por favor."
+        },
+        {
+          "it": "Il toast è caldo, il tramezzino è freddo.",
+          "en": "The toastie is hot, the tramezzino is cold.",
+          "ru": "Тост горячий, а трамеццино холодный.",
+          "es": "El toast es caliente; el tramezzino, frío."
+        },
+        {
+          "it": "Preferisco una spremuta, non un succo di frutta.",
+          "en": "I prefer a fresh-squeezed juice, not a bottled fruit juice.",
+          "ru": "Я предпочитаю свежевыжатый сок, а не сок из бутылки.",
+          "es": "Prefiero un zumo natural, no un zumo de botella."
+        },
+        {
+          "it": "La piadina è tipica della Romagna.",
+          "en": "Piadina is typical of Romagna.",
+          "ru": "Пьядина — типичное блюдо Романьи.",
+          "es": "La piadina es típica de la Romaña."
         }
       ]
     }
   ],
   "flashcards": [
     {
-      "term": "preferire",
-      "en": "to prefer",
-      "ru": "предпочитать",
+      "id": "w_programma",
+      "term": "il programma",
+      "en": "plan, programme, schedule",
+      "ru": "план, программа",
+      "es": "plan, programa",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "programma",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "programmi",
+      "category": "time_calendar",
+      "example": {
+        "it": "Che programma hai per sabato?",
+        "en": "What are your plans for Saturday?",
+        "ru": "Какие у тебя планы на субботу?",
+        "es": "¿Qué planes tienes para el sábado?"
+      }
+    },
+    {
+      "id": "w_domani",
+      "term": "domani",
+      "en": "tomorrow",
+      "ru": "завтра",
+      "es": "mañana",
+      "type": {
+        "en": "adverb",
+        "ru": "наречие",
+        "es": "adverbio"
+      },
+      "lemma": "domani",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Domani vado al mare.",
+        "en": "Tomorrow I'm going to the seaside.",
+        "ru": "Завтра я еду на море.",
+        "es": "Mañana voy a la playa."
+      }
+    },
+    {
+      "id": "w_mangiare_sushi",
+      "term": "mangiare sushi",
+      "en": "to eat sushi",
+      "ru": "есть суши",
+      "es": "comer sushi",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "mangiare sushi",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Stasera andiamo a mangiare sushi?",
+        "en": "Shall we go and eat sushi tonight?",
+        "ru": "Пойдём сегодня есть суши?",
+        "es": "¿Vamos a comer sushi esta noche?"
+      }
+    },
+    {
+      "id": "w_fare_la_spesa_al_supermercato",
+      "term": "fare la spesa al supermercato",
+      "en": "to do the grocery shopping at the supermarket",
+      "ru": "покупать продукты в супермаркете",
+      "es": "hacer la compra en el supermercado",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "fare la spesa al supermercato",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "daily_routine",
+      "example": {
+        "it": "Il venerdì faccio la spesa al supermercato.",
+        "en": "On Fridays I do the shopping at the supermarket.",
+        "ru": "По пятницам я покупаю продукты в супермаркете.",
+        "es": "Los viernes hago la compra en el supermercado."
+      }
+    },
+    {
+      "id": "w_andare_al_bar",
+      "term": "andare al bar",
+      "en": "to go to the café, to go to the bar",
+      "ru": "пойти в кафе, пойти в бар",
+      "es": "ir al bar, ir a la cafetería",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "andare al bar",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "drinks_bar",
+      "example": {
+        "it": "Ogni mattina vado al bar sotto casa.",
+        "en": "Every morning I go to the café below my flat.",
+        "ru": "Каждое утро я хожу в кафе возле дома.",
+        "es": "Todas las mañanas voy al bar de debajo de casa."
+      }
+    },
+    {
+      "id": "w_vedere_gli_amici",
+      "term": "vedere gli amici",
+      "en": "to see friends, to meet up with friends",
+      "ru": "видеться с друзьями",
+      "es": "ver a los amigos",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "vedere gli amici",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Il sabato sera vedo gli amici.",
+        "en": "On Saturday evenings I see my friends.",
+        "ru": "В субботу вечером я вижусь с друзьями.",
+        "es": "Los sábados por la noche veo a mis amigos."
+      }
+    },
+    {
+      "id": "w_navigare_in_internet",
+      "term": "navigare in Internet",
+      "en": "to surf the Internet",
+      "ru": "сидеть в интернете",
+      "es": "navegar por Internet",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "navigare in Internet",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "La sera navigo in Internet per un'ora.",
+        "en": "In the evening I surf the Internet for an hour.",
+        "ru": "Вечером я час сижу в интернете.",
+        "es": "Por la noche navego por Internet una hora."
+      }
+    },
+    {
+      "id": "w_bere",
+      "term": "bere",
+      "en": "to drink",
+      "ru": "пить",
+      "es": "beber, tomar",
       "type": {
         "en": "verb",
         "ru": "глагол",
         "es": "verbo"
       },
-      "es": "preferir"
+      "lemma": "bere",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Bevo sempre un bicchiere d'acqua.",
+        "en": "I always drink a glass of water.",
+        "ru": "Я всегда выпиваю стакан воды.",
+        "es": "Siempre bebo un vaso de agua."
+      }
     },
     {
-      "term": "capire",
-      "en": "to understand",
-      "ru": "понимать",
+      "id": "w_qualcosa",
+      "term": "qualcosa",
+      "en": "something, anything",
+      "ru": "что-то, что-нибудь",
+      "es": "algo",
       "type": {
-        "en": "verb",
-        "ru": "глагол",
-        "es": "verbo"
+        "en": "pronoun",
+        "ru": "местоимение",
+        "es": "pronombre"
       },
-      "es": "entender"
+      "lemma": "qualcosa",
+      "pos": "pronoun",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "Vuoi qualcosa da bere?",
+        "en": "Do you want something to drink?",
+        "ru": "Хочешь что-нибудь выпить?",
+        "es": "¿Quieres algo de beber?"
+      }
     },
     {
-      "term": "finire",
-      "en": "to finish",
-      "ru": "заканчивать",
+      "id": "w_abbastanza",
+      "term": "abbastanza",
+      "en": "quite, fairly, enough",
+      "ru": "довольно, достаточно",
+      "es": "bastante",
       "type": {
-        "en": "verb",
-        "ru": "глагол",
-        "es": "verbo"
+        "en": "adverb",
+        "ru": "наречие",
+        "es": "adverbio"
       },
-      "es": "terminar"
+      "lemma": "abbastanza",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "Il film è abbastanza interessante.",
+        "en": "The film is quite interesting.",
+        "ru": "Фильм довольно интересный.",
+        "es": "La película es bastante interesante."
+      }
     },
     {
-      "term": "pulire",
-      "en": "to clean",
-      "ru": "убирать, чистить",
-      "type": {
-        "en": "verb",
-        "ru": "глагол",
-        "es": "verbo"
-      },
-      "es": "limpiar"
-    },
-    {
-      "term": "la spremuta d'arancia",
-      "en": "fresh orange juice",
-      "ru": "свежевыжатый апельсиновый сок",
-      "type": {
-        "en": "drink",
-        "ru": "напиток",
-        "es": "beber"
-      },
-      "es": "jugo de naranja fresco"
-    },
-    {
-      "term": "la cioccolata",
-      "en": "hot chocolate",
-      "ru": "горячий шоколад",
-      "type": {
-        "en": "drink",
-        "ru": "напиток",
-        "es": "beber"
-      },
-      "es": "chocolate caliente"
-    },
-    {
+      "id": "w_latte_caldo",
       "term": "il latte caldo",
-      "en": "warm milk",
-      "ru": "тёплое молоко",
+      "en": "hot milk",
+      "ru": "горячее молоко",
+      "es": "leche caliente",
       "type": {
-        "en": "drink",
-        "ru": "напиток",
-        "es": "beber"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "leche tibia"
+      "lemma": "latte caldo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "drinks_bar",
+      "example": {
+        "it": "Prima di dormire bevo un latte caldo.",
+        "en": "Before bed I drink a glass of hot milk.",
+        "ru": "Перед сном я пью горячее молоко.",
+        "es": "Antes de dormir bebo leche caliente."
+      }
     },
     {
+      "id": "w_cioccolata",
+      "term": "la cioccolata",
+      "en": "hot chocolate, chocolate (drink)",
+      "ru": "горячий шоколад",
+      "es": "chocolate caliente, chocolate a la taza",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "cioccolata",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "cioccolate",
+      "category": "drinks_bar",
+      "example": {
+        "it": "D'inverno bevo una cioccolata con la panna.",
+        "en": "In winter I drink a hot chocolate with cream.",
+        "ru": "Зимой я пью горячий шоколад со сливками.",
+        "es": "En invierno tomo un chocolate con nata."
+      }
+    },
+    {
+      "id": "w_intruso",
+      "term": "l'intruso",
+      "en": "odd one out, intruder",
+      "ru": "лишнее (в задании), чужак",
+      "es": "intruso",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "intruso",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "intrusi",
+      "category": "school_classroom",
+      "example": {
+        "it": "Trova l'intruso nella lista.",
+        "en": "Find the odd one out in the list.",
+        "ru": "Найди лишнее слово в списке.",
+        "es": "Encuentra el intruso en la lista."
+      }
+    },
+    {
+      "id": "w_bevanda_fredda",
+      "term": "la bevanda fredda",
+      "en": "cold drink",
+      "ru": "холодный напиток",
+      "es": "bebida fría",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "bevanda fredda",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "bevande fredde",
+      "category": "drinks_bar",
+      "example": {
+        "it": "D'estate preferisco una bevanda fredda.",
+        "en": "In summer I prefer a cold drink.",
+        "ru": "Летом я предпочитаю холодный напиток.",
+        "es": "En verano prefiero una bebida fría."
+      }
+    },
+    {
+      "id": "w_alcolico",
       "term": "alcolico",
       "en": "alcoholic",
       "ru": "алкогольный",
+      "es": "alcohólico",
       "type": {
         "en": "adjective",
         "ru": "прилагательное",
         "es": "adjetivo"
       },
-      "es": "alcohólico"
+      "lemma": "alcolico",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "drinks_bar",
+      "example": {
+        "it": "Il vino è una bevanda alcolica.",
+        "en": "Wine is an alcoholic drink.",
+        "ru": "Вино — алкогольный напиток.",
+        "es": "El vino es una bebida alcohólica."
+      }
     },
     {
+      "id": "w_analcolico_adje",
       "term": "analcolico",
-      "en": "non-alcoholic",
+      "en": "non-alcoholic, alcohol-free",
       "ru": "безалкогольный",
+      "es": "sin alcohol",
       "type": {
         "en": "adjective",
         "ru": "прилагательное",
         "es": "adjetivo"
       },
-      "es": "no alcohólico"
+      "lemma": "analcolico",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "drinks_bar",
+      "example": {
+        "it": "Vorrei un aperitivo analcolico.",
+        "en": "I'd like a non-alcoholic aperitif.",
+        "ru": "Мне безалкогольный аперитив, пожалуйста.",
+        "es": "Quisiera un aperitivo sin alcohol."
+      }
     },
     {
-      "term": "l'intruso",
-      "en": "the odd one out",
-      "ru": "лишнее слово",
+      "id": "w_verdure",
+      "term": "la verdura",
+      "en": "vegetables",
+      "ru": "овощи",
+      "es": "verdura, verduras",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "el extraño"
-    },
-    {
-      "term": "offrire",
-      "en": "to offer / to treat",
-      "ru": "предлагать / угощать",
-      "type": {
-        "en": "verb",
-        "ru": "глагол",
-        "es": "verbo"
+      "lemma": "verdura",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "verdure",
+      "category": "food",
+      "example": {
+        "it": "Mangio molte verdure ogni giorno.",
+        "en": "I eat a lot of vegetables every day.",
+        "ru": "Я ем много овощей каждый день.",
+        "es": "Como muchas verduras todos los días."
       },
-      "es": "ofrecer / tratar"
+      "note": "lemma given in the singular (candidate: 'verdure'); usually used as 'le verdure' or collective 'la verdura'"
     },
     {
-      "term": "aprire",
-      "en": "to open",
-      "ru": "открывать",
-      "type": {
-        "en": "verb",
-        "ru": "глагол",
-        "es": "verbo"
-      },
-      "es": "abrir"
-    },
-    {
-      "term": "navigare in Internet",
-      "en": "to browse the Internet",
-      "ru": "сидеть в интернете",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "para navegar por internet"
-    },
-    {
-      "term": "riposare",
-      "en": "to rest",
-      "ru": "отдыхать",
-      "type": {
-        "en": "verb",
-        "ru": "глагол",
-        "es": "verbo"
-      },
-      "es": "descansar"
-    },
-    {
-      "term": "Anch'io!",
-      "en": "Me too!",
-      "ru": "Я тоже!",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "¡Yo también!"
-    },
-    {
-      "term": "Io invece…",
-      "en": "I on the other hand…",
-      "ru": "А я, наоборот…",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "Yo por otra parte..."
-    },
-    {
-      "term": "abbastanza bene",
-      "en": "quite well",
-      "ru": "довольно хорошо",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "bastante bien"
-    },
-    {
-      "term": "il latte macchiato",
-      "en": "coffee with a splash of milk",
-      "ru": "кофе с каплей молока",
-      "type": {
-        "en": "drink",
-        "ru": "напиток",
-        "es": "beber"
-      },
-      "es": "cafe con un chorrito de leche"
-    },
-    {
-      "term": "la cioccolata calda",
-      "en": "hot chocolate",
-      "ru": "горячий шоколад",
-      "type": {
-        "en": "drink",
-        "ru": "напиток",
-        "es": "beber"
-      },
-      "es": "chocolate caliente"
-    },
-    {
-      "term": "il cornetto alla crema",
-      "en": "cream-filled croissant",
-      "ru": "круассан с кремом",
-      "type": {
-        "en": "food",
-        "ru": "еда",
-        "es": "alimento"
-      },
-      "es": "croissant relleno de crema"
-    },
-    {
-      "term": "il cornetto al cioccolato",
-      "en": "chocolate croissant",
-      "ru": "шоколадный круассан",
-      "type": {
-        "en": "food",
-        "ru": "еда",
-        "es": "alimento"
-      },
-      "es": "croissant de chocolate"
-    },
-    {
-      "term": "uscire",
-      "en": "to go out",
-      "ru": "выходить",
-      "type": {
-        "en": "verb",
-        "ru": "глагол",
-        "es": "verbo"
-      },
-      "es": "salir"
-    },
-    {
-      "term": "il quartiere",
-      "en": "neighbourhood",
-      "ru": "квартал, район",
+      "id": "w_spremuta_di_pompelmo",
+      "term": "la spremuta di pompelmo",
+      "en": "freshly squeezed grapefruit juice",
+      "ru": "свежевыжатый грейпфрутовый сок",
+      "es": "zumo de pomelo natural, jugo de toronja natural",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "vecindario"
+      "lemma": "spremuta di pompelmo",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "spremute di pompelmo",
+      "category": "drinks_bar",
+      "example": {
+        "it": "La spremuta di pompelmo è un po' amara.",
+        "en": "Fresh grapefruit juice is a bit bitter.",
+        "ru": "Свежевыжатый грейпфрутовый сок немного горький.",
+        "es": "El zumo de pomelo natural es un poco amargo."
+      }
     },
     {
+      "id": "w_succo_di_frutta",
+      "term": "il succo di frutta",
+      "en": "fruit juice",
+      "ru": "фруктовый сок",
+      "es": "zumo de fruta, jugo de fruta",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "succo di frutta",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "succhi di frutta",
+      "category": "drinks_bar",
+      "example": {
+        "it": "I bambini bevono un succo di frutta.",
+        "en": "The children drink a fruit juice.",
+        "ru": "Дети пьют фруктовый сок.",
+        "es": "Los niños beben un zumo de fruta."
+      }
+    },
+    {
+      "id": "w_cinese_noun",
+      "term": "il cinese",
+      "en": "Chinese (language)",
+      "ru": "китайский язык",
+      "es": "chino (idioma)",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "cinese",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Mia sorella studia il cinese.",
+        "en": "My sister studies Chinese.",
+        "ru": "Моя сестра изучает китайский язык.",
+        "es": "Mi hermana estudia chino."
+      }
+    },
+    {
+      "id": "w_aereo",
+      "term": "l'aereo",
+      "en": "plane, airplane",
+      "ru": "самолёт",
+      "es": "avión",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "aereo",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "aerei",
+      "category": "travel_holidays",
+      "example": {
+        "it": "Vado a Londra in aereo.",
+        "en": "I'm going to London by plane.",
+        "ru": "Я лечу в Лондон на самолёте.",
+        "es": "Voy a Londres en avión."
+      }
+    },
+    {
+      "id": "w_sporco",
       "term": "sporco",
       "en": "dirty",
       "ru": "грязный",
+      "es": "sucio",
       "type": {
         "en": "adjective",
         "ru": "прилагательное",
         "es": "adjetivo"
       },
-      "es": "sucio"
+      "lemma": "sporco",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Il bicchiere è sporco.",
+        "en": "The glass is dirty.",
+        "ru": "Стакан грязный.",
+        "es": "El vaso está sucio."
+      }
+    },
+    {
+      "id": "w_nessuno",
+      "term": "nessuno",
+      "en": "nobody, no one",
+      "ru": "никто",
+      "es": "nadie",
+      "type": {
+        "en": "pronoun",
+        "ru": "местоимение",
+        "es": "pronombre"
+      },
+      "lemma": "nessuno",
+      "pos": "pronoun",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "Non c'è nessuno a casa.",
+        "en": "There's nobody at home.",
+        "ru": "Дома никого нет.",
+        "es": "No hay nadie en casa."
+      }
+    },
+    {
+      "id": "w_restare_a_casa",
+      "term": "restare a casa",
+      "en": "to stay at home",
+      "ru": "оставаться дома",
+      "es": "quedarse en casa",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "restare a casa",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Oggi piove, resto a casa.",
+        "en": "It's raining today, so I'm staying at home.",
+        "ru": "Сегодня идёт дождь, я остаюсь дома.",
+        "es": "Hoy llueve, me quedo en casa."
+      }
+    },
+    {
+      "id": "w_uscire",
+      "term": "uscire",
+      "en": "to go out, to leave",
+      "ru": "выходить, гулять (идти куда-то)",
+      "es": "salir",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "uscire",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Stasera esco con Giulia.",
+        "en": "Tonight I'm going out with Giulia.",
+        "ru": "Сегодня вечером я иду гулять с Джулией.",
+        "es": "Esta noche salgo con Giulia."
+      }
+    },
+    {
+      "id": "w_invece",
+      "term": "invece",
+      "en": "instead, on the other hand",
+      "ru": "а, зато, вместо этого",
+      "es": "en cambio, en vez de eso",
+      "type": {
+        "en": "adverb",
+        "ru": "наречие",
+        "es": "adverbio"
+      },
+      "lemma": "invece",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "Io bevo il tè, lui invece beve il caffè.",
+        "en": "I drink tea; he, on the other hand, drinks coffee.",
+        "ru": "Я пью чай, а он — кофе.",
+        "es": "Yo bebo té; él, en cambio, bebe café."
+      }
+    },
+    {
+      "id": "w_metropolitana",
+      "term": "la metropolitana",
+      "en": "underground, metro, subway",
+      "ru": "метро",
+      "es": "metro",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "metropolitana",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "metropolitane",
+      "category": "city_transport",
+      "example": {
+        "it": "Vado in ufficio in metropolitana.",
+        "en": "I go to the office by metro.",
+        "ru": "Я езжу в офис на метро.",
+        "es": "Voy a la oficina en metro."
+      }
+    },
+    {
+      "id": "w_in_media",
+      "term": "in media",
+      "en": "on average",
+      "ru": "в среднем",
+      "es": "de media, en promedio",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "in media",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "other",
+      "example": {
+        "it": "In media dormo sette ore.",
+        "en": "On average I sleep seven hours.",
+        "ru": "В среднем я сплю семь часов.",
+        "es": "De media duermo siete horas."
+      }
+    },
+    {
+      "id": "w_preferire",
+      "term": "preferire",
+      "en": "to prefer",
+      "ru": "предпочитать",
+      "es": "preferir",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "preferire",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Preferisco il tè al caffè.",
+        "en": "I prefer tea to coffee.",
+        "ru": "Я предпочитаю чай кофе.",
+        "es": "Prefiero el té al café."
+      }
+    },
+    {
+      "id": "w_finire",
+      "term": "finire",
+      "en": "to finish, to end",
+      "ru": "заканчивать, заканчиваться",
+      "es": "terminar, acabar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "finire",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "La lezione finisce alle sei.",
+        "en": "The lesson ends at six.",
+        "ru": "Урок заканчивается в шесть.",
+        "es": "La clase termina a las seis."
+      }
+    },
+    {
+      "id": "w_pulire",
+      "term": "pulire",
+      "en": "to clean",
+      "ru": "чистить, убирать",
+      "es": "limpiar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "pulire",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Il sabato pulisco la cucina.",
+        "en": "On Saturdays I clean the kitchen.",
+        "ru": "По субботам я убираю кухню.",
+        "es": "Los sábados limpio la cocina."
+      }
+    },
+    {
+      "id": "w_offrire",
+      "term": "offrire",
+      "en": "to offer, to treat (someone)",
+      "ru": "предлагать, угощать",
+      "es": "ofrecer, invitar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "offrire",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Oggi il caffè lo offro io!",
+        "en": "Today the coffee's on me!",
+        "ru": "Сегодня кофе за мой счёт!",
+        "es": "¡Hoy el café lo pago yo!"
+      }
+    },
+    {
+      "id": "w_navigare",
+      "term": "navigare",
+      "en": "to surf (the web), to sail",
+      "ru": "сидеть в интернете, плавать (по морю)",
+      "es": "navegar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "navigare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Mio figlio naviga su Internet tutto il giorno.",
+        "en": "My son surfs the Internet all day.",
+        "ru": "Мой сын весь день сидит в интернете.",
+        "es": "Mi hijo navega por Internet todo el día."
+      }
+    },
+    {
+      "id": "w_telefonare",
+      "term": "telefonare",
+      "en": "to phone, to call",
+      "ru": "звонить (по телефону)",
+      "es": "llamar por teléfono, telefonear",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "telefonare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Telefono alla mamma ogni domenica.",
+        "en": "I phone my mum every Sunday.",
+        "ru": "Я звоню маме каждое воскресенье.",
+        "es": "Llamo a mi madre todos los domingos."
+      }
     }
   ],
   "classroom_instructions": [
     {
+      "it": "Completate.",
+      "en": "Complete.",
+      "ru": "Дополните.",
+      "es": "Completad."
+    },
+    {
       "it": "Trovate l'intruso.",
       "en": "Find the odd one out.",
       "ru": "Найдите лишнее слово.",
-      "es": "Encuentra el extraño."
+      "es": "Encontrad el intruso."
+    },
+    {
+      "it": "Rispondete.",
+      "en": "Answer.",
+      "ru": "Ответьте.",
+      "es": "Responded."
     },
     {
       "it": "Ascoltate.",
       "en": "Listen.",
       "ru": "Послушайте.",
-      "es": "Escuchar."
+      "es": "Escuchad."
     },
     {
-      "it": "Completate.",
-      "en": "Complete.",
-      "ru": "Дополните.",
-      "es": "Completo."
+      "it": "Completate con il verbo prendere e gli articoli indeterminativi.",
+      "en": "Complete with the verb prendere and the indefinite articles.",
+      "ru": "Дополните глаголом prendere и неопределёнными артиклями.",
+      "es": "Completad con el verbo prendere y los artículos indeterminados."
     },
     {
       "it": "Lavorate in coppia.",
       "en": "Work in pairs.",
       "ru": "Работайте в парах.",
-      "es": "Trabajar en parejas."
+      "es": "Trabajad en parejas."
     },
     {
-      "it": "Siete al bar con gli amici.",
-      "en": "You are at the bar with friends.",
-      "ru": "Вы в баре с друзьями.",
-      "es": "Estás en el bar con amigos."
+      "it": "Usate il lessico della lezione.",
+      "en": "Use the vocabulary from the lesson.",
+      "ru": "Используйте лексику урока.",
+      "es": "Usad el vocabulario de la lección."
+    },
+    {
+      "it": "Soluzioni.",
+      "en": "Answers.",
+      "ru": "Ответы.",
+      "es": "Soluciones."
     }
   ],
   "dialogues": [
@@ -535,162 +1473,530 @@
       "title": "Preferisci il tè o il caffè?",
       "register": "informal",
       "context": {
-        "en": "Two students practise expressing preferences using preferire.",
-        "ru": "Два студента тренируются выражать предпочтения с помощью глагола preferire.",
-        "es": "Dos estudiantes practican expresar preferencias usando preferire."
+        "en": "Chiara and Matteo, two classmates, compare their preferences and habits over a coffee.",
+        "ru": "Однокурсники Кьяра и Маттео за чашкой кофе сравнивают свои вкусы и привычки.",
+        "es": "Chiara y Matteo, dos compañeros de clase, comparan sus gustos y costumbres tomando un café."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Chiara",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Matteo",
+          "gender": "male"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Preferisci il mare o la montagna?",
-          "en": "Do you prefer the sea or the mountains?",
-          "ru": "Ты предпочитаешь море или горы?",
-          "es": "¿Prefieres el mar o la montaña?"
+          "it": "Matteo, preferisci il mare o la montagna?",
+          "en": "Matteo, do you prefer the sea or the mountains?",
+          "ru": "Маттео, ты больше любишь море или горы?",
+          "es": "Matteo, ¿prefieres el mar o la montaña?"
         },
         {
           "speaker": "B",
           "it": "Preferisco il mare. E tu?",
           "en": "I prefer the sea. And you?",
-          "ru": "Я предпочитаю море. А ты?",
+          "ru": "Море. А ты?",
           "es": "Prefiero el mar. ¿Y tú?"
         },
         {
           "speaker": "A",
-          "it": "Anch'io!",
-          "en": "Me too!",
-          "ru": "Я тоже!",
-          "es": "¡Yo también!"
-        },
-        {
-          "speaker": "A",
-          "it": "E al bar, preferisci il caffè o il tè?",
-          "en": "And at the bar, do you prefer coffee or tea?",
-          "ru": "А в баре ты предпочитаешь кофе или чай?",
-          "es": "Y en la barra, ¿prefieres café o té?"
+          "it": "Anch'io! D'estate vado sempre in Sicilia.",
+          "en": "Me too! In summer I always go to Sicily.",
+          "ru": "Я тоже! Летом я всегда езжу на Сицилию.",
+          "es": "¡Yo también! En verano siempre voy a Sicilia."
         },
         {
           "speaker": "B",
-          "it": "Preferisco il caffè. Non capisco come le persone bevono il tè la mattina!",
-          "en": "I prefer coffee. I don't understand how people drink tea in the morning!",
-          "ru": "Я предпочитаю кофе. Не понимаю, как люди пьют чай по утрам!",
-          "es": "Prefiero el café. ¡No entiendo cómo la gente bebe té por la mañana!"
+          "it": "E al bar preferisci il caffè o il tè?",
+          "en": "And at the bar, do you prefer coffee or tea?",
+          "ru": "А в баре ты больше любишь кофе или чай?",
+          "es": "¿Y en el bar prefieres café o té?"
+        },
+        {
+          "speaker": "A",
+          "it": "Preferisco il tè. La mattina prendo sempre un tè caldo.",
+          "en": "I prefer tea. In the morning I always have a hot tea.",
+          "ru": "Чай. Утром я всегда беру горячий чай.",
+          "es": "Prefiero el té. Por la mañana siempre tomo un té caliente."
+        },
+        {
+          "speaker": "B",
+          "it": "Il tè la mattina? Non capisco! Io invece prendo un caffè forte.",
+          "en": "Tea in the morning? I don't get it! I have a strong coffee instead.",
+          "ru": "Чай утром? Не понимаю! А я пью крепкий кофе.",
+          "es": "¿Té por la mañana? ¡No lo entiendo! Yo, en cambio, tomo un café fuerte."
+        },
+        {
+          "speaker": "A",
+          "it": "E la sera preferisci restare a casa o andare in discoteca?",
+          "en": "And in the evening do you prefer staying at home or going to a club?",
+          "ru": "А вечером ты предпочитаешь сидеть дома или ходить в клуб?",
+          "es": "¿Y por la noche prefieres quedarte en casa o ir a la discoteca?"
+        },
+        {
+          "speaker": "B",
+          "it": "Dipende. Il venerdì vado in discoteca, ma durante la settimana resto a casa.",
+          "en": "It depends. On Fridays I go to a club, but during the week I stay at home.",
+          "ru": "Смотря когда. По пятницам хожу в клуб, а в будни сижу дома.",
+          "es": "Depende. Los viernes voy a la discoteca, pero entre semana me quedo en casa."
+        },
+        {
+          "speaker": "A",
+          "it": "Io invece resto sempre a casa. Finisco di lavorare tardi.",
+          "en": "I always stay at home instead. I finish work late.",
+          "ru": "А я всегда дома. Я поздно заканчиваю работу.",
+          "es": "Yo, en cambio, me quedo siempre en casa. Termino de trabajar tarde."
+        },
+        {
+          "speaker": "B",
+          "it": "A che ora finisci?",
+          "en": "What time do you finish?",
+          "ru": "Во сколько ты заканчиваешь?",
+          "es": "¿A qué hora terminas?"
+        },
+        {
+          "speaker": "A",
+          "it": "Alle otto. E tu?",
+          "en": "At eight. And you?",
+          "ru": "В восемь. А ты?",
+          "es": "A las ocho. ¿Y tú?"
+        },
+        {
+          "speaker": "B",
+          "it": "Io finisco alle cinque. Poi pulisco la casa... controvoglia!",
+          "en": "I finish at five. Then I clean the house... reluctantly!",
+          "ru": "Я в пять. Потом убираю квартиру... неохотно!",
+          "es": "Yo termino a las cinco. Luego limpio la casa... ¡a regañadientes!"
+        },
+        {
+          "speaker": "A",
+          "it": "Anch'io pulisco controvoglia!",
+          "en": "I clean reluctantly too!",
+          "ru": "Я тоже убираюсь неохотно!",
+          "es": "¡Yo también limpio a regañadientes!"
+        },
+        {
+          "speaker": "B",
+          "it": "Allora abbiamo molte cose in comune!",
+          "en": "So we have a lot in common!",
+          "ru": "Значит, у нас много общего!",
+          "es": "¡Entonces tenemos muchas cosas en común!"
         }
       ],
       "practice_prompts": [
         {
           "cue": {
-            "en": "Ask if someone prefers the sea or the mountains",
-            "ru": "Спросить, что кто-то предпочитает: море или горы",
-            "es": "Pregunta si alguien prefiere el mar o la montaña."
+            "en": "Ask a friend if they prefer the sea or the mountains",
+            "ru": "Спросите друга, что он больше любит: море или горы",
+            "es": "Pregunta a un amigo si prefiere el mar o la montaña"
           },
-          "expected_it": "Preferisci il mare o la montagna?"
+          "expected_it": "Preferisci il mare o la montagna?",
+          "accepted_it": [
+            "Preferisci il mare o la montagna?",
+            "Preferisci la montagna o il mare?",
+            "Tu preferisci il mare o la montagna?"
+          ]
         },
         {
           "cue": {
-            "en": "Say you prefer something",
-            "ru": "Сказать, что предпочитаешь",
-            "es": "Di que prefieres algo"
+            "en": "Say you prefer tea and ask your friend",
+            "ru": "Скажите, что предпочитаете чай, и спросите друга",
+            "es": "Di que prefieres el té y pregunta a tu amigo"
           },
-          "expected_it": "Preferisco …"
+          "expected_it": "Preferisco il tè, e tu?",
+          "accepted_it": [
+            "Preferisco il tè, e tu?",
+            "Preferisco il tè. E tu?",
+            "Io preferisco il tè, e tu?"
+          ]
         },
         {
           "cue": {
-            "en": "Say you don't understand a word",
-            "ru": "Сказать, что не понимаешь слово",
-            "es": "Di que no entiendes una palabra"
+            "en": "Agree: say 'me too'",
+            "ru": "Согласитесь: скажите «я тоже»",
+            "es": "Muestra acuerdo: di «yo también»"
           },
-          "expected_it": "Non capisco questa parola."
+          "expected_it": "Anch'io!",
+          "accepted_it": [
+            "Anch'io!",
+            "Anche io!"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask your friend what time they finish work",
+            "ru": "Спросите друга, во сколько он заканчивает работу",
+            "es": "Pregunta a tu amigo a qué hora termina de trabajar"
+          },
+          "expected_it": "A che ora finisci di lavorare?",
+          "accepted_it": [
+            "A che ora finisci?",
+            "A che ora finisci di lavorare?",
+            "Quando finisci di lavorare?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L4-3-02",
+      "title": "Allora ragazzi, che cosa prendete?",
+      "register": "neutral",
+      "context": {
+        "en": "Stefano treats his friends Laura and Paolo at a bar. They decide what to have and Stefano orders from the barista, who uses Lei.",
+        "ru": "Стефано угощает друзей, Лауру и Паоло, в баре. Они решают, что взять, и Стефано делает заказ бариста, который обращается к нему на Lei.",
+        "es": "Stefano invita a sus amigos Laura y Paolo en un bar. Deciden qué tomar y Stefano pide al camarero, que lo trata de usted."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Stefano",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Laura",
+          "gender": "female"
+        },
+        {
+          "id": "C",
+          "name": "Paolo",
+          "gender": "male"
+        },
+        {
+          "id": "D",
+          "name": "Barista",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Allora ragazzi, che cosa prendete? Oggi offro io!",
+          "en": "So guys, what are you having? Today it's on me!",
+          "ru": "Ну что, ребята, что будете? Сегодня я угощаю!",
+          "es": "Bueno, chicos, ¿qué tomáis? ¡Hoy invito yo!"
+        },
+        {
+          "speaker": "B",
+          "it": "Grazie, Stefano! Io prendo un cappuccino e un cornetto.",
+          "en": "Thanks, Stefano! I'll have a cappuccino and a croissant.",
+          "ru": "Спасибо, Стефано! Я возьму капучино и круассан.",
+          "es": "¡Gracias, Stefano! Yo tomo un capuchino y un cruasán."
+        },
+        {
+          "speaker": "C",
+          "it": "Io ho fame. Prendo un tramezzino e una spremuta.",
+          "en": "I'm hungry. I'll have a tramezzino and a fresh juice.",
+          "ru": "Я голодный. Возьму трамеццино и свежевыжатый сок.",
+          "es": "Yo tengo hambre. Tomo un tramezzino y un zumo natural."
+        },
+        {
+          "speaker": "A",
+          "it": "Laura, prendi anche un bicchiere d'acqua?",
+          "en": "Laura, would you like a glass of water too?",
+          "ru": "Лаура, возьмёшь ещё стакан воды?",
+          "es": "Laura, ¿tomas también un vaso de agua?"
+        },
+        {
+          "speaker": "B",
+          "it": "No, grazie, va bene così.",
+          "en": "No, thanks, I'm fine.",
+          "ru": "Нет, спасибо, не нужно.",
+          "es": "No, gracias, así está bien."
+        },
+        {
+          "speaker": "A",
+          "it": "E tu, Paolo, preferisci una spremuta d'arancia o di pompelmo?",
+          "en": "And you, Paolo, would you prefer fresh orange or grapefruit juice?",
+          "ru": "А ты, Паоло, будешь апельсиновый или грейпфрутовый сок?",
+          "es": "Y tú, Paolo, ¿prefieres zumo de naranja o de pomelo?"
+        },
+        {
+          "speaker": "C",
+          "it": "Di pompelmo, grazie.",
+          "en": "Grapefruit, thanks.",
+          "ru": "Грейпфрутовый, спасибо.",
+          "es": "De pomelo, gracias."
+        },
+        {
+          "speaker": "A",
+          "it": "Buongiorno! Un cappuccino, un cornetto, un tramezzino e una spremuta di pompelmo, per favore.",
+          "en": "Good morning! A cappuccino, a croissant, a tramezzino and a fresh grapefruit juice, please.",
+          "ru": "Здравствуйте! Капучино, круассан, трамеццино и грейпфрутовый фреш, пожалуйста.",
+          "es": "¡Buenos días! Un capuchino, un cruasán, un tramezzino y un zumo de pomelo natural, por favor."
+        },
+        {
+          "speaker": "D",
+          "it": "Subito. E Lei che cosa prende?",
+          "en": "Right away. And what will you have?",
+          "ru": "Сейчас. А вы что будете?",
+          "es": "Enseguida. ¿Y usted qué toma?"
+        },
+        {
+          "speaker": "A",
+          "it": "Per me un caffè macchiato e un toast.",
+          "en": "A macchiato and a toastie for me.",
+          "ru": "Мне кофе макиато и горячий сэндвич.",
+          "es": "Para mí un café cortado y un sándwich caliente."
+        },
+        {
+          "speaker": "D",
+          "it": "E il tramezzino, al tonno o al prosciutto?",
+          "en": "And the tramezzino: tuna or ham?",
+          "ru": "А трамеццино с тунцом или с ветчиной?",
+          "es": "¿Y el tramezzino, de atún o de jamón?"
+        },
+        {
+          "speaker": "C",
+          "it": "Al prosciutto, grazie.",
+          "en": "Ham, thanks.",
+          "ru": "С ветчиной, спасибо.",
+          "es": "De jamón, gracias."
+        },
+        {
+          "speaker": "D",
+          "it": "Ecco a voi. Pagate alla cassa, per favore.",
+          "en": "Here you are. Please pay at the till.",
+          "ru": "Пожалуйста. Оплатите на кассе, пожалуйста.",
+          "es": "Aquí tienen. Paguen en la caja, por favor."
+        },
+        {
+          "speaker": "A",
+          "it": "Grazie mille!",
+          "en": "Thanks a lot!",
+          "ru": "Большое спасибо!",
+          "es": "¡Muchas gracias!"
+        },
+        {
+          "speaker": "D",
+          "it": "Prego!",
+          "en": "You're welcome!",
+          "ru": "Пожалуйста!",
+          "es": "¡De nada!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask your friends what they are having",
+            "ru": "Спросите друзей, что они возьмут",
+            "es": "Pregunta a tus amigos qué van a tomar"
+          },
+          "expected_it": "Che cosa prendete?",
+          "accepted_it": [
+            "Che cosa prendete?",
+            "Ragazzi, che cosa prendete?",
+            "Cosa prendete?",
+            "Allora ragazzi, che cosa prendete?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Order a cappuccino and a croissant",
+            "ru": "Закажите капучино и круассан",
+            "es": "Pide un capuchino y un cruasán"
+          },
+          "expected_it": "Prendo un cappuccino e un cornetto.",
+          "accepted_it": [
+            "Prendo un cappuccino e un cornetto.",
+            "Un cappuccino e un cornetto, per favore.",
+            "Io prendo un cappuccino e un cornetto.",
+            "Per me un cappuccino e un cornetto."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask a friend if they prefer orange or grapefruit juice",
+            "ru": "Спросите друга, будет ли он апельсиновый или грейпфрутовый сок",
+            "es": "Pregunta a un amigo si prefiere zumo de naranja o de pomelo"
+          },
+          "expected_it": "Preferisci una spremuta d'arancia o di pompelmo?",
+          "accepted_it": [
+            "Preferisci una spremuta d'arancia o di pompelmo?",
+            "Preferisci la spremuta d'arancia o di pompelmo?",
+            "Preferisci una spremuta d'arancia o una spremuta di pompelmo?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L4-3-03",
+      "title": "Non capisco questa parola",
+      "register": "formal",
+      "context": {
+        "en": "During an evening Italian class, Tom asks his teacher, Professoressa Rinaldi, about a word and about the end of the lesson. They use Lei with each other.",
+        "ru": "На вечернем занятии по итальянскому Том спрашивает преподавательницу, профессора Ринальди, о незнакомом слове и о конце урока. Они обращаются друг к другу на Lei.",
+        "es": "En una clase de italiano por la tarde, Tom pregunta a su profesora, la profesora Rinaldi, por una palabra y por el final de la clase. Se tratan de usted."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Tom",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Professoressa Rinaldi",
+          "gender": "female"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Scusi, professoressa, non capisco questa parola. Che significa «intruso»?",
+          "en": "Excuse me, Professor, I don't understand this word. What does «intruso» mean?",
+          "ru": "Извините, профессор, я не понимаю это слово. Что значит «intruso»?",
+          "es": "Perdone, profesora, no entiendo esta palabra. ¿Qué significa «intruso»?"
+        },
+        {
+          "speaker": "B",
+          "it": "L'intruso è la parola diversa. Per esempio: caffè, tè, panino, acqua. Qual è l'intruso?",
+          "en": "The «intruso» is the word that's different. For example: coffee, tea, sandwich, water. Which is the odd one out?",
+          "ru": "«Intruso» — это слово, которое отличается от других. Например: кофе, чай, панино, вода. Что здесь лишнее?",
+          "es": "El intruso es la palabra diferente. Por ejemplo: café, té, bocadillo, agua. ¿Cuál es el intruso?"
+        },
+        {
+          "speaker": "A",
+          "it": "Il panino!",
+          "en": "The sandwich!",
+          "ru": "Панино!",
+          "es": "¡El bocadillo!"
+        },
+        {
+          "speaker": "B",
+          "it": "Bravo! Perché?",
+          "en": "Well done! Why?",
+          "ru": "Молодец! Почему?",
+          "es": "¡Muy bien! ¿Por qué?"
+        },
+        {
+          "speaker": "A",
+          "it": "Perché il panino è uno spuntino, non è una bevanda.",
+          "en": "Because the sandwich is a snack, it isn't a drink.",
+          "ru": "Потому что панино — это закуска, а не напиток.",
+          "es": "Porque el bocadillo es un tentempié, no es una bebida."
+        },
+        {
+          "speaker": "B",
+          "it": "Esatto. Adesso capisce?",
+          "en": "Exactly. Do you understand now?",
+          "ru": "Верно. Теперь понимаете?",
+          "es": "Exacto. ¿Lo entiende ahora?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, adesso capisco, grazie! Un'altra domanda: a che ora finisce la lezione?",
+          "en": "Yes, now I understand, thank you! Another question: what time does the lesson finish?",
+          "ru": "Да, теперь понимаю, спасибо! Ещё вопрос: во сколько заканчивается занятие?",
+          "es": "Sí, ahora lo entiendo, ¡gracias! Otra pregunta: ¿a qué hora termina la clase?"
+        },
+        {
+          "speaker": "B",
+          "it": "Finisce alle otto. Perché?",
+          "en": "It finishes at eight. Why?",
+          "ru": "В восемь. А что?",
+          "es": "Termina a las ocho. ¿Por qué?"
+        },
+        {
+          "speaker": "A",
+          "it": "Perché dopo la lezione andiamo al bar con i compagni.",
+          "en": "Because after the lesson we're going to the bar with our classmates.",
+          "ru": "Потому что после занятия мы с однокурсниками идём в бар.",
+          "es": "Porque después de clase vamos al bar con los compañeros."
+        },
+        {
+          "speaker": "B",
+          "it": "Ah, ecco! E che cosa prende di solito?",
+          "en": "Ah, I see! And what do you usually have?",
+          "ru": "А, понятно! И что вы обычно берёте?",
+          "es": "¡Ah, claro! ¿Y qué suele tomar?"
+        },
+        {
+          "speaker": "A",
+          "it": "Di solito una birra, ma stasera preferisco un'aranciata.",
+          "en": "Usually a beer, but tonight I'd rather have an orange soda.",
+          "ru": "Обычно пиво, но сегодня я лучше возьму апельсиновую газировку.",
+          "es": "Normalmente una cerveza, pero esta noche prefiero una naranjada."
+        },
+        {
+          "speaker": "B",
+          "it": "Benissimo. Allora finiamo l'esercizio e poi... al bar!",
+          "en": "Very good. So let's finish the exercise and then... off to the bar!",
+          "ru": "Прекрасно. Тогда заканчиваем упражнение и... в бар!",
+          "es": "Muy bien. Entonces terminamos el ejercicio y luego... ¡al bar!"
+        },
+        {
+          "speaker": "A",
+          "it": "Professoressa, Lei preferisce il caffè o il tè?",
+          "en": "Professor, do you prefer coffee or tea?",
+          "ru": "Профессор, а вы что больше любите — кофе или чай?",
+          "es": "Profesora, ¿usted prefiere el café o el té?"
+        },
+        {
+          "speaker": "B",
+          "it": "Io preferisco il caffè, sempre!",
+          "en": "I prefer coffee, always!",
+          "ru": "Я — кофе, всегда!",
+          "es": "Yo prefiero el café, ¡siempre!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Tell the teacher politely you don't understand a word and ask what it means",
+            "ru": "Вежливо скажите преподавателю, что не понимаете слово, и спросите, что оно значит",
+            "es": "Di con cortesía a la profesora que no entiendes una palabra y pregunta qué significa"
+          },
+          "expected_it": "Scusi, non capisco questa parola. Che significa?",
+          "accepted_it": [
+            "Scusi, non capisco questa parola. Che significa?",
+            "Non capisco questa parola. Che significa?",
+            "Scusi, non capisco questa parola. Che cosa significa?",
+            "Scusi, che significa questa parola?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask what time the lesson finishes",
+            "ru": "Спросите, во сколько заканчивается занятие",
+            "es": "Pregunta a qué hora termina la clase"
+          },
+          "expected_it": "A che ora finisce la lezione?",
+          "accepted_it": [
+            "A che ora finisce la lezione?",
+            "Quando finisce la lezione?",
+            "La lezione a che ora finisce?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask the teacher politely if she prefers coffee or tea",
+            "ru": "Вежливо спросите преподавательницу, предпочитает ли она кофе или чай",
+            "es": "Pregunta con cortesía a la profesora si prefiere café o té"
+          },
+          "expected_it": "Lei preferisce il caffè o il tè?",
+          "accepted_it": [
+            "Preferisce il caffè o il tè?",
+            "Lei preferisce il caffè o il tè?",
+            "Professoressa, preferisce il caffè o il tè?"
+          ]
         }
       ]
     }
   ],
   "verb_tables": [
     {
-      "infinitive": "essere",
-      "translation": {
-        "en": "to be",
-        "ru": "быть",
-        "es": "ser"
-      },
-      "forms": {
-        "io": "sono",
-        "tu": "sei",
-        "lui/lei/Lei": "è",
-        "noi": "siamo",
-        "voi": "siete",
-        "loro": "sono"
-      }
-    },
-    {
-      "infinitive": "avere",
-      "translation": {
-        "en": "to have",
-        "ru": "иметь",
-        "es": "tener"
-      },
-      "forms": {
-        "io": "ho",
-        "tu": "hai",
-        "lui/lei/Lei": "ha",
-        "noi": "abbiamo",
-        "voi": "avete",
-        "loro": "hanno"
-      }
-    },
-    {
-      "infinitive": "andare",
-      "translation": {
-        "en": "to go",
-        "ru": "идти / ехать",
-        "es": "ir"
-      },
-      "forms": {
-        "io": "vado",
-        "tu": "vai",
-        "lui/lei/Lei": "va",
-        "noi": "andiamo",
-        "voi": "andate",
-        "loro": "vanno"
-      }
-    },
-    {
-      "infinitive": "fare",
-      "translation": {
-        "en": "to do / to make",
-        "ru": "делать / совершать",
-        "es": "hacer / hacer"
-      },
-      "forms": {
-        "io": "faccio",
-        "tu": "fai",
-        "lui/lei/Lei": "fa",
-        "noi": "facciamo",
-        "voi": "fate",
-        "loro": "fanno"
-      }
-    },
-    {
-      "infinitive": "bere",
-      "translation": {
-        "en": "to drink",
-        "ru": "пить",
-        "es": "beber"
-      },
-      "forms": {
-        "io": "bevo",
-        "tu": "bevi",
-        "lui/lei/Lei": "beve",
-        "noi": "beviamo",
-        "voi": "bevete",
-        "loro": "bevono"
-      }
-    },
-    {
       "infinitive": "prendere",
       "translation": {
-        "en": "to take",
-        "ru": "брать / заказывать / садиться на транспорт",
-        "es": "tomar"
+        "en": "to take, to have (food, drink)",
+        "ru": "брать, принимать",
+        "es": "tomar, coger"
       },
       "forms": {
         "io": "prendo",
@@ -699,23 +2005,10 @@
         "noi": "prendiamo",
         "voi": "prendete",
         "loro": "prendono"
-      }
-    },
-    {
-      "infinitive": "venire",
-      "translation": {
-        "en": "to come",
-        "ru": "приходить / приезжать",
-        "es": "venir"
       },
-      "forms": {
-        "io": "vengo",
-        "tu": "vieni",
-        "lui/lei/Lei": "viene",
-        "noi": "veniamo",
-        "voi": "venite",
-        "loro": "vengono"
-      }
+      "reflexive": false,
+      "irregular": false,
+      "note": "irregular participle preso"
     },
     {
       "infinitive": "preferire",
@@ -731,30 +2024,17 @@
         "noi": "preferiamo",
         "voi": "preferite",
         "loro": "preferiscono"
-      }
-    },
-    {
-      "infinitive": "capire",
-      "translation": {
-        "en": "to understand",
-        "ru": "понимать",
-        "es": "entender"
       },
-      "forms": {
-        "io": "capisco",
-        "tu": "capisci",
-        "lui/lei/Lei": "capisce",
-        "noi": "capiamo",
-        "voi": "capite",
-        "loro": "capiscono"
-      }
+      "reflexive": false,
+      "irregular": false,
+      "note": "-isc- verb (preferisco)"
     },
     {
       "infinitive": "finire",
       "translation": {
-        "en": "to finish",
-        "ru": "заканчивать",
-        "es": "terminar"
+        "en": "to finish, to end",
+        "ru": "заканчивать, кончать",
+        "es": "terminar, acabar"
       },
       "forms": {
         "io": "finisco",
@@ -763,29 +2043,35 @@
         "noi": "finiamo",
         "voi": "finite",
         "loro": "finiscono"
-      }
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "-isc- verb. Avere when it has an object (ho finito il lavoro); essere when intransitive (il film è finito)."
     },
     {
-      "infinitive": "mangiare",
+      "infinitive": "capire",
       "translation": {
-        "en": "to eat",
-        "ru": "есть / кушать",
-        "es": "comer"
+        "en": "to understand",
+        "ru": "понимать",
+        "es": "entender, comprender"
       },
       "forms": {
-        "io": "mangio",
-        "tu": "mangi",
-        "lui/lei/Lei": "mangia",
-        "noi": "mangiamo",
-        "voi": "mangiate",
-        "loro": "mangiano"
-      }
+        "io": "capisco",
+        "tu": "capisci",
+        "lui/lei/Lei": "capisce",
+        "noi": "capiamo",
+        "voi": "capite",
+        "loro": "capiscono"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "-isc- verb (capisco, capiscono)."
     },
     {
       "infinitive": "pulire",
       "translation": {
         "en": "to clean",
-        "ru": "чистить / убирать",
+        "ru": "убирать, чистить",
         "es": "limpiar"
       },
       "forms": {
@@ -795,23 +2081,65 @@
         "noi": "puliamo",
         "voi": "pulite",
         "loro": "puliscono"
-      }
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "-isc- verb (pulisco)"
     },
     {
-      "infinitive": "restare",
+      "infinitive": "dormire",
       "translation": {
-        "en": "to stay / to remain",
-        "ru": "оставаться",
-        "es": "quedarse / permanecer"
+        "en": "to sleep",
+        "ru": "спать",
+        "es": "dormir"
       },
       "forms": {
-        "io": "resto",
-        "tu": "resti",
-        "lui/lei/Lei": "resta",
-        "noi": "restiamo",
-        "voi": "restate",
-        "loro": "restano"
-      }
+        "io": "dormo",
+        "tu": "dormi",
+        "lui/lei/Lei": "dorme",
+        "noi": "dormiamo",
+        "voi": "dormite",
+        "loro": "dormono"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "navigare",
+      "translation": {
+        "en": "to sail, to surf (the internet)",
+        "ru": "плавать, сидеть в интернете",
+        "es": "navegar"
+      },
+      "forms": {
+        "io": "navigo",
+        "tu": "navighi",
+        "lui/lei/Lei": "naviga",
+        "noi": "navighiamo",
+        "voi": "navigate",
+        "loro": "navigano"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "Spelling: -h- before i (navighi, navighiamo). navigare su Internet = to surf the web."
+    },
+    {
+      "infinitive": "mangiare",
+      "translation": {
+        "en": "to eat",
+        "ru": "есть",
+        "es": "comer"
+      },
+      "forms": {
+        "io": "mangio",
+        "tu": "mangi",
+        "lui/lei/Lei": "mangia",
+        "noi": "mangiamo",
+        "voi": "mangiate",
+        "loro": "mangiano"
+      },
+      "reflexive": false,
+      "irregular": false
     },
     {
       "infinitive": "viaggiare",
@@ -827,7 +2155,1047 @@
         "noi": "viaggiamo",
         "voi": "viaggiate",
         "loro": "viaggiano"
-      }
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "lavorare",
+      "translation": {
+        "en": "to work",
+        "ru": "работать",
+        "es": "trabajar"
+      },
+      "forms": {
+        "io": "lavoro",
+        "tu": "lavori",
+        "lui/lei/Lei": "lavora",
+        "noi": "lavoriamo",
+        "voi": "lavorate",
+        "loro": "lavorano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "tornare",
+      "translation": {
+        "en": "to return, to come back",
+        "ru": "возвращаться",
+        "es": "volver, regresar"
+      },
+      "forms": {
+        "io": "torno",
+        "tu": "torni",
+        "lui/lei/Lei": "torna",
+        "noi": "torniamo",
+        "voi": "tornate",
+        "loro": "tornano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "guardare",
+      "translation": {
+        "en": "to watch, to look at",
+        "ru": "смотреть",
+        "es": "mirar, ver"
+      },
+      "forms": {
+        "io": "guardo",
+        "tu": "guardi",
+        "lui/lei/Lei": "guarda",
+        "noi": "guardiamo",
+        "voi": "guardate",
+        "loro": "guardano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "leggere",
+      "translation": {
+        "en": "to read",
+        "ru": "читать",
+        "es": "leer"
+      },
+      "forms": {
+        "io": "leggo",
+        "tu": "leggi",
+        "lui/lei/Lei": "legge",
+        "noi": "leggiamo",
+        "voi": "leggete",
+        "loro": "leggono"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "Irregular participle: letto."
+    },
+    {
+      "infinitive": "amare",
+      "translation": {
+        "en": "to love",
+        "ru": "любить",
+        "es": "amar, querer"
+      },
+      "forms": {
+        "io": "amo",
+        "tu": "ami",
+        "lui/lei/Lei": "ama",
+        "noi": "amiamo",
+        "voi": "amate",
+        "loro": "amano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "vivere",
+      "translation": {
+        "en": "to live",
+        "ru": "жить",
+        "es": "vivir"
+      },
+      "forms": {
+        "io": "vivo",
+        "tu": "vivi",
+        "lui/lei/Lei": "vive",
+        "noi": "viviamo",
+        "voi": "vivete",
+        "loro": "vivono"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "Also essere when intransitive (sono vissuto/a a Roma); avere is the most common."
     }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L4-3-P01",
+      "it": "Che programmi avete per domani?",
+      "en": "What are your plans for tomorrow?",
+      "ru": "Какие у вас планы на завтра?",
+      "es": "¿Qué planes tenéis para mañana?",
+      "function": {
+        "en": "asking a group about their plans",
+        "ru": "спросить группу о планах",
+        "es": "preguntar a un grupo por sus planes"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-3-P02",
+      "it": "La mattina lavoro, il pomeriggio studio e la sera riposo. E voi?",
+      "en": "In the morning I work, in the afternoon I study and in the evening I rest. And you?",
+      "ru": "Утром я работаю, днём учусь, а вечером отдыхаю. А вы?",
+      "es": "Por la mañana trabajo, por la tarde estudio y por la noche descanso. ¿Y vosotros?",
+      "function": {
+        "en": "describing your plans across the day",
+        "ru": "рассказать о планах на день",
+        "es": "describir tus planes a lo largo del día"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-3-P03",
+      "it": "Abbastanza bene.",
+      "en": "Fairly well.",
+      "ru": "Вполне неплохо.",
+      "es": "Bastante bien.",
+      "function": {
+        "en": "saying you are fairly well",
+        "ru": "сказать, что дела неплохо",
+        "es": "decir que estás bastante bien"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-3-P04",
+      "it": "L'intruso è il panino, perché non è una bevanda.",
+      "en": "The odd one out is the sandwich, because it isn't a drink.",
+      "ru": "Лишнее — панино, потому что это не напиток.",
+      "es": "El intruso es el bocadillo, porque no es una bebida.",
+      "function": {
+        "en": "saying which word is the odd one out and why",
+        "ru": "сказать, какое слово лишнее и почему",
+        "es": "decir qué palabra es el intruso y por qué"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-3-P05",
+      "it": "Qual è la tua bevanda preferita?",
+      "en": "What's your favourite drink?",
+      "ru": "Какой твой любимый напиток?",
+      "es": "¿Cuál es tu bebida preferida?",
+      "function": {
+        "en": "asking someone's favourite drink",
+        "ru": "спросить о любимом напитке",
+        "es": "preguntar la bebida preferida de alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-3-P06",
+      "it": "La mia bevanda analcolica preferita è la spremuta d'arancia.",
+      "en": "My favourite soft drink is fresh orange juice.",
+      "ru": "Мой любимый безалкогольный напиток — свежевыжатый апельсиновый сок.",
+      "es": "Mi bebida sin alcohol preferida es el zumo de naranja natural.",
+      "function": {
+        "en": "stating your favourite drink",
+        "ru": "назвать любимый напиток",
+        "es": "decir tu bebida preferida"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-3-P07",
+      "it": "Qual è il tuo spuntino preferito?",
+      "en": "What's your favourite snack?",
+      "ru": "Какая твоя любимая закуска?",
+      "es": "¿Cuál es tu tentempié preferido?",
+      "function": {
+        "en": "asking someone's favourite snack",
+        "ru": "спросить о любимой закуске",
+        "es": "preguntar el tentempié preferido de alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-3-P08",
+      "it": "Il mio spuntino preferito è il toast.",
+      "en": "My favourite snack is a toastie.",
+      "ru": "Моя любимая закуска — горячий сэндвич.",
+      "es": "Mi tentempié preferido es el sándwich caliente.",
+      "function": {
+        "en": "stating your favourite snack",
+        "ru": "назвать любимую закуску",
+        "es": "decir tu tentempié preferido"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-3-P09",
+      "it": "Allora ragazzi, che cosa prendete?",
+      "en": "So guys, what are you having?",
+      "ru": "Ну что, ребята, что вы возьмёте?",
+      "es": "Bueno, chicos, ¿qué tomáis?",
+      "function": {
+        "en": "asking a group what they will have",
+        "ru": "спросить компанию, что они закажут",
+        "es": "preguntar a un grupo qué va a tomar"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-3-P10",
+      "it": "Io prendo un tramezzino.",
+      "en": "I'll have a tramezzino.",
+      "ru": "Я возьму трамеццино.",
+      "es": "Yo tomo un tramezzino.",
+      "function": {
+        "en": "saying what you will have",
+        "ru": "сказать, что ты закажешь",
+        "es": "decir qué vas a tomar"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-3-P11",
+      "it": "E tu che cosa prendi?",
+      "en": "And what are you having?",
+      "ru": "А ты что возьмёшь?",
+      "es": "¿Y tú qué tomas?",
+      "function": {
+        "en": "asking a friend what they will have",
+        "ru": "спросить друга, что он закажет",
+        "es": "preguntar a un amigo qué va a tomar"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-3-P12",
+      "it": "Preferisci un succo di frutta o una spremuta d'arancia?",
+      "en": "Would you prefer a fruit juice or a fresh orange juice?",
+      "ru": "Ты будешь фруктовый сок или свежевыжатый апельсиновый?",
+      "es": "¿Prefieres un zumo de frutas o un zumo de naranja natural?",
+      "function": {
+        "en": "asking which drink someone prefers",
+        "ru": "спросить, какой напиток человек предпочитает",
+        "es": "preguntar qué bebida prefiere alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-3-P13",
+      "it": "Preferisci il mare o la montagna? – Preferisco il mare, e tu?",
+      "en": "Do you prefer the sea or the mountains? – I prefer the sea, and you?",
+      "ru": "Ты больше любишь море или горы? – Море, а ты?",
+      "es": "¿Prefieres el mar o la montaña? – Prefiero el mar, ¿y tú?",
+      "function": {
+        "en": "asking and stating preferences",
+        "ru": "спросить о предпочтениях и ответить",
+        "es": "preguntar y expresar preferencias"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-3-P14",
+      "it": "Preferisce il mare o la montagna? – Preferisco la montagna, e Lei?",
+      "en": "Do you prefer the sea or the mountains? – I prefer the mountains, and you?",
+      "ru": "Вы больше любите море или горы? – Горы, а вы?",
+      "es": "¿Prefiere el mar o la montaña? – Prefiero la montaña, ¿y usted?",
+      "function": {
+        "en": "asking and stating preferences politely",
+        "ru": "вежливо спросить о предпочтениях и ответить",
+        "es": "preguntar y expresar preferencias con cortesía"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L4-3-P15",
+      "it": "Anch'io!",
+      "en": "Me too!",
+      "ru": "Я тоже!",
+      "es": "¡Yo también!",
+      "function": {
+        "en": "agreeing",
+        "ru": "выразить согласие",
+        "es": "mostrar acuerdo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-3-P16",
+      "it": "Io invece preferisco il tè.",
+      "en": "I prefer tea, on the other hand.",
+      "ru": "А я больше люблю чай.",
+      "es": "Yo, en cambio, prefiero el té.",
+      "function": {
+        "en": "contrasting your opinion",
+        "ru": "противопоставить своё мнение",
+        "es": "contrastar tu opinión"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-3-P17",
+      "it": "Non capisco questa parola. Che significa?",
+      "en": "I don't understand this word. What does it mean?",
+      "ru": "Я не понимаю это слово. Что оно значит?",
+      "es": "No entiendo esta palabra. ¿Qué significa?",
+      "function": {
+        "en": "asking the meaning of a word",
+        "ru": "спросить значение слова",
+        "es": "preguntar el significado de una palabra"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-3-P18",
+      "it": "A che ora finisce la lezione?",
+      "en": "What time does the lesson finish?",
+      "ru": "Во сколько заканчивается занятие?",
+      "es": "¿A qué hora termina la clase?",
+      "function": {
+        "en": "asking when the lesson ends",
+        "ru": "спросить, когда заканчивается занятие",
+        "es": "preguntar cuándo termina la clase"
+      },
+      "register": "neutral"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L4-3-01",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con il verbo prendere.",
+        "en": "Complete with the verb prendere.",
+        "ru": "Дополните глаголом prendere.",
+        "es": "Completad con el verbo prendere."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Io ___ (prendere) un'aranciata.",
+          "answer_it": "prendo",
+          "accepted_it": [
+            "prendo"
+          ]
+        },
+        {
+          "prompt_it": "Tu che cosa ___ (prendere)?",
+          "answer_it": "prendi",
+          "accepted_it": [
+            "prendi"
+          ]
+        },
+        {
+          "prompt_it": "Laura ___ (prendere) una spremuta di pompelmo.",
+          "answer_it": "prende",
+          "accepted_it": [
+            "prende"
+          ]
+        },
+        {
+          "prompt_it": "Noi ___ (prendere) un aperitivo e una birra.",
+          "answer_it": "prendiamo",
+          "accepted_it": [
+            "prendiamo"
+          ]
+        },
+        {
+          "prompt_it": "Ragazzi, che cosa ___ (prendere)?",
+          "answer_it": "prendete",
+          "accepted_it": [
+            "prendete"
+          ]
+        },
+        {
+          "prompt_it": "Loro ___ (prendere) un cappuccino e un cornetto.",
+          "answer_it": "prendono",
+          "accepted_it": [
+            "prendono"
+          ]
+        },
+        {
+          "prompt_it": "Signora, che cosa ___ (prendere)?",
+          "answer_it": "prende",
+          "accepted_it": [
+            "prende"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-3-02",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con il presente del verbo. Attenzione a -isc-!",
+        "en": "Complete with the present tense of the verb. Watch out for -isc-!",
+        "ru": "Дополните глаголом в настоящем времени. Внимание на -isc-!",
+        "es": "Completad con el presente del verbo. ¡Atención a -isc-!"
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Io ___ (preferire) il mare.",
+          "answer_it": "preferisco",
+          "accepted_it": [
+            "preferisco"
+          ]
+        },
+        {
+          "prompt_it": "Tu ___ (capire) il francese?",
+          "answer_it": "capisci",
+          "accepted_it": [
+            "capisci"
+          ]
+        },
+        {
+          "prompt_it": "A che ora ___ (finire) la lezione?",
+          "answer_it": "finisce",
+          "accepted_it": [
+            "finisce"
+          ]
+        },
+        {
+          "prompt_it": "Noi ___ (pulire) la casa il sabato.",
+          "answer_it": "puliamo",
+          "accepted_it": [
+            "puliamo"
+          ]
+        },
+        {
+          "prompt_it": "Voi ___ (preferire) il tè o il caffè?",
+          "answer_it": "preferite",
+          "accepted_it": [
+            "preferite"
+          ]
+        },
+        {
+          "prompt_it": "Gli studenti ___ (capire) tutto.",
+          "answer_it": "capiscono",
+          "accepted_it": [
+            "capiscono"
+          ]
+        },
+        {
+          "prompt_it": "Io ___ (dormire) otto ore.",
+          "answer_it": "dormo",
+          "accepted_it": [
+            "dormo"
+          ]
+        },
+        {
+          "prompt_it": "Loro ___ (finire) di lavorare alle sei.",
+          "answer_it": "finiscono",
+          "accepted_it": [
+            "finiscono"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-3-03",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Tu o Lei? Scegliete la forma giusta.",
+        "en": "Tu or Lei? Choose the right form.",
+        "ru": "Tu или Lei? Выберите правильную форму.",
+        "es": "¿Tu o Lei? Elegid la forma correcta."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Signor Rossi, ___ il mare o la montagna?",
+          "options": [
+            "preferisci",
+            "preferisce"
+          ],
+          "answer_it": "preferisce"
+        },
+        {
+          "prompt_it": "Marco, che cosa ___?",
+          "options": [
+            "prendi",
+            "prende"
+          ],
+          "answer_it": "prendi"
+        },
+        {
+          "prompt_it": "Signora, ___ questa parola?",
+          "options": [
+            "capisci",
+            "capisce"
+          ],
+          "answer_it": "capisce"
+        },
+        {
+          "prompt_it": "Ciao Anna, a che ora ___ di lavorare?",
+          "options": [
+            "finisci",
+            "finisce"
+          ],
+          "answer_it": "finisci"
+        },
+        {
+          "prompt_it": "Dottore, dove ___?",
+          "options": [
+            "lavori",
+            "lavora"
+          ],
+          "answer_it": "lavora"
+        },
+        {
+          "prompt_it": "Buongiorno, signora! Preferisco il tè, e ___?",
+          "options": [
+            "tu",
+            "Lei"
+          ],
+          "answer_it": "Lei"
+        },
+        {
+          "prompt_it": "Ciao Luca! Preferisco il mare, e ___?",
+          "options": [
+            "tu",
+            "Lei"
+          ],
+          "answer_it": "tu"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-3-04",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Trovate l'intruso.",
+        "en": "Find the odd one out.",
+        "ru": "Найдите лишнее слово.",
+        "es": "Encontrad el intruso."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "prompt_it": "caffè – tè – panino – aranciata",
+          "options": [
+            "caffè",
+            "tè",
+            "panino",
+            "aranciata"
+          ],
+          "answer_it": "panino"
+        },
+        {
+          "prompt_it": "tramezzino – piadina – toast – birra",
+          "options": [
+            "tramezzino",
+            "piadina",
+            "toast",
+            "birra"
+          ],
+          "answer_it": "birra"
+        },
+        {
+          "prompt_it": "birra – vino – amaro – spremuta",
+          "options": [
+            "birra",
+            "vino",
+            "amaro",
+            "spremuta"
+          ],
+          "answer_it": "spremuta"
+        },
+        {
+          "prompt_it": "cornetto – toast – piadina – latte",
+          "options": [
+            "cornetto",
+            "toast",
+            "piadina",
+            "latte"
+          ],
+          "answer_it": "latte"
+        },
+        {
+          "prompt_it": "aereo – treno – metropolitana – cinema",
+          "options": [
+            "aereo",
+            "treno",
+            "metropolitana",
+            "cinema"
+          ],
+          "answer_it": "cinema"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-3-05",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate. Attenzione all'ortografia!",
+        "en": "Complete. Watch the spelling!",
+        "ru": "Дополните. Внимание на орфографию!",
+        "es": "Completad. ¡Atención a la ortografía!"
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Tu ___ (navigare) spesso in Internet?",
+          "answer_it": "navighi",
+          "accepted_it": [
+            "navighi"
+          ]
+        },
+        {
+          "prompt_it": "Lei, signora, ___ (navigare) in Internet la sera?",
+          "answer_it": "naviga",
+          "accepted_it": [
+            "naviga"
+          ]
+        },
+        {
+          "prompt_it": "Noi ___ (navigare) poco in Internet.",
+          "answer_it": "navighiamo",
+          "accepted_it": [
+            "navighiamo"
+          ]
+        },
+        {
+          "prompt_it": "Tu ___ (mangiare) al bar a pranzo?",
+          "answer_it": "mangi",
+          "accepted_it": [
+            "mangi"
+          ]
+        },
+        {
+          "prompt_it": "Noi ___ (mangiare) sushi il venerdì.",
+          "answer_it": "mangiamo",
+          "accepted_it": [
+            "mangiamo"
+          ]
+        },
+        {
+          "prompt_it": "Tu ___ (viaggiare) molto per lavoro?",
+          "answer_it": "viaggi",
+          "accepted_it": [
+            "viaggi"
+          ]
+        },
+        {
+          "prompt_it": "Io ___ (viaggiare) sempre in treno.",
+          "answer_it": "viaggio",
+          "accepted_it": [
+            "viaggio"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-3-06",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traducete in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведите на итальянский.",
+        "es": "Traducid al italiano."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt": {
+            "en": "Do you prefer the sea or the mountains? (to a friend)",
+            "ru": "Ты больше любишь море или горы?",
+            "es": "¿Prefieres el mar o la montaña?"
+          },
+          "answer_it": "Preferisci il mare o la montagna?",
+          "accepted_it": [
+            "Preferisci il mare o la montagna?",
+            "Preferisci la montagna o il mare?",
+            "Tu preferisci il mare o la montagna?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Do you prefer the sea or the mountains? (polite)",
+            "ru": "Вы больше любите море или горы?",
+            "es": "¿Prefiere usted el mar o la montaña?"
+          },
+          "answer_it": "Preferisce il mare o la montagna?",
+          "accepted_it": [
+            "Preferisce il mare o la montagna?",
+            "Lei preferisce il mare o la montagna?",
+            "Preferisce la montagna o il mare?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Me too!",
+            "ru": "Я тоже!",
+            "es": "¡Yo también!"
+          },
+          "answer_it": "Anch'io!",
+          "accepted_it": [
+            "Anch'io!",
+            "Anche io!"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I don't understand this word. What does it mean?",
+            "ru": "Я не понимаю это слово. Что оно значит?",
+            "es": "No entiendo esta palabra. ¿Qué significa?"
+          },
+          "answer_it": "Non capisco questa parola. Che significa?",
+          "accepted_it": [
+            "Non capisco questa parola. Che significa?",
+            "Non capisco questa parola. Che cosa significa?",
+            "Non capisco questa parola. Cosa significa?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What time does the lesson finish?",
+            "ru": "Во сколько заканчивается занятие?",
+            "es": "¿A qué hora termina la clase?"
+          },
+          "answer_it": "A che ora finisce la lezione?",
+          "accepted_it": [
+            "A che ora finisce la lezione?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "My favourite drink is fresh orange juice.",
+            "ru": "Мой любимый напиток — свежевыжатый апельсиновый сок.",
+            "es": "Mi bebida preferida es el zumo de naranja natural."
+          },
+          "answer_it": "La mia bevanda preferita è la spremuta d'arancia.",
+          "accepted_it": [
+            "La mia bevanda preferita è la spremuta d'arancia."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Guys, what are you having?",
+            "ru": "Ребята, что вы возьмёте?",
+            "es": "Chicos, ¿qué tomáis?"
+          },
+          "answer_it": "Ragazzi, che cosa prendete?",
+          "accepted_it": [
+            "Ragazzi, che cosa prendete?",
+            "Ragazzi, cosa prendete?",
+            "Ragazzi, che prendete?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-3-07",
+      "type": "answer_question",
+      "instruction": {
+        "it": "Rispondete alle domande.",
+        "en": "Answer the questions.",
+        "ru": "Ответьте на вопросы.",
+        "es": "Responded a las preguntas."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "Che programmi hai per domani?",
+          "answer_it": "La mattina lavoro, il pomeriggio studio e la sera riposo.",
+          "accepted_it": [
+            "Domani resto a casa.",
+            "La sera vedo gli amici."
+          ]
+        },
+        {
+          "prompt_it": "Qual è la tua bevanda preferita?",
+          "answer_it": "La mia bevanda preferita è il cappuccino.",
+          "accepted_it": [
+            "Il tè.",
+            "La spremuta d'arancia."
+          ]
+        },
+        {
+          "prompt_it": "Qual è il tuo spuntino preferito?",
+          "answer_it": "Il mio spuntino preferito è la piadina.",
+          "accepted_it": [
+            "Il tramezzino.",
+            "Il cornetto."
+          ]
+        },
+        {
+          "prompt_it": "Preferisci il mare o la montagna?",
+          "answer_it": "Preferisco la montagna.",
+          "accepted_it": [
+            "Preferisco il mare.",
+            "Il mare."
+          ]
+        },
+        {
+          "prompt_it": "A che ora finisci di lavorare?",
+          "answer_it": "Finisco di lavorare alle sei.",
+          "accepted_it": [
+            "Alle cinque.",
+            "Finisco alle sette."
+          ]
+        },
+        {
+          "prompt_it": "Quante ore dormi in media?",
+          "answer_it": "In media dormo sette ore.",
+          "accepted_it": [
+            "Dormo otto ore.",
+            "Sei ore."
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L4-3-01",
+      "title": {
+        "it": "Al bar con gli amici",
+        "en": "At the bar with friends",
+        "ru": "В баре с друзьями",
+        "es": "En el bar con los amigos"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "Saturday morning in a bar in Rome. Your friend is treating everyone and wants to know what you will have before ordering.",
+        "ru": "Субботнее утро в римском баре. Друг всех угощает и хочет узнать, что вы возьмёте, прежде чем делать заказ.",
+        "es": "Sábado por la mañana en un bar de Roma. Tu amigo invita a todos y quiere saber qué vas a tomar antes de pedir."
+      },
+      "ai_role": {
+        "name": "Stefano",
+        "gender": "male",
+        "description": {
+          "en": "A generous friend who offers choices («Preferisci... o...?») and checks everyone's order.",
+          "ru": "Щедрый друг, который предлагает варианты («Preferisci... o...?») и уточняет заказ у каждого.",
+          "es": "Un amigo generoso que ofrece opciones («Preferisci... o...?») y comprueba lo que pide cada uno."
+        }
+      },
+      "learner_role": {
+        "en": "A friend who chooses a drink and a snack, states preferences and thanks Stefano.",
+        "ru": "Друг, который выбирает напиток и закуску, говорит о своих предпочтениях и благодарит Стефано.",
+        "es": "Un amigo que elige bebida y tentempié, expresa sus preferencias y da las gracias a Stefano."
+      },
+      "goals": [
+        {
+          "en": "Say what you will have with prendo / per me",
+          "ru": "Сказать, что вы возьмёте, с помощью prendo / per me",
+          "es": "Decir qué tomas con prendo / per me"
+        },
+        {
+          "en": "Answer questions with preferisco",
+          "ru": "Отвечать на вопросы с помощью preferisco",
+          "es": "Responder a las preguntas con preferisco"
+        },
+        {
+          "en": "Ask Stefano what his favourite drink or snack is",
+          "ru": "Спросить Стефано о его любимом напитке или закуске",
+          "es": "Preguntar a Stefano cuál es su bebida o tentempié preferido"
+        },
+        {
+          "en": "Thank him for treating you",
+          "ru": "Поблагодарить его за угощение",
+          "es": "Darle las gracias por invitarte"
+        }
+      ],
+      "target_vocabulary": [
+        "prendere",
+        "preferire",
+        "spremuta",
+        "succo di frutta",
+        "tramezzino",
+        "toast",
+        "piadina",
+        "bicchiere",
+        "acqua minerale",
+        "preferito"
+      ],
+      "target_structures": [
+        "Io prendo...",
+        "Preferisco... / Io invece...",
+        "Anch'io!",
+        "Qual è il tuo ... preferito?",
+        "Grazie, sei gentile!"
+      ],
+      "opening_it": "Allora, che cosa prendi? Oggi offro io! Preferisci un caffè o una spremuta?",
+      "hints_it": [
+        "Prendo un cappuccino.",
+        "Preferisco una spremuta d'arancia.",
+        "Per me anche un cornetto.",
+        "E tu che cosa prendi?",
+        "Grazie, Stefano!"
+      ]
+    },
+    {
+      "id": "S-A1L4-3-02",
+      "title": {
+        "it": "Preferisce il mare o la montagna?",
+        "en": "Do you prefer the sea or the mountains?",
+        "ru": "Вы предпочитаете море или горы?",
+        "es": "¿Prefiere el mar o la montaña?"
+      },
+      "register": "formal",
+      "setting": {
+        "en": "A hot morning at the bar under your building. An elderly neighbour starts a polite conversation about holidays, drinks and daily habits.",
+        "ru": "Жаркое утро в баре на первом этаже вашего дома. Пожилая соседка заводит вежливый разговор об отпуске, напитках и повседневных привычках.",
+        "es": "Una mañana de calor en el bar de debajo de tu casa. Una vecina mayor empieza una conversación cortés sobre vacaciones, bebidas y costumbres diarias."
+      },
+      "ai_role": {
+        "name": "Signora Bianchi",
+        "gender": "female",
+        "description": {
+          "en": "A kind, elderly neighbour who always uses Lei and likes to compare preferences.",
+          "ru": "Добрая пожилая соседка, которая всегда обращается на Lei и любит сравнивать вкусы.",
+          "es": "Una vecina mayor y amable que siempre trata de usted y a la que le gusta comparar gustos."
+        }
+      },
+      "learner_role": {
+        "en": "A neighbour who answers politely with Lei and asks questions back.",
+        "ru": "Сосед, который вежливо отвечает на Lei и задаёт встречные вопросы.",
+        "es": "Un vecino que responde con cortesía de usted y también pregunta."
+      },
+      "goals": [
+        {
+          "en": "Say whether you prefer the sea or the mountains, and why",
+          "ru": "Сказать, предпочитаете ли вы море или горы, и почему",
+          "es": "Decir si prefieres el mar o la montaña y por qué"
+        },
+        {
+          "en": "Return the questions with «e Lei?»",
+          "ru": "Возвращать вопросы с помощью «e Lei?»",
+          "es": "Devolver las preguntas con «e Lei?»"
+        },
+        {
+          "en": "Agree with «Anch'io!» or contrast with «Io invece...»",
+          "ru": "Соглашаться («Anch'io!») или противопоставлять («Io invece...»)",
+          "es": "Mostrar acuerdo con «Anch'io!» o contrastar con «Io invece...»"
+        },
+        {
+          "en": "Say what time you finish work and what you do in the evening",
+          "ru": "Сказать, во сколько вы заканчиваете работу и что делаете вечером",
+          "es": "Decir a qué hora terminas de trabajar y qué haces por la noche"
+        }
+      ],
+      "target_vocabulary": [
+        "mare",
+        "montagna",
+        "preferire",
+        "finire",
+        "capire",
+        "invece",
+        "anch'io",
+        "la sera",
+        "restare a casa"
+      ],
+      "target_structures": [
+        "Preferisco..., e Lei?",
+        "Anch'io! / Io invece...",
+        "Finisco di lavorare alle...",
+        "Scusi, non capisco."
+      ],
+      "opening_it": "Buongiorno! Che caldo oggi, eh? Senta, Lei preferisce il mare o la montagna?",
+      "hints_it": [
+        "Preferisco il mare, e Lei?",
+        "Anch'io!",
+        "Io invece preferisco la montagna.",
+        "Finisco di lavorare alle sei.",
+        "Scusi, non capisco."
+      ]
+    }
+  ],
+  "review_vocabulary": [
+    "w_treno",
+    "w_mare",
+    "w_pizza",
+    "w_cappuccino",
+    "w_parola",
+    "w_lezione",
+    "w_viaggiare",
+    "w_preferito",
+    "w_capire",
+    "w_salame",
+    "w_bicchiere",
+    "w_cinema",
+    "w_aprire",
+    "w_strada",
+    "w_birra",
+    "w_quartiere",
+    "w_caffe",
+    "w_te",
+    "w_acqua",
+    "w_panino",
+    "w_montagna",
+    "w_film",
+    "w_prendere",
+    "w_anchio",
+    "w_aranciata",
+    "w_guardare_la_tv",
+    "w_fare_sport_expr",
+    "w_ascoltare_musica",
+    "w_riposare",
+    "w_aperitivo",
+    "w_giocare_a_carte",
+    "w_fare_una_passeggiata",
+    "w_fare_la_doccia",
+    "w_cornetto",
+    "w_alcolici",
+    "w_discoteca",
+    "w_farsi_la_barba_expr",
+    "w_fare_un_pisolino",
+    "w_fare_i_compiti",
+    "w_bevanda",
+    "w_spuntino",
+    "w_piadina",
+    "w_toast",
+    "w_spremuta_darancia",
+    "w_acqua_minerale",
+    "w_tramezzino",
+    "w_caffetteria"
   ]
 }
