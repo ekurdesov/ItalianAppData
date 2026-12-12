@@ -1,0 +1,1928 @@
+{
+  "lesson_info": {
+    "id": "A1-L4-6",
+    "title": "Un incontro",
+    "level": "A1",
+    "unit": 4,
+    "session": 6,
+    "unit_title": {
+      "it": "Un incontro",
+      "en": "A meeting",
+      "ru": "Встреча",
+      "es": "Un encuentro"
+    },
+    "objectives": {
+      "it": [
+        "Ripasso: Questo caffè è per me!",
+        "Comprensione orale: «Che cosa prendi?»",
+        "Grammatica: il verbo piacere",
+        "Attività comunicativa: Ti piace?"
+      ],
+      "en": [
+        "Review: Questo caffè è per me! (This coffee is for me!)",
+        "Listening: «Che cosa prendi?»",
+        "Grammar: the verb piacere",
+        "Speaking activity: Ti piace? (Do you like it?)"
+      ],
+      "ru": [
+        "Повторение: «Questo caffè è per me!» («Этот кофе для меня!»)",
+        "Аудирование: «Che cosa prendi?»",
+        "Грамматика: глагол piacere",
+        "Коммуникативное задание: «Ti piace?» («Тебе нравится?»)"
+      ],
+      "es": [
+        "Repaso: «Questo caffè è per me!» («¡Este café es para mí!»)",
+        "Comprensión auditiva: «Che cosa prendi?»",
+        "Gramática: el verbo piacere",
+        "Actividad comunicativa: «Ti piace?» («¿Te gusta?»)"
+      ]
+    }
+  },
+  "language_rules": [
+    {
+      "id": "A1-L4-6-R01",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Piacere: mi piace / mi piacciono",
+        "ru": "Piacere: mi piace / mi piacciono",
+        "es": "Piacere: mi piace / mi piacciono"
+      },
+      "description": {
+        "en": "To say you like something, Italian uses piacere: the thing you like is the subject, and the person is a pronoun (mi = to me, ti = to you, Le = to you, formal). Use piace with a singular noun or a verb in the infinitive, and piacciono with a plural noun: Mi piace il caffè, Mi piacciono gli spaghetti.",
+        "ru": "Чтобы сказать, что вам что-то нравится, по-итальянски используют piacere — так же, как русское «нравиться»: то, что нравится, — это подлежащее, а человек выражен местоимением (mi — мне, ti — тебе, Le — вам). С существительным в единственном числе или с инфинитивом — piace, с существительным во множественном числе — piacciono: Mi piace il caffè (мне нравится кофе), Mi piacciono gli spaghetti (мне нравятся спагетти).",
+        "es": "Piacere funciona igual que «gustar» en español: lo que gusta es el sujeto y la persona es un pronombre (mi = me, ti = te, Le = le, formal). Se usa piace con un sustantivo singular o un infinitivo, y piacciono con un sustantivo plural: Mi piace il caffè (me gusta el café), Mi piacciono gli spaghetti (me gustan los espaguetis)."
+      },
+      "table": {
+        "headers": [
+          "",
+          "+ singolare / infinito",
+          "+ plurale"
+        ],
+        "rows": [
+          [
+            "mi",
+            "mi piace il caffè",
+            "mi piacciono gli spaghetti"
+          ],
+          [
+            "ti",
+            "ti piace ballare?",
+            "ti piacciono i funghi?"
+          ],
+          [
+            "Le (formale)",
+            "Le piace il tè?",
+            "Le piacciono le lasagne?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Mi piace il risotto ai funghi.",
+          "en": "I like mushroom risotto.",
+          "ru": "Мне нравится ризотто с грибами.",
+          "es": "Me gusta el risotto de setas."
+        },
+        {
+          "it": "Ti piacciono le lasagne?",
+          "en": "Do you like lasagne?",
+          "ru": "Тебе нравится лазанья?",
+          "es": "¿Te gusta la lasaña?",
+          "context": "informal"
+        },
+        {
+          "it": "Il cibo italiano mi piace molto.",
+          "en": "I like Italian food a lot.",
+          "ru": "Мне очень нравится итальянская еда.",
+          "es": "La comida italiana me gusta mucho."
+        },
+        {
+          "it": "Mi piace bere un caffè dopo pranzo.",
+          "en": "I like having a coffee after lunch.",
+          "ru": "Я люблю выпить кофе после обеда.",
+          "es": "Me gusta tomar un café después de comer."
+        },
+        {
+          "it": "Quanto mi piace il tiramisù!",
+          "en": "I love tiramisu so much!",
+          "ru": "Как же я люблю тирамису!",
+          "es": "¡Cuánto me gusta el tiramisú!"
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-6-R02",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Saying you don't like something: non mi piace",
+        "ru": "Как сказать, что не нравится: non mi piace",
+        "es": "Decir que algo no te gusta: non mi piace"
+      },
+      "description": {
+        "en": "To make piacere negative, put non before the pronoun: Non mi piace, Non ti piacciono. Never say 'Mi non piace' or 'Io non piace'. The thing you don't like can also come first: Il formaggio non mi piace.",
+        "ru": "Чтобы построить отрицание с piacere, ставьте non перед местоимением: Non mi piace, Non ti piacciono. Нельзя говорить «Mi non piace» или «Io non piace». То, что не нравится, можно поставить и в начало: Il formaggio non mi piace (сыр мне не нравится).",
+        "es": "Para negar con piacere, pon non delante del pronombre, como en español: Non mi piace (no me gusta), Non ti piacciono (no te gustan). Nunca digas «Mi non piace» ni «Io non piace». Lo que no te gusta también puede ir al principio: Il formaggio non mi piace."
+      },
+      "table": {
+        "headers": [
+          "corretto",
+          "sbagliato"
+        ],
+        "rows": [
+          [
+            "Non mi piace il caffè.",
+            "Mi non piace il caffè."
+          ],
+          [
+            "Non mi piacciono le verdure.",
+            "Io non piacciono le verdure."
+          ],
+          [
+            "Il tè non mi piace.",
+            "Io non piace il tè."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Non mi piace il formaggio.",
+          "en": "I don't like cheese.",
+          "ru": "Мне не нравится сыр.",
+          "es": "No me gusta el queso."
+        },
+        {
+          "it": "Non ti piacciono i funghi?",
+          "en": "Don't you like mushrooms?",
+          "ru": "Тебе не нравятся грибы?",
+          "es": "¿No te gustan las setas?",
+          "context": "informal"
+        },
+        {
+          "it": "Gli gnocchi non mi piacciono.",
+          "en": "I don't like gnocchi.",
+          "ru": "Ньокки мне не нравятся.",
+          "es": "Los ñoquis no me gustan."
+        },
+        {
+          "it": "Non mi piacciono i cocktail alcolici.",
+          "en": "I don't like alcoholic cocktails.",
+          "ru": "Я не люблю алкогольные коктейли.",
+          "es": "No me gustan los cócteles con alcohol."
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-6-R03",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Piacere: the full conjugation",
+        "ru": "Piacere: полное спряжение",
+        "es": "Piacere: la conjugación completa"
+      },
+      "description": {
+        "en": "Piacere is irregular. Most of the time you only need piace and piacciono, because we talk about things we like. The other forms are used when a person is liked: Sara, mi piaci molto! means 'Sara, I like you a lot!'.",
+        "ru": "Глагол piacere неправильный. Чаще всего нужны только формы piace и piacciono, ведь обычно мы говорим о вещах, которые нравятся. Остальные формы используются, когда нравится человек: Sara, mi piaci molto! — «Сара, ты мне очень нравишься!».",
+        "es": "Piacere es irregular. Casi siempre basta con piace y piacciono, porque hablamos de cosas que nos gustan. Las demás formas se usan cuando nos gusta una persona: Sara, mi piaci molto! significa «Sara, ¡me gustas mucho!»."
+      },
+      "table": {
+        "headers": [
+          "",
+          "piacere"
+        ],
+        "rows": [
+          [
+            "io",
+            "piaccio"
+          ],
+          [
+            "tu",
+            "piaci"
+          ],
+          [
+            "lui / lei / Lei",
+            "piace"
+          ],
+          [
+            "noi",
+            "piacciamo"
+          ],
+          [
+            "voi",
+            "piacete"
+          ],
+          [
+            "loro",
+            "piacciono"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Sara, mi piaci molto!",
+          "en": "Sara, I like you a lot!",
+          "ru": "Сара, ты мне очень нравишься!",
+          "es": "Sara, ¡me gustas mucho!",
+          "context": "informal"
+        },
+        {
+          "it": "Mi piace una ragazza, ma io non piaccio a lei.",
+          "en": "I like a girl, but she doesn't like me.",
+          "ru": "Мне нравится одна девушка, но я ей не нравлюсь.",
+          "es": "Me gusta una chica, pero yo no le gusto a ella."
+        },
+        {
+          "it": "Ragazzi, mi piacete!",
+          "en": "Guys, I like you!",
+          "ru": "Ребята, вы мне нравитесь!",
+          "es": "Chicos, ¡me caéis bien!",
+          "context": "informal"
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-6-R04",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Offering and ordering: tu or Lei",
+        "ru": "Предложить и заказать: tu или Lei",
+        "es": "Ofrecer y pedir: tu o Lei"
+      },
+      "description": {
+        "en": "To offer something, use volere or prendere: with friends in the tu form (Vuoi un caffè? Prendi un caffè?), formally in the Lei form (Vuole un caffè? Prende un caffè?). Vorresti / Vorrebbe is even more polite. To order: Per me..., Vorrei..., Prendo..., Ho voglia di... or simply ..., per favore!",
+        "ru": "Чтобы что-то предложить, используйте volere или prendere: с друзьями — форму tu (Vuoi un caffè? Prendi un caffè?), официально — форму Lei (Vuole un caffè? Prende un caffè?). Vorresti / Vorrebbe звучит ещё вежливее. Чтобы заказать: Per me..., Vorrei..., Prendo..., Ho voglia di... или просто ..., per favore!",
+        "es": "Para ofrecer algo, usa volere o prendere: con amigos en la forma tu (Vuoi un caffè? Prendi un caffè?) y de manera formal en la forma Lei (Vuole un caffè? Prende un caffè?). Vorresti / Vorrebbe es aún más cortés. Para pedir: Per me..., Vorrei..., Prendo..., Ho voglia di... o simplemente ..., per favore!"
+      },
+      "table": {
+        "headers": [
+          "",
+          "informale (tu)",
+          "formale (Lei)"
+        ],
+        "rows": [
+          [
+            "offrire",
+            "Vuoi / Prendi un caffè?",
+            "Vuole / Prende un caffè?"
+          ],
+          [
+            "offrire (più cortese)",
+            "Vorresti un caffè?",
+            "Vorrebbe un caffè?"
+          ],
+          [
+            "chiedere",
+            "Che cosa vuoi? / Che cosa prendi?",
+            "Che cosa vuole? / Che cosa prende?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Vuoi un caffè? / Prendi un caffè?",
+          "en": "Do you want a coffee? / Will you have a coffee?",
+          "ru": "Хочешь кофе? / Будешь кофе?",
+          "es": "¿Quieres un café? / ¿Tomas un café?",
+          "context": "informal"
+        },
+        {
+          "it": "Vuole un caffè? / Prende un caffè?",
+          "en": "Would you like a coffee? / Will you have a coffee?",
+          "ru": "Хотите кофе? / Будете кофе?",
+          "es": "¿Quiere un café? / ¿Toma un café?",
+          "context": "formal"
+        },
+        {
+          "it": "Vorresti un caffè?",
+          "en": "Would you like a coffee?",
+          "ru": "Не хочешь кофе?",
+          "es": "¿Te apetecería un café?",
+          "context": "informal"
+        },
+        {
+          "it": "Prendiamo qualcosa? Offro io.",
+          "en": "Shall we have something? It's on me.",
+          "ru": "Возьмём что-нибудь? Я угощаю.",
+          "es": "¿Tomamos algo? Invito yo."
+        },
+        {
+          "it": "Per me una birra piccola, per favore.",
+          "en": "A small beer for me, please.",
+          "ru": "Мне маленькое пиво, пожалуйста.",
+          "es": "Para mí una cerveza pequeña, por favor."
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-6-R05",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "Containers: una tazza di, un bicchiere di...",
+        "ru": "Ёмкости: una tazza di, un bicchiere di...",
+        "es": "Recipientes: una tazza di, un bicchiere di..."
+      },
+      "description": {
+        "en": "Drinks are often ordered with a container + di + the drink: una tazza di tè (a cup of tea), una tazzina di caffè (a small espresso cup), un bicchiere di vino (a glass of wine), una bottiglia di acqua minerale (a bottle of mineral water), una coppa di spumante (a stemmed glass of sparkling wine), una lattina di Coca-Cola (a can of Coke).",
+        "ru": "Напитки часто заказывают так: ёмкость + di + напиток: una tazza di tè (чашка чая), una tazzina di caffè (маленькая чашечка кофе), un bicchiere di vino (бокал вина), una bottiglia di acqua minerale (бутылка минеральной воды), una coppa di spumante (фужер игристого), una lattina di Coca-Cola (банка колы).",
+        "es": "Las bebidas se piden a menudo con recipiente + di + bebida: una tazza di tè (una taza de té), una tazzina di caffè (una tacita de café), un bicchiere di vino (una copa o un vaso de vino), una bottiglia di acqua minerale (una botella de agua mineral), una coppa di spumante (una copa de espumoso), una lattina di Coca-Cola (una lata de Coca-Cola)."
+      },
+      "table": {
+        "headers": [
+          "contenitore",
+          "bevande"
+        ],
+        "rows": [
+          [
+            "una tazza di",
+            "tè, cappuccino, caffellatte, cioccolata"
+          ],
+          [
+            "una tazzina di",
+            "caffè"
+          ],
+          [
+            "un bicchiere di",
+            "vino, aranciata, spremuta, acqua"
+          ],
+          [
+            "una bottiglia di",
+            "vino, birra, acqua minerale"
+          ],
+          [
+            "una coppa di",
+            "spumante, champagne"
+          ],
+          [
+            "una lattina di",
+            "aranciata, Coca-Cola, birra"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Una tazza di tè, per favore.",
+          "en": "A cup of tea, please.",
+          "ru": "Чашку чая, пожалуйста.",
+          "es": "Una taza de té, por favor."
+        },
+        {
+          "it": "Vorrei un bicchiere di vino rosso.",
+          "en": "I'd like a glass of red wine.",
+          "ru": "Я бы хотел(а) бокал красного вина.",
+          "es": "Quisiera una copa de vino tinto."
+        },
+        {
+          "it": "Prendiamo una bottiglia di acqua minerale?",
+          "en": "Shall we get a bottle of mineral water?",
+          "ru": "Возьмём бутылку минеральной воды?",
+          "es": "¿Pedimos una botella de agua mineral?"
+        },
+        {
+          "it": "Per me una lattina di aranciata.",
+          "en": "A can of orange soda for me.",
+          "ru": "Мне банку апельсиновой газировки.",
+          "es": "Para mí una lata de naranjada."
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-6-R06",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Questo / questa: whose order is it?",
+        "ru": "Questo / questa: чей это заказ?",
+        "es": "Questo / questa: ¿de quién es el pedido?"
+      },
+      "description": {
+        "en": "When the order arrives, use questo with masculine nouns and questa with feminine nouns, plus è per... to say who it is for. In the plural: questi (m) and queste (f) + sono per...",
+        "ru": "Когда приносят заказ, используйте questo с существительными мужского рода и questa — с женского, а также è per..., чтобы сказать, для кого он. Во множественном числе: questi (м. р.) и queste (ж. р.) + sono per...",
+        "es": "Cuando llega el pedido, usa questo con sustantivos masculinos y questa con femeninos, más è per... para decir para quién es. En plural: questi (m.) y queste (f.) + sono per..."
+      },
+      "examples": [
+        {
+          "it": "Questo caffè è per me.",
+          "en": "This coffee is for me.",
+          "ru": "Этот кофе для меня.",
+          "es": "Este café es para mí."
+        },
+        {
+          "it": "Questa pizzetta è per Marta.",
+          "en": "This small pizza is for Marta.",
+          "ru": "Эта пиццетта для Марты.",
+          "es": "Esta pizzeta es para Marta."
+        },
+        {
+          "it": "Questo cornetto è per te.",
+          "en": "This croissant is for you.",
+          "ru": "Этот круассан для тебя.",
+          "es": "Este cruasán es para ti.",
+          "context": "informal"
+        },
+        {
+          "it": "Queste ciambelle sono per i bambini.",
+          "en": "These doughnuts are for the children.",
+          "ru": "Эти пончики для детей.",
+          "es": "Estos dónuts son para los niños."
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-6-R07",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Paying at the bar",
+        "ru": "Оплата в баре",
+        "es": "Pagar en el bar"
+      },
+      "description": {
+        "en": "To pay, say Vorrei pagare subito. Quant'è? or, when you are sitting at a table, Il conto, per favore! (The bill, please!). The receipt shows il totale, and the money you get back is il resto. If a place is very expensive, Italians say it is caro da morire (terribly expensive).",
+        "ru": "Чтобы расплатиться, скажите Vorrei pagare subito. Quant'è? или, если вы сидите за столиком, Il conto, per favore! («Счёт, пожалуйста!»). В чеке указан il totale (итог), а деньги, которые вам возвращают, — il resto (сдача). Об очень дорогом месте итальянцы говорят caro da morire («жутко дорогой»).",
+        "es": "Para pagar, di Vorrei pagare subito. Quant'è? o, si estás sentado a una mesa, Il conto, per favore! (¡La cuenta, por favor!). En el tique aparece il totale (el total), y el dinero que te devuelven es il resto (el cambio). De un sitio muy caro, los italianos dicen que es caro da morire (carísimo)."
+      },
+      "examples": [
+        {
+          "it": "Vorrei pagare subito. Quant'è?",
+          "en": "I'd like to pay straight away. How much is it?",
+          "ru": "Я бы хотел(а) заплатить сразу. Сколько с меня?",
+          "es": "Quisiera pagar ahora mismo. ¿Cuánto es?"
+        },
+        {
+          "it": "Il conto, per favore!",
+          "en": "The bill, please!",
+          "ru": "Счёт, пожалуйста!",
+          "es": "¡La cuenta, por favor!"
+        },
+        {
+          "it": "Il totale è dodici euro.",
+          "en": "The total is twelve euros.",
+          "ru": "Итого двенадцать евро.",
+          "es": "El total son doce euros."
+        },
+        {
+          "it": "Il resto è per Lei!",
+          "en": "Keep the change!",
+          "ru": "Сдачи не надо!",
+          "es": "¡Quédese con el cambio!",
+          "context": "formal"
+        },
+        {
+          "it": "Il bar in piazza è caro da morire!",
+          "en": "The bar in the square is terribly expensive!",
+          "ru": "Бар на площади жутко дорогой!",
+          "es": "¡El bar de la plaza es carísimo!",
+          "context": "informal"
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-6-R08",
+      "category": {
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
+      },
+      "rule": {
+        "en": "Bar snacks, Bellini and Rossini",
+        "ru": "Закуски в баре, «Беллини» и «Россини»",
+        "es": "Tentempiés de bar, Bellini y Rossini"
+      },
+      "description": {
+        "en": "Italian bars sell drinks and quick snacks: tramezzini (triangular sandwiches), pizzette (small pizzas), cornetti and ciambelle (ring doughnuts). Two classic aperitif cocktails are the Bellini (prosecco and peach) and the Rossini (prosecco and strawberry). At the bar it is common to leave the small change (il resto) for the waiter.",
+        "ru": "В итальянских барах продают напитки и быстрые закуски: tramezzini (треугольные сэндвичи), pizzette (маленькие пиццы), cornetti и ciambelle (пончики-кольца). Два классических коктейля-аперитива — «Беллини» (просекко с персиком) и «Россини» (просекко с клубникой). В баре принято оставлять мелочь со сдачи (il resto) официанту.",
+        "es": "Los bares italianos venden bebidas y tentempiés rápidos: tramezzini (sándwiches triangulares), pizzette (pizzas pequeñas), cornetti y ciambelle (rosquillas). Dos cócteles clásicos de aperitivo son el Bellini (prosecco y melocotón) y el Rossini (prosecco y fresa). En el bar es habitual dejar las monedas del cambio (il resto) al camarero."
+      },
+      "examples": [
+        {
+          "it": "Un tramezzino al tonno e una pizzetta, per favore.",
+          "en": "A tuna tramezzino and a small pizza, please.",
+          "ru": "Трамеццино с тунцом и пиццетту, пожалуйста.",
+          "es": "Un sándwich de atún y una pizzeta, por favor."
+        },
+        {
+          "it": "Ti piace il Bellini? – Non è male.",
+          "en": "Do you like the Bellini? – It's not bad.",
+          "ru": "Тебе нравится «Беллини»? – Неплохо.",
+          "es": "¿Te gusta el Bellini? – No está mal.",
+          "context": "informal"
+        },
+        {
+          "it": "Per me un Rossini, grazie.",
+          "en": "A Rossini for me, thanks.",
+          "ru": "Мне «Россини», спасибо.",
+          "es": "Para mí un Rossini, gracias."
+        },
+        {
+          "it": "Ecco dieci euro. Il resto è per Lei.",
+          "en": "Here's ten euros. Keep the change.",
+          "ru": "Вот десять евро. Сдачи не надо.",
+          "es": "Aquí tiene diez euros. Quédese con el cambio.",
+          "context": "formal"
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L4-6-P01",
+      "it": "Questo caffè è per me!",
+      "en": "This coffee is for me!",
+      "ru": "Этот кофе для меня!",
+      "es": "¡Este café es para mí!",
+      "function": {
+        "en": "saying which order is yours",
+        "ru": "сказать, какой заказ ваш",
+        "es": "decir qué pedido es el tuyo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-6-P02",
+      "it": "Vuoi un caffè? / Prendi un caffè?",
+      "en": "Do you want a coffee? / Will you have a coffee?",
+      "ru": "Хочешь кофе? / Будешь кофе?",
+      "es": "¿Quieres un café? / ¿Tomas un café?",
+      "function": {
+        "en": "offering something to a friend",
+        "ru": "предложить что-то другу",
+        "es": "ofrecer algo a un amigo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-6-P03",
+      "it": "Vuole un caffè? / Prende un caffè?",
+      "en": "Would you like a coffee? / Will you have a coffee?",
+      "ru": "Хотите кофе? / Будете кофе?",
+      "es": "¿Quiere un café? / ¿Toma un café?",
+      "function": {
+        "en": "offering something formally",
+        "ru": "вежливо что-то предложить",
+        "es": "ofrecer algo de manera formal"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L4-6-P04",
+      "it": "Che cosa vuoi? / Che cosa prendi?",
+      "en": "What do you want? / What are you having?",
+      "ru": "Что ты хочешь? / Что ты будешь?",
+      "es": "¿Qué quieres? / ¿Qué tomas?",
+      "function": {
+        "en": "asking what a friend wants",
+        "ru": "спросить, что хочет друг",
+        "es": "preguntar qué quiere un amigo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-6-P05",
+      "it": "Che cosa vuole? / Che cosa prende?",
+      "en": "What would you like? / What will you have?",
+      "ru": "Что вы хотите? / Что вы будете?",
+      "es": "¿Qué quiere? / ¿Qué toma?",
+      "function": {
+        "en": "asking what someone wants (formal)",
+        "ru": "вежливо спросить, что человек хочет",
+        "es": "preguntar qué quiere alguien (formal)"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L4-6-P06",
+      "it": "Prendiamo qualcosa? Offro io.",
+      "en": "Shall we have something? It's on me.",
+      "ru": "Возьмём что-нибудь? Я угощаю.",
+      "es": "¿Tomamos algo? Invito yo.",
+      "function": {
+        "en": "suggesting a drink and offering to pay",
+        "ru": "предложить выпить и угостить",
+        "es": "proponer tomar algo e invitar"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-6-P07",
+      "it": "Vorresti un caffè?",
+      "en": "Would you like a coffee?",
+      "ru": "Не хочешь кофе?",
+      "es": "¿Te apetecería un café?",
+      "function": {
+        "en": "offering politely (conditional)",
+        "ru": "вежливо предложить (условное наклонение)",
+        "es": "ofrecer con cortesía (condicional)"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-6-P08",
+      "it": "E tu che cosa prendi?",
+      "en": "And what are you having?",
+      "ru": "А ты что будешь?",
+      "es": "¿Y tú qué tomas?",
+      "function": {
+        "en": "asking a friend what they will have",
+        "ru": "спросить друга, что он будет",
+        "es": "preguntar a un amigo qué va a tomar"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-6-P09",
+      "it": "Ho voglia di una cioccolata calda.",
+      "en": "I feel like a hot chocolate.",
+      "ru": "Мне хочется горячего шоколада.",
+      "es": "Me apetece un chocolate caliente.",
+      "function": {
+        "en": "saying what you feel like",
+        "ru": "сказать, чего вам хочется",
+        "es": "decir lo que te apetece"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-6-P10",
+      "it": "Una birra piccola, per favore!",
+      "en": "A small beer, please!",
+      "ru": "Маленькое пиво, пожалуйста!",
+      "es": "¡Una cerveza pequeña, por favor!",
+      "function": {
+        "en": "ordering politely",
+        "ru": "вежливо заказать",
+        "es": "pedir con cortesía"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-6-P11",
+      "it": "Vorrei pagare subito. Quant'è?",
+      "en": "I'd like to pay straight away. How much is it?",
+      "ru": "Я бы хотел(а) сразу заплатить. Сколько с меня?",
+      "es": "Quisiera pagar ahora mismo. ¿Cuánto es?",
+      "function": {
+        "en": "asking to pay and how much it is",
+        "ru": "попросить расплатиться и узнать сумму",
+        "es": "pedir para pagar y preguntar cuánto es"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-6-P12",
+      "it": "Il conto, per favore!",
+      "en": "The bill, please!",
+      "ru": "Счёт, пожалуйста!",
+      "es": "¡La cuenta, por favor!",
+      "function": {
+        "en": "asking for the bill",
+        "ru": "попросить счёт",
+        "es": "pedir la cuenta"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-6-P13",
+      "it": "Il resto è per Lei.",
+      "en": "Keep the change.",
+      "ru": "Сдачи не надо.",
+      "es": "Quédese con el cambio.",
+      "function": {
+        "en": "leaving the change for the waiter",
+        "ru": "оставить сдачу официанту",
+        "es": "dejar el cambio al camarero"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L4-6-P14",
+      "it": "È caro da morire!",
+      "en": "It's terribly expensive!",
+      "ru": "Это жутко дорого!",
+      "es": "¡Es carísimo!",
+      "function": {
+        "en": "complaining about prices",
+        "ru": "пожаловаться на цены",
+        "es": "quejarse de los precios"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-6-P15",
+      "it": "Ti piace il Bellini?",
+      "en": "Do you like the Bellini?",
+      "ru": "Тебе нравится «Беллини»?",
+      "es": "¿Te gusta el Bellini?",
+      "function": {
+        "en": "asking if someone likes something",
+        "ru": "спросить, нравится ли что-то",
+        "es": "preguntar si algo te gusta"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-6-P16",
+      "it": "Non è male.",
+      "en": "It's not bad.",
+      "ru": "Неплохо.",
+      "es": "No está mal.",
+      "function": {
+        "en": "mild approval",
+        "ru": "сдержанное одобрение",
+        "es": "aprobar con moderación"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-6-P17",
+      "it": "Non mi piace il caffè.",
+      "en": "I don't like coffee.",
+      "ru": "Я не люблю кофе.",
+      "es": "No me gusta el café.",
+      "function": {
+        "en": "expressing dislike",
+        "ru": "сказать, что не нравится",
+        "es": "decir que algo no te gusta"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-6-P18",
+      "it": "Non mi piacciono i cocktail alcolici.",
+      "en": "I don't like alcoholic cocktails.",
+      "ru": "Я не люблю алкогольные коктейли.",
+      "es": "No me gustan los cócteles con alcohol.",
+      "function": {
+        "en": "expressing dislike (plural)",
+        "ru": "сказать, что не нравится (мн. ч.)",
+        "es": "decir que algo no te gusta (plural)"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-6-P19",
+      "it": "Quanto mi piace il tiramisù!",
+      "en": "I love tiramisu so much!",
+      "ru": "Как же я люблю тирамису!",
+      "es": "¡Cuánto me gusta el tiramisú!",
+      "function": {
+        "en": "exclaiming how much you like something",
+        "ru": "воскликнуть, как сильно что-то нравится",
+        "es": "exclamar cuánto te gusta algo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-6-P20",
+      "it": "Sono stanco e ho anche sete.",
+      "en": "I'm tired and I'm thirsty too.",
+      "ru": "Я устал, и ещё хочется пить.",
+      "es": "Estoy cansado y además tengo sed.",
+      "function": {
+        "en": "saying how you feel (said by a man)",
+        "ru": "сказать о своём состоянии (о мужчине)",
+        "es": "decir cómo te sientes (hombre)"
+      },
+      "register": "neutral"
+    }
+  ],
+  "classroom_instructions": [
+    {
+      "it": "Lavorate in coppia.",
+      "en": "Work in pairs.",
+      "ru": "Работайте в парах.",
+      "es": "Trabajad en parejas."
+    },
+    {
+      "it": "Usate il lessico della lezione.",
+      "en": "Use the vocabulary of the lesson.",
+      "ru": "Используйте лексику урока.",
+      "es": "Usad el vocabulario de la lección."
+    },
+    {
+      "it": "Completate con le bevande appropriate.",
+      "en": "Complete with the right drinks.",
+      "ru": "Дополните подходящими напитками.",
+      "es": "Completad con las bebidas adecuadas."
+    },
+    {
+      "it": "Ascoltate.",
+      "en": "Listen.",
+      "ru": "Послушайте.",
+      "es": "Escuchad."
+    },
+    {
+      "it": "Scegliete.",
+      "en": "Choose.",
+      "ru": "Выберите.",
+      "es": "Elegid."
+    },
+    {
+      "it": "Completate con il verbo piacere.",
+      "en": "Complete with the verb piacere.",
+      "ru": "Дополните глаголом piacere.",
+      "es": "Completad con el verbo piacere."
+    },
+    {
+      "it": "Qual è la frase corretta?",
+      "en": "Which sentence is correct?",
+      "ru": "Какое предложение правильное?",
+      "es": "¿Cuál es la frase correcta?"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "D-A1L4-6-01",
+      "title": "Questo caffè è per me!",
+      "register": "informal",
+      "context": {
+        "en": "Massimo treats his friends Anna and Carla at a bar. When the waiter brings the tray, everyone says which order is theirs.",
+        "ru": "Массимо угощает подруг, Анну и Карлу, в баре. Когда официант приносит поднос, каждый говорит, какой заказ его.",
+        "es": "Massimo invita a sus amigas Anna y Carla en un bar. Cuando el camarero trae la bandeja, cada uno dice qué pedido es el suyo."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Massimo",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Anna",
+          "gender": "female"
+        },
+        {
+          "id": "C",
+          "name": "Carla",
+          "gender": "female"
+        },
+        {
+          "id": "D",
+          "name": "Enzo",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Ragazze, prendiamo qualcosa? Offro io.",
+          "en": "Girls, shall we have something? It's on me.",
+          "ru": "Девушки, возьмём что-нибудь? Я угощаю.",
+          "es": "Chicas, ¿tomamos algo? Invito yo."
+        },
+        {
+          "speaker": "B",
+          "it": "Grazie, Massimo! Io ho sete... Prendo una spremuta d'arancia.",
+          "en": "Thanks, Massimo! I'm thirsty... I'll have a fresh orange juice.",
+          "ru": "Спасибо, Массимо! Я хочу пить... Возьму свежевыжатый апельсиновый сок.",
+          "es": "¡Gracias, Massimo! Tengo sed... Tomo un zumo de naranja natural."
+        },
+        {
+          "speaker": "A",
+          "it": "E tu, Carla, che cosa prendi? Vuoi un caffè?",
+          "en": "And you, Carla, what are you having? Do you want a coffee?",
+          "ru": "А ты, Карла, что будешь? Хочешь кофе?",
+          "es": "¿Y tú, Carla, qué tomas? ¿Quieres un café?"
+        },
+        {
+          "speaker": "C",
+          "it": "No, grazie, il caffè non mi piace. Per me una cioccolata calda e una ciambella.",
+          "en": "No, thanks, I don't like coffee. A hot chocolate and a doughnut for me.",
+          "ru": "Нет, спасибо, я не люблю кофе. Мне горячий шоколад и пончик.",
+          "es": "No, gracias, el café no me gusta. Para mí un chocolate caliente y una rosquilla."
+        },
+        {
+          "speaker": "D",
+          "it": "Buongiorno, ragazzi! Prego?",
+          "en": "Good morning! What can I get you?",
+          "ru": "Доброе утро, ребята! Что будете?",
+          "es": "¡Buenos días, chicos! ¿Qué os pongo?"
+        },
+        {
+          "speaker": "A",
+          "it": "Allora... una spremuta d'arancia, una cioccolata calda, una ciambella, un cappuccino e una pizzetta, per favore.",
+          "en": "So... a fresh orange juice, a hot chocolate, a doughnut, a cappuccino and a small pizza, please.",
+          "ru": "Так... свежевыжатый апельсиновый сок, горячий шоколад, пончик, капучино и пиццетту, пожалуйста.",
+          "es": "A ver... un zumo de naranja natural, un chocolate caliente, una rosquilla, un capuchino y una pizzeta, por favor."
+        },
+        {
+          "speaker": "D",
+          "it": "Ecco qua! La spremuta per chi?",
+          "en": "Here we are! Who's the juice for?",
+          "ru": "Вот, пожалуйста! Сок для кого?",
+          "es": "¡Aquí está! ¿Para quién es el zumo?"
+        },
+        {
+          "speaker": "B",
+          "it": "Questa spremuta è per me!",
+          "en": "This juice is for me!",
+          "ru": "Этот сок для меня!",
+          "es": "¡Este zumo es para mí!"
+        },
+        {
+          "speaker": "D",
+          "it": "E la cioccolata?",
+          "en": "And the hot chocolate?",
+          "ru": "А шоколад?",
+          "es": "¿Y el chocolate?"
+        },
+        {
+          "speaker": "C",
+          "it": "Questa cioccolata e questa ciambella sono per me.",
+          "en": "This hot chocolate and this doughnut are for me.",
+          "ru": "Этот шоколад и этот пончик для меня.",
+          "es": "Este chocolate y esta rosquilla son para mí."
+        },
+        {
+          "speaker": "D",
+          "it": "Allora questo cappuccino e questa pizzetta sono per te.",
+          "en": "So this cappuccino and this small pizza are for you.",
+          "ru": "Значит, это капучино и эта пиццетта для тебя.",
+          "es": "Entonces este capuchino y esta pizzeta son para ti."
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, grazie. E il conto, per favore!",
+          "en": "Yes, thanks. And the bill, please!",
+          "ru": "Да, спасибо. И счёт, пожалуйста!",
+          "es": "Sí, gracias. ¡Y la cuenta, por favor!"
+        },
+        {
+          "speaker": "D",
+          "it": "Sono undici euro e cinquanta.",
+          "en": "That's eleven euros fifty.",
+          "ru": "С вас одиннадцать евро пятьдесят.",
+          "es": "Son once euros con cincuenta."
+        },
+        {
+          "speaker": "A",
+          "it": "Ecco dodici euro. Il resto è per Lei!",
+          "en": "Here's twelve euros. Keep the change!",
+          "ru": "Вот двенадцать евро. Сдачи не надо!",
+          "es": "Aquí tiene doce euros. ¡Quédese con el cambio!"
+        },
+        {
+          "speaker": "D",
+          "it": "Grazie mille!",
+          "en": "Thanks a lot!",
+          "ru": "Большое спасибо!",
+          "es": "¡Muchas gracias!"
+        },
+        {
+          "speaker": "B",
+          "it": "Grazie, Massimo! La prossima volta offriamo noi!",
+          "en": "Thanks, Massimo! Next time it's on us!",
+          "ru": "Спасибо, Массимо! В следующий раз угощаем мы!",
+          "es": "¡Gracias, Massimo! ¡La próxima vez invitamos nosotras!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Suggest having something and offer to pay",
+            "ru": "Предложите что-нибудь взять и скажите, что угощаете",
+            "es": "Propón tomar algo y ofrécete a pagar"
+          },
+          "expected_it": "Prendiamo qualcosa? Offro io.",
+          "accepted_it": [
+            "Prendiamo qualcosa? Offro io.",
+            "Prendiamo qualcosa? Offro io!",
+            "Offro io! Prendiamo qualcosa?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that this orange juice is for you",
+            "ru": "Скажите, что этот апельсиновый сок для вас",
+            "es": "Di que este zumo de naranja es para ti"
+          },
+          "expected_it": "Questa spremuta è per me!",
+          "accepted_it": [
+            "Questa spremuta è per me!",
+            "Questa spremuta è per me.",
+            "La spremuta è per me."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask for the bill",
+            "ru": "Попросите счёт",
+            "es": "Pide la cuenta"
+          },
+          "expected_it": "Il conto, per favore!",
+          "accepted_it": [
+            "Il conto, per favore!",
+            "Il conto, per favore.",
+            "Vorrei il conto, per favore.",
+            "Vorrei pagare. Quant'è?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Tell the waiter to keep the change",
+            "ru": "Скажите официанту, что сдачи не надо",
+            "es": "Dile al camarero que se quede con el cambio"
+          },
+          "expected_it": "Il resto è per Lei!",
+          "accepted_it": [
+            "Il resto è per Lei!",
+            "Il resto è per Lei."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L4-6-02",
+      "title": "Ti piace il tiramisù?",
+      "register": "informal",
+      "context": {
+        "en": "Lucia and Roberto are choosing what to eat in a trattoria and talk about what they like and don't like.",
+        "ru": "Лючия и Роберто выбирают, что поесть в траттории, и обсуждают, что им нравится и что нет.",
+        "es": "Lucia y Roberto eligen qué comer en una trattoria y hablan de lo que les gusta y lo que no."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Lucia",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Roberto",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Roberto, ti piace il risotto ai funghi?",
+          "en": "Roberto, do you like mushroom risotto?",
+          "ru": "Роберто, тебе нравится ризотто с грибами?",
+          "es": "Roberto, ¿te gusta el risotto de setas?"
+        },
+        {
+          "speaker": "B",
+          "it": "No, non mi piacciono i funghi. Preferisco le lasagne.",
+          "en": "No, I don't like mushrooms. I prefer lasagne.",
+          "ru": "Нет, я не люблю грибы. Я предпочитаю лазанью.",
+          "es": "No, no me gustan las setas. Prefiero la lasaña."
+        },
+        {
+          "speaker": "A",
+          "it": "Mmm, le lasagne mi piacciono molto!",
+          "en": "Mmm, I really like lasagne!",
+          "ru": "М-м, лазанья мне очень нравится!",
+          "es": "¡Mmm, la lasaña me gusta mucho!"
+        },
+        {
+          "speaker": "B",
+          "it": "E ti piacciono gli gnocchi?",
+          "en": "And do you like gnocchi?",
+          "ru": "А ньокки тебе нравятся?",
+          "es": "¿Y te gustan los ñoquis?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, mi piacciono, ma oggi ho voglia di una bruschetta al pomodoro.",
+          "en": "Yes, I like them, but today I feel like a tomato bruschetta.",
+          "ru": "Да, нравятся, но сегодня мне хочется брускетту с помидорами.",
+          "es": "Sí, me gustan, pero hoy me apetece una bruschetta de tomate."
+        },
+        {
+          "speaker": "B",
+          "it": "Io prendo le lasagne e anche gli spaghetti. Il cibo italiano mi piace tanto!",
+          "en": "I'm having the lasagne and the spaghetti too. I love Italian food!",
+          "ru": "Я возьму лазанью и ещё спагетти. Я так люблю итальянскую еду!",
+          "es": "Yo tomo la lasaña y también los espaguetis. ¡Me gusta muchísimo la comida italiana!"
+        },
+        {
+          "speaker": "A",
+          "it": "Ma dai! Tutto per te?",
+          "en": "No way! All that for you?",
+          "ru": "Да ладно! Всё это тебе?",
+          "es": "¡No me digas! ¿Todo para ti?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, ho molta fame! E da bere? Ti piace il vino rosso?",
+          "en": "Yes, I'm very hungry! And to drink? Do you like red wine?",
+          "ru": "Да, я очень голоден! А что будем пить? Тебе нравится красное вино?",
+          "es": "¡Sí, tengo mucha hambre! ¿Y de beber? ¿Te gusta el vino tinto?"
+        },
+        {
+          "speaker": "A",
+          "it": "Non è male, ma stasera preferisco un'acqua tonica.",
+          "en": "It's not bad, but tonight I'd prefer a tonic water.",
+          "ru": "Неплохое, но сегодня вечером я лучше выпью тоник.",
+          "es": "No está mal, pero esta noche prefiero una tónica."
+        },
+        {
+          "speaker": "B",
+          "it": "E come dolce? Il tiramisù?",
+          "en": "And for dessert? The tiramisu?",
+          "ru": "А на десерт? Тирамису?",
+          "es": "¿Y de postre? ¿El tiramisú?"
+        },
+        {
+          "speaker": "A",
+          "it": "Quanto mi piace il tiramisù! Sì, certo!",
+          "en": "I love tiramisu so much! Yes, of course!",
+          "ru": "Как же я люблю тирамису! Да, конечно!",
+          "es": "¡Cuánto me gusta el tiramisú! ¡Sí, claro!"
+        },
+        {
+          "speaker": "B",
+          "it": "Benissimo. Scusi, cameriere!",
+          "en": "Great. Excuse me, waiter!",
+          "ru": "Отлично. Простите, официант!",
+          "es": "Estupendo. ¡Perdone, camarero!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask a friend if they like mushroom risotto",
+            "ru": "Спросите друга, нравится ли ему ризотто с грибами",
+            "es": "Pregunta a un amigo si le gusta el risotto de setas"
+          },
+          "expected_it": "Ti piace il risotto ai funghi?",
+          "accepted_it": [
+            "Ti piace il risotto ai funghi?",
+            "Il risotto ai funghi ti piace?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that you don't like mushrooms",
+            "ru": "Скажите, что вы не любите грибы",
+            "es": "Di que no te gustan las setas"
+          },
+          "expected_it": "Non mi piacciono i funghi.",
+          "accepted_it": [
+            "Non mi piacciono i funghi.",
+            "I funghi non mi piacciono.",
+            "No, non mi piacciono i funghi."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say with enthusiasm that you love tiramisu",
+            "ru": "С восторгом скажите, что обожаете тирамису",
+            "es": "Di con entusiasmo que te encanta el tiramisú"
+          },
+          "expected_it": "Quanto mi piace il tiramisù!",
+          "accepted_it": [
+            "Quanto mi piace il tiramisù!",
+            "Mi piace molto il tiramisù!",
+            "Il tiramisù mi piace molto!",
+            "Mi piace tanto il tiramisù!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L4-6-03",
+      "title": "Prende un caffè?",
+      "register": "formal",
+      "context": {
+        "en": "In a coffee break, Mr Neri offers his colleague Dr Galli something at the bar near the office. They speak formally.",
+        "ru": "В перерыве синьор Нери предлагает коллеге, доктору Галли, зайти в бар рядом с офисом. Они общаются на «вы».",
+        "es": "En una pausa, el señor Neri invita a su compañera, la doctora Galli, a tomar algo en el bar cerca de la oficina. Se hablan de usted."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Signor Neri",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Dottoressa Galli",
+          "gender": "female"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Dottoressa Galli, prende un caffè? Offro io.",
+          "en": "Dr Galli, will you have a coffee? It's on me.",
+          "ru": "Доктор Галли, выпьете кофе? Я угощаю.",
+          "es": "Doctora Galli, ¿toma un café? Invito yo."
+        },
+        {
+          "speaker": "B",
+          "it": "Grazie, signor Neri, è molto gentile. Ma oggi preferisco un tè.",
+          "en": "Thank you, Mr Neri, that's very kind. But today I'd prefer a tea.",
+          "ru": "Спасибо, синьор Нери, вы очень любезны. Но сегодня я лучше выпью чаю.",
+          "es": "Gracias, señor Neri, es usted muy amable. Pero hoy prefiero un té."
+        },
+        {
+          "speaker": "A",
+          "it": "Vuole un tè caldo o un tè freddo?",
+          "en": "Would you like a hot tea or an iced tea?",
+          "ru": "Вы хотите горячий чай или холодный?",
+          "es": "¿Quiere un té caliente o un té helado?"
+        },
+        {
+          "speaker": "B",
+          "it": "Un tè al limone, caldo. E Lei che cosa prende?",
+          "en": "A lemon tea, hot. And what will you have?",
+          "ru": "Чай с лимоном, горячий. А вы что будете?",
+          "es": "Un té con limón, caliente. ¿Y usted qué toma?"
+        },
+        {
+          "speaker": "A",
+          "it": "Io prendo un espresso e un tramezzino. Ho fame! Vuole qualcosa da mangiare?",
+          "en": "I'll have an espresso and a tramezzino. I'm hungry! Would you like something to eat?",
+          "ru": "Я возьму эспрессо и трамеццино. Я проголодался! Хотите что-нибудь поесть?",
+          "es": "Yo tomo un expreso y un sándwich. ¡Tengo hambre! ¿Quiere algo de comer?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, grazie, una pizzetta. Qui le pizzette sono buonissime.",
+          "en": "Yes, thank you, a small pizza. The small pizzas here are delicious.",
+          "ru": "Да, спасибо, пиццетту. Здесь пиццетты очень вкусные.",
+          "es": "Sí, gracias, una pizzeta. Aquí las pizzetas están riquísimas."
+        },
+        {
+          "speaker": "A",
+          "it": "Scusi! Un tè al limone, un espresso, una pizzetta e un tramezzino al tonno, per favore.",
+          "en": "Excuse me! A lemon tea, an espresso, a small pizza and a tuna tramezzino, please.",
+          "ru": "Простите! Чай с лимоном, эспрессо, пиццетту и трамеццино с тунцом, пожалуйста.",
+          "es": "¡Perdone! Un té con limón, un expreso, una pizzeta y un sándwich de atún, por favor."
+        },
+        {
+          "speaker": "B",
+          "it": "Questo bar mi piace: non è caro.",
+          "en": "I like this bar: it isn't expensive.",
+          "ru": "Мне нравится этот бар: здесь недорого.",
+          "es": "Este bar me gusta: no es caro."
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, e il caffè non è male!",
+          "en": "Yes, and the coffee isn't bad!",
+          "ru": "Да, и кофе неплохой!",
+          "es": "¡Sí, y el café no está mal!"
+        },
+        {
+          "speaker": "B",
+          "it": "Grazie ancora per il tè, signor Neri.",
+          "en": "Thanks again for the tea, Mr Neri.",
+          "ru": "Ещё раз спасибо за чай, синьор Нери.",
+          "es": "Gracias otra vez por el té, señor Neri."
+        },
+        {
+          "speaker": "A",
+          "it": "Prego, dottoressa! La prossima volta offre Lei!",
+          "en": "You're welcome, doctor! Next time it's on you!",
+          "ru": "Не за что, доктор! В следующий раз угощаете вы!",
+          "es": "¡De nada, doctora! ¡La próxima vez invita usted!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Offer Dr Galli a coffee formally",
+            "ru": "Вежливо предложите доктору Галли кофе",
+            "es": "Ofrece formalmente un café a la doctora Galli"
+          },
+          "expected_it": "Prende un caffè?",
+          "accepted_it": [
+            "Prende un caffè?",
+            "Vuole un caffè?",
+            "Dottoressa, prende un caffè?",
+            "Vorrebbe un caffè?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask her formally what she is having",
+            "ru": "Вежливо спросите, что она будет",
+            "es": "Pregúntale formalmente qué toma"
+          },
+          "expected_it": "Lei che cosa prende?",
+          "accepted_it": [
+            "Lei che cosa prende?",
+            "Che cosa prende?",
+            "Che cosa vuole?",
+            "Cosa prende?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that you like this bar",
+            "ru": "Скажите, что вам нравится этот бар",
+            "es": "Di que te gusta este bar"
+          },
+          "expected_it": "Questo bar mi piace.",
+          "accepted_it": [
+            "Questo bar mi piace.",
+            "Mi piace questo bar.",
+            "Questo bar mi piace molto."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L4-6-01",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con il verbo piacere.",
+        "en": "Complete with the verb piacere.",
+        "ru": "Дополните глаголом piacere.",
+        "es": "Completad con el verbo piacere."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Mi ___ (piacere) il risotto ai funghi.",
+          "answer_it": "piace",
+          "accepted_it": [
+            "piace"
+          ]
+        },
+        {
+          "prompt_it": "Non mi ___ (piacere) i funghi.",
+          "answer_it": "piacciono",
+          "accepted_it": [
+            "piacciono"
+          ]
+        },
+        {
+          "prompt_it": "Ti ___ (piacere) le lasagne?",
+          "answer_it": "piacciono",
+          "accepted_it": [
+            "piacciono"
+          ]
+        },
+        {
+          "prompt_it": "Il cibo italiano mi ___ (piacere) molto.",
+          "answer_it": "piace",
+          "accepted_it": [
+            "piace"
+          ]
+        },
+        {
+          "prompt_it": "Gli gnocchi non mi ___ (piacere).",
+          "answer_it": "piacciono",
+          "accepted_it": [
+            "piacciono"
+          ]
+        },
+        {
+          "prompt_it": "Ti ___ (piacere) ballare?",
+          "answer_it": "piace",
+          "accepted_it": [
+            "piace"
+          ]
+        },
+        {
+          "prompt_it": "Mi ___ (piacere) gli spaghetti al pomodoro.",
+          "answer_it": "piacciono",
+          "accepted_it": [
+            "piacciono"
+          ]
+        },
+        {
+          "prompt_it": "Non mi ___ (piacere) il formaggio.",
+          "answer_it": "piace",
+          "accepted_it": [
+            "piace"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-6-02",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Qual è la forma corretta?",
+        "en": "Which form is correct?",
+        "ru": "Какая форма правильная?",
+        "es": "¿Cuál es la forma correcta?"
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Il caffè? No, ___.",
+          "options": [
+            "non mi piace",
+            "mi non piace",
+            "io non piace"
+          ],
+          "answer_it": "non mi piace"
+        },
+        {
+          "prompt_it": "I funghi? No, ___.",
+          "options": [
+            "non mi piacciono",
+            "non mi piace",
+            "mi non piacciono"
+          ],
+          "answer_it": "non mi piacciono"
+        },
+        {
+          "prompt_it": "Gli gnocchi? Sì, ___ molto!",
+          "options": [
+            "mi piacciono",
+            "mi piace",
+            "io piaccio"
+          ],
+          "answer_it": "mi piacciono"
+        },
+        {
+          "prompt_it": "Il tiramisù? Sì, ___ tanto!",
+          "options": [
+            "mi piace",
+            "mi piacciono",
+            "piaccio"
+          ],
+          "answer_it": "mi piace"
+        },
+        {
+          "prompt_it": "Marco, ___ le verdure?",
+          "options": [
+            "ti piacciono",
+            "ti piace",
+            "tu piaci"
+          ],
+          "answer_it": "ti piacciono"
+        },
+        {
+          "prompt_it": "Sara, tu ___ molto!",
+          "options": [
+            "mi piaci",
+            "mi piace",
+            "mi piacciono"
+          ],
+          "answer_it": "mi piaci"
+        },
+        {
+          "prompt_it": "Mi piace Laura, ma io non ___ a lei.",
+          "options": [
+            "piaccio",
+            "piace",
+            "piaci"
+          ],
+          "answer_it": "piaccio"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-6-03",
+      "type": "match",
+      "instruction": {
+        "it": "Abbinate il contenitore alla bevanda.",
+        "en": "Match the container to the drink.",
+        "ru": "Соотнесите ёмкость и напиток.",
+        "es": "Relacionad el recipiente con la bebida."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "left": "una tazzina di",
+          "right": "caffè"
+        },
+        {
+          "left": "una tazza di",
+          "right": "tè"
+        },
+        {
+          "left": "una coppa di",
+          "right": "champagne"
+        },
+        {
+          "left": "una lattina di",
+          "right": "Coca-Cola"
+        },
+        {
+          "left": "una bottiglia di",
+          "right": "vino"
+        },
+        {
+          "left": "un bicchiere di",
+          "right": "spremuta d'arancia"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-6-04",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con questo, questa, questi o queste.",
+        "en": "Complete with questo, questa, questi or queste.",
+        "ru": "Дополните словами questo, questa, questi или queste.",
+        "es": "Completad con questo, questa, questi o queste."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "___ caffè è per me.",
+          "answer_it": "Questo",
+          "accepted_it": [
+            "Questo",
+            "questo"
+          ]
+        },
+        {
+          "prompt_it": "___ pizzetta è per Marta.",
+          "answer_it": "Questa",
+          "accepted_it": [
+            "Questa",
+            "questa"
+          ]
+        },
+        {
+          "prompt_it": "___ cornetto è per Luca.",
+          "answer_it": "Questo",
+          "accepted_it": [
+            "Questo",
+            "questo"
+          ]
+        },
+        {
+          "prompt_it": "___ ciambella è per te.",
+          "answer_it": "Questa",
+          "accepted_it": [
+            "Questa",
+            "questa"
+          ]
+        },
+        {
+          "prompt_it": "___ tramezzini sono per noi.",
+          "answer_it": "Questi",
+          "accepted_it": [
+            "Questi",
+            "questi"
+          ]
+        },
+        {
+          "prompt_it": "___ bibite sono per i bambini.",
+          "answer_it": "Queste",
+          "accepted_it": [
+            "Queste",
+            "queste"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-6-05",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Tu o Lei? Scegliete la forma giusta.",
+        "en": "Tu or Lei? Choose the right form.",
+        "ru": "Tu или Lei? Выберите правильную форму.",
+        "es": "¿Tu o Lei? Elegid la forma correcta."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "Marco, ___ un caffè?",
+          "options": [
+            "vuoi",
+            "vuole",
+            "volete"
+          ],
+          "answer_it": "vuoi"
+        },
+        {
+          "prompt_it": "Signora, ___ un tè?",
+          "options": [
+            "prende",
+            "prendi",
+            "prendete"
+          ],
+          "answer_it": "prende"
+        },
+        {
+          "prompt_it": "Dottore, che cosa ___?",
+          "options": [
+            "vuole",
+            "vuoi",
+            "voglio"
+          ],
+          "answer_it": "vuole"
+        },
+        {
+          "prompt_it": "Ragazzi, che cosa ___?",
+          "options": [
+            "prendete",
+            "prendi",
+            "prende"
+          ],
+          "answer_it": "prendete"
+        },
+        {
+          "prompt_it": "Anna, che cosa ___?",
+          "options": [
+            "prendi",
+            "prende",
+            "prendono"
+          ],
+          "answer_it": "prendi"
+        },
+        {
+          "prompt_it": "Signor Bianchi, ___ un aperitivo?",
+          "options": [
+            "vorrebbe",
+            "vorresti",
+            "vorrei"
+          ],
+          "answer_it": "vorrebbe"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-6-06",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traducete in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведите на итальянский.",
+        "es": "Traducid al italiano."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt": {
+            "en": "Do you like tiramisu? (to a friend)",
+            "ru": "Тебе нравится тирамису? (другу)",
+            "es": "¿Te gusta el tiramisú? (a un amigo)"
+          },
+          "answer_it": "Ti piace il tiramisù?",
+          "accepted_it": [
+            "Ti piace il tiramisù?",
+            "Il tiramisù ti piace?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I don't like mushrooms.",
+            "ru": "Я не люблю грибы.",
+            "es": "No me gustan las setas."
+          },
+          "answer_it": "Non mi piacciono i funghi.",
+          "accepted_it": [
+            "Non mi piacciono i funghi.",
+            "I funghi non mi piacciono."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "The bill, please!",
+            "ru": "Счёт, пожалуйста!",
+            "es": "¡La cuenta, por favor!"
+          },
+          "answer_it": "Il conto, per favore!",
+          "accepted_it": [
+            "Il conto, per favore!",
+            "Il conto, per favore.",
+            "Il conto, per piacere!"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "A small beer, please.",
+            "ru": "Маленькое пиво, пожалуйста.",
+            "es": "Una cerveza pequeña, por favor."
+          },
+          "answer_it": "Una birra piccola, per favore.",
+          "accepted_it": [
+            "Una birra piccola, per favore.",
+            "Vorrei una birra piccola, per favore.",
+            "Per me una birra piccola, per favore."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "A cup of tea and a glass of wine.",
+            "ru": "Чашку чая и бокал вина.",
+            "es": "Una taza de té y una copa de vino."
+          },
+          "answer_it": "Una tazza di tè e un bicchiere di vino.",
+          "accepted_it": [
+            "Una tazza di tè e un bicchiere di vino.",
+            "Una tazza di tè e un bicchiere di vino, per favore."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "This bar is terribly expensive!",
+            "ru": "Этот бар жутко дорогой!",
+            "es": "¡Este bar es carísimo!"
+          },
+          "answer_it": "Questo bar è caro da morire!",
+          "accepted_it": [
+            "Questo bar è caro da morire!",
+            "Questo bar è carissimo!"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Shall we have something? It's on me.",
+            "ru": "Возьмём что-нибудь? Я угощаю.",
+            "es": "¿Tomamos algo? Invito yo."
+          },
+          "answer_it": "Prendiamo qualcosa? Offro io.",
+          "accepted_it": [
+            "Prendiamo qualcosa? Offro io.",
+            "Prendiamo qualcosa? Offro io!"
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L4-6-01",
+      "title": {
+        "it": "Al bar con gli amici",
+        "en": "At the bar with friends",
+        "ru": "В баре с друзьями",
+        "es": "En el bar con los amigos"
+      },
+      "register": "formal",
+      "setting": {
+        "en": "A bar in Turin on a Saturday afternoon. You are with two friends: one wants a hot drink, the other is very hungry. You order for everyone and pay.",
+        "ru": "Бар в Турине, субботний день. Вы с двумя друзьями: один хочет горячий напиток, другой очень голоден. Вы заказываете для всех и платите.",
+        "es": "Un bar de Turín un sábado por la tarde. Estás con dos amigos: uno quiere una bebida caliente y el otro tiene mucha hambre. Pides para todos y pagas."
+      },
+      "ai_role": {
+        "name": "Rosa",
+        "gender": "female",
+        "description": {
+          "en": "A quick, friendly waitress who uses Lei, checks the order, brings the tray and asks who each item is for.",
+          "ru": "Расторопная и приветливая официантка: обращается на «вы» (Lei), уточняет заказ, приносит поднос и спрашивает, кому что.",
+          "es": "Una camarera rápida y amable que trata de usted (Lei), comprueba el pedido, trae la bandeja y pregunta para quién es cada cosa."
+        }
+      },
+      "learner_role": {
+        "en": "A customer ordering drinks and snacks for three people and paying the bill.",
+        "ru": "Посетитель, который заказывает напитки и закуски на троих и оплачивает счёт.",
+        "es": "Un cliente que pide bebidas y tentempiés para tres personas y paga la cuenta."
+      },
+      "goals": [
+        {
+          "en": "Order three drinks with the right container (una tazza di, un bicchiere di...)",
+          "ru": "Заказать три напитка с правильной ёмкостью (una tazza di, un bicchiere di...)",
+          "es": "Pedir tres bebidas con el recipiente adecuado (una tazza di, un bicchiere di...)"
+        },
+        {
+          "en": "Order two snacks",
+          "ru": "Заказать две закуски",
+          "es": "Pedir dos tentempiés"
+        },
+        {
+          "en": "Say who each item is for with questo/questa è per...",
+          "ru": "Сказать, кому что, с помощью questo/questa è per...",
+          "es": "Decir para quién es cada cosa con questo/questa è per..."
+        },
+        {
+          "en": "Ask for the bill and leave the change",
+          "ru": "Попросить счёт и оставить сдачу",
+          "es": "Pedir la cuenta y dejar el cambio"
+        }
+      ],
+      "target_vocabulary": [
+        "tazza",
+        "tazzina",
+        "bicchiere",
+        "bottiglia",
+        "lattina",
+        "pizzetta",
+        "ciambella",
+        "tramezzino",
+        "il conto",
+        "il resto"
+      ],
+      "target_structures": [
+        "Per me... / Per il mio amico...",
+        "una tazza di... / un bicchiere di...",
+        "Questo/Questa... è per...",
+        "Il conto, per favore!",
+        "Il resto è per Lei."
+      ],
+      "opening_it": "Buongiorno! Siete in tre? Prego, che cosa prendete?",
+      "hints_it": [
+        "Una tazza di cioccolata calda, per favore.",
+        "Per lui una pizzetta e un tramezzino.",
+        "Questo cappuccino è per me.",
+        "Il conto, per favore!",
+        "Il resto è per Lei."
+      ]
+    },
+    {
+      "id": "S-A1L4-6-02",
+      "title": {
+        "it": "Ti piace?",
+        "en": "Do you like it?",
+        "ru": "Тебе нравится?",
+        "es": "¿Te gusta?"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "You and your friend Paolo are planning a dinner together and want to find out which Italian dishes and drinks you both like.",
+        "ru": "Вы с другом Паоло планируете совместный ужин и хотите выяснить, какие итальянские блюда и напитки нравятся вам обоим.",
+        "es": "Tú y tu amigo Paolo estáis organizando una cena juntos y queréis saber qué platos y bebidas italianos os gustan a los dos."
+      },
+      "ai_role": {
+        "name": "Paolo",
+        "gender": "male",
+        "description": {
+          "en": "A friend who loves pasta and tiramisu, hates mushrooms and asks lots of questions with Ti piace...? and Ti piacciono...?",
+          "ru": "Друг, который обожает пасту и тирамису, терпеть не может грибы и задаёт много вопросов: Ti piace...? Ti piacciono...?",
+          "es": "Un amigo al que le encantan la pasta y el tiramisú, odia las setas y hace muchas preguntas con Ti piace...? y Ti piacciono...?"
+        }
+      },
+      "learner_role": {
+        "en": "A friend who says what they like and don't like and asks Paolo about his tastes.",
+        "ru": "Друг, который рассказывает, что ему нравится и что нет, и расспрашивает Паоло о его вкусах.",
+        "es": "Un amigo que dice lo que le gusta y lo que no, y pregunta a Paolo por sus gustos."
+      },
+      "goals": [
+        {
+          "en": "Say two things you like, one singular (mi piace) and one plural (mi piacciono)",
+          "ru": "Назвать две вещи, которые вам нравятся: одну в единственном числе (mi piace), одну во множественном (mi piacciono)",
+          "es": "Decir dos cosas que te gustan, una en singular (mi piace) y otra en plural (mi piacciono)"
+        },
+        {
+          "en": "Say one thing you don't like, with non before mi",
+          "ru": "Назвать одну вещь, которая вам не нравится, поставив non перед mi",
+          "es": "Decir una cosa que no te gusta, con non delante de mi"
+        },
+        {
+          "en": "Ask Paolo about his tastes with Ti piace...? / Ti piacciono...?",
+          "ru": "Спросить Паоло о его вкусах: Ti piace...? / Ti piacciono...?",
+          "es": "Preguntar a Paolo por sus gustos con Ti piace...? / Ti piacciono...?"
+        },
+        {
+          "en": "Agree on a menu for the dinner",
+          "ru": "Договориться о меню ужина",
+          "es": "Poneros de acuerdo en el menú de la cena"
+        }
+      ],
+      "target_vocabulary": [
+        "piacere",
+        "lasagne",
+        "gnocchi",
+        "spaghetti",
+        "funghi",
+        "formaggio",
+        "verdure",
+        "tiramisù",
+        "bruschetta",
+        "vino"
+      ],
+      "target_structures": [
+        "Ti piace...? / Ti piacciono...?",
+        "Mi piace... / Mi piacciono...",
+        "Non mi piace... / Non mi piacciono...",
+        "Quanto mi piace...!",
+        "Non è male."
+      ],
+      "opening_it": "Allora, per la cena di sabato... Ti piacciono le lasagne?",
+      "hints_it": [
+        "Sì, mi piacciono molto!",
+        "Non mi piacciono i funghi.",
+        "E tu? Ti piace il tiramisù?",
+        "Quanto mi piace la bruschetta!",
+        "Non è male."
+      ]
+    }
+  ],
+  "verbs": [
+    "piacere",
+    "prendere",
+    "volere",
+    "offrire",
+    "pagare"
+  ]
+}

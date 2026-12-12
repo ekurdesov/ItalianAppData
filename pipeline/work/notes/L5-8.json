@@ -1,0 +1,1351 @@
+{
+  "deck": "L5-8",
+  "unit": 5,
+  "unit_title_it": "Un invito",
+  "session": 8,
+  "page_count": 44,
+  "objectives_it": [
+    "Ripasso: La giornata di Piero",
+    "Comprensione orale: Mi dispiace, ma non posso",
+    "Grammatica: verbi irregolari",
+    "Attività comunicativa: Usciamo?"
+  ],
+  "vocabulary": [
+    {
+      "it": "essere di buon umore",
+      "pos": "expression",
+      "gloss_en": "to be in a good mood",
+      "topic": "feelings",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "essere di cattivo umore",
+      "pos": "expression",
+      "gloss_en": "to be in a bad mood",
+      "topic": "feelings",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "umore",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli umori",
+      "gloss_en": "mood",
+      "topic": "feelings",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "dolce",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i dolci",
+      "gloss_en": "dessert, sweet",
+      "topic": "food",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "qualcosa di dolce",
+      "pos": "expression",
+      "gloss_en": "something sweet",
+      "topic": "food",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "preferito",
+      "pos": "adjective",
+      "gloss_en": "favourite",
+      "topic": "preferences",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "marito",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i mariti",
+      "gloss_en": "husband",
+      "topic": "family",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "in questo momento",
+      "pos": "expression",
+      "gloss_en": "at the moment (= ora, adesso)",
+      "topic": "time",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "ora",
+      "pos": "adverb",
+      "gloss_en": "now",
+      "topic": "time",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "adesso",
+      "pos": "adverb",
+      "gloss_en": "now",
+      "topic": "time",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "giornata",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le giornate",
+      "gloss_en": "day (its course)",
+      "topic": "daily routine",
+      "pages": [
+        5,
+        8,
+        9
+      ]
+    },
+    {
+      "it": "fare colazione",
+      "pos": "expression",
+      "gloss_en": "to have breakfast",
+      "topic": "daily routine",
+      "pages": [
+        8,
+        10,
+        11
+      ]
+    },
+    {
+      "it": "ascoltare la musica",
+      "pos": "expression",
+      "gloss_en": "to listen to music",
+      "topic": "daily routine",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "it": "uscire di casa",
+      "pos": "expression",
+      "gloss_en": "to leave the house",
+      "topic": "daily routine",
+      "pages": [
+        8,
+        29,
+        34
+      ]
+    },
+    {
+      "it": "prendere la metro",
+      "pos": "expression",
+      "gloss_en": "to take the underground",
+      "topic": "transport",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "it": "arrivare in ufficio",
+      "pos": "expression",
+      "gloss_en": "to arrive at the office",
+      "topic": "daily routine",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "it": "cominciare a lavorare",
+      "pos": "expression",
+      "gloss_en": "to start work",
+      "topic": "daily routine",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "it": "fare una pausa",
+      "pos": "expression",
+      "gloss_en": "to take a break",
+      "topic": "daily routine",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "it": "mensa",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le mense",
+      "gloss_en": "canteen",
+      "topic": "work",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "it": "collega",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i colleghi",
+      "gloss_en": "colleague (la collega, le colleghe for women)",
+      "topic": "work",
+      "pages": [
+        8,
+        29,
+        35
+      ]
+    },
+    {
+      "it": "prendere un caffè",
+      "pos": "expression",
+      "gloss_en": "to have a coffee",
+      "topic": "daily routine",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "it": "ricominciare a lavorare",
+      "pos": "expression",
+      "gloss_en": "to go back to work",
+      "topic": "daily routine",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "it": "finire di lavorare",
+      "pos": "expression",
+      "gloss_en": "to finish work",
+      "topic": "daily routine",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "arrivare a casa",
+      "pos": "expression",
+      "gloss_en": "to get home",
+      "topic": "daily routine",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "tuta",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le tute",
+      "gloss_en": "tracksuit",
+      "topic": "clothes",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "scarpe da ginnastica",
+      "article": "le",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le scarpe da ginnastica",
+      "gloss_en": "trainers, sneakers",
+      "topic": "clothes",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "fare jogging",
+      "pos": "expression",
+      "gloss_en": "to go jogging",
+      "topic": "free time",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "cenare",
+      "pos": "verb",
+      "gloss_en": "to have dinner",
+      "topic": "daily routine",
+      "pages": [
+        9,
+        29,
+        37
+      ]
+    },
+    {
+      "it": "guardare la TV",
+      "pos": "expression",
+      "gloss_en": "to watch TV",
+      "topic": "daily routine",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "andare a letto",
+      "pos": "expression",
+      "gloss_en": "to go to bed",
+      "topic": "daily routine",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "andare a dormire",
+      "pos": "expression",
+      "gloss_en": "to go to sleep",
+      "topic": "daily routine",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "pranzo",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i pranzi",
+      "gloss_en": "lunch",
+      "topic": "meals",
+      "pages": [
+        11
+      ]
+    },
+    {
+      "it": "dopo",
+      "pos": "adverb",
+      "gloss_en": "afterwards",
+      "topic": "sequencing",
+      "pages": [
+        11
+      ]
+    },
+    {
+      "it": "poi",
+      "pos": "adverb",
+      "gloss_en": "then",
+      "topic": "sequencing",
+      "pages": [
+        9,
+        11
+      ]
+    },
+    {
+      "it": "orario di lavoro",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli orari di lavoro",
+      "gloss_en": "working hours",
+      "topic": "work",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "it": "prossimo",
+      "pos": "adjective",
+      "gloss_en": "next",
+      "topic": "time",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "piano",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i piani",
+      "gloss_en": "plan",
+      "topic": "plans",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "proporre",
+      "pos": "verb",
+      "gloss_en": "to suggest, to propose",
+      "topic": "plans",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "tornare a casa tardi",
+      "pos": "expression",
+      "gloss_en": "to get home late",
+      "topic": "daily routine",
+      "pages": [
+        17,
+        18
+      ]
+    },
+    {
+      "it": "andare a prendere",
+      "pos": "expression",
+      "gloss_en": "to pick (someone) up",
+      "topic": "everyday life",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "mostra",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le mostre",
+      "gloss_en": "exhibition",
+      "topic": "free time",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "fare un giro in bici",
+      "pos": "expression",
+      "gloss_en": "to go for a bike ride",
+      "topic": "free time",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "per fortuna",
+      "pos": "expression",
+      "gloss_en": "luckily",
+      "topic": "connectors",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "purtroppo",
+      "pos": "adverb",
+      "gloss_en": "unfortunately",
+      "topic": "connectors",
+      "pages": [
+        18,
+        22
+      ]
+    },
+    {
+      "it": "potere",
+      "pos": "verb",
+      "gloss_en": "can, to be able to",
+      "topic": "modal verbs",
+      "pages": [
+        20,
+        21,
+        25,
+        27
+      ]
+    },
+    {
+      "it": "dovere",
+      "pos": "verb",
+      "gloss_en": "must, to have to",
+      "topic": "modal verbs",
+      "pages": [
+        20,
+        21,
+        25
+      ]
+    },
+    {
+      "it": "volere",
+      "pos": "verb",
+      "gloss_en": "to want",
+      "topic": "modal verbs",
+      "pages": [
+        20,
+        21,
+        27
+      ]
+    },
+    {
+      "it": "esame",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli esami",
+      "gloss_en": "exam",
+      "topic": "school",
+      "pages": [
+        21,
+        25
+      ]
+    },
+    {
+      "it": "trasloco",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i traslochi",
+      "gloss_en": "house move",
+      "topic": "home",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "pulire",
+      "pos": "verb",
+      "gloss_en": "to clean",
+      "topic": "home",
+      "pages": [
+        21,
+        25
+      ]
+    },
+    {
+      "it": "appartamento",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli appartamenti",
+      "gloss_en": "flat, apartment",
+      "topic": "home",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "consegnare",
+      "pos": "verb",
+      "gloss_en": "to hand in, to deliver",
+      "topic": "school",
+      "pages": [
+        21,
+        25
+      ]
+    },
+    {
+      "it": "tesina",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le tesine",
+      "gloss_en": "short paper, essay",
+      "topic": "school",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "sentirsi bene",
+      "pos": "verb",
+      "gloss_en": "to feel well",
+      "topic": "health",
+      "pages": [
+        21,
+        25
+      ]
+    },
+    {
+      "it": "disordine",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i disordini",
+      "gloss_en": "mess",
+      "topic": "home",
+      "pages": [
+        25
+      ]
+    },
+    {
+      "it": "camera",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le camere",
+      "gloss_en": "bedroom",
+      "topic": "home",
+      "pages": [
+        25
+      ]
+    },
+    {
+      "it": "altrimenti",
+      "pos": "adverb",
+      "gloss_en": "otherwise",
+      "topic": "connectors",
+      "pages": [
+        25
+      ]
+    },
+    {
+      "it": "venire a trovare",
+      "pos": "expression",
+      "gloss_en": "to come and visit",
+      "topic": "everyday life",
+      "pages": [
+        25
+      ]
+    },
+    {
+      "it": "fare silenzio",
+      "pos": "expression",
+      "gloss_en": "to be quiet",
+      "topic": "everyday life",
+      "pages": [
+        25
+      ]
+    },
+    {
+      "it": "mal di testa",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i mal di testa",
+      "gloss_en": "headache",
+      "topic": "health",
+      "pages": [
+        25
+      ]
+    },
+    {
+      "it": "documento",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i documenti",
+      "gloss_en": "document",
+      "topic": "school",
+      "pages": [
+        25
+      ]
+    },
+    {
+      "it": "dare l'esame",
+      "pos": "expression",
+      "gloss_en": "to sit an exam",
+      "topic": "school",
+      "pages": [
+        25
+      ]
+    },
+    {
+      "it": "chiuso",
+      "pos": "adjective",
+      "gloss_en": "closed",
+      "topic": "places",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "nipote",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i nipoti",
+      "gloss_en": "grandchild; nephew/niece",
+      "topic": "family",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "nonni",
+      "article": "i",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i nonni",
+      "gloss_en": "grandparents",
+      "topic": "family",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "nuotare",
+      "pos": "verb",
+      "gloss_en": "to swim",
+      "topic": "free time",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "costoso",
+      "pos": "adjective",
+      "gloss_en": "expensive",
+      "topic": "shopping",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "freddo",
+      "pos": "adjective",
+      "gloss_en": "cold",
+      "topic": "weather",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "lontano",
+      "pos": "adverb",
+      "gloss_en": "far away",
+      "topic": "places",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "vicini",
+      "article": "i",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i vicini",
+      "gloss_en": "neighbours",
+      "topic": "people",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "coinquilino",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i coinquilini",
+      "gloss_en": "flatmate",
+      "topic": "people",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "autobus",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli autobus",
+      "gloss_en": "bus",
+      "topic": "transport",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "computer",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i computer",
+      "gloss_en": "computer",
+      "topic": "objects",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "di notte",
+      "pos": "expression",
+      "gloss_en": "at night",
+      "topic": "time",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "accompagnare i bambini a scuola",
+      "pos": "expression",
+      "gloss_en": "to take the children to school",
+      "topic": "daily routine",
+      "pages": [
+        29,
+        34
+      ]
+    },
+    {
+      "it": "lavorare in banca",
+      "pos": "expression",
+      "gloss_en": "to work in a bank",
+      "topic": "work",
+      "pages": [
+        29,
+        34
+      ]
+    },
+    {
+      "it": "pranzare",
+      "pos": "verb",
+      "gloss_en": "to have lunch",
+      "topic": "daily routine",
+      "pages": [
+        29,
+        35
+      ]
+    },
+    {
+      "it": "uscire dalla banca",
+      "pos": "expression",
+      "gloss_en": "to leave the bank",
+      "topic": "daily routine",
+      "pages": [
+        29,
+        35
+      ]
+    },
+    {
+      "it": "tornare a casa",
+      "pos": "expression",
+      "gloss_en": "to go back home",
+      "topic": "daily routine",
+      "pages": [
+        29,
+        35
+      ]
+    },
+    {
+      "it": "correre",
+      "pos": "verb",
+      "gloss_en": "to run",
+      "topic": "free time",
+      "pages": [
+        29,
+        36
+      ]
+    },
+    {
+      "it": "andare in palestra",
+      "pos": "expression",
+      "gloss_en": "to go to the gym",
+      "topic": "free time",
+      "pages": [
+        29,
+        36
+      ]
+    },
+    {
+      "it": "preparare la cena",
+      "pos": "expression",
+      "gloss_en": "to make dinner",
+      "topic": "daily routine",
+      "pages": [
+        29,
+        36
+      ]
+    },
+    {
+      "it": "cenare insieme",
+      "pos": "expression",
+      "gloss_en": "to have dinner together",
+      "topic": "daily routine",
+      "pages": [
+        29,
+        37
+      ]
+    },
+    {
+      "it": "sparecchiare",
+      "pos": "verb",
+      "gloss_en": "to clear the table",
+      "topic": "home",
+      "pages": [
+        29,
+        37
+      ]
+    },
+    {
+      "it": "lavare i piatti",
+      "pos": "expression",
+      "gloss_en": "to wash the dishes",
+      "topic": "home",
+      "pages": [
+        29,
+        37
+      ]
+    },
+    {
+      "it": "mettere a letto i bambini",
+      "pos": "expression",
+      "gloss_en": "to put the children to bed",
+      "topic": "daily routine",
+      "pages": [
+        29,
+        38
+      ]
+    },
+    {
+      "it": "leggere una favola",
+      "pos": "expression",
+      "gloss_en": "to read a fairy tale",
+      "topic": "daily routine",
+      "pages": [
+        29,
+        38
+      ]
+    },
+    {
+      "it": "guardare un film",
+      "pos": "expression",
+      "gloss_en": "to watch a film",
+      "topic": "free time",
+      "pages": [
+        18,
+        29,
+        38
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "it": "Quando sono di cattivo umore mangio qualcosa di dolce, e tu?",
+      "function_en": "talking about habits and moods",
+      "register": "informal",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "Il mio dolce preferito è... e il tuo?",
+      "function_en": "stating and asking about a favourite",
+      "register": "informal",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "A che ora fai colazione?",
+      "function_en": "asking at what time someone does something",
+      "register": "informal",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "Che cosa fai alle sette?",
+      "function_en": "asking what someone does at a given time",
+      "register": "informal",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "A che ora finisci?",
+      "function_en": "asking when someone finishes",
+      "register": "informal",
+      "pages": [
+        11
+      ]
+    },
+    {
+      "it": "Mi dispiace, ma non posso.",
+      "function_en": "declining an invitation",
+      "register": "neutral",
+      "pages": [
+        5,
+        16,
+        18
+      ]
+    },
+    {
+      "it": "Mi dispiace, non posso, perché devo...",
+      "function_en": "declining and giving the reason",
+      "register": "neutral",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "Purtroppo non posso, perché devo...",
+      "function_en": "declining and giving the reason",
+      "register": "neutral",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "Vuoi venire...?",
+      "function_en": "inviting",
+      "register": "informal",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "Perché non andiamo...?",
+      "function_en": "suggesting",
+      "register": "informal",
+      "pages": [
+        18,
+        22
+      ]
+    },
+    {
+      "it": "Che ne dici di andare...?",
+      "function_en": "suggesting",
+      "register": "informal",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "Ti va di andare...?",
+      "function_en": "inviting",
+      "register": "informal",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "it": "Usciamo?",
+      "function_en": "proposing to go out",
+      "register": "informal",
+      "pages": [
+        5,
+        23
+      ]
+    },
+    {
+      "it": "Ottima idea!",
+      "function_en": "accepting enthusiastically",
+      "register": "neutral",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "Certo!",
+      "function_en": "agreeing",
+      "register": "neutral",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "Che piani hai per la settimana?",
+      "function_en": "asking about plans",
+      "register": "informal",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "Non mi sento bene.",
+      "function_en": "saying you feel unwell",
+      "register": "neutral",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "Ho mal di testa.",
+      "function_en": "saying you have a headache",
+      "register": "neutral",
+      "pages": [
+        25
+      ]
+    },
+    {
+      "it": "Voglio, ma non posso perché...",
+      "function_en": "saying you want to do something but can't, with a reason",
+      "register": "neutral",
+      "pages": [
+        27
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "topic_it": "verbi modali: potere, dovere, volere",
+      "explanation_en": "Potere (can), dovere (must) and volere (want) are irregular in the present and are normally followed by an infinitive. They express ability/permission, obligation and wishes.",
+      "forms_or_table": "potere: posso, puoi, può, possiamo, potete, possono | dovere: devo, devi, deve, dobbiamo, dovete, devono | volere: voglio, vuoi, vuole, vogliamo, volete, vogliono",
+      "examples_it": [
+        "Fiona vuole guardare la TV, ma non può perché deve lavorare.",
+        "Martina deve studiare per l'esame.",
+        "Marta, vuoi venire a cena da me?"
+      ],
+      "pages": [
+        20,
+        21
+      ]
+    },
+    {
+      "topic_it": "dovere o potere?",
+      "explanation_en": "Learners choose between obligation (dovere) and possibility/permission (potere) according to context.",
+      "examples_it": [
+        "Domani ho un esame, oggi devo studiare.",
+        "Bambini, potete fare silenzio per favore?"
+      ],
+      "pages": [
+        25,
+        26
+      ]
+    },
+    {
+      "topic_it": "volere ma non potere perché...",
+      "explanation_en": "Building sentences of the type 'X vuole + infinitive ma non può perché + reason', practising volere and potere conjugation for all persons.",
+      "examples_it": [
+        "Roberto vuole andare al cinema ma non può perché è chiuso.",
+        "Tu vuoi nuotare al mare ma non puoi perché l'acqua è troppo fredda."
+      ],
+      "pages": [
+        27,
+        28
+      ]
+    },
+    {
+      "topic_it": "raccontare la giornata: l'ora e i connettivi",
+      "explanation_en": "Describing a daily routine in the third person with times (alle 7, all'una e mezza) and sequencing words dopo / poi.",
+      "examples_it": [
+        "Alle 7 Piero fa colazione e ascolta la musica.",
+        "All'una e mezza fa una pausa.",
+        "Fa colazione alle 7."
+      ],
+      "pages": [
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "topic_it": "giorni della settimana con articolo (ripasso)",
+      "explanation_en": "Review: the definite article with a day (il lunedì, la domenica) means every such day; without it, a specific day.",
+      "examples_it": [
+        "Il lunedì e il venerdì vado in palestra.",
+        "Mercoledì vado dal dentista.",
+        "La domenica riposo."
+      ],
+      "pages": [
+        13,
+        14
+      ]
+    },
+    {
+      "topic_it": "possessivo con nomi di famiglia",
+      "explanation_en": "With a singular family noun after a possessive adjective, Italian drops the article: 'mio marito', not 'il mio marito'. (Shown as a teacher's correction.)",
+      "examples_it": [
+        "mio marito"
+      ],
+      "pages": [
+        3
+      ]
+    }
+  ],
+  "verbs_drilled": [
+    {
+      "infinitive": "potere",
+      "tense": "presente",
+      "evidence": "I VERBI MODALI table p.20; '(potere) ____' p.21; Dovere o potere? p.25-26; Voglio ma non posso p.27-28"
+    },
+    {
+      "infinitive": "dovere",
+      "tense": "presente",
+      "evidence": "I VERBI MODALI table p.20; '(dovere) ____' p.21; Dovere o potere? p.25-26"
+    },
+    {
+      "infinitive": "volere",
+      "tense": "presente",
+      "evidence": "I VERBI MODALI table p.20; '(volere) ____' p.21; Voglio ma non posso p.27-28"
+    }
+  ],
+  "classroom_instructions_it": [
+    "Racconta della giornata di Piero.",
+    "Completa.",
+    "Ascolta e completa.",
+    "Riascolta e rispondi.",
+    "Costruisci le frasi.",
+    "Abbina."
+  ],
+  "exercise_patterns": [
+    {
+      "type": "open_speaking",
+      "instruction_it": "Racconta della giornata di Piero.",
+      "skill": "narrating a daily routine from clock pictures and verb prompts",
+      "pages": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "type": "q_and_a",
+      "instruction_it": "La mattina / A pranzo / Il pomeriggio / La sera",
+      "skill": "talking about your own daily routine",
+      "pages": [
+        11
+      ]
+    },
+    {
+      "type": "reorder",
+      "instruction_it": "Completa.",
+      "skill": "ordering days of the week (L'orario di lavoro)",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "type": "q_and_a",
+      "instruction_it": "Ascolta e completa. / Riascolta e rispondi.",
+      "skill": "listening for days and plans",
+      "pages": [
+        16,
+        17
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Completa.",
+      "skill": "conjugating potere, dovere, volere",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Completa.",
+      "skill": "choosing dovere or potere",
+      "pages": [
+        25,
+        26
+      ]
+    },
+    {
+      "type": "match",
+      "instruction_it": "Costruisci le frasi.",
+      "skill": "combining subject, wish and reason into 'vuole... ma non può perché...' sentences",
+      "pages": [
+        27,
+        28
+      ]
+    },
+    {
+      "type": "match",
+      "instruction_it": "Abbina.",
+      "skill": "labelling pictures of a family's day with routine expressions",
+      "pages": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ]
+    }
+  ],
+  "communicative_activities": [
+    {
+      "title_it": "Quando sono di cattivo umore...",
+      "task_en": "Warm-up chat about moods and favourite sweets.",
+      "roles_en": [],
+      "target_language_it": [
+        "Quando sono di cattivo umore mangio...",
+        "Il mio dolce preferito è..."
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "title_it": "La tua giornata",
+      "task_en": "Learners describe their own day: where they have breakfast, lunch, what they do in the afternoon and evening, with whom and when, using dopo/poi.",
+      "roles_en": [],
+      "target_language_it": [
+        "La mattina faccio colazione a casa.",
+        "Poi vado in ufficio.",
+        "Dopo..."
+      ],
+      "pages": [
+        11
+      ]
+    },
+    {
+      "title_it": "Usciamo?",
+      "task_en": "Online card game: learners invite a partner to an event on a given day; the partner accepts or declines with an excuse using devo / non posso.",
+      "roles_en": [
+        "person inviting",
+        "person invited"
+      ],
+      "target_language_it": [
+        "Vuoi venire...?",
+        "Ti va di andare...?",
+        "Mi dispiace, non posso, perché devo..."
+      ],
+      "pages": [
+        22,
+        23
+      ]
+    }
+  ],
+  "listening_reading": [
+    {
+      "title_it": "Mi dispiace, ma non posso",
+      "kind": "audio",
+      "summary_en": "A couple organise their week: one has a dentist appointment, one gets home late on Thursday, and they finally agree on a Sunday afternoon plan after weighing a bike ride, a film at home and the cinema.",
+      "characters": [
+        {
+          "name": "Cristina",
+          "gender": "female"
+        },
+        {
+          "name": "Andrea",
+          "gender": "male"
+        },
+        {
+          "name": "Rebecca",
+          "gender": "unknown"
+        }
+      ],
+      "pages": [
+        16,
+        17,
+        18
+      ]
+    }
+  ],
+  "pronunciation": [],
+  "culture_en": [],
+  "corrections_it": [
+    "essere di buon umore / di cattivo umore",
+    "tutti i dolci",
+    "mio marito",
+    "in questo momento = ora = adesso",
+    "Mi dispiace / Purtroppo non posso, perché devo...",
+    "Vuoi venire...? / Perché non andiamo...? / Che ne dici di andare...? / Ti va di andare...?"
+  ],
+  "uncertain": [
+    "p.15 'L'orario di lavoro' shows figures from crawling to jumping over the days (venerdì, lunedì... sabato); the exact task (probably ordering the days or energy level through the week) is unclear.",
+    "p.18 shows the audio transcript; summarised only. Rebecca is the couple's school-age child; the slides do not show her gender, so it is marked unknown.",
+    "p.29-38 are homework labelled 'presentazione p.25-38'; the routine vocabulary from the picture labels was included.",
+    "p.40: July 2026 calendar with '160 USD' looks like a course promotion; ignored."
+  ]
+}

@@ -1,0 +1,3800 @@
+{
+  "lesson_info": {
+    "id": "A1-L6-1",
+    "title": "Il colloquio",
+    "level": "A1",
+    "unit": 6,
+    "session": 1,
+    "unit_title": {
+      "it": "Il colloquio",
+      "en": "The job interview",
+      "ru": "Собеседование",
+      "es": "La entrevista de trabajo"
+    },
+    "objectives": {
+      "it": [
+        "Lessico: le professioni",
+        "Comprensione orale: Non fa per me!",
+        "Grammatica: maschile o femminile",
+        "Attività comunicativa: Chi è?"
+      ],
+      "en": [
+        "Vocabulary: jobs and professions",
+        "Listening: «Non fa per me!»",
+        "Grammar: masculine or feminine",
+        "Speaking activity: «Chi è?»"
+      ],
+      "ru": [
+        "Лексика: профессии",
+        "Аудирование: «Non fa per me!»",
+        "Грамматика: мужской или женский род",
+        "Коммуникативное задание: «Chi è?»"
+      ],
+      "es": [
+        "Vocabulario: las profesiones",
+        "Comprensión auditiva: «Non fa per me!»",
+        "Gramática: masculino o femenino",
+        "Actividad comunicativa: «Chi è?»"
+      ]
+    },
+    "order": 43,
+    "source": {
+      "deck": "L6-1",
+      "note": null
+    }
+  },
+  "language_rules": [
+    {
+      "id": "A1-L6-1-R01",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "The feminine of job names",
+        "ru": "Женский род названий профессий",
+        "es": "El femenino de las profesiones"
+      },
+      "description": {
+        "en": "Job names form the feminine in a few patterns. -o becomes -a (il commesso, la commessa); -iere becomes -iera (il cameriere, la cameriera); -tore usually becomes -trice (il traduttore, la traduttrice). Words in -ista and -ante/-ente stay the same and only the article changes (il/la giornalista, il/la cantante). Some add -essa: lo studente, la studentessa.",
+        "ru": "Женский род названий профессий образуется по нескольким моделям. -o меняется на -a (il commesso, la commessa); -iere — на -iera (il cameriere, la cameriera); -tore обычно — на -trice (il traduttore, la traduttrice). Слова на -ista и -ante/-ente не меняются, меняется только артикль (il/la giornalista, il/la cantante). Некоторые получают суффикс -essa: lo studente, la studentessa.",
+        "es": "Las profesiones forman el femenino según unos pocos modelos. -o pasa a -a (il commesso, la commessa); -iere pasa a -iera (il cameriere, la cameriera); -tore suele pasar a -trice (il traduttore, la traduttrice). Las palabras en -ista y en -ante/-ente no cambian, solo cambia el artículo (il/la giornalista, il/la cantante). Algunas añaden -essa: lo studente, la studentessa."
+      },
+      "table": {
+        "headers": [
+          "maschile",
+          "femminile",
+          "esempio"
+        ],
+        "rows": [
+          [
+            "-o",
+            "-a",
+            "il cuoco — la cuoca"
+          ],
+          [
+            "-iere",
+            "-iera",
+            "l'infermiere — l'infermiera"
+          ],
+          [
+            "-tore",
+            "-trice",
+            "l'attore — l'attrice"
+          ],
+          [
+            "-ista",
+            "-ista",
+            "il farmacista — la farmacista"
+          ],
+          [
+            "-ante / -ente",
+            "-ante / -ente",
+            "l'insegnante — l'insegnante"
+          ],
+          [
+            "-e",
+            "-essa",
+            "il professore — la professoressa"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "il commesso — la commessa",
+          "en": "shop assistant (m/f)",
+          "ru": "продавец — продавщица",
+          "es": "el dependiente — la dependienta"
+        },
+        {
+          "it": "il cameriere — la cameriera",
+          "en": "waiter — waitress",
+          "ru": "официант — официантка",
+          "es": "el camarero — la camarera"
+        },
+        {
+          "it": "il traduttore — la traduttrice",
+          "en": "translator (m/f)",
+          "ru": "переводчик — переводчица",
+          "es": "el traductor — la traductora"
+        },
+        {
+          "it": "il giornalista — la giornalista",
+          "en": "journalist (m/f)",
+          "ru": "журналист — журналистка",
+          "es": "el periodista — la periodista"
+        },
+        {
+          "it": "il cantante — la cantante",
+          "en": "singer (m/f)",
+          "ru": "певец — певица",
+          "es": "el cantante — la cantante"
+        },
+        {
+          "it": "lo studente — la studentessa",
+          "en": "student (m/f)",
+          "ru": "студент — студентка",
+          "es": "el estudiante — la estudiante"
+        }
+      ]
+    },
+    {
+      "id": "A1-L6-1-R02",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Jobs that often stay masculine",
+        "ru": "Профессии, которые часто остаются в мужском роде",
+        "es": "Profesiones que a menudo se quedan en masculino"
+      },
+      "description": {
+        "en": "For some traditionally male professions Italians often use the masculine form for women too: l'ingegnere, il medico, l'avvocato, l'architetto (forms like l'avvocata or l'architetta also exist and are spreading). The opposite also happens: la guida is feminine even for a man.",
+        "ru": "Для некоторых профессий, которые традиционно считались мужскими, итальянцы часто используют мужской род и для женщин: l'ingegnere, il medico, l'avvocato, l'architetto (формы l'avvocata, l'architetta тоже существуют и распространяются). Бывает и наоборот: la guida — женского рода, даже если гид мужчина.",
+        "es": "Para algunas profesiones tradicionalmente masculinas, los italianos usan a menudo la forma masculina también para las mujeres: l'ingegnere, il medico, l'avvocato, l'architetto (formas como l'avvocata o l'architetta también existen y se extienden). También ocurre lo contrario: la guida es femenino aunque sea un hombre."
+      },
+      "examples": [
+        {
+          "it": "Laura è ingegnere.",
+          "en": "Laura is an engineer.",
+          "ru": "Лаура — инженер.",
+          "es": "Laura es ingeniera."
+        },
+        {
+          "it": "La signora Bassi è un medico molto bravo.",
+          "en": "Mrs Bassi is a very good doctor.",
+          "ru": "Синьора Басси — очень хороший врач.",
+          "es": "La señora Bassi es una médica muy buena."
+        },
+        {
+          "it": "Mia sorella fa l'avvocato.",
+          "en": "My sister is a lawyer.",
+          "ru": "Моя сестра работает адвокатом.",
+          "es": "Mi hermana es abogada."
+        },
+        {
+          "it": "Marco è una guida turistica.",
+          "en": "Marco is a tour guide.",
+          "ru": "Марко — экскурсовод.",
+          "es": "Marco es guía turístico."
+        }
+      ]
+    },
+    {
+      "id": "A1-L6-1-R03",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Che lavoro fai? fare + article / essere without article",
+        "ru": "Che lavoro fai? fare + артикль / essere без артикля",
+        "es": "Che lavoro fai? fare + artículo / essere sin artículo"
+      },
+      "description": {
+        "en": "Ask Che lavoro fai? (informal) or Che lavoro fa? (formal). You can answer in two ways: fare + definite article + job (Faccio il giornalista, Faccio l'operaio) or essere + job without an article (Sono giornalista, Sono operaio).",
+        "ru": "О работе спрашивают Che lavoro fai? (неформально) или Che lavoro fa? (вежливо). Ответить можно двумя способами: fare + определённый артикль + профессия (Faccio il giornalista, Faccio l'operaio) или essere + профессия без артикля (Sono giornalista, Sono operaio).",
+        "es": "Se pregunta Che lavoro fai? (informal) o Che lavoro fa? (formal). Se puede responder de dos maneras: fare + artículo determinado + profesión (Faccio il giornalista, Faccio l'operaio) o essere + profesión sin artículo (Sono giornalista, Sono operaio)."
+      },
+      "table": {
+        "headers": [
+          "",
+          "fare + articolo",
+          "essere"
+        ],
+        "rows": [
+          [
+            "io",
+            "Faccio il giornalista.",
+            "Sono giornalista."
+          ],
+          [
+            "tu",
+            "Fai l'infermiera?",
+            "Sei infermiera?"
+          ],
+          [
+            "lui/lei/Lei",
+            "Fa la commessa.",
+            "È commessa."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "— Che lavoro fai? — Faccio il cameriere.",
+          "en": "— What do you do? — I'm a waiter.",
+          "ru": "— Кем ты работаешь? — Я официант.",
+          "es": "— ¿En qué trabajas? — Soy camarero.",
+          "context": "informal"
+        },
+        {
+          "it": "Faccio l'operaio.",
+          "en": "I'm a factory worker.",
+          "ru": "Я рабочий.",
+          "es": "Soy obrero."
+        },
+        {
+          "it": "Sono dottoressa.",
+          "en": "I'm a doctor.",
+          "ru": "Я врач.",
+          "es": "Soy doctora."
+        },
+        {
+          "it": "— Che lavoro fa, signor Rocca? — Sono impiegato.",
+          "en": "— What do you do, Mr Rocca? — I'm an office worker.",
+          "ru": "— Кем вы работаете, синьор Рокка? — Я служащий.",
+          "es": "— ¿A qué se dedica, señor Rocca? — Soy oficinista.",
+          "context": "formal"
+        }
+      ]
+    },
+    {
+      "id": "A1-L6-1-R04",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Nationality adjectives agree with the person",
+        "ru": "Прилагательные национальности согласуются с человеком",
+        "es": "Los adjetivos de nacionalidad concuerdan con la persona"
+      },
+      "description": {
+        "en": "After Sono..., nationality adjectives and job names in -o change to -a for a woman: Sono spagnolo / Sono spagnola, Sono fotografo / Sono fotografa. Adjectives in -e are the same for both: irlandese, inglese. In the plural, -o becomes -i, -a becomes -e and -e becomes -i (tedeschi, cubane, irlandesi).",
+        "ru": "После Sono... прилагательные национальности и названия профессий на -o у женщин оканчиваются на -a: Sono spagnolo / Sono spagnola, Sono fotografo / Sono fotografa. Прилагательные на -e одинаковы для обоих родов: irlandese, inglese. Во множественном числе -o меняется на -i, -a — на -e, а -e — на -i (tedeschi, cubane, irlandesi).",
+        "es": "Después de Sono..., los adjetivos de nacionalidad y las profesiones en -o cambian a -a para una mujer: Sono spagnolo / Sono spagnola, Sono fotografo / Sono fotografa. Los adjetivos en -e son iguales para los dos: irlandese, inglese. En plural, -o pasa a -i, -a pasa a -e y -e pasa a -i (tedeschi, cubane, irlandesi)."
+      },
+      "table": {
+        "headers": [
+          "maschile",
+          "femminile"
+        ],
+        "rows": [
+          [
+            "italiano",
+            "italiana"
+          ],
+          [
+            "russo",
+            "russa"
+          ],
+          [
+            "americano",
+            "americana"
+          ],
+          [
+            "tedesco",
+            "tedesca"
+          ],
+          [
+            "marocchino",
+            "marocchina"
+          ],
+          [
+            "irlandese",
+            "irlandese"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Sono spagnola, di Madrid. Sono fotografa.",
+          "en": "I'm Spanish, from Madrid. I'm a photographer.",
+          "ru": "Я испанка из Мадрида. Я фотограф.",
+          "es": "Soy española, de Madrid. Soy fotógrafa."
+        },
+        {
+          "it": "Sono cileno. Sono cuoco.",
+          "en": "I'm Chilean. I'm a cook.",
+          "ru": "Я чилиец. Я повар.",
+          "es": "Soy chileno. Soy cocinero."
+        },
+        {
+          "it": "Sono tedesca. Sono infermiera.",
+          "en": "I'm German. I'm a nurse.",
+          "ru": "Я немка. Я медсестра.",
+          "es": "Soy alemana. Soy enfermera."
+        },
+        {
+          "it": "Siobhan è irlandese.",
+          "en": "Siobhan is Irish.",
+          "ru": "Шивон — ирландка.",
+          "es": "Siobhan es irlandesa."
+        }
+      ]
+    },
+    {
+      "id": "A1-L6-1-R05",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Expressing certainty, uncertainty and doubt",
+        "ru": "Как выразить уверенность, неуверенность и сомнение",
+        "es": "Expresar certeza, incertidumbre y duda"
+      },
+      "description": {
+        "en": "To show you are sure, say certo or sicuramente. To be less sure, use probabilmente, penso di sì or credo di no. For real doubt, use forse, magari (maybe), Chissà! (who knows) or Mah, non so... Penso di sì and credo di no are fixed answers to a yes/no question.",
+        "ru": "Чтобы показать уверенность, говорят certo или sicuramente. Если вы менее уверены — probabilmente, penso di sì или credo di no. Настоящее сомнение передают forse, magari (может быть), Chissà! (кто знает) или Mah, non so... Penso di sì и credo di no — готовые ответы на вопрос «да или нет».",
+        "es": "Para mostrar que estás seguro, di certo o sicuramente. Si estás menos seguro, usa probabilmente, penso di sì o credo di no. Para una duda real, usa forse, magari (quizás), Chissà! (quién sabe) o Mah, non so... Penso di sì y credo di no son respuestas fijas a una pregunta de sí o no."
+      },
+      "table": {
+        "headers": [
+          "",
+          "espressioni"
+        ],
+        "rows": [
+          [
+            "certezza",
+            "certo, sicuramente"
+          ],
+          [
+            "probabilità",
+            "probabilmente, penso di sì, credo di no"
+          ],
+          [
+            "dubbio",
+            "forse, magari, chissà, mah, non so"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "— Trova lavoro? — Sicuramente!",
+          "en": "— Will he find a job? — Certainly!",
+          "ru": "— Он найдёт работу? — Конечно!",
+          "es": "— ¿Encontrará trabajo? — ¡Seguro!"
+        },
+        {
+          "it": "— È un lavoro faticoso? — Penso di sì.",
+          "en": "— Is it a tiring job? — I think so.",
+          "ru": "— Это тяжёлая работа? — Думаю, да.",
+          "es": "— ¿Es un trabajo cansado? — Creo que sí."
+        },
+        {
+          "it": "— Parla tedesco? — Credo di no.",
+          "en": "— Does he speak German? — I don't think so.",
+          "ru": "— Он говорит по-немецки? — Думаю, нет.",
+          "es": "— ¿Habla alemán? — Creo que no."
+        },
+        {
+          "it": "Forse fa il cuoco.",
+          "en": "Maybe he's a cook.",
+          "ru": "Может быть, он повар.",
+          "es": "Quizás es cocinero."
+        },
+        {
+          "it": "Mah, non so... è molto difficile.",
+          "en": "Well, I don't know... it's very difficult.",
+          "ru": "Ну, не знаю... это очень сложно.",
+          "es": "Bueno, no sé... es muy difícil."
+        }
+      ]
+    },
+    {
+      "id": "A1-L6-1-R06",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Giving an opinion on a job: Non fa per me!",
+        "ru": "Мнение о профессии: Non fa per me!",
+        "es": "Opinar sobre un trabajo: Non fa per me!"
+      },
+      "description": {
+        "en": "Use secondo me (in my opinion) + il lavoro del/della... + è + adjective: interessante, noioso, creativo, faticoso, facile, difficile. Lo stipendio can be alto or basso. Non fa per me! means 'It's not for me!' and is a friendly way to reject a job or an idea.",
+        "ru": "Используйте secondo me (по-моему) + il lavoro del/della... + è + прилагательное: interessante, noioso, creativo, faticoso, facile, difficile. Зарплата (lo stipendio) бывает alto или basso. Non fa per me! значит «Это не для меня!» — дружелюбный способ отказаться от работы или идеи.",
+        "es": "Usa secondo me (en mi opinión) + il lavoro del/della... + è + adjetivo: interessante, noioso, creativo, faticoso, facile, difficile. Lo stipendio puede ser alto o basso. Non fa per me! significa «¡No es para mí!» y es una forma amable de rechazar un trabajo o una idea."
+      },
+      "examples": [
+        {
+          "it": "Secondo me, il lavoro del grafico è creativo.",
+          "en": "In my opinion, a graphic designer's job is creative.",
+          "ru": "По-моему, работа графического дизайнера творческая.",
+          "es": "En mi opinión, el trabajo de diseñador gráfico es creativo."
+        },
+        {
+          "it": "Il lavoro dell'operaio è faticoso.",
+          "en": "A factory worker's job is tiring.",
+          "ru": "Работа рабочего тяжёлая.",
+          "es": "El trabajo de obrero es cansado."
+        },
+        {
+          "it": "Lo stipendio è basso.",
+          "en": "The salary is low.",
+          "ru": "Зарплата маленькая.",
+          "es": "El sueldo es bajo."
+        },
+        {
+          "it": "Fare il commesso? No, non fa per me!",
+          "en": "Being a shop assistant? No, it's not for me!",
+          "ru": "Работать продавцом? Нет, это не для меня!",
+          "es": "¿Trabajar de dependiente? ¡No, no es para mí!"
+        }
+      ]
+    },
+    {
+      "id": "A1-L6-1-R07",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "Looking for a job: requirements",
+        "ru": "Поиск работы: требования",
+        "es": "Buscar trabajo: los requisitos"
+      },
+      "description": {
+        "en": "A job ad (un annuncio) lists what you need for il posto di lavoro: esperienza, la laurea (a university degree), sometimes bella presenza (a smart appearance). Say what is needed with È necessario + infinitive or Bisogna + infinitive. Before getting the job there is il colloquio di lavoro, the job interview.",
+        "ru": "В объявлении о работе (un annuncio) перечислено, что нужно для вакансии (il posto di lavoro): опыт (esperienza), высшее образование (la laurea), иногда приятная внешность (bella presenza). Сказать, что требуется, можно с È necessario + инфинитив или Bisogna + инфинитив. Перед тем как получить работу, проходят собеседование — il colloquio di lavoro.",
+        "es": "Un anuncio de trabajo (un annuncio) indica lo que hace falta para il posto di lavoro: esperienza, la laurea (un título universitario) y a veces bella presenza (buena presencia). Lo que hace falta se dice con È necessario + infinitivo o Bisogna + infinitivo. Antes de conseguir el puesto hay il colloquio di lavoro, la entrevista de trabajo."
+      },
+      "examples": [
+        {
+          "it": "Per il posto di impiegato è necessario avere esperienza.",
+          "en": "For the clerk's post you need experience.",
+          "ru": "Для должности служащего нужен опыт работы.",
+          "es": "Para el puesto de oficinista hace falta tener experiencia."
+        },
+        {
+          "it": "Bisogna avere la laurea.",
+          "en": "You need a degree.",
+          "ru": "Нужно высшее образование.",
+          "es": "Hace falta tener un título universitario."
+        },
+        {
+          "it": "Cerco di fissare un colloquio.",
+          "en": "I'm trying to arrange an interview.",
+          "ru": "Я пытаюсь договориться о собеседовании.",
+          "es": "Intento concertar una entrevista."
+        },
+        {
+          "it": "Lo stipendio è alto, ma il lavoro è faticoso.",
+          "en": "The salary is high, but the work is tiring.",
+          "ru": "Зарплата высокая, но работа тяжёлая.",
+          "es": "El sueldo es alto, pero el trabajo es cansado."
+        }
+      ]
+    },
+    {
+      "id": "A1-L6-1-R08",
+      "category": {
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
+      },
+      "rule": {
+        "en": "Famous Italians and their professions",
+        "ru": "Известные итальянцы и их профессии",
+        "es": "Italianos famosos y sus profesiones"
+      },
+      "description": {
+        "en": "Many well-known Italians are linked to a profession: Dario Fo was a comic actor and playwright (Nobel Prize in Literature, 1997), Roberto Benigni is an actor and director, Carla Fracci was a great ballerina, Gianna Nannini is a rock singer, Francesco Totti is a former footballer and Oliviero Toscani was a famous photographer.",
+        "ru": "Многие известные итальянцы связаны с определённой профессией: Дарио Фо был комическим актёром и драматургом (Нобелевская премия по литературе, 1997), Роберто Бениньи — актёр и режиссёр, Карла Фраччи была великой балериной, Джанна Наннини — рок-певица, Франческо Тотти — бывший футболист, а Оливьеро Тоскани был знаменитым фотографом.",
+        "es": "Muchos italianos conocidos están ligados a una profesión: Dario Fo fue actor cómico y dramaturgo (Premio Nobel de Literatura, 1997), Roberto Benigni es actor y director, Carla Fracci fue una gran bailarina, Gianna Nannini es cantante de rock, Francesco Totti es un exfutbolista y Oliviero Toscani fue un fotógrafo famoso."
+      },
+      "examples": [
+        {
+          "it": "Roberto Benigni è attore e regista.",
+          "en": "Roberto Benigni is an actor and director.",
+          "ru": "Роберто Бениньи — актёр и режиссёр.",
+          "es": "Roberto Benigni es actor y director."
+        },
+        {
+          "it": "Gianna Nannini è una cantante.",
+          "en": "Gianna Nannini is a singer.",
+          "ru": "Джанна Наннини — певица.",
+          "es": "Gianna Nannini es cantante."
+        },
+        {
+          "it": "Chi è? È Francesco Totti, un ex calciatore.",
+          "en": "Who is it? It's Francesco Totti, a former footballer.",
+          "ru": "Кто это? Это Франческо Тотти, бывший футболист.",
+          "es": "¿Quién es? Es Francesco Totti, un exfutbolista."
+        },
+        {
+          "it": "Carla Bruni è modella e cantante.",
+          "en": "Carla Bruni is a model and a singer.",
+          "ru": "Карла Бруни — модель и певица.",
+          "es": "Carla Bruni es modelo y cantante."
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "w_posto_di_lavoro",
+      "term": "il posto di lavoro",
+      "en": "job, position, workplace",
+      "ru": "рабочее место, должность",
+      "es": "puesto de trabajo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "posto di lavoro",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "posti di lavoro",
+      "category": "work_professions",
+      "example": {
+        "it": "Cerco un nuovo posto di lavoro.",
+        "en": "I'm looking for a new job.",
+        "ru": "Я ищу новое место работы.",
+        "es": "Busco un nuevo puesto de trabajo."
+      }
+    },
+    {
+      "id": "w_colloquio_di_lavoro",
+      "term": "il colloquio di lavoro",
+      "en": "job interview",
+      "ru": "собеседование",
+      "es": "entrevista de trabajo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "colloquio di lavoro",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "colloqui di lavoro",
+      "category": "work_professions",
+      "example": {
+        "it": "Domani ho un colloquio di lavoro.",
+        "en": "Tomorrow I have a job interview.",
+        "ru": "Завтра у меня собеседование.",
+        "es": "Mañana tengo una entrevista de trabajo."
+      }
+    },
+    {
+      "id": "w_esperienza",
+      "term": "l'esperienza",
+      "en": "experience",
+      "ru": "опыт",
+      "es": "experiencia",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "esperienza",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "esperienze",
+      "category": "work_professions",
+      "example": {
+        "it": "Ho tre anni di esperienza come cuoco.",
+        "en": "I have three years' experience as a cook.",
+        "ru": "У меня три года опыта работы поваром.",
+        "es": "Tengo tres años de experiencia como cocinero."
+      }
+    },
+    {
+      "id": "w_laurea",
+      "term": "la laurea",
+      "en": "university degree",
+      "ru": "высшее образование, диплом вуза",
+      "es": "título universitario, licenciatura",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "laurea",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "lauree",
+      "category": "school_classroom",
+      "example": {
+        "it": "Ho una laurea in economia.",
+        "en": "I have a degree in economics.",
+        "ru": "У меня диплом по экономике.",
+        "es": "Tengo una licenciatura en economía."
+      }
+    },
+    {
+      "id": "w_bella_presenza",
+      "term": "la bella presenza",
+      "en": "good appearance",
+      "ru": "приятная внешность",
+      "es": "buena presencia",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "bella presenza",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": null,
+      "category": "work_professions",
+      "example": {
+        "it": "Per questo lavoro serve una bella presenza.",
+        "en": "This job requires a good appearance.",
+        "ru": "Для этой работы нужна приятная внешность.",
+        "es": "Para este trabajo se necesita buena presencia."
+      }
+    },
+    {
+      "id": "w_stipendio",
+      "term": "lo stipendio",
+      "en": "salary, wage",
+      "ru": "зарплата",
+      "es": "sueldo, salario",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "stipendio",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": "stipendi",
+      "category": "work_professions",
+      "example": {
+        "it": "Il mio stipendio non è alto.",
+        "en": "My salary isn't high.",
+        "ru": "Моя зарплата невысокая.",
+        "es": "Mi sueldo no es alto."
+      }
+    },
+    {
+      "id": "w_segretario",
+      "term": "il segretario",
+      "en": "secretary (male)",
+      "ru": "секретарь",
+      "es": "secretario",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "segretario",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "segretari",
+      "category": "work_professions",
+      "example": {
+        "it": "Il segretario risponde al telefono.",
+        "en": "The secretary answers the phone.",
+        "ru": "Секретарь отвечает на звонки.",
+        "es": "El secretario contesta el teléfono."
+      }
+    },
+    {
+      "id": "w_avvocato",
+      "term": "l'avvocato",
+      "en": "lawyer",
+      "ru": "адвокат, юрист",
+      "es": "abogado",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "avvocato",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "avvocati",
+      "category": "work_professions",
+      "example": {
+        "it": "Mio padre fa l'avvocato.",
+        "en": "My father is a lawyer.",
+        "ru": "Мой отец — адвокат.",
+        "es": "Mi padre es abogado."
+      },
+      "note": "the course uses it for both men and women; l'avvocata is also used"
+    },
+    {
+      "id": "w_istruttore_di_palestra",
+      "term": "l'istruttore di palestra",
+      "en": "gym instructor",
+      "ru": "инструктор в спортзале, фитнес-тренер",
+      "es": "instructor de gimnasio",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "istruttore di palestra",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "istruttori di palestra",
+      "category": "work_professions",
+      "example": {
+        "it": "L'istruttore di palestra è molto simpatico.",
+        "en": "The gym instructor is very nice.",
+        "ru": "Инструктор в спортзале очень приятный.",
+        "es": "El instructor de gimnasio es muy simpático."
+      }
+    },
+    {
+      "id": "w_cuoca",
+      "term": "la cuoca",
+      "en": "cook (female)",
+      "ru": "повар, повариха",
+      "es": "cocinera",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "cuoca",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "cuoche",
+      "category": "work_professions",
+      "example": {
+        "it": "Mia zia è una cuoca bravissima.",
+        "en": "My aunt is a great cook.",
+        "ru": "Моя тётя — отличный повар.",
+        "es": "Mi tía es una cocinera buenísima."
+      },
+      "note": "masculine: il cuoco"
+    },
+    {
+      "id": "w_operaio",
+      "term": "l'operaio",
+      "en": "factory worker, labourer",
+      "ru": "рабочий",
+      "es": "obrero",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "operaio",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "operai",
+      "category": "work_professions",
+      "example": {
+        "it": "Mio fratello fa l'operaio in una fabbrica.",
+        "en": "My brother is a worker in a factory.",
+        "ru": "Мой брат работает рабочим на заводе.",
+        "es": "Mi hermano es obrero en una fábrica."
+      }
+    },
+    {
+      "id": "w_operaia",
+      "term": "l'operaia",
+      "en": "factory worker (female)",
+      "ru": "работница",
+      "es": "obrera",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "operaia",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "operaie",
+      "category": "work_professions",
+      "example": {
+        "it": "Lucia è operaia in una fabbrica di scarpe.",
+        "en": "Lucia is a worker in a shoe factory.",
+        "ru": "Лючия — работница обувной фабрики.",
+        "es": "Lucia es obrera en una fábrica de zapatos."
+      }
+    },
+    {
+      "id": "w_commesso",
+      "term": "il commesso",
+      "en": "shop assistant, sales clerk",
+      "ru": "продавец",
+      "es": "dependiente, vendedor",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "commesso",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "commessi",
+      "category": "work_professions",
+      "example": {
+        "it": "Il commesso mi aiuta a scegliere.",
+        "en": "The shop assistant helps me choose.",
+        "ru": "Продавец помогает мне выбрать.",
+        "es": "El dependiente me ayuda a elegir."
+      },
+      "note": "feminine: la commessa"
+    },
+    {
+      "id": "w_dottoressa",
+      "term": "la dottoressa",
+      "en": "doctor (female)",
+      "ru": "врач (женщина), доктор",
+      "es": "doctora",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "dottoressa",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "dottoresse",
+      "category": "work_professions",
+      "example": {
+        "it": "La dottoressa visita i pazienti.",
+        "en": "The doctor examines the patients.",
+        "ru": "Врач осматривает пациентов.",
+        "es": "La doctora atiende a los pacientes."
+      },
+      "note": "also a title for a woman with a university degree"
+    },
+    {
+      "id": "w_cameriera",
+      "term": "la cameriera",
+      "en": "waitress",
+      "ru": "официантка",
+      "es": "camarera, mesera",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "cameriera",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "cameriere",
+      "category": "work_professions",
+      "example": {
+        "it": "La cameriera porta il menù.",
+        "en": "The waitress brings the menu.",
+        "ru": "Официантка приносит меню.",
+        "es": "La camarera trae el menú."
+      }
+    },
+    {
+      "id": "w_grafico",
+      "term": "il grafico",
+      "en": "graphic designer",
+      "ru": "графический дизайнер",
+      "es": "diseñador gráfico",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "grafico",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "grafici",
+      "category": "work_professions",
+      "example": {
+        "it": "Mio cugino fa il grafico.",
+        "en": "My cousin is a graphic designer.",
+        "ru": "Мой двоюродный брат — графический дизайнер.",
+        "es": "Mi primo es diseñador gráfico."
+      }
+    },
+    {
+      "id": "w_direttore",
+      "term": "il direttore",
+      "en": "director, manager",
+      "ru": "директор",
+      "es": "director",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "direttore",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "direttori",
+      "category": "work_professions",
+      "example": {
+        "it": "Il direttore arriva alle nove.",
+        "en": "The manager arrives at nine.",
+        "ru": "Директор приходит в девять.",
+        "es": "El director llega a las nueve."
+      }
+    },
+    {
+      "id": "w_impiegata",
+      "term": "l'impiegata",
+      "en": "office worker, clerk (female)",
+      "ru": "служащая, сотрудница",
+      "es": "empleada, oficinista",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "impiegata",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "impiegate",
+      "category": "work_professions",
+      "example": {
+        "it": "Mia madre fa l'impiegata in banca.",
+        "en": "My mother is a bank clerk.",
+        "ru": "Моя мама работает служащей в банке.",
+        "es": "Mi madre es empleada de banco."
+      }
+    },
+    {
+      "id": "w_cantante",
+      "term": "il/la cantante",
+      "en": "singer",
+      "ru": "певец, певица",
+      "es": "cantante",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "cantante",
+      "pos": "noun",
+      "article": "il/la",
+      "gender": "mf",
+      "plural": "cantanti",
+      "category": "work_professions",
+      "example": {
+        "it": "La mia cantante preferita è italiana.",
+        "en": "My favourite singer is Italian.",
+        "ru": "Моя любимая певица — итальянка.",
+        "es": "Mi cantante favorita es italiana."
+      }
+    },
+    {
+      "id": "w_traduttore",
+      "term": "il traduttore",
+      "en": "translator (male)",
+      "ru": "переводчик",
+      "es": "traductor",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "traduttore",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "traduttori",
+      "category": "work_professions",
+      "example": {
+        "it": "Il traduttore lavora con tre lingue.",
+        "en": "The translator works with three languages.",
+        "ru": "Переводчик работает с тремя языками.",
+        "es": "El traductor trabaja con tres idiomas."
+      }
+    },
+    {
+      "id": "w_traduttrice",
+      "term": "la traduttrice",
+      "en": "translator (female)",
+      "ru": "переводчица",
+      "es": "traductora",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "traduttrice",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "traduttrici",
+      "category": "work_professions",
+      "example": {
+        "it": "Sono traduttrice dal russo all'italiano.",
+        "en": "I'm a translator from Russian into Italian.",
+        "ru": "Я переводчица с русского на итальянский.",
+        "es": "Soy traductora del ruso al italiano."
+      }
+    },
+    {
+      "id": "w_infermiere",
+      "term": "l'infermiere",
+      "en": "nurse (male)",
+      "ru": "медбрат",
+      "es": "enfermero",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "infermiere",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "infermieri",
+      "category": "work_professions",
+      "example": {
+        "it": "L'infermiere lavora di notte.",
+        "en": "The nurse works at night.",
+        "ru": "Медбрат работает по ночам.",
+        "es": "El enfermero trabaja de noche."
+      }
+    },
+    {
+      "id": "w_infermiera",
+      "term": "l'infermiera",
+      "en": "nurse (female)",
+      "ru": "медсестра",
+      "es": "enfermera",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "infermiera",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "infermiere",
+      "category": "work_professions",
+      "example": {
+        "it": "L'infermiera è molto gentile.",
+        "en": "The nurse is very kind.",
+        "ru": "Медсестра очень добрая.",
+        "es": "La enfermera es muy amable."
+      }
+    },
+    {
+      "id": "w_parrucchiere",
+      "term": "il parrucchiere",
+      "en": "hairdresser",
+      "ru": "парикмахер",
+      "es": "peluquero",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "parrucchiere",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "parrucchieri",
+      "category": "work_professions",
+      "example": {
+        "it": "Domani vado dal parrucchiere.",
+        "en": "Tomorrow I'm going to the hairdresser's.",
+        "ru": "Завтра я иду в парикмахерскую.",
+        "es": "Mañana voy a la peluquería."
+      }
+    },
+    {
+      "id": "w_parrucchiera",
+      "term": "la parrucchiera",
+      "en": "hairdresser (female)",
+      "ru": "парикмахер (женщина)",
+      "es": "peluquera",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "parrucchiera",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "parrucchiere",
+      "category": "work_professions",
+      "example": {
+        "it": "La mia parrucchiera è bravissima.",
+        "en": "My hairdresser is excellent.",
+        "ru": "Мой парикмахер — настоящий мастер.",
+        "es": "Mi peluquera es buenísima."
+      }
+    },
+    {
+      "id": "w_agricoltore",
+      "term": "l'agricoltore",
+      "en": "farmer",
+      "ru": "фермер",
+      "es": "agricultor",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "agricoltore",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "agricoltori",
+      "category": "work_professions",
+      "example": {
+        "it": "L'agricoltore lavora in campagna.",
+        "en": "The farmer works in the countryside.",
+        "ru": "Фермер работает в деревне.",
+        "es": "El agricultor trabaja en el campo."
+      }
+    },
+    {
+      "id": "w_poliziotto",
+      "term": "il poliziotto",
+      "en": "police officer (male)",
+      "ru": "полицейский",
+      "es": "policía",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "poliziotto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "poliziotti",
+      "category": "work_professions",
+      "example": {
+        "it": "Il poliziotto aiuta i turisti.",
+        "en": "The police officer helps the tourists.",
+        "ru": "Полицейский помогает туристам.",
+        "es": "El policía ayuda a los turistas."
+      }
+    },
+    {
+      "id": "w_poliziotta",
+      "term": "la poliziotta",
+      "en": "police officer (female)",
+      "ru": "женщина-полицейский",
+      "es": "policía (mujer)",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "poliziotta",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "poliziotte",
+      "category": "work_professions",
+      "example": {
+        "it": "La poliziotta controlla i documenti.",
+        "en": "The police officer checks the documents.",
+        "ru": "Женщина-полицейский проверяет документы.",
+        "es": "La policía revisa los documentos."
+      }
+    },
+    {
+      "id": "w_ballerina",
+      "term": "la ballerina",
+      "en": "dancer, ballerina",
+      "ru": "танцовщица, балерина",
+      "es": "bailarina",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "ballerina",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "ballerine",
+      "category": "work_professions",
+      "example": {
+        "it": "Mia figlia vuole fare la ballerina.",
+        "en": "My daughter wants to be a dancer.",
+        "ru": "Моя дочь хочет стать балериной.",
+        "es": "Mi hija quiere ser bailarina."
+      }
+    },
+    {
+      "id": "w_fotografo",
+      "term": "il fotografo",
+      "en": "photographer (male)",
+      "ru": "фотограф",
+      "es": "fotógrafo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "fotografo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "fotografi",
+      "category": "work_professions",
+      "example": {
+        "it": "Il fotografo fa le foto al matrimonio.",
+        "en": "The photographer takes pictures at the wedding.",
+        "ru": "Фотограф снимает на свадьбе.",
+        "es": "El fotógrafo hace las fotos en la boda."
+      },
+      "note": "feminine: la fotografa"
+    },
+    {
+      "id": "w_fotografa",
+      "term": "la fotografa",
+      "en": "photographer (female)",
+      "ru": "фотограф (женщина)",
+      "es": "fotógrafa",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "fotografa",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "fotografe",
+      "category": "work_professions",
+      "example": {
+        "it": "Anna fa la fotografa per una rivista.",
+        "en": "Anna works as a photographer for a magazine.",
+        "ru": "Анна работает фотографом в журнале.",
+        "es": "Anna trabaja de fotógrafa para una revista."
+      }
+    },
+    {
+      "id": "w_calciatore",
+      "term": "il calciatore",
+      "en": "footballer, soccer player",
+      "ru": "футболист",
+      "es": "futbolista",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "calciatore",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "calciatori",
+      "category": "work_professions",
+      "example": {
+        "it": "Il calciatore fa un bel goal.",
+        "en": "The player scores a great goal.",
+        "ru": "Футболист забивает красивый гол.",
+        "es": "El futbolista mete un gol precioso."
+      }
+    },
+    {
+      "id": "w_baby_sitter",
+      "term": "il/la baby sitter",
+      "en": "babysitter",
+      "ru": "няня",
+      "es": "niñera, canguro",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "baby sitter",
+      "pos": "noun",
+      "article": "il/la",
+      "gender": "mf",
+      "plural": "baby sitter",
+      "category": "work_professions",
+      "example": {
+        "it": "Stasera la baby sitter resta con i bambini.",
+        "en": "Tonight the babysitter is staying with the kids.",
+        "ru": "Сегодня вечером няня остаётся с детьми.",
+        "es": "Esta noche la niñera se queda con los niños."
+      },
+      "note": "invariable; usually feminine (la baby sitter); also spelled babysitter or baby-sitter"
+    },
+    {
+      "id": "w_comico",
+      "term": "il comico",
+      "en": "comedian",
+      "ru": "комик",
+      "es": "cómico, humorista",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "comico",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "comici",
+      "category": "work_professions",
+      "example": {
+        "it": "Questo comico è molto divertente.",
+        "en": "This comedian is very funny.",
+        "ru": "Этот комик очень смешной.",
+        "es": "Este cómico es muy divertido."
+      }
+    },
+    {
+      "id": "w_modella",
+      "term": "la modella",
+      "en": "model (female)",
+      "ru": "модель",
+      "es": "modelo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "modella",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "modelle",
+      "category": "work_professions",
+      "example": {
+        "it": "La modella lavora a Milano.",
+        "en": "The model works in Milan.",
+        "ru": "Модель работает в Милане.",
+        "es": "La modelo trabaja en Milán."
+      }
+    },
+    {
+      "id": "w_farmacista",
+      "term": "il/la farmacista",
+      "en": "pharmacist",
+      "ru": "фармацевт",
+      "es": "farmacéutico",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "farmacista",
+      "pos": "noun",
+      "article": "il/la",
+      "gender": "mf",
+      "plural": "farmacisti / farmaciste",
+      "category": "work_professions",
+      "example": {
+        "it": "Il farmacista mi dà una medicina.",
+        "en": "The pharmacist gives me some medicine.",
+        "ru": "Фармацевт даёт мне лекарство.",
+        "es": "El farmacéutico me da una medicina."
+      }
+    },
+    {
+      "id": "w_informatico",
+      "term": "l'informatico",
+      "en": "IT specialist, computer scientist",
+      "ru": "специалист по ИТ, программист",
+      "es": "informático",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "informatico",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "informatici",
+      "category": "work_professions",
+      "example": {
+        "it": "Mio fratello lavora come informatico.",
+        "en": "My brother works in IT.",
+        "ru": "Мой брат работает программистом.",
+        "es": "Mi hermano trabaja de informático."
+      }
+    },
+    {
+      "id": "w_guida",
+      "term": "la guida",
+      "en": "guide, tour guide",
+      "ru": "гид, экскурсовод",
+      "es": "guía",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "guida",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "guide",
+      "category": "work_professions",
+      "example": {
+        "it": "La guida parla tre lingue.",
+        "en": "The guide speaks three languages.",
+        "ru": "Гид говорит на трёх языках.",
+        "es": "La guía habla tres idiomas."
+      },
+      "note": "feminine noun used for both men and women"
+    },
+    {
+      "id": "w_faticoso",
+      "term": "faticoso",
+      "en": "tiring, strenuous",
+      "ru": "утомительный, тяжёлый",
+      "es": "cansado, agotador",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "faticoso",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Il mio lavoro è molto faticoso.",
+        "en": "My job is very tiring.",
+        "ru": "Моя работа очень утомительная.",
+        "es": "Mi trabajo es muy cansado."
+      }
+    },
+    {
+      "id": "w_adatto",
+      "term": "adatto",
+      "en": "suitable",
+      "ru": "подходящий",
+      "es": "adecuado, apropiado",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "adatto",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Questo lavoro non è adatto a me.",
+        "en": "This job isn't suitable for me.",
+        "ru": "Эта работа мне не подходит.",
+        "es": "Este trabajo no es adecuado para mí."
+      }
+    },
+    {
+      "id": "w_necessario",
+      "term": "necessario",
+      "en": "necessary",
+      "ru": "необходимый, нужный",
+      "es": "necesario",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "necessario",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Per questo lavoro è necessario l'inglese.",
+        "en": "English is necessary for this job.",
+        "ru": "Для этой работы необходим английский.",
+        "es": "Para este trabajo es necesario el inglés."
+      }
+    },
+    {
+      "id": "w_chissa",
+      "term": "chissà",
+      "en": "who knows, I wonder",
+      "ru": "кто знает, интересно",
+      "es": "quién sabe",
+      "type": {
+        "en": "adverb",
+        "ru": "наречие",
+        "es": "adverbio"
+      },
+      "lemma": "chissà",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Chissà dove sono le mie chiavi!",
+        "en": "Who knows where my keys are!",
+        "ru": "Интересно, где мои ключи!",
+        "es": "¡Quién sabe dónde están mis llaves!"
+      }
+    },
+    {
+      "id": "w_certo",
+      "term": "certo",
+      "en": "certainly, of course, sure",
+      "ru": "конечно",
+      "es": "claro, por supuesto",
+      "type": {
+        "en": "adverb",
+        "ru": "наречие",
+        "es": "adverbio"
+      },
+      "lemma": "certo",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Vieni stasera? Certo!",
+        "en": "Are you coming tonight? Of course!",
+        "ru": "Придёшь сегодня вечером? Конечно!",
+        "es": "¿Vienes esta noche? ¡Claro!"
+      }
+    },
+    {
+      "id": "w_cileno",
+      "term": "cileno",
+      "en": "Chilean",
+      "ru": "чилийский",
+      "es": "chileno",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "cileno",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Il mio amico Pablo è cileno.",
+        "en": "My friend Pablo is Chilean.",
+        "ru": "Мой друг Пабло — чилиец.",
+        "es": "Mi amigo Pablo es chileno."
+      }
+    },
+    {
+      "id": "w_turco",
+      "term": "turco",
+      "en": "Turkish",
+      "ru": "турецкий",
+      "es": "turco",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "turco",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Mi piace molto il caffè turco.",
+        "en": "I really like Turkish coffee.",
+        "ru": "Мне очень нравится турецкий кофе.",
+        "es": "Me gusta mucho el café turco."
+      }
+    },
+    {
+      "id": "w_cubano",
+      "term": "cubano",
+      "en": "Cuban",
+      "ru": "кубинский",
+      "es": "cubano",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "cubano",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Ascoltiamo musica cubana.",
+        "en": "We're listening to Cuban music.",
+        "ru": "Мы слушаем кубинскую музыку.",
+        "es": "Escuchamos música cubana."
+      }
+    },
+    {
+      "id": "w_irlandese",
+      "term": "irlandese",
+      "en": "Irish",
+      "ru": "ирландский",
+      "es": "irlandés",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "irlandese",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Stasera andiamo in un pub irlandese.",
+        "en": "Tonight we're going to an Irish pub.",
+        "ru": "Сегодня вечером мы идём в ирландский паб.",
+        "es": "Esta noche vamos a un pub irlandés."
+      }
+    },
+    {
+      "id": "w_al_mare",
+      "term": "al mare",
+      "en": "to/at the seaside",
+      "ru": "на море",
+      "es": "a la playa, al mar",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "al mare",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "travel_holidays",
+      "example": {
+        "it": "D'estate andiamo al mare.",
+        "en": "In summer we go to the seaside.",
+        "ru": "Летом мы ездим на море.",
+        "es": "En verano vamos a la playa."
+      }
+    },
+    {
+      "id": "w_in_montagna",
+      "term": "in montagna",
+      "en": "to/in the mountains",
+      "ru": "в горы, в горах",
+      "es": "a la montaña, en la montaña",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "in montagna",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "travel_holidays",
+      "example": {
+        "it": "A Natale vado in montagna.",
+        "en": "At Christmas I go to the mountains.",
+        "ru": "На Рождество я еду в горы.",
+        "es": "En Navidad voy a la montaña."
+      }
+    },
+    {
+      "id": "w_in_citta",
+      "term": "in città",
+      "en": "to/in the city, in town",
+      "ru": "в город, в городе",
+      "es": "a la ciudad, en la ciudad",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "in città",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "travel_holidays",
+      "example": {
+        "it": "Il sabato resto in città.",
+        "en": "On Saturdays I stay in town.",
+        "ru": "По субботам я остаюсь в городе.",
+        "es": "Los sábados me quedo en la ciudad."
+      }
+    },
+    {
+      "id": "w_in_aereo",
+      "term": "in aereo",
+      "en": "by plane",
+      "ru": "на самолёте",
+      "es": "en avión",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "in aereo",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "travel_holidays",
+      "example": {
+        "it": "Vado a Parigi in aereo.",
+        "en": "I'm going to Paris by plane.",
+        "ru": "Я лечу в Париж на самолёте.",
+        "es": "Voy a París en avión."
+      }
+    },
+    {
+      "id": "w_in_bici",
+      "term": "in bici",
+      "en": "by bike",
+      "ru": "на велосипеде",
+      "es": "en bici",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "in bici",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "city_transport",
+      "example": {
+        "it": "Vado al lavoro in bici.",
+        "en": "I go to work by bike.",
+        "ru": "Я езжу на работу на велосипеде.",
+        "es": "Voy al trabajo en bici."
+      }
+    },
+    {
+      "id": "w_in_albergo",
+      "term": "in albergo",
+      "en": "in/at a hotel",
+      "ru": "в гостинице",
+      "es": "en un hotel",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "in albergo",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "travel_holidays",
+      "example": {
+        "it": "Dormiamo in albergo vicino al centro.",
+        "en": "We're staying at a hotel near the centre.",
+        "ru": "Мы ночуем в гостинице рядом с центром.",
+        "es": "Dormimos en un hotel cerca del centro."
+      }
+    },
+    {
+      "id": "w_in_tenda",
+      "term": "in tenda",
+      "en": "in a tent",
+      "ru": "в палатке",
+      "es": "en una tienda de campaña, en carpa",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "in tenda",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "travel_holidays",
+      "example": {
+        "it": "In vacanza dormiamo in tenda.",
+        "en": "On holiday we sleep in a tent.",
+        "ru": "В отпуске мы спим в палатке.",
+        "es": "En vacaciones dormimos en una tienda de campaña."
+      }
+    },
+    {
+      "id": "w_in_camper",
+      "term": "in camper",
+      "en": "in a camper van",
+      "ru": "на автодоме",
+      "es": "en autocaravana, en casa rodante",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "in camper",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "travel_holidays",
+      "example": {
+        "it": "Viaggiamo in camper per l'Italia.",
+        "en": "We travel around Italy in a camper van.",
+        "ru": "Мы путешествуем по Италии на автодоме.",
+        "es": "Viajamos por Italia en autocaravana."
+      }
+    },
+    {
+      "id": "w_in_pensione",
+      "term": "in pensione",
+      "en": "retired, in a guesthouse",
+      "ru": "на пенсии, в пансионе",
+      "es": "jubilado, en una pensión",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "in pensione",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "work_professions",
+      "example": {
+        "it": "Mio nonno è in pensione.",
+        "en": "My grandfather is retired.",
+        "ru": "Мой дедушка на пенсии.",
+        "es": "Mi abuelo está jubilado."
+      },
+      "note": "two senses in the course: retired (essere in pensione) and staying in a guesthouse"
+    },
+    {
+      "id": "w_meta",
+      "term": "la meta",
+      "en": "destination",
+      "ru": "место назначения, цель поездки",
+      "es": "destino",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "meta",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "mete",
+      "category": "travel_holidays",
+      "example": {
+        "it": "Roma è una meta molto amata.",
+        "en": "Rome is a very popular destination.",
+        "ru": "Рим — очень популярное направление.",
+        "es": "Roma es un destino muy popular."
+      }
+    },
+    {
+      "id": "w_mezzo_di_trasporto",
+      "term": "il mezzo di trasporto",
+      "en": "means of transport",
+      "ru": "вид транспорта, транспортное средство",
+      "es": "medio de transporte",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "mezzo di trasporto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "mezzi di trasporto",
+      "category": "city_transport",
+      "example": {
+        "it": "Il treno è il mio mezzo di trasporto preferito.",
+        "en": "The train is my favourite means of transport.",
+        "ru": "Поезд — мой любимый вид транспорта.",
+        "es": "El tren es mi medio de transporte favorito."
+      }
+    },
+    {
+      "id": "w_alloggio",
+      "term": "l'alloggio",
+      "en": "accommodation",
+      "ru": "жильё",
+      "es": "alojamiento",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "alloggio",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "alloggi",
+      "category": "travel_holidays",
+      "example": {
+        "it": "Cerco un alloggio economico a Firenze.",
+        "en": "I'm looking for cheap accommodation in Florence.",
+        "ru": "Я ищу недорогое жильё во Флоренции.",
+        "es": "Busco un alojamiento barato en Florencia."
+      }
+    }
+  ],
+  "classroom_instructions": [
+    {
+      "it": "Rispondi.",
+      "en": "Answer.",
+      "ru": "Ответь.",
+      "es": "Responde."
+    },
+    {
+      "it": "Osserva i disegni di questa pagina.",
+      "en": "Look at the drawings on this page.",
+      "ru": "Посмотри на рисунки на этой странице.",
+      "es": "Observa los dibujos de esta página."
+    },
+    {
+      "it": "Ascolta il dialogo e indica con una ✘ le professioni che senti.",
+      "en": "Listen to the dialogue and mark with an ✘ the jobs you hear.",
+      "ru": "Послушай диалог и отметь ✘ профессии, которые услышишь.",
+      "es": "Escucha el diálogo y marca con una ✘ las profesiones que oyes."
+    },
+    {
+      "it": "Guarda e completa.",
+      "en": "Watch and complete.",
+      "ru": "Посмотри и дополни.",
+      "es": "Mira y completa."
+    },
+    {
+      "it": "Leggi e completa.",
+      "en": "Read and complete.",
+      "ru": "Прочитай и дополни.",
+      "es": "Lee y completa."
+    },
+    {
+      "it": "Completa.",
+      "en": "Complete.",
+      "ru": "Дополни.",
+      "es": "Completa."
+    },
+    {
+      "it": "Lavorate in coppia.",
+      "en": "Work in pairs.",
+      "ru": "Работайте в парах.",
+      "es": "Trabajad en parejas."
+    },
+    {
+      "it": "Presenta le persone.",
+      "en": "Introduce the people.",
+      "ru": "Представь этих людей.",
+      "es": "Presenta a las personas."
+    },
+    {
+      "it": "Dai queste informazioni allo studente A.",
+      "en": "Give this information to student A.",
+      "ru": "Передай эту информацию студенту A.",
+      "es": "Dale esta información al estudiante A."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "D-A1L6-1-01",
+      "title": "Che lavoro fai?",
+      "register": "informal",
+      "context": {
+        "en": "At a friend's birthday party in Rome, Luca and Sara meet for the first time and talk about their jobs.",
+        "ru": "На дне рождения у друга в Риме Лука и Сара знакомятся и рассказывают о своей работе.",
+        "es": "En la fiesta de cumpleaños de un amigo en Roma, Luca y Sara se conocen y hablan de sus trabajos."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Luca",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Sara",
+          "gender": "female"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Ciao, io sono Luca. Tu come ti chiami?",
+          "en": "Hi, I'm Luca. What's your name?",
+          "ru": "Привет, я Лука. А тебя как зовут?",
+          "es": "Hola, soy Luca. ¿Cómo te llamas?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sara. Piacere! Sei di Roma?",
+          "en": "Sara. Nice to meet you! Are you from Rome?",
+          "ru": "Сара. Очень приятно! Ты из Рима?",
+          "es": "Sara. ¡Encantada! ¿Eres de Roma?"
+        },
+        {
+          "speaker": "A",
+          "it": "No, sono di Torino, ma abito qui. E tu?",
+          "en": "No, I'm from Turin, but I live here. And you?",
+          "ru": "Нет, я из Турина, но живу здесь. А ты?",
+          "es": "No, soy de Turín, pero vivo aquí. ¿Y tú?"
+        },
+        {
+          "speaker": "B",
+          "it": "Io sono spagnola, di Valencia. Che lavoro fai?",
+          "en": "I'm Spanish, from Valencia. What do you do?",
+          "ru": "Я испанка, из Валенсии. Кем ты работаешь?",
+          "es": "Yo soy española, de Valencia. ¿En qué trabajas?"
+        },
+        {
+          "speaker": "A",
+          "it": "Faccio l'infermiere in un ospedale. E tu?",
+          "en": "I'm a nurse in a hospital. And you?",
+          "ru": "Я медбрат в больнице. А ты?",
+          "es": "Soy enfermero en un hospital. ¿Y tú?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sono grafica. Lavoro per un'agenzia di pubblicità.",
+          "en": "I'm a graphic designer. I work for an advertising agency.",
+          "ru": "Я графический дизайнер. Работаю в рекламном агентстве.",
+          "es": "Soy diseñadora gráfica. Trabajo para una agencia de publicidad."
+        },
+        {
+          "speaker": "A",
+          "it": "Che bello! È un lavoro creativo.",
+          "en": "How nice! It's a creative job.",
+          "ru": "Здорово! Это творческая работа.",
+          "es": "¡Qué bien! Es un trabajo creativo."
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, è creativo, ma a volte è un po' noioso: sto sempre al computer.",
+          "en": "Yes, it's creative, but sometimes it's a bit boring: I'm always at the computer.",
+          "ru": "Да, творческая, но иногда немного скучная: я всё время за компьютером.",
+          "es": "Sí, es creativo, pero a veces es un poco aburrido: estoy siempre delante del ordenador."
+        },
+        {
+          "speaker": "A",
+          "it": "Il mio lavoro invece è molto faticoso. Lavoro anche di notte.",
+          "en": "My job, on the other hand, is very tiring. I work at night too.",
+          "ru": "А моя работа очень тяжёлая. Я работаю и по ночам.",
+          "es": "Mi trabajo, en cambio, es muy cansado. Trabajo también de noche."
+        },
+        {
+          "speaker": "B",
+          "it": "Di notte? Mamma mia, non fa per me! Io la sera voglio dormire.",
+          "en": "At night? Good grief, that's not for me! In the evening I want to sleep.",
+          "ru": "По ночам? Ну нет, это не для меня! Вечером я хочу спать.",
+          "es": "¿De noche? ¡Madre mía, no es para mí! Yo por la noche quiero dormir."
+        },
+        {
+          "speaker": "A",
+          "it": "Eh, lo so... ma lo stipendio non è male.",
+          "en": "Yeah, I know... but the salary isn't bad.",
+          "ru": "Да, понимаю... но зарплата неплохая.",
+          "es": "Ya, lo sé... pero el sueldo no está mal."
+        },
+        {
+          "speaker": "B",
+          "it": "Magari un giorno cambi lavoro!",
+          "en": "Maybe one day you'll change jobs!",
+          "ru": "Может, когда-нибудь сменишь работу!",
+          "es": "¡A lo mejor un día cambias de trabajo!"
+        },
+        {
+          "speaker": "A",
+          "it": "Chissà! Forse...",
+          "en": "Who knows! Maybe...",
+          "ru": "Кто знает! Может быть...",
+          "es": "¡Quién sabe! Quizás..."
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask what job she does",
+            "ru": "Спроси, кем она работает",
+            "es": "Pregúntale en qué trabaja"
+          },
+          "expected_it": "Che lavoro fai?",
+          "accepted_it": [
+            "Che lavoro fai?",
+            "Tu che lavoro fai?",
+            "E tu che lavoro fai?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you are a nurse, using the verb fare",
+            "ru": "Скажи, что ты медбрат, используя глагол fare",
+            "es": "Di que eres enfermero usando el verbo fare"
+          },
+          "expected_it": "Faccio l'infermiere.",
+          "accepted_it": [
+            "Faccio l'infermiere.",
+            "Io faccio l'infermiere.",
+            "Faccio l'infermiera."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say: that's not for me!",
+            "ru": "Скажи: это не для меня!",
+            "es": "Di: ¡no es para mí!"
+          },
+          "expected_it": "Non fa per me!",
+          "accepted_it": [
+            "Non fa per me!",
+            "No, non fa per me!",
+            "Non fa per me."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Answer with doubt: who knows! maybe...",
+            "ru": "Ответь с сомнением: кто знает! может быть...",
+            "es": "Responde con duda: ¡quién sabe! quizás..."
+          },
+          "expected_it": "Chissà! Forse...",
+          "accepted_it": [
+            "Chissà! Forse...",
+            "Chissà!",
+            "Forse... chissà!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L6-1-02",
+      "title": "Una telefonata per un colloquio",
+      "register": "formal",
+      "context": {
+        "en": "Marco Neri phones a travel agency about a job ad for an office worker and arranges an interview.",
+        "ru": "Марко Нери звонит в турагентство по объявлению о вакансии служащего и договаривается о собеседовании.",
+        "es": "Marco Neri llama a una agencia de viajes por un anuncio de trabajo para un oficinista y concierta una entrevista."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Dottoressa Ferri",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Marco Neri",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Agenzia Sole, buongiorno.",
+          "en": "Sole Agency, good morning.",
+          "ru": "Агентство «Соле», добрый день.",
+          "es": "Agencia Sole, buenos días."
+        },
+        {
+          "speaker": "B",
+          "it": "Buongiorno, sono Marco Neri. Telefono per l'annuncio di lavoro. Cercate un impiegato?",
+          "en": "Good morning, this is Marco Neri. I'm calling about the job ad. Are you looking for an office worker?",
+          "ru": "Добрый день, это Марко Нери. Я звоню по объявлению о работе. Вам нужен служащий?",
+          "es": "Buenos días, soy Marco Neri. Llamo por el anuncio de trabajo. ¿Buscan un oficinista?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, esatto. Lei ha esperienza?",
+          "en": "Yes, that's right. Do you have experience?",
+          "ru": "Да, верно. У вас есть опыт работы?",
+          "es": "Sí, exacto. ¿Usted tiene experiencia?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, ho due anni di esperienza in un'agenzia di Napoli.",
+          "en": "Yes, I have two years' experience in an agency in Naples.",
+          "ru": "Да, у меня два года опыта в агентстве в Неаполе.",
+          "es": "Sí, tengo dos años de experiencia en una agencia de Nápoles."
+        },
+        {
+          "speaker": "A",
+          "it": "Bene. Per questo posto è necessario parlare inglese. Lei parla inglese?",
+          "en": "Good. For this post you need to speak English. Do you speak English?",
+          "ru": "Хорошо. Для этой должности нужно говорить по-английски. Вы говорите по-английски?",
+          "es": "Bien. Para este puesto hace falta hablar inglés. ¿Usted habla inglés?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, parlo inglese e un po' di spagnolo.",
+          "en": "Yes, I speak English and a little Spanish.",
+          "ru": "Да, я говорю по-английски и немного по-испански.",
+          "es": "Sí, hablo inglés y un poco de español."
+        },
+        {
+          "speaker": "A",
+          "it": "Ha la laurea?",
+          "en": "Do you have a degree?",
+          "ru": "У вас есть высшее образование?",
+          "es": "¿Tiene un título universitario?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, ho la laurea in Lingue.",
+          "en": "Yes, I have a degree in Modern Languages.",
+          "ru": "Да, у меня диплом по иностранным языкам.",
+          "es": "Sí, soy licenciado en Lenguas."
+        },
+        {
+          "speaker": "A",
+          "it": "Perfetto. Possiamo fissare un colloquio per giovedì mattina?",
+          "en": "Perfect. Can we arrange an interview for Thursday morning?",
+          "ru": "Отлично. Можем назначить собеседование на утро четверга?",
+          "es": "Perfecto. ¿Podemos concertar una entrevista para el jueves por la mañana?"
+        },
+        {
+          "speaker": "B",
+          "it": "Giovedì mattina... sì, va bene. A che ora?",
+          "en": "Thursday morning... yes, that's fine. What time?",
+          "ru": "Утро четверга... да, хорошо. Во сколько?",
+          "es": "El jueves por la mañana... sí, de acuerdo. ¿A qué hora?"
+        },
+        {
+          "speaker": "A",
+          "it": "Alle dieci. Va bene per Lei?",
+          "en": "At ten. Is that all right for you?",
+          "ru": "В десять. Вам удобно?",
+          "es": "A las diez. ¿Le va bien?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, benissimo. Scusi, e lo stipendio?",
+          "en": "Yes, very good. Excuse me, and the salary?",
+          "ru": "Да, отлично. Простите, а какая зарплата?",
+          "es": "Sí, muy bien. Perdone, ¿y el sueldo?"
+        },
+        {
+          "speaker": "A",
+          "it": "Parliamo dello stipendio al colloquio, va bene?",
+          "en": "We'll talk about the salary at the interview, all right?",
+          "ru": "О зарплате поговорим на собеседовании, хорошо?",
+          "es": "Hablamos del sueldo en la entrevista, ¿de acuerdo?"
+        },
+        {
+          "speaker": "B",
+          "it": "Certo. Grazie mille e arrivederci!",
+          "en": "Of course. Thank you very much and goodbye!",
+          "ru": "Конечно. Большое спасибо, до свидания!",
+          "es": "Claro. ¡Muchas gracias y hasta luego!"
+        },
+        {
+          "speaker": "A",
+          "it": "Arrivederci, signor Neri.",
+          "en": "Goodbye, Mr Neri.",
+          "ru": "До свидания, синьор Нери.",
+          "es": "Adiós, señor Neri."
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Say you are calling about the job ad",
+            "ru": "Скажи, что звонишь по объявлению о работе",
+            "es": "Di que llamas por el anuncio de trabajo"
+          },
+          "expected_it": "Telefono per l'annuncio di lavoro.",
+          "accepted_it": [
+            "Telefono per l'annuncio di lavoro.",
+            "Chiamo per l'annuncio di lavoro.",
+            "Buongiorno, telefono per l'annuncio di lavoro."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask (formally) if experience is necessary",
+            "ru": "Вежливо спроси, нужен ли опыт работы",
+            "es": "Pregunta (de usted) si hace falta experiencia"
+          },
+          "expected_it": "È necessario avere esperienza?",
+          "accepted_it": [
+            "È necessario avere esperienza?",
+            "Bisogna avere esperienza?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask what time the interview is",
+            "ru": "Спроси, во сколько собеседование",
+            "es": "Pregunta a qué hora es la entrevista"
+          },
+          "expected_it": "A che ora è il colloquio?",
+          "accepted_it": [
+            "A che ora è il colloquio?",
+            "A che ora?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L6-1-03",
+      "title": "Chi è?",
+      "register": "informal",
+      "context": {
+        "en": "Anna shows Bruno photos of famous Italians and he guesses who they are and what they do.",
+        "ru": "Анна показывает Бруно фотографии известных итальянцев, а он угадывает, кто это и чем они занимаются.",
+        "es": "Anna le enseña a Bruno fotos de italianos famosos y él adivina quiénes son y a qué se dedican."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Anna",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Bruno",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Guarda questa foto. Chi è questo signore con il pallone?",
+          "en": "Look at this photo. Who is this man with the ball?",
+          "ru": "Посмотри на это фото. Кто этот мужчина с мячом?",
+          "es": "Mira esta foto. ¿Quién es este señor con el balón?"
+        },
+        {
+          "speaker": "B",
+          "it": "È Francesco Totti! È un ex calciatore molto famoso.",
+          "en": "It's Francesco Totti! He's a very famous former footballer.",
+          "ru": "Это Франческо Тотти! Очень известный бывший футболист.",
+          "es": "¡Es Francesco Totti! Es un exfutbolista muy famoso."
+        },
+        {
+          "speaker": "A",
+          "it": "Bravo! E questa signora che balla?",
+          "en": "Well done! And this lady who's dancing?",
+          "ru": "Молодец! А эта танцующая женщина?",
+          "es": "¡Muy bien! ¿Y esta señora que baila?"
+        },
+        {
+          "speaker": "B",
+          "it": "Probabilmente è una ballerina... Carla Fracci?",
+          "en": "She's probably a ballerina... Carla Fracci?",
+          "ru": "Наверное, балерина... Карла Фраччи?",
+          "es": "Probablemente es una bailarina... ¿Carla Fracci?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, esatto! E questo è facile: è un attore e regista toscano.",
+          "en": "Yes, exactly! And this one is easy: he's a Tuscan actor and director.",
+          "ru": "Да, точно! А этот лёгкий: актёр и режиссёр из Тосканы.",
+          "es": "¡Sí, exacto! Y este es fácil: es un actor y director toscano."
+        },
+        {
+          "speaker": "B",
+          "it": "Roberto Benigni, sicuramente!",
+          "en": "Roberto Benigni, definitely!",
+          "ru": "Роберто Бениньи, однозначно!",
+          "es": "¡Roberto Benigni, seguro!"
+        },
+        {
+          "speaker": "A",
+          "it": "E lui? È Massimo Bottura. Che lavoro fa, secondo te?",
+          "en": "And him? It's Massimo Bottura. What does he do, in your opinion?",
+          "ru": "А он? Это Массимо Боттура. Как ты думаешь, чем он занимается?",
+          "es": "¿Y él? Es Massimo Bottura. ¿A qué se dedica, según tú?"
+        },
+        {
+          "speaker": "B",
+          "it": "Mah, non so... Forse è un cuoco?",
+          "en": "Well, I don't know... Maybe he's a cook?",
+          "ru": "Ну, не знаю... Может быть, повар?",
+          "es": "Bueno, no sé... ¿Quizás es cocinero?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, è un cuoco molto famoso e ha un ristorante a Modena.",
+          "en": "Yes, he's a very famous chef and he has a restaurant in Modena.",
+          "ru": "Да, это очень известный шеф-повар, у него ресторан в Модене.",
+          "es": "Sí, es un cocinero muy famoso y tiene un restaurante en Módena."
+        },
+        {
+          "speaker": "B",
+          "it": "Adesso tocca a me! Questa è una cantante rock di Siena.",
+          "en": "Now it's my turn! This is a rock singer from Siena.",
+          "ru": "Теперь моя очередь! Это рок-певица из Сиены.",
+          "es": "¡Ahora me toca a mí! Esta es una cantante de rock de Siena."
+        },
+        {
+          "speaker": "A",
+          "it": "Gianna Nannini? Penso di sì...",
+          "en": "Gianna Nannini? I think so...",
+          "ru": "Джанна Наннини? Думаю, да...",
+          "es": "¿Gianna Nannini? Creo que sí..."
+        },
+        {
+          "speaker": "B",
+          "it": "Esatto, brava!",
+          "en": "Exactly, well done!",
+          "ru": "Точно, молодец!",
+          "es": "¡Exacto, muy bien!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask who this man is",
+            "ru": "Спроси, кто этот мужчина",
+            "es": "Pregunta quién es este señor"
+          },
+          "expected_it": "Chi è questo signore?",
+          "accepted_it": [
+            "Chi è questo signore?",
+            "Chi è?",
+            "Chi è lui?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Guess with doubt: maybe he's a cook",
+            "ru": "Предположи с сомнением: может быть, он повар",
+            "es": "Adivina con duda: quizás es cocinero"
+          },
+          "expected_it": "Forse è un cuoco.",
+          "accepted_it": [
+            "Forse è un cuoco.",
+            "Forse è cuoco.",
+            "Forse fa il cuoco.",
+            "Mah, non so... forse è un cuoco."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say: I think so",
+            "ru": "Скажи: думаю, да",
+            "es": "Di: creo que sí"
+          },
+          "expected_it": "Penso di sì.",
+          "accepted_it": [
+            "Penso di sì.",
+            "Credo di sì."
+          ]
+        }
+      ]
+    }
+  ],
+  "verb_tables": [
+    {
+      "infinitive": "fare",
+      "translation": {
+        "en": "to do, to make",
+        "ru": "делать",
+        "es": "hacer"
+      },
+      "forms": {
+        "io": "faccio",
+        "tu": "fai",
+        "lui/lei/Lei": "fa",
+        "noi": "facciamo",
+        "voi": "fate",
+        "loro": "fanno"
+      },
+      "reflexive": false,
+      "irregular": true
+    },
+    {
+      "infinitive": "essere",
+      "translation": {
+        "en": "to be",
+        "ru": "быть",
+        "es": "ser, estar"
+      },
+      "forms": {
+        "io": "sono",
+        "tu": "sei",
+        "lui/lei/Lei": "è",
+        "noi": "siamo",
+        "voi": "siete",
+        "loro": "sono"
+      },
+      "reflexive": false,
+      "irregular": true
+    },
+    {
+      "infinitive": "andare",
+      "translation": {
+        "en": "to go",
+        "ru": "идти, ехать",
+        "es": "ir"
+      },
+      "forms": {
+        "io": "vado",
+        "tu": "vai",
+        "lui/lei/Lei": "va",
+        "noi": "andiamo",
+        "voi": "andate",
+        "loro": "vanno"
+      },
+      "reflexive": false,
+      "irregular": true
+    },
+    {
+      "infinitive": "dare",
+      "translation": {
+        "en": "to give",
+        "ru": "давать",
+        "es": "dar"
+      },
+      "forms": {
+        "io": "do",
+        "tu": "dai",
+        "lui/lei/Lei": "dà",
+        "noi": "diamo",
+        "voi": "date",
+        "loro": "danno"
+      },
+      "reflexive": false,
+      "irregular": true
+    },
+    {
+      "infinitive": "stare",
+      "translation": {
+        "en": "to stay, to be",
+        "ru": "находиться, быть",
+        "es": "estar, quedarse"
+      },
+      "forms": {
+        "io": "sto",
+        "tu": "stai",
+        "lui/lei/Lei": "sta",
+        "noi": "stiamo",
+        "voi": "state",
+        "loro": "stanno"
+      },
+      "reflexive": false,
+      "irregular": true,
+      "note": "Come stai? = How are you?; stare + gerund = to be doing."
+    },
+    {
+      "infinitive": "bere",
+      "translation": {
+        "en": "to drink",
+        "ru": "пить",
+        "es": "beber, tomar"
+      },
+      "forms": {
+        "io": "bevo",
+        "tu": "bevi",
+        "lui/lei/Lei": "beve",
+        "noi": "beviamo",
+        "voi": "bevete",
+        "loro": "bevono"
+      },
+      "reflexive": false,
+      "irregular": true
+    },
+    {
+      "infinitive": "rimanere",
+      "translation": {
+        "en": "to stay, to remain",
+        "ru": "оставаться",
+        "es": "quedarse, permanecer"
+      },
+      "forms": {
+        "io": "rimango",
+        "tu": "rimani",
+        "lui/lei/Lei": "rimane",
+        "noi": "rimaniamo",
+        "voi": "rimanete",
+        "loro": "rimangono"
+      },
+      "reflexive": false,
+      "irregular": true,
+      "note": "irregular participle rimasto"
+    },
+    {
+      "infinitive": "scegliere",
+      "translation": {
+        "en": "to choose",
+        "ru": "выбирать",
+        "es": "elegir, escoger"
+      },
+      "forms": {
+        "io": "scelgo",
+        "tu": "scegli",
+        "lui/lei/Lei": "sceglie",
+        "noi": "scegliamo",
+        "voi": "scegliete",
+        "loro": "scelgono"
+      },
+      "reflexive": false,
+      "irregular": true
+    },
+    {
+      "infinitive": "sedere",
+      "translation": {
+        "en": "to sit, to be seated",
+        "ru": "сидеть",
+        "es": "estar sentado, sentarse"
+      },
+      "forms": {
+        "io": "siedo",
+        "tu": "siedi",
+        "lui/lei/Lei": "siede",
+        "noi": "sediamo",
+        "voi": "sedete",
+        "loro": "siedono"
+      },
+      "reflexive": false,
+      "irregular": true,
+      "note": "Mostly used as the reflexive sedersi (to sit down)."
+    },
+    {
+      "infinitive": "tenere",
+      "translation": {
+        "en": "to hold, to keep",
+        "ru": "держать, хранить",
+        "es": "sostener, guardar"
+      },
+      "forms": {
+        "io": "tengo",
+        "tu": "tieni",
+        "lui/lei/Lei": "tiene",
+        "noi": "teniamo",
+        "voi": "tenete",
+        "loro": "tengono"
+      },
+      "reflexive": false,
+      "irregular": true
+    },
+    {
+      "infinitive": "togliere",
+      "translation": {
+        "en": "to remove, to take off",
+        "ru": "снимать, убирать",
+        "es": "quitar"
+      },
+      "forms": {
+        "io": "tolgo",
+        "tu": "togli",
+        "lui/lei/Lei": "toglie",
+        "noi": "togliamo",
+        "voi": "togliete",
+        "loro": "tolgono"
+      },
+      "reflexive": false,
+      "irregular": true
+    },
+    {
+      "infinitive": "dire",
+      "translation": {
+        "en": "to say, to tell",
+        "ru": "говорить, сказать",
+        "es": "decir"
+      },
+      "forms": {
+        "io": "dico",
+        "tu": "dici",
+        "lui/lei/Lei": "dice",
+        "noi": "diciamo",
+        "voi": "dite",
+        "loro": "dicono"
+      },
+      "reflexive": false,
+      "irregular": true
+    },
+    {
+      "infinitive": "morire",
+      "translation": {
+        "en": "to die",
+        "ru": "умирать",
+        "es": "morir"
+      },
+      "forms": {
+        "io": "muoio",
+        "tu": "muori",
+        "lui/lei/Lei": "muore",
+        "noi": "moriamo",
+        "voi": "morite",
+        "loro": "muoiono"
+      },
+      "reflexive": false,
+      "irregular": true,
+      "note": "Irregular participle: morto."
+    },
+    {
+      "infinitive": "riuscire",
+      "translation": {
+        "en": "to manage (to), to succeed",
+        "ru": "удаваться, суметь",
+        "es": "lograr, conseguir"
+      },
+      "forms": {
+        "io": "riesco",
+        "tu": "riesci",
+        "lui/lei/Lei": "riesce",
+        "noi": "riusciamo",
+        "voi": "riuscite",
+        "loro": "riescono"
+      },
+      "reflexive": false,
+      "irregular": true,
+      "note": "like uscire: riesco a + infinitive"
+    },
+    {
+      "infinitive": "salire",
+      "translation": {
+        "en": "to go up, to get on",
+        "ru": "подниматься, садиться (в транспорт)",
+        "es": "subir"
+      },
+      "forms": {
+        "io": "salgo",
+        "tu": "sali",
+        "lui/lei/Lei": "sale",
+        "noi": "saliamo",
+        "voi": "salite",
+        "loro": "salgono"
+      },
+      "reflexive": false,
+      "irregular": true,
+      "note": "avere when transitive (ho salito le scale)"
+    },
+    {
+      "infinitive": "uscire",
+      "translation": {
+        "en": "to go out, to leave",
+        "ru": "выходить",
+        "es": "salir"
+      },
+      "forms": {
+        "io": "esco",
+        "tu": "esci",
+        "lui/lei/Lei": "esce",
+        "noi": "usciamo",
+        "voi": "uscite",
+        "loro": "escono"
+      },
+      "reflexive": false,
+      "irregular": true
+    },
+    {
+      "infinitive": "venire",
+      "translation": {
+        "en": "to come",
+        "ru": "приходить, приезжать",
+        "es": "venir"
+      },
+      "forms": {
+        "io": "vengo",
+        "tu": "vieni",
+        "lui/lei/Lei": "viene",
+        "noi": "veniamo",
+        "voi": "venite",
+        "loro": "vengono"
+      },
+      "reflexive": false,
+      "irregular": true
+    },
+    {
+      "infinitive": "volere",
+      "translation": {
+        "en": "to want",
+        "ru": "хотеть",
+        "es": "querer"
+      },
+      "forms": {
+        "io": "voglio",
+        "tu": "vuoi",
+        "lui/lei/Lei": "vuole",
+        "noi": "vogliamo",
+        "voi": "volete",
+        "loro": "vogliono"
+      },
+      "reflexive": false,
+      "irregular": true,
+      "note": "As a modal it often takes essere when the next verb does (sono voluto/a andare)."
+    },
+    {
+      "infinitive": "dovere",
+      "translation": {
+        "en": "to have to, to owe",
+        "ru": "быть должным",
+        "es": "deber, tener que"
+      },
+      "forms": {
+        "io": "devo",
+        "tu": "devi",
+        "lui/lei/Lei": "deve",
+        "noi": "dobbiamo",
+        "voi": "dovete",
+        "loro": "devono"
+      },
+      "reflexive": false,
+      "irregular": true,
+      "note": "Modal verb: takes essere when the following infinitive does (sono dovuto/a andare)."
+    },
+    {
+      "infinitive": "potere",
+      "translation": {
+        "en": "to be able to, can",
+        "ru": "мочь",
+        "es": "poder"
+      },
+      "forms": {
+        "io": "posso",
+        "tu": "puoi",
+        "lui/lei/Lei": "può",
+        "noi": "possiamo",
+        "voi": "potete",
+        "loro": "possono"
+      },
+      "reflexive": false,
+      "irregular": true,
+      "note": "modal verb; with an essere verb it can take essere (sono potuto andare)"
+    },
+    {
+      "infinitive": "sapere",
+      "translation": {
+        "en": "to know, to know how to",
+        "ru": "знать, уметь",
+        "es": "saber"
+      },
+      "forms": {
+        "io": "so",
+        "tu": "sai",
+        "lui/lei/Lei": "sa",
+        "noi": "sappiamo",
+        "voi": "sapete",
+        "loro": "sanno"
+      },
+      "reflexive": false,
+      "irregular": true
+    }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L6-1-P01",
+      "it": "Che lavoro fai?",
+      "en": "What do you do (for a living)?",
+      "ru": "Кем ты работаешь?",
+      "es": "¿En qué trabajas?",
+      "function": {
+        "en": "asking someone's job",
+        "ru": "спросить о работе",
+        "es": "preguntar por el trabajo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L6-1-P02",
+      "it": "Che lavoro fa, signor Rossi?",
+      "en": "What do you do, Mr Rossi?",
+      "ru": "Кем вы работаете, синьор Росси?",
+      "es": "¿A qué se dedica, señor Rossi?",
+      "function": {
+        "en": "asking someone's job politely",
+        "ru": "вежливо спросить о работе",
+        "es": "preguntar por el trabajo de usted"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L6-1-P03",
+      "it": "Faccio il giornalista.",
+      "en": "I'm a journalist.",
+      "ru": "Я журналист.",
+      "es": "Soy periodista.",
+      "function": {
+        "en": "stating your job with fare + article",
+        "ru": "назвать профессию с fare + артикль",
+        "es": "decir tu profesión con fare + artículo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L6-1-P04",
+      "it": "Sono insegnante, e tu?",
+      "en": "I'm a teacher, and you?",
+      "ru": "Я учитель, а ты?",
+      "es": "Soy profesor, ¿y tú?",
+      "function": {
+        "en": "stating your job and asking back",
+        "ru": "назвать профессию и спросить в ответ",
+        "es": "decir tu profesión y preguntar al otro"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L6-1-P05",
+      "it": "E Lei?",
+      "en": "And you?",
+      "ru": "А вы?",
+      "es": "¿Y usted?",
+      "function": {
+        "en": "asking the same question back politely",
+        "ru": "вежливо задать тот же вопрос",
+        "es": "devolver la pregunta de usted"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L6-1-P06",
+      "it": "Che lavoro fanno?",
+      "en": "What do they do?",
+      "ru": "Кем они работают?",
+      "es": "¿En qué trabajan?",
+      "function": {
+        "en": "asking what people do",
+        "ru": "спросить о профессии других людей",
+        "es": "preguntar a qué se dedican otras personas"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L6-1-P07",
+      "it": "Non fa per me!",
+      "en": "It's not for me!",
+      "ru": "Это не для меня!",
+      "es": "¡No es para mí!",
+      "function": {
+        "en": "rejecting a job or idea",
+        "ru": "отказаться от работы или идеи",
+        "es": "rechazar un trabajo o una idea"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L6-1-P08",
+      "it": "Secondo me, il lavoro dell'infermiere è interessante.",
+      "en": "In my opinion, a nurse's job is interesting.",
+      "ru": "По-моему, работа медбрата интересная.",
+      "es": "En mi opinión, el trabajo de enfermero es interesante.",
+      "function": {
+        "en": "giving an opinion on a job",
+        "ru": "высказать мнение о профессии",
+        "es": "opinar sobre un trabajo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L6-1-P09",
+      "it": "Mah, non so... è molto difficile.",
+      "en": "Well, I don't know... it's very difficult.",
+      "ru": "Ну, не знаю... это очень трудно.",
+      "es": "Bueno, no sé... es muy difícil.",
+      "function": {
+        "en": "expressing doubt",
+        "ru": "выразить сомнение",
+        "es": "expresar duda"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L6-1-P10",
+      "it": "Penso di sì.",
+      "en": "I think so.",
+      "ru": "Думаю, да.",
+      "es": "Creo que sí.",
+      "function": {
+        "en": "saying you think so",
+        "ru": "сказать, что думаешь «да»",
+        "es": "decir que crees que sí"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L6-1-P11",
+      "it": "Credo di no.",
+      "en": "I don't think so.",
+      "ru": "Думаю, нет.",
+      "es": "Creo que no.",
+      "function": {
+        "en": "saying you don't think so",
+        "ru": "сказать, что думаешь «нет»",
+        "es": "decir que crees que no"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L6-1-P12",
+      "it": "Chissà!",
+      "en": "Who knows!",
+      "ru": "Кто знает!",
+      "es": "¡Quién sabe!",
+      "function": {
+        "en": "expressing uncertainty",
+        "ru": "выразить неуверенность",
+        "es": "expresar incertidumbre"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L6-1-P13",
+      "it": "Per il posto di impiegato è necessario avere esperienza.",
+      "en": "For the clerk's post you need experience.",
+      "ru": "Для должности служащего нужен опыт.",
+      "es": "Para el puesto de oficinista hace falta tener experiencia.",
+      "function": {
+        "en": "stating a job requirement",
+        "ru": "назвать требование к работе",
+        "es": "indicar un requisito"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L6-1-P14",
+      "it": "Bisogna avere la laurea.",
+      "en": "You need a degree.",
+      "ru": "Нужно высшее образование.",
+      "es": "Hace falta tener un título universitario.",
+      "function": {
+        "en": "stating a requirement",
+        "ru": "сказать, что необходимо",
+        "es": "decir lo que hace falta"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L6-1-P15",
+      "it": "Cerco di fissare un colloquio.",
+      "en": "I'm trying to arrange an interview.",
+      "ru": "Я пытаюсь договориться о собеседовании.",
+      "es": "Intento concertar una entrevista.",
+      "function": {
+        "en": "arranging a job interview",
+        "ru": "договориться о собеседовании",
+        "es": "concertar una entrevista"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L6-1-P16",
+      "it": "Chi è? — È Dario Fo. È un attore comico.",
+      "en": "Who is it? — It's Dario Fo. He's a comic actor.",
+      "ru": "Кто это? — Это Дарио Фо. Он комический актёр.",
+      "es": "¿Quién es? — Es Dario Fo. Es un actor cómico.",
+      "function": {
+        "en": "identifying a person and their job",
+        "ru": "назвать человека и его профессию",
+        "es": "identificar a una persona y su profesión"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L6-1-P17",
+      "it": "Si chiama Ana, ha trent'anni, è cubana e fa l'insegnante.",
+      "en": "Her name is Ana, she's thirty, she's Cuban and she's a teacher.",
+      "ru": "Её зовут Ана, ей тридцать лет, она кубинка и работает учительницей.",
+      "es": "Se llama Ana, tiene treinta años, es cubana y es profesora.",
+      "function": {
+        "en": "presenting a person",
+        "ru": "представить человека",
+        "es": "presentar a una persona"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L6-1-P18",
+      "it": "Abbiamo cose in comune?",
+      "en": "Do we have things in common?",
+      "ru": "У нас есть что-то общее?",
+      "es": "¿Tenemos cosas en común?",
+      "function": {
+        "en": "looking for things in common",
+        "ru": "искать что-то общее",
+        "es": "buscar cosas en común"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L6-1-P19",
+      "it": "Mi dispiace.",
+      "en": "I'm sorry.",
+      "ru": "Мне жаль.",
+      "es": "Lo siento.",
+      "function": {
+        "en": "apologising or sympathising",
+        "ru": "извиниться или посочувствовать",
+        "es": "disculparse o compadecerse"
+      },
+      "register": "neutral"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L6-1-01",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Scrivi il femminile.",
+        "en": "Write the feminine form.",
+        "ru": "Напиши форму женского рода.",
+        "es": "Escribe el femenino."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "il commesso → la ___",
+          "answer_it": "commessa",
+          "accepted_it": [
+            "commessa"
+          ]
+        },
+        {
+          "prompt_it": "il cameriere → la ___",
+          "answer_it": "cameriera",
+          "accepted_it": [
+            "cameriera"
+          ]
+        },
+        {
+          "prompt_it": "il traduttore → la ___",
+          "answer_it": "traduttrice",
+          "accepted_it": [
+            "traduttrice"
+          ]
+        },
+        {
+          "prompt_it": "il giornalista → la ___",
+          "answer_it": "giornalista",
+          "accepted_it": [
+            "giornalista"
+          ]
+        },
+        {
+          "prompt_it": "lo studente → la ___",
+          "answer_it": "studentessa",
+          "accepted_it": [
+            "studentessa"
+          ]
+        },
+        {
+          "prompt_it": "l'attore → l'___",
+          "answer_it": "attrice",
+          "accepted_it": [
+            "attrice"
+          ]
+        },
+        {
+          "prompt_it": "il cantante → la ___",
+          "answer_it": "cantante",
+          "accepted_it": [
+            "cantante"
+          ]
+        },
+        {
+          "prompt_it": "il professore → la ___",
+          "answer_it": "professoressa",
+          "accepted_it": [
+            "professoressa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L6-1-02",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Scegli la forma giusta.",
+        "en": "Choose the right form.",
+        "ru": "Выбери правильную форму.",
+        "es": "Elige la forma correcta."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Mario ___ il cuoco.",
+          "options": [
+            "fa",
+            "è",
+            "sono"
+          ],
+          "answer_it": "fa"
+        },
+        {
+          "prompt_it": "Laura è ___.",
+          "options": [
+            "infermiera",
+            "l'infermiera",
+            "la infermiera"
+          ],
+          "answer_it": "infermiera"
+        },
+        {
+          "prompt_it": "Io faccio ___ ingegnere.",
+          "options": [
+            "l'",
+            "il",
+            "lo"
+          ],
+          "answer_it": "l'"
+        },
+        {
+          "prompt_it": "Che lavoro ___, signora Conti?",
+          "options": [
+            "fa",
+            "fai",
+            "fate"
+          ],
+          "answer_it": "fa"
+        },
+        {
+          "prompt_it": "Che lavoro ___, Giulia?",
+          "options": [
+            "fai",
+            "fa",
+            "faccio"
+          ],
+          "answer_it": "fai"
+        },
+        {
+          "prompt_it": "Paolo e Luca ___ operai.",
+          "options": [
+            "sono",
+            "fanno",
+            "è"
+          ],
+          "answer_it": "sono"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L6-1-03",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completa con l'aggettivo di nazionalità.",
+        "en": "Complete with the nationality adjective.",
+        "ru": "Дополни прилагательным национальности.",
+        "es": "Completa con el adjetivo de nacionalidad."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Maria è di Madrid: è ___ (spagnolo).",
+          "answer_it": "spagnola",
+          "accepted_it": [
+            "spagnola"
+          ]
+        },
+        {
+          "prompt_it": "Ahmed è di Casablanca: è ___ (marocchino).",
+          "answer_it": "marocchino",
+          "accepted_it": [
+            "marocchino"
+          ]
+        },
+        {
+          "prompt_it": "Siobhan è di Dublino: è ___ (irlandese).",
+          "answer_it": "irlandese",
+          "accepted_it": [
+            "irlandese"
+          ]
+        },
+        {
+          "prompt_it": "Klaus e Hans sono di Berlino: sono ___ (tedesco).",
+          "answer_it": "tedeschi",
+          "accepted_it": [
+            "tedeschi"
+          ]
+        },
+        {
+          "prompt_it": "Ana è dell'Avana: è ___ (cubano).",
+          "answer_it": "cubana",
+          "accepted_it": [
+            "cubana"
+          ]
+        },
+        {
+          "prompt_it": "Olga è di Mosca: è ___ (russo).",
+          "answer_it": "russa",
+          "accepted_it": [
+            "russa"
+          ]
+        },
+        {
+          "prompt_it": "Priya e Anjali sono di Mumbai: sono ___ (indiano).",
+          "answer_it": "indiane",
+          "accepted_it": [
+            "indiane"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L6-1-04",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Scegli la risposta più adatta.",
+        "en": "Choose the most suitable answer.",
+        "ru": "Выбери самый подходящий ответ.",
+        "es": "Elige la respuesta más adecuada."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "— Paolo ha la laurea e dieci anni di esperienza. È adatto per il posto? — ___",
+          "options": [
+            "Sicuramente!",
+            "Credo di no.",
+            "Non fa per me!"
+          ],
+          "answer_it": "Sicuramente!"
+        },
+        {
+          "prompt_it": "— Fare il cameriere? Lavorare la sera e nel weekend? ___",
+          "options": [
+            "Non fa per me!",
+            "Penso di sì.",
+            "Sicuramente."
+          ],
+          "answer_it": "Non fa per me!"
+        },
+        {
+          "prompt_it": "— Luca parla giapponese? — ___ Studia solo inglese.",
+          "options": [
+            "Credo di no.",
+            "Penso di sì.",
+            "Certo!"
+          ],
+          "answer_it": "Credo di no."
+        },
+        {
+          "prompt_it": "— Anna arriva in tempo per il colloquio? — ___ C'è tanto traffico oggi...",
+          "options": [
+            "Chissà!",
+            "Certo!",
+            "Sicuramente!"
+          ],
+          "answer_it": "Chissà!"
+        },
+        {
+          "prompt_it": "— Marta è brava in matematica. Fa l'ingegnere? — ___, ma non sono sicuro.",
+          "options": [
+            "Probabilmente",
+            "Credo di no",
+            "Non fa per me"
+          ],
+          "answer_it": "Probabilmente"
+        },
+        {
+          "prompt_it": "— Vieni anche tu alla festa? — ___! Adoro le feste.",
+          "options": [
+            "Certo",
+            "Credo di no",
+            "Mah, non so"
+          ],
+          "answer_it": "Certo"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L6-1-05",
+      "type": "match",
+      "instruction": {
+        "it": "Dove lavorano? Abbina.",
+        "en": "Where do they work? Match.",
+        "ru": "Где они работают? Соедини.",
+        "es": "¿Dónde trabajan? Relaciona."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "left": "il cameriere",
+          "right": "il ristorante"
+        },
+        {
+          "left": "l'infermiera",
+          "right": "l'ospedale"
+        },
+        {
+          "left": "la commessa",
+          "right": "il negozio"
+        },
+        {
+          "left": "l'insegnante",
+          "right": "la scuola"
+        },
+        {
+          "left": "l'operaio",
+          "right": "la fabbrica"
+        },
+        {
+          "left": "la farmacista",
+          "right": "la farmacia"
+        },
+        {
+          "left": "l'attore",
+          "right": "il teatro"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L6-1-06",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traduci in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведи на итальянский.",
+        "es": "Traduce al italiano."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt": {
+            "en": "What do you do? (informal)",
+            "ru": "Кем ты работаешь?",
+            "es": "¿En qué trabajas?"
+          },
+          "answer_it": "Che lavoro fai?",
+          "accepted_it": [
+            "Che lavoro fai?",
+            "Tu che lavoro fai?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I'm a teacher. (use essere)",
+            "ru": "Я учитель. (используй essere)",
+            "es": "Soy profesor. (usa essere)"
+          },
+          "answer_it": "Sono insegnante.",
+          "accepted_it": [
+            "Sono insegnante.",
+            "Io sono insegnante."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "She's a journalist.",
+            "ru": "Она журналистка.",
+            "es": "Ella es periodista."
+          },
+          "answer_it": "È giornalista.",
+          "accepted_it": [
+            "È giornalista.",
+            "Lei è giornalista.",
+            "Fa la giornalista.",
+            "Lei fa la giornalista."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "For this job you need a degree.",
+            "ru": "Для этой работы нужно высшее образование.",
+            "es": "Para este trabajo hace falta un título universitario."
+          },
+          "answer_it": "Per questo lavoro bisogna avere la laurea.",
+          "accepted_it": [
+            "Per questo lavoro bisogna avere la laurea.",
+            "Per questo lavoro è necessario avere la laurea.",
+            "Per questo lavoro è necessaria la laurea."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "In my opinion, a doctor's job is interesting.",
+            "ru": "По-моему, работа врача интересная.",
+            "es": "En mi opinión, el trabajo de médico es interesante."
+          },
+          "answer_it": "Secondo me, il lavoro del medico è interessante.",
+          "accepted_it": [
+            "Secondo me, il lavoro del medico è interessante.",
+            "Secondo me il lavoro del medico è interessante.",
+            "Secondo me, il lavoro del dottore è interessante."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I don't think so.",
+            "ru": "Думаю, нет.",
+            "es": "Creo que no."
+          },
+          "answer_it": "Credo di no.",
+          "accepted_it": [
+            "Credo di no.",
+            "Penso di no."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L6-1-07",
+      "type": "answer_question",
+      "instruction": {
+        "it": "Rispondi alle domande.",
+        "en": "Answer the questions.",
+        "ru": "Ответь на вопросы.",
+        "es": "Responde a las preguntas."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "Che lavoro fai?",
+          "answer_it": "Faccio l'impiegato.",
+          "accepted_it": [
+            "Faccio l'impiegato.",
+            "Sono studentessa.",
+            "Sono insegnante.",
+            "Faccio la commessa."
+          ]
+        },
+        {
+          "prompt_it": "Di che nazionalità sei?",
+          "answer_it": "Sono americano.",
+          "accepted_it": [
+            "Sono americano.",
+            "Sono russa.",
+            "Sono spagnolo."
+          ]
+        },
+        {
+          "prompt_it": "Secondo te, qual è il lavoro più faticoso?",
+          "answer_it": "Secondo me, il lavoro più faticoso è quello dell'operaio.",
+          "accepted_it": [
+            "Secondo me, il lavoro più faticoso è quello dell'operaio.",
+            "Secondo me è il lavoro del cuoco.",
+            "Il lavoro dell'infermiere."
+          ]
+        },
+        {
+          "prompt_it": "Che cosa è necessario per fare il medico?",
+          "answer_it": "Bisogna avere la laurea.",
+          "accepted_it": [
+            "Bisogna avere la laurea.",
+            "È necessario avere la laurea.",
+            "Bisogna studiare molto."
+          ]
+        },
+        {
+          "prompt_it": "Vuoi fare il cameriere? Perché?",
+          "answer_it": "No, non fa per me: è un lavoro faticoso.",
+          "accepted_it": [
+            "No, non fa per me: è un lavoro faticoso.",
+            "Sì, perché è un lavoro interessante.",
+            "No, non fa per me."
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L6-1-01",
+      "title": {
+        "it": "Il colloquio di lavoro",
+        "en": "The job interview",
+        "ru": "Собеседование",
+        "es": "La entrevista de trabajo"
+      },
+      "register": "formal",
+      "setting": {
+        "en": "The office of a small hotel in Florence. The hotel is looking for a receptionist who speaks languages.",
+        "ru": "Кабинет в небольшой гостинице во Флоренции. Гостинице нужен администратор, знающий языки.",
+        "es": "La oficina de un pequeño hotel de Florencia. El hotel busca un recepcionista que hable idiomas."
+      },
+      "ai_role": {
+        "name": "Signora Bellini",
+        "gender": "female",
+        "description": {
+          "en": "The hotel manager. She speaks slowly and politely (Lei), asks about name, nationality, current job, experience and languages, and answers questions about hours and salary.",
+          "ru": "Директор гостиницы. Говорит медленно и вежливо (на «Lei»), спрашивает имя, национальность, нынешнюю работу, опыт и языки, отвечает на вопросы о графике и зарплате.",
+          "es": "La directora del hotel. Habla despacio y con educación (de usted), pregunta por el nombre, la nacionalidad, el trabajo actual, la experiencia y los idiomas, y responde a preguntas sobre el horario y el sueldo."
+        }
+      },
+      "learner_role": {
+        "en": "A candidate for the receptionist job.",
+        "ru": "Кандидат на должность администратора.",
+        "es": "Un candidato al puesto de recepcionista."
+      },
+      "goals": [
+        {
+          "en": "Introduce yourself: name, nationality and where you live",
+          "ru": "Представиться: имя, национальность, где живёшь",
+          "es": "Presentarte: nombre, nacionalidad y dónde vives"
+        },
+        {
+          "en": "Say what job you do now",
+          "ru": "Сказать, кем ты сейчас работаешь",
+          "es": "Decir en qué trabajas ahora"
+        },
+        {
+          "en": "Talk about your experience and the languages you speak",
+          "ru": "Рассказать об опыте и языках, на которых говоришь",
+          "es": "Hablar de tu experiencia y de los idiomas que hablas"
+        },
+        {
+          "en": "Ask about the salary or the working hours",
+          "ru": "Спросить о зарплате или о графике работы",
+          "es": "Preguntar por el sueldo o el horario"
+        }
+      ],
+      "target_vocabulary": [
+        "colloquio di lavoro",
+        "esperienza",
+        "laurea",
+        "stipendio",
+        "posto di lavoro",
+        "impiegato",
+        "lavoro"
+      ],
+      "target_structures": [
+        "Sono + nazionalità",
+        "Faccio il/la... / Sono...",
+        "Ho la laurea in...",
+        "Ho ... anni di esperienza",
+        "E lo stipendio?"
+      ],
+      "opening_it": "Buongiorno, si accomodi. Allora, come si chiama e di dov'è?",
+      "hints_it": [
+        "Mi chiamo... Sono...",
+        "Adesso faccio il/la...",
+        "Ho la laurea in...",
+        "Parlo inglese e...",
+        "Scusi, e lo stipendio?"
+      ]
+    },
+    {
+      "id": "S-A1L6-1-02",
+      "title": {
+        "it": "Non fa per me!",
+        "en": "It's not for me!",
+        "ru": "Это не для меня!",
+        "es": "¡No es para mí!"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A park in Rome on a sunny afternoon. The learner is looking for a job and a friend has lots of ideas.",
+        "ru": "Парк в Риме солнечным днём. Ученик ищет работу, а у друга полно идей.",
+        "es": "Un parque de Roma una tarde de sol. El estudiante busca trabajo y un amigo tiene muchas ideas."
+      },
+      "ai_role": {
+        "name": "Bruno",
+        "gender": "male",
+        "description": {
+          "en": "A helpful friend who suggests one job after another (waiter, shop assistant, gym instructor, tour guide) and asks for the learner's opinion.",
+          "ru": "Отзывчивый друг, который предлагает одну работу за другой (официант, продавец, фитнес-инструктор, экскурсовод) и спрашивает мнение ученика.",
+          "es": "Un amigo servicial que propone un trabajo tras otro (camarero, dependiente, monitor de gimnasio, guía turístico) y pide la opinión del estudiante."
+        }
+      },
+      "learner_role": {
+        "en": "A job seeker who is quite fussy about jobs.",
+        "ru": "Человек, который ищет работу и довольно придирчив.",
+        "es": "Alguien que busca trabajo y es bastante exigente."
+      },
+      "goals": [
+        {
+          "en": "React to at least three job ideas",
+          "ru": "Отреагировать как минимум на три предложения работы",
+          "es": "Reaccionar a al menos tres ideas de trabajo"
+        },
+        {
+          "en": "Give an opinion with «secondo me» + adjective",
+          "ru": "Высказать мнение с «secondo me» + прилагательное",
+          "es": "Dar una opinión con «secondo me» + adjetivo"
+        },
+        {
+          "en": "Use at least one expression of doubt",
+          "ru": "Использовать хотя бы одно выражение сомнения",
+          "es": "Usar al menos una expresión de duda"
+        },
+        {
+          "en": "Choose one job and say why",
+          "ru": "Выбрать одну работу и объяснить почему",
+          "es": "Elegir un trabajo y decir por qué"
+        }
+      ],
+      "target_vocabulary": [
+        "faticoso",
+        "noioso",
+        "creativo",
+        "interessante",
+        "stipendio",
+        "cameriere",
+        "commesso",
+        "guida turistica"
+      ],
+      "target_structures": [
+        "Secondo me, il lavoro del/della... è...",
+        "Non fa per me!",
+        "forse / chissà / credo di no",
+        "Penso di sì."
+      ],
+      "opening_it": "Allora, cerchi lavoro? Perché non fai il cameriere? Un amico di Gianni cerca un cameriere per il bar!",
+      "hints_it": [
+        "Secondo me, è un lavoro faticoso.",
+        "Non fa per me!",
+        "Mah, non so...",
+        "Forse...",
+        "Penso di sì!"
+      ]
+    }
+  ],
+  "review_vocabulary": [
+    "w_studente",
+    "w_insegnante",
+    "w_facile",
+    "w_difficile",
+    "w_professore",
+    "w_nome",
+    "w_cognome",
+    "w_italiano_adje",
+    "w_marocchino",
+    "w_americano",
+    "w_spagnolo_adje",
+    "w_cameriere",
+    "w_studentessa",
+    "w_attrice",
+    "w_medico",
+    "w_dentista",
+    "w_architetto",
+    "w_lavoro",
+    "w_noioso",
+    "w_alto",
+    "w_creativo",
+    "w_professoressa",
+    "w_nazionalita",
+    "w_russo",
+    "w_indiano",
+    "w_australiano",
+    "w_tedesco_adje",
+    "w_brasiliano",
+    "w_dottore",
+    "w_attore",
+    "w_residenza",
+    "w_cuoco",
+    "w_interessante",
+    "w_ingegnere",
+    "w_impiegato",
+    "w_professione",
+    "w_basso",
+    "w_giornalista",
+    "w_commessa",
+    "w_segretaria",
+    "w_in_treno",
+    "w_forse",
+    "w_sicuramente",
+    "w_probabilmente",
+    "w_musicista",
+    "w_magari",
+    "w_in_macchina_expr"
+  ]
+}

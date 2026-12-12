@@ -1,0 +1,1599 @@
+{
+  "deck": "L2-4",
+  "unit": 2,
+  "unit_title_it": "La classe di Carla",
+  "session": 4,
+  "page_count": 38,
+  "objectives_it": [
+    "Comprensione orale: Ha il ragazzo?",
+    "Grammatica: verbo avere",
+    "Lessico: i numeri da 10 a 100",
+    "Attività comunicativa: Quanti anni hai?"
+  ],
+  "vocabulary": [
+    {
+      "it": "contento",
+      "article": null,
+      "pos": "adjective",
+      "gender": "m",
+      "plural": "contenti",
+      "gloss_en": "happy, glad (f: contenta)",
+      "topic": "feelings",
+      "pages": [
+        4,
+        12,
+        20
+      ]
+    },
+    {
+      "it": "ragazzo",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i ragazzi",
+      "gloss_en": "boy; boyfriend (avere il ragazzo = to have a boyfriend)",
+      "topic": "relationships",
+      "pages": [
+        9,
+        11,
+        13
+      ]
+    },
+    {
+      "it": "ragazza",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le ragazze",
+      "gloss_en": "girl; girlfriend",
+      "topic": "relationships",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "carino",
+      "article": null,
+      "pos": "adjective",
+      "gender": "m",
+      "plural": "carini",
+      "gloss_en": "pretty, cute (f: carina)",
+      "topic": "descriptions",
+      "pages": [
+        9,
+        11,
+        12
+      ]
+    },
+    {
+      "it": "bello",
+      "article": null,
+      "pos": "adjective",
+      "gender": "m",
+      "plural": "belli",
+      "gloss_en": "beautiful, good-looking (f: bella)",
+      "topic": "descriptions",
+      "pages": [
+        9,
+        11,
+        12,
+        14,
+        16
+      ]
+    },
+    {
+      "it": "troppo",
+      "article": null,
+      "pos": "adverb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "too (much)",
+      "topic": "other",
+      "pages": [
+        11,
+        14
+      ]
+    },
+    {
+      "it": "età",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le età",
+      "gloss_en": "age",
+      "topic": "age",
+      "pages": [
+        11,
+        29
+      ]
+    },
+    {
+      "it": "anno",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli anni",
+      "gloss_en": "year (avere ... anni = to be ... years old)",
+      "topic": "age",
+      "pages": [
+        11,
+        18,
+        28,
+        29
+      ]
+    },
+    {
+      "it": "boh",
+      "article": null,
+      "pos": "interjection",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "dunno, who knows (colloquial)",
+      "topic": "expressions",
+      "pages": [
+        13,
+        16
+      ]
+    },
+    {
+      "it": "mah",
+      "article": null,
+      "pos": "interjection",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "well..., hmm (expresses uncertainty)",
+      "topic": "expressions",
+      "pages": [
+        13,
+        16
+      ]
+    },
+    {
+      "it": "scherzo",
+      "article": null,
+      "pos": "interjection",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "just kidding (lit. I'm joking)",
+      "topic": "expressions",
+      "pages": [
+        13
+      ]
+    },
+    {
+      "it": "avere",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to have",
+      "topic": "verbs",
+      "pages": [
+        17,
+        18,
+        21
+      ]
+    },
+    {
+      "it": "occhi azzurri",
+      "article": "gli",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli occhi azzurri",
+      "gloss_en": "blue eyes",
+      "topic": "body",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "avere fame",
+      "article": null,
+      "pos": "verb phrase",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to be hungry",
+      "topic": "avere expressions",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "avere tempo",
+      "article": null,
+      "pos": "verb phrase",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to have time",
+      "topic": "avere expressions",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "patente",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le patenti",
+      "gloss_en": "driving licence",
+      "topic": "everyday objects",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "appartamento",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli appartamenti",
+      "gloss_en": "flat, apartment",
+      "topic": "home",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "bagno",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i bagni",
+      "gloss_en": "bathroom",
+      "topic": "home",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "lezione",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le lezioni",
+      "gloss_en": "lesson, class",
+      "topic": "school",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "fratelli",
+      "article": "i",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i fratelli",
+      "gloss_en": "brothers; siblings (singular: il fratello)",
+      "topic": "family",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "giacca",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le giacche",
+      "gloss_en": "jacket",
+      "topic": "clothes",
+      "pages": [
+        18,
+        20
+      ]
+    },
+    {
+      "it": "rosso",
+      "article": null,
+      "pos": "adjective",
+      "gender": "m",
+      "plural": "rossi",
+      "gloss_en": "red (f: rossa)",
+      "topic": "colours",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "avere mal di testa",
+      "article": null,
+      "pos": "verb phrase",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to have a headache",
+      "topic": "avere expressions",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "casa",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le case",
+      "gloss_en": "home, house (a casa = at home)",
+      "topic": "home",
+      "pages": [
+        20
+      ]
+    },
+    {
+      "it": "armadio",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli armadi",
+      "gloss_en": "wardrobe",
+      "topic": "home",
+      "pages": [
+        20
+      ]
+    },
+    {
+      "it": "spaghetti",
+      "article": "gli",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli spaghetti",
+      "gloss_en": "spaghetti",
+      "topic": "food and drink",
+      "pages": [
+        20
+      ]
+    },
+    {
+      "it": "buono",
+      "article": null,
+      "pos": "adjective",
+      "gender": "m",
+      "plural": "buoni",
+      "gloss_en": "good, tasty",
+      "topic": "descriptions",
+      "pages": [
+        20
+      ]
+    },
+    {
+      "it": "giornali",
+      "article": "i",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i giornali",
+      "gloss_en": "newspapers (singular: il giornale)",
+      "topic": "everyday objects",
+      "pages": [
+        20
+      ]
+    },
+    {
+      "it": "sposato",
+      "article": null,
+      "pos": "adjective",
+      "gender": "m",
+      "plural": "sposati",
+      "gloss_en": "married",
+      "topic": "relationships",
+      "pages": [
+        20
+      ]
+    },
+    {
+      "it": "posto",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i posti",
+      "gloss_en": "seat, place",
+      "topic": "places",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "libero",
+      "article": null,
+      "pos": "adjective",
+      "gender": "m",
+      "plural": "liberi",
+      "gloss_en": "free, available",
+      "topic": "descriptions",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "amici",
+      "article": "gli",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli amici",
+      "gloss_en": "friends (singular: l'amico)",
+      "topic": "people",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "amiche",
+      "article": "le",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le amiche",
+      "gloss_en": "female friends (singular: l'amica)",
+      "topic": "people",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "alto",
+      "article": null,
+      "pos": "adjective",
+      "gender": "m",
+      "plural": "alti",
+      "gloss_en": "tall",
+      "topic": "descriptions",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "stanco",
+      "article": null,
+      "pos": "adjective",
+      "gender": "m",
+      "plural": "stanchi",
+      "gloss_en": "tired",
+      "topic": "feelings",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "auto",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le auto",
+      "gloss_en": "car",
+      "topic": "everyday objects",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "bianco",
+      "article": null,
+      "pos": "adjective",
+      "gender": "m",
+      "plural": "bianchi",
+      "gloss_en": "white (f: bianca)",
+      "topic": "colours",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "avere voglia di",
+      "article": null,
+      "pos": "verb phrase",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to feel like, to fancy (something)",
+      "topic": "avere expressions",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "caffè",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i caffè",
+      "gloss_en": "coffee",
+      "topic": "food and drink",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "bruno",
+      "article": null,
+      "pos": "adjective",
+      "gender": "m",
+      "plural": "bruni",
+      "gloss_en": "dark-haired (f: bruna)",
+      "topic": "descriptions",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "avere caldo",
+      "article": null,
+      "pos": "verb phrase",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to be hot",
+      "topic": "avere expressions",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "avere fretta",
+      "article": null,
+      "pos": "verb phrase",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to be in a hurry",
+      "topic": "avere expressions",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "numero",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i numeri",
+      "gloss_en": "number",
+      "topic": "numbers",
+      "pages": [
+        23,
+        24,
+        25,
+        27
+      ]
+    },
+    {
+      "it": "zero",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "0",
+      "topic": "numbers",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "it": "uno",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "1",
+      "topic": "numbers",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "it": "due",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "2",
+      "topic": "numbers",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "it": "tre",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "3",
+      "topic": "numbers",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "it": "quattro",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "4",
+      "topic": "numbers",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "it": "cinque",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "5",
+      "topic": "numbers",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "it": "sei",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "6",
+      "topic": "numbers",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "it": "sette",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "7",
+      "topic": "numbers",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "it": "otto",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "8",
+      "topic": "numbers",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "it": "nove",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "9",
+      "topic": "numbers",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "it": "dieci",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "10",
+      "topic": "numbers",
+      "pages": [
+        24,
+        25
+      ]
+    },
+    {
+      "it": "undici",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "11",
+      "topic": "numbers",
+      "pages": [
+        24,
+        25
+      ]
+    },
+    {
+      "it": "dodici",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "12",
+      "topic": "numbers",
+      "pages": [
+        24,
+        25
+      ]
+    },
+    {
+      "it": "tredici",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "13",
+      "topic": "numbers",
+      "pages": [
+        24,
+        25
+      ]
+    },
+    {
+      "it": "quattordici",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "14",
+      "topic": "numbers",
+      "pages": [
+        24,
+        25
+      ]
+    },
+    {
+      "it": "quindici",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "15",
+      "topic": "numbers",
+      "pages": [
+        24,
+        25
+      ]
+    },
+    {
+      "it": "sedici",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "16",
+      "topic": "numbers",
+      "pages": [
+        24,
+        25
+      ]
+    },
+    {
+      "it": "diciassette",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "17",
+      "topic": "numbers",
+      "pages": [
+        24,
+        25
+      ]
+    },
+    {
+      "it": "diciotto",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "18",
+      "topic": "numbers",
+      "pages": [
+        24,
+        25
+      ]
+    },
+    {
+      "it": "diciannove",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "19",
+      "topic": "numbers",
+      "pages": [
+        24,
+        25
+      ]
+    },
+    {
+      "it": "venti",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "20",
+      "topic": "numbers",
+      "pages": [
+        24,
+        25,
+        27
+      ]
+    },
+    {
+      "it": "ventuno",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "21",
+      "topic": "numbers",
+      "pages": [
+        27,
+        28
+      ]
+    },
+    {
+      "it": "ventidue",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "22",
+      "topic": "numbers",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "ventitré",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "23",
+      "topic": "numbers",
+      "pages": [
+        27,
+        28
+      ]
+    },
+    {
+      "it": "ventiquattro",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "24",
+      "topic": "numbers",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "venticinque",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "25",
+      "topic": "numbers",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "ventisei",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "26",
+      "topic": "numbers",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "ventisette",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "27",
+      "topic": "numbers",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "ventotto",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "28",
+      "topic": "numbers",
+      "pages": [
+        27,
+        28
+      ]
+    },
+    {
+      "it": "ventinove",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "29",
+      "topic": "numbers",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "trenta",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "30",
+      "topic": "numbers",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "quaranta",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "40",
+      "topic": "numbers",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "cinquanta",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "50",
+      "topic": "numbers",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "sessanta",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "60",
+      "topic": "numbers",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "settanta",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "70",
+      "topic": "numbers",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "ottanta",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "80",
+      "topic": "numbers",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "novanta",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "90",
+      "topic": "numbers",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "cento",
+      "article": null,
+      "pos": "numeral",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "100",
+      "topic": "numbers",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "coetaneo",
+      "article": null,
+      "pos": "adjective",
+      "gender": "m",
+      "plural": "coetanei",
+      "gloss_en": "of the same age (f: coetanea; siamo coetanei/e)",
+      "topic": "age",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "avere la stessa età",
+      "article": null,
+      "pos": "verb phrase",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to be the same age",
+      "topic": "age",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "giovane",
+      "article": null,
+      "pos": "adjective",
+      "gender": "m/f",
+      "plural": "giovani",
+      "gloss_en": "young",
+      "topic": "age",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "anziano",
+      "article": null,
+      "pos": "adjective",
+      "gender": "m",
+      "plural": "anziani",
+      "gloss_en": "elderly, old",
+      "topic": "age",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "fine settimana",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i fine settimana",
+      "gloss_en": "weekend",
+      "topic": "time",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "it": "figlia",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le figlie",
+      "gloss_en": "daughter",
+      "topic": "family",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "facile",
+      "article": null,
+      "pos": "adjective",
+      "gender": "m/f",
+      "plural": "facili",
+      "gloss_en": "easy",
+      "topic": "descriptions",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "difficile",
+      "article": null,
+      "pos": "adjective",
+      "gender": "m/f",
+      "plural": "difficili",
+      "gloss_en": "difficult",
+      "topic": "descriptions",
+      "pages": [
+        31
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "it": "Sono contento di vederti! / Sono contenta di vederti!",
+      "function_en": "saying you are happy to see someone",
+      "register": "informal",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "it": "Anch'io. / Altrettanto.",
+      "function_en": "replying 'me too' / 'likewise'",
+      "register": "neutral",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "it": "Come stai? / Come sta? / Come va?",
+      "function_en": "asking how someone is (informal / formal / both)",
+      "register": "neutral",
+      "pages": [
+        5
+      ]
+    },
+    {
+      "it": "Bella Carla, no?",
+      "function_en": "seeking agreement with a tag 'no?'",
+      "register": "informal",
+      "pages": [
+        12,
+        16
+      ]
+    },
+    {
+      "it": "Ha il ragazzo?",
+      "function_en": "asking if a woman has a boyfriend",
+      "register": "informal",
+      "pages": [
+        9,
+        12
+      ]
+    },
+    {
+      "it": "Boh, perché?",
+      "function_en": "saying you don't know and asking why",
+      "register": "informal",
+      "pages": [
+        13,
+        16
+      ]
+    },
+    {
+      "it": "Scherzo!",
+      "function_en": "saying you are only joking",
+      "register": "informal",
+      "pages": [
+        13
+      ]
+    },
+    {
+      "it": "Mah... 26-27.",
+      "function_en": "giving an uncertain estimate",
+      "register": "informal",
+      "pages": [
+        13,
+        16
+      ]
+    },
+    {
+      "it": "Ma vai!",
+      "function_en": "dismissive reaction: come on! get away!",
+      "register": "informal",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "Sì, se possibile.",
+      "function_en": "yes, if possible",
+      "register": "neutral",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "Quanti anni hai?",
+      "function_en": "asking someone's age (informal)",
+      "register": "informal",
+      "pages": [
+        29,
+        30
+      ]
+    },
+    {
+      "it": "Quanti anni ha?",
+      "function_en": "asking someone's age (formal / third person)",
+      "register": "formal",
+      "pages": [
+        13,
+        16,
+        28,
+        29
+      ]
+    },
+    {
+      "it": "Ho ... anni.",
+      "function_en": "saying your age",
+      "register": "neutral",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "Ne ho ...",
+      "function_en": "saying your age without repeating 'anni' (I'm ... of them)",
+      "register": "neutral",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "Siamo coetanei. / Siamo coetanee.",
+      "function_en": "saying you are the same age",
+      "register": "neutral",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "Abbiamo la stessa età.",
+      "function_en": "saying you are the same age",
+      "register": "neutral",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "E tu? / E Lei?",
+      "function_en": "returning the question",
+      "register": "neutral",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "È quasi fine settimana.",
+      "function_en": "saying it's almost the weekend",
+      "register": "neutral",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "it": "È facile o difficile?",
+      "function_en": "asking whether something is easy or difficult",
+      "register": "neutral",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "Complimenti! Bravissimi!",
+      "function_en": "praising a group",
+      "register": "neutral",
+      "pages": [
+        35
+      ]
+    },
+    {
+      "it": "Grazie di cuore! Ciao! Alla prossima!",
+      "function_en": "thanking warmly and saying goodbye until next time",
+      "register": "informal",
+      "pages": [
+        37
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "topic_it": "presente del verbo avere",
+      "explanation_en": "'Avere' (to have) is irregular in the present; the h is silent. It expresses possession and is used for age (ho 27 anni).",
+      "forms_or_table": "io ho, tu hai, lui/lei/Lei ha, noi abbiamo, voi avete, loro hanno",
+      "examples_it": [
+        "Carla ha 27 anni.",
+        "Carla non ha il ragazzo.",
+        "Noi non abbiamo tempo.",
+        "Loro hanno lezione alle 9."
+      ],
+      "pages": [
+        11,
+        17,
+        18
+      ]
+    },
+    {
+      "topic_it": "essere vs avere",
+      "explanation_en": "Essere is used for identity, nationality, location and descriptions (è inglese, siamo a casa, sono stanchi, è libero?). Avere is used for possession, age and fixed expressions of physical states (avere fame, avere caldo, avere fretta, avere voglia di, avere mal di testa, avere ... anni).",
+      "forms_or_table": "essere: sono, sei, è, siamo, siete, sono; avere: ho, hai, ha, abbiamo, avete, hanno",
+      "examples_it": [
+        "Lisa è inglese.",
+        "Oggi non siamo a casa.",
+        "La giacca è nell'armadio.",
+        "Io ho fame.",
+        "Filippo ha 19 anni.",
+        "Hai fretta?",
+        "Ho voglia di un caffè.",
+        "Paolo ha mal di testa."
+      ],
+      "pages": [
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "topic_it": "espressioni con avere",
+      "explanation_en": "Where English uses 'to be' for physical states, Italian often uses avere + noun.",
+      "forms_or_table": "avere fame, avere caldo, avere fretta, avere tempo, avere voglia di, avere mal di testa, avere ... anni",
+      "examples_it": [
+        "Ho fame.",
+        "Hanno caldo.",
+        "Hai fretta?",
+        "Ho voglia di un caffè.",
+        "Ha mal di testa."
+      ],
+      "pages": [
+        18,
+        21
+      ]
+    },
+    {
+      "topic_it": "i numeri da 0 a 100",
+      "explanation_en": "Numbers 0-20 are learned as individual words; from 21 the tens combine with units. The tens drop their final vowel before uno and otto (ventuno, ventotto) and tre takes an accent in compounds (ventitré). Tens: trenta, quaranta, cinquanta, sessanta, settanta, ottanta, novanta, cento.",
+      "forms_or_table": "0 zero, 1 uno ... 10 dieci, 11 undici, 12 dodici, 13 tredici, 14 quattordici, 15 quindici, 16 sedici, 17 diciassette, 18 diciotto, 19 diciannove, 20 venti; 21 ventuno, 22 ventidue, 23 ventitré, 24 ventiquattro, 25 venticinque, 26 ventisei, 27 ventisette, 28 ventotto, 29 ventinove; 30 trenta, 40 quaranta, 50 cinquanta, 60 sessanta, 70 settanta, 80 ottanta, 90 novanta, 100 cento",
+      "examples_it": [
+        "ventuno",
+        "ventitré",
+        "ventotto",
+        "quaranta",
+        "cento"
+      ],
+      "pages": [
+        23,
+        24,
+        25,
+        27,
+        28
+      ]
+    },
+    {
+      "topic_it": "chiedere e dire l'età",
+      "explanation_en": "Ask age with avere: 'Quanti anni hai?' (tu) or 'Quanti anni ha?' (Lei). Answer 'Ho ... anni' or 'Ne ho ...'. Before 'anni', venti- numbers ending in -uno drop the o (ventun anni) and numbers ending in a vowel can elide (vent'anni, ventott'anni).",
+      "forms_or_table": "Quanti anni hai? E tu? / Quanti anni ha? E Lei? – Ho ... anni. / Ne ho ... ; coetaneo: siamo coetanei/e; avere la stessa età: abbiamo la stessa età; giovane – anziano",
+      "examples_it": [
+        "Quanti anni hai?",
+        "Ho vent'anni.",
+        "Ho ventun anni.",
+        "Ho ventott'anni.",
+        "Ne ho trenta."
+      ],
+      "pages": [
+        29,
+        30,
+        32
+      ]
+    },
+    {
+      "topic_it": "presente di stare, essere e chiamarsi (ripasso)",
+      "explanation_en": "Review tables of stare (for how someone is) and essere/chiamarsi.",
+      "forms_or_table": "stare: sto, stai, sta, stiamo, state, stanno; essere: sono, sei, è, siamo, siete, sono; chiamarsi: mi chiamo, ti chiami, si chiama, ci chiamiamo, vi chiamate, si chiamano",
+      "examples_it": [
+        "Come stai?",
+        "Sto bene, grazie."
+      ],
+      "pages": [
+        5,
+        7,
+        19
+      ]
+    }
+  ],
+  "verbs_drilled": [
+    {
+      "infinitive": "avere",
+      "tense": "presente",
+      "evidence": "objective 'verbo avere'; avere picture table p.17; 'Completate con avere' p.18; essere vs avere p.21"
+    },
+    {
+      "infinitive": "essere",
+      "tense": "presente",
+      "evidence": "'Completate con essere' p.20; essere vs avere p.21; table p.19"
+    },
+    {
+      "infinitive": "stare",
+      "tense": "presente",
+      "evidence": "review table p.7, Come stai? p.5-6"
+    },
+    {
+      "infinitive": "chiamarsi",
+      "tense": "presente",
+      "evidence": "review table 'essere - chiamarsi' p.19"
+    }
+  ],
+  "classroom_instructions_it": [
+    "Rispondete.",
+    "Chiudete il libro e ascoltate il dialogo.",
+    "Abbinate.",
+    "Leggete e verificate.",
+    "Completate.",
+    "Completate con avere.",
+    "Completate con essere.",
+    "Rimettete in ordine."
+  ],
+  "exercise_patterns": [
+    {
+      "type": "open_speaking",
+      "instruction_it": "Sono contento(a) di vederti!",
+      "skill": "warm-up greeting and reacting; review of how-are-you phrases",
+      "pages": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "type": "q_and_a",
+      "instruction_it": "Rispondete.",
+      "skill": "listening for gist: who the two young men talk about and which adjectives describe her",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "type": "match",
+      "instruction_it": "Abbinate.",
+      "skill": "matching sentence halves about the video (appearance, boyfriend, age)",
+      "pages": [
+        11
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Completate.",
+      "skill": "inserting colloquial reply lines into picture dialogues",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Completate con avere.",
+      "skill": "conjugating avere, including avere expressions",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Completate con essere.",
+      "skill": "conjugating essere",
+      "pages": [
+        20
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Completate.",
+      "skill": "choosing and conjugating essere or avere as indicated",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "type": "reorder",
+      "instruction_it": "Rimettete in ordine.",
+      "skill": "writing out and ordering numbers 11-20 in words",
+      "pages": [
+        25
+      ]
+    },
+    {
+      "type": "other",
+      "instruction_it": "Da 1 a 20",
+      "skill": "online card game revealing numbers to say aloud",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Completate.",
+      "skill": "writing numbers 21-29 in words (Quanti anni ha Carla?)",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "type": "open_speaking",
+      "instruction_it": "Chiedere l'età",
+      "skill": "asking and telling age in pairs",
+      "pages": [
+        30
+      ]
+    }
+  ],
+  "communicative_activities": [
+    {
+      "title_it": "Quanti anni hai?",
+      "task_en": "In pairs, learners ask each other's age informally (or formally), answer with 'Ho ... anni' or 'Ne ho ...', and react, e.g. noting if they are the same age.",
+      "roles_en": [
+        "Student A",
+        "Student B"
+      ],
+      "target_language_it": [
+        "Quanti anni hai?",
+        "Quanti anni ha?",
+        "Ho ... anni.",
+        "Ne ho ...",
+        "E tu?",
+        "Siamo coetanei.",
+        "Abbiamo la stessa età."
+      ],
+      "pages": [
+        29,
+        30
+      ]
+    }
+  ],
+  "listening_reading": [
+    {
+      "title_it": "Ha il ragazzo?",
+      "kind": "video",
+      "summary_en": "Episode video of Unit 2: two friends, Gianni and Bruno, chat on a football pitch about Carla. Gianni finds her pretty and asks if she has a boyfriend and how old she is; Bruno jokes, guesses her age at 26-27 and teases that she is too beautiful for Gianni. Stills are then used to read and verify.",
+      "characters": [
+        {
+          "name": "Gianni",
+          "gender": "male"
+        },
+        {
+          "name": "Bruno",
+          "gender": "male"
+        },
+        {
+          "name": "Carla",
+          "gender": "female"
+        }
+      ],
+      "pages": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16
+      ]
+    }
+  ],
+  "pronunciation": [],
+  "culture_en": [
+    "Colloquial Italian conversation uses short interjections such as 'boh' (dunno), 'mah' (hmm, uncertainty) and 'ma vai!' (come on!)."
+  ],
+  "corrections_it": [
+    "È quasi fine settimana.",
+    "Ho vent'anni.",
+    "Ho ventun anni.",
+    "Ho ventott'anni.",
+    "Tua figlia Vittoria?"
+  ],
+  "uncertain": [
+    "p.8: correction reads 'È quasi week end/fine settimana'; recorded with the Italian 'fine settimana'.",
+    "p.11: the matching slide shows the key 'Carla ha 27 anni', while the video stills (p.13, 16) show Bruno guessing '26-27'.",
+    "p.3 lists 'i numeri da 10 a 100' but slides also cover 0-9 (p.23).",
+    "p.33: bingo (tombola) number homework ignored per spec; p.36 homework ignored.",
+    "p.15, 22: 'l'italiano perfetto' slides are empty."
+  ]
+}

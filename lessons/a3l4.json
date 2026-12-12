@@ -3,6 +3,14 @@
     "id": "A1-L3-4",
     "title": "I vicini di casa",
     "level": "A1",
+    "unit": 3,
+    "session": 4,
+    "unit_title": {
+      "it": "I vicini di casa",
+      "en": "The neighbours",
+      "ru": "Соседи",
+      "es": "Los vecinos"
+    },
     "objectives": {
       "it": [
         "Ripasso: gioco dei verbi",
@@ -12,561 +20,1980 @@
       ],
       "en": [
         "Review: verb game",
-        "Reading comprehension: Ads",
-        "Grammar: indefinite article",
-        "Asking which languages you speak"
+        "Reading: \"Annunci\" (Ads)",
+        "Grammar: the indefinite article",
+        "Asking and saying which languages you speak"
       ],
       "ru": [
-        "Повторение: gioco dei verbi",
-        "Чтение: Annunci",
+        "Повторение: игра с глаголами",
+        "Чтение: «Annunci» (Объявления)",
         "Грамматика: неопределённый артикль",
-        "Спрашивать и говорить, на каких языках ты говоришь"
+        "Как спросить и сказать, на каких языках ты говоришь"
       ],
       "es": [
-        "Reseña: juego de verbos",
-        "Comprensión lectora: anuncios",
-        "Gramática: artículo indefinido",
-        "Preguntar qué idiomas hablas"
+        "Repaso: juego de verbos",
+        "Comprensión lectora: «Annunci» (Anuncios)",
+        "Gramática: el artículo indeterminado",
+        "Preguntar y decir qué idiomas hablas"
       ]
+    },
+    "order": 17,
+    "source": {
+      "deck": "L3-4",
+      "note": null
     }
   },
   "language_rules": [
     {
+      "id": "A1-L3-4-R01",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "Indefinite articles in Italian",
-        "ru": "Неопределённые артикли в итальянском",
-        "es": "Artículos indefinidos en italiano."
+        "en": "The indefinite article: un, uno, una, un'",
+        "ru": "Неопределённый артикль: un, uno, una, un'",
+        "es": "El artículo indeterminado: un, uno, una, un'"
       },
       "description": {
-        "en": "Italian uses different indefinite articles depending on gender and the sound at the start of the noun.",
-        "ru": "В итальянском используются разные формы неопределённого артикля в зависимости от рода и начального звука существительного.",
-        "es": "El italiano utiliza diferentes artículos indefinidos según el género y el sonido al principio del sustantivo."
+        "en": "The indefinite article means 'a/an' and depends on the gender and the first sound of the noun. Masculine nouns take un (un libro, un albergo) or uno before s + consonant and z (uno studente, uno zaino). Feminine nouns take una (una penna), or un' before a vowel (un'aranciata). The indefinite article has no plural.",
+        "ru": "Неопределённый артикль соответствует английскому «a/an» и зависит от рода и первого звука существительного. Мужской род: un (un libro, un albergo) или uno перед s + согласная и z (uno studente, uno zaino). Женский род: una (una penna), а перед гласной un' (un'aranciata). Множественного числа у неопределённого артикля нет.",
+        "es": "El artículo indeterminado equivale a «un/una» y depende del género y del primer sonido del sustantivo. Los masculinos llevan un (un libro, un albergo) o uno delante de s + consonante y de z (uno studente, uno zaino). Los femeninos llevan una (una penna) o un' delante de vocal (un'aranciata). El artículo indeterminado no tiene plural."
+      },
+      "table": {
+        "headers": [
+          "",
+          "maschile",
+          "femminile"
+        ],
+        "rows": [
+          [
+            "+ consonante",
+            "un leone, un libro",
+            "una giraffa, una penna"
+          ],
+          [
+            "+ vocale",
+            "un orso, un albergo",
+            "un'aquila, un'aranciata"
+          ],
+          [
+            "+ s + consonante, z",
+            "uno studente, uno zaino",
+            "una studentessa, una zebra"
+          ]
+        ]
       },
       "examples": [
         {
-          "it": "un ragazzo",
-          "en": "a boy",
-          "ru": "мальчик",
-          "es": "un niño"
+          "it": "Cerco una persona madrelingua.",
+          "en": "I'm looking for a native speaker.",
+          "ru": "Я ищу носителя языка.",
+          "es": "Busco a una persona nativa."
         },
         {
-          "it": "uno studente",
-          "en": "a student",
-          "ru": "студент",
-          "es": "un estudiante"
+          "it": "Lavoro in un ufficio in centro.",
+          "en": "I work in an office in the centre.",
+          "ru": "Я работаю в офисе в центре.",
+          "es": "Trabajo en una oficina en el centro."
         },
         {
-          "it": "una ragazza",
-          "en": "a girl",
-          "ru": "девушка",
-          "es": "una chica"
+          "it": "Marco è uno studente di Roma.",
+          "en": "Marco is a student from Rome.",
+          "ru": "Марко — студент из Рима.",
+          "es": "Marco es un estudiante de Roma."
         },
         {
-          "it": "un autobus",
-          "en": "a bus",
-          "ru": "автобус",
-          "es": "un autobús"
+          "it": "Per me un'aranciata, per favore.",
+          "en": "An orange soda for me, please.",
+          "ru": "Мне апельсиновую газировку, пожалуйста.",
+          "es": "Para mí una naranjada, por favor."
+        },
+        {
+          "it": "Abito in una piccola città.",
+          "en": "I live in a small town.",
+          "ru": "Я живу в маленьком городе.",
+          "es": "Vivo en una ciudad pequeña."
         }
       ]
     },
     {
+      "id": "A1-L3-4-R02",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "Choosing un, uno, una, un'",
-        "ru": "Когда выбирать un, uno, una, un'",
-        "es": "Eligiendo un, uno, una, un'"
+        "en": "When to use uno",
+        "ru": "Когда используется uno",
+        "es": "Cuándo se usa uno"
       },
       "description": {
-        "en": "Use 'un' before most masculine nouns, 'uno' before masculine nouns starting with s+consonant, z, ps, gn, x, and 'una' or 'un'' before feminine nouns.",
-        "ru": "Форма 'un' употребляется перед большинством мужских существительных, 'uno' перед s + согласная, z, ps, gn, x, а 'una' и 'un'' перед женскими существительными.",
-        "es": "Utilice 'un' antes de la mayoría de los sustantivos masculinos, 'uno' antes de los sustantivos masculinos que comienzan con s+consonante, z, ps, gn, x y 'una' o 'un'' antes de los sustantivos femeninos."
+        "en": "Uno is used before masculine nouns that begin with s + consonant, z, ps, gn, x or y: uno struzzo, uno zoo, uno psicologo, uno yogurt. It follows the same rule as the definite article lo. Before pn modern Italian usually says un pneumatico (and il pneumatico).",
+        "ru": "Uno ставится перед существительными мужского рода, которые начинаются с s + согласная, z, ps, gn, x или y: uno struzzo, uno zoo, uno psicologo, uno yogurt. Правило то же, что для определённого артикля lo. Перед pn в современном языке обычно говорят un pneumatico (и il pneumatico).",
+        "es": "Uno se usa delante de sustantivos masculinos que empiezan por s + consonante, z, ps, gn, x o y: uno struzzo, uno zoo, uno psicologo, uno yogurt. Sigue la misma regla que el artículo determinado lo. Delante de pn hoy se dice normalmente un pneumatico (e il pneumatico)."
       },
       "examples": [
         {
-          "it": "uno straniero",
-          "en": "a foreigner",
-          "ru": "иностранец",
-          "es": "un extranjero"
+          "it": "uno zaino",
+          "en": "a backpack",
+          "ru": "рюкзак",
+          "es": "una mochila"
         },
         {
-          "it": "uno zoo",
-          "en": "a zoo",
-          "ru": "зоопарк",
-          "es": "un zoológico"
+          "it": "uno struzzo",
+          "en": "an ostrich",
+          "ru": "страус",
+          "es": "un avestruz"
         },
         {
-          "it": "una signora",
-          "en": "a lady",
-          "ru": "дама, женщина",
-          "es": "una dama"
+          "it": "Ecco uno zoo molto grande.",
+          "en": "Here's a very big zoo.",
+          "ru": "Вот очень большой зоопарк.",
+          "es": "Aquí hay un zoo muy grande."
         },
         {
-          "it": "un'amica",
-          "en": "a female friend",
-          "ru": "подруга",
-          "es": "una amiga"
+          "it": "Per il treno prendo uno yogurt.",
+          "en": "I'm taking a yogurt for the train.",
+          "ru": "В поезд я беру йогурт.",
+          "es": "Para el tren me llevo un yogur."
+        },
+        {
+          "it": "Paolo è uno studente di informatica.",
+          "en": "Paolo is a computer science student.",
+          "ru": "Паоло — студент-информатик.",
+          "es": "Paolo es un estudiante de informática."
         }
       ]
     },
     {
+      "id": "A1-L3-4-R03",
       "category": {
-        "en": "Pragmatics",
-        "ru": "Прагматика",
-        "es": "Pragmática"
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
       },
       "rule": {
-        "en": "Asking which languages someone speaks",
-        "ru": "Как спросить, на каких языках говорит человек",
-        "es": "Preguntar qué idiomas habla alguien"
+        "en": "Un or un'?",
+        "ru": "Un или un'?",
+        "es": "¿Un o un'?"
       },
       "description": {
-        "en": "To ask about languages, Italian commonly uses 'Che lingue parli?' or 'Che lingue studia?'.",
-        "ru": "Чтобы спросить о языках, по-итальянски обычно говорят 'Che lingue parli?' или 'Che lingue studia?'.",
-        "es": "Para preguntar sobre idiomas, el italiano suele utilizar 'Che lingue parli?' o '¿Che lingue studia?'."
+        "en": "Only the feminine article takes an apostrophe before a vowel: un'automobile, un'università. Masculine nouns beginning with a vowel use un with no apostrophe: un albergo, un ospedale, un ombrello. With nouns that are the same for both genders, the apostrophe shows a woman: un insegnante (a male teacher), un'insegnante (a female teacher).",
+        "ru": "Апостроф перед гласной бывает только у артикля женского рода: un'automobile, un'università. Существительные мужского рода на гласную употребляются с un без апострофа: un albergo, un ospedale, un ombrello. У слов, общих для обоих родов, апостроф указывает на женщину: un insegnante (учитель), un'insegnante (учительница).",
+        "es": "Solo el artículo femenino lleva apóstrofo delante de vocal: un'automobile, un'università. Los sustantivos masculinos que empiezan por vocal usan un sin apóstrofo: un albergo, un ospedale, un ombrello. Con los sustantivos iguales en los dos géneros, el apóstrofo indica que es una mujer: un insegnante (un profesor), un'insegnante (una profesora)."
       },
       "examples": [
         {
-          "context": "informal",
-          "it": "Che lingue parli?",
-          "en": "What languages do you speak?",
-          "ru": "На каких языках ты говоришь?",
-          "es": "¿Qué idiomas hablas?"
+          "it": "un ospedale",
+          "en": "a hospital",
+          "ru": "больница",
+          "es": "un hospital"
         },
         {
-          "context": "answer",
-          "it": "Parlo l'italiano, il tedesco e un po' lo spagnolo.",
-          "en": "I speak Italian, German and a little Spanish.",
-          "ru": "Я говорю по-итальянски, по-немецки и немного по-испански.",
-          "es": "Hablo italiano, alemán y un poco de español."
+          "it": "un'automobile",
+          "en": "a car",
+          "ru": "автомобиль",
+          "es": "un automóvil"
         },
         {
-          "context": "answer",
-          "it": "Parlo bene il francese, ma non lo spagnolo.",
-          "en": "I speak French well, but not Spanish.",
-          "ru": "Я хорошо говорю по-французски, но не по-испански.",
-          "es": "Hablo bien francés, pero no español."
+          "it": "Lavoro in un albergo.",
+          "en": "I work in a hotel.",
+          "ru": "Я работаю в гостинице.",
+          "es": "Trabajo en un hotel."
+        },
+        {
+          "it": "Studio in un'università italiana.",
+          "en": "I study at an Italian university.",
+          "ru": "Я учусь в итальянском университете.",
+          "es": "Estudio en una universidad italiana."
+        },
+        {
+          "it": "Giulia è un'insegnante di inglese.",
+          "en": "Giulia is an English teacher.",
+          "ru": "Джулия — учительница английского.",
+          "es": "Giulia es profesora de inglés."
         }
       ]
     },
     {
+      "id": "A1-L3-4-R04",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Verbs in -care and -gare",
+        "ru": "Глаголы на -care и -gare",
+        "es": "Verbos en -care y -gare"
+      },
+      "description": {
+        "en": "Verbs like cercare, giocare, pagare and pregare add an h before the endings -i and -iamo, so that c and g keep their hard sound: tu cerchi, noi paghiamo. All the other forms are regular.",
+        "ru": "Глаголы cercare, giocare, pagare, pregare перед окончаниями -i и -iamo получают h, чтобы c и g звучали твёрдо: tu cerchi, noi paghiamo. Остальные формы правильные.",
+        "es": "Verbos como cercare, giocare, pagare y pregare añaden una h delante de las terminaciones -i e -iamo, para que la c y la g conserven su sonido duro: tu cerchi, noi paghiamo. Las demás formas son regulares."
+      },
+      "table": {
+        "headers": [
+          "",
+          "cercare",
+          "giocare",
+          "pagare"
+        ],
+        "rows": [
+          [
+            "io",
+            "cerco",
+            "gioco",
+            "pago"
+          ],
+          [
+            "tu",
+            "cerchi",
+            "giochi",
+            "paghi"
+          ],
+          [
+            "lui / lei / Lei",
+            "cerca",
+            "gioca",
+            "paga"
+          ],
+          [
+            "noi",
+            "cerchiamo",
+            "giochiamo",
+            "paghiamo"
+          ],
+          [
+            "voi",
+            "cercate",
+            "giocate",
+            "pagate"
+          ],
+          [
+            "loro",
+            "cercano",
+            "giocano",
+            "pagano"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Cerchi casa a Milano?",
+          "en": "Are you looking for a flat in Milan?",
+          "ru": "Ты ищешь квартиру в Милане?",
+          "es": "¿Buscas piso en Milán?"
+        },
+        {
+          "it": "Oggi paghiamo noi!",
+          "en": "Today we're paying!",
+          "ru": "Сегодня платим мы!",
+          "es": "¡Hoy pagamos nosotros!"
+        },
+        {
+          "it": "I bambini giocano a calcio.",
+          "en": "The children play football.",
+          "ru": "Дети играют в футбол.",
+          "es": "Los niños juegan al fútbol."
+        },
+        {
+          "it": "Tu giochi a tennis?",
+          "en": "Do you play tennis?",
+          "ru": "Ты играешь в теннис?",
+          "es": "¿Juegas al tenis?"
+        }
+      ],
+      "conjugations": {
+        "io": "cerco",
+        "tu": "cerchi",
+        "lui/lei/Lei": "cerca",
+        "noi": "cerchiamo",
+        "voi": "cercate",
+        "loro": "cercano"
+      }
+    },
+    {
+      "id": "A1-L3-4-R05",
       "category": {
         "en": "Vocabulary",
         "ru": "Лексика",
         "es": "Vocabulario"
       },
       "rule": {
-        "en": "Family and personal profile words",
-        "ru": "Слова о семье и личном профиле",
-        "es": "Palabras de perfil familiar y personal."
+        "en": "Languages and countries",
+        "ru": "Языки и страны",
+        "es": "Idiomas y países"
       },
       "description": {
-        "en": "This lesson reuses personal-description language together with simple family references.",
-        "ru": "В уроке повторяются слова для описания человека и базовая семейная лексика.",
-        "es": "Esta lección reutiliza el lenguaje de descripción personal junto con referencias familiares simples."
+        "en": "Names of languages are masculine, written with a small letter and usually take the definite article: l'italiano, il tedesco, lo spagnolo. After parlare the article is often dropped: Parlo (l')inglese. Say how well you speak with benissimo, bene, un po' or poco, and use in with countries: In Svezia parlano lo svedese.",
+        "ru": "Названия языков мужского рода, пишутся со строчной буквы и обычно употребляются с определённым артиклем: l'italiano, il tedesco, lo spagnolo. После parlare артикль часто опускают: Parlo (l')inglese. Уровень владения выражают словами benissimo, bene, un po', poco, а со странами используют in: In Svezia parlano lo svedese.",
+        "es": "Los nombres de idiomas son masculinos, se escriben con minúscula y suelen llevar artículo determinado: l'italiano, il tedesco, lo spagnolo. Después de parlare el artículo a menudo se omite: Parlo (l')inglese. Para decir qué tal hablas se usa benissimo, bene, un po' o poco, y con los países se usa in: In Svezia parlano lo svedese."
+      },
+      "table": {
+        "headers": [
+          "paese",
+          "lingua"
+        ],
+        "rows": [
+          [
+            "l'Italia",
+            "l'italiano"
+          ],
+          [
+            "la Germania",
+            "il tedesco"
+          ],
+          [
+            "la Spagna",
+            "lo spagnolo"
+          ],
+          [
+            "la Francia",
+            "il francese"
+          ],
+          [
+            "la Gran Bretagna",
+            "l'inglese"
+          ],
+          [
+            "la Svezia",
+            "lo svedese"
+          ],
+          [
+            "la Slovacchia",
+            "lo slovacco"
+          ],
+          [
+            "la Grecia",
+            "il greco"
+          ]
+        ]
       },
       "examples": [
         {
-          "it": "padre",
-          "en": "father",
-          "ru": "отец",
-          "es": "padre"
+          "it": "Che lingue parli? – Parlo l'italiano, il tedesco e un po' lo spagnolo.",
+          "en": "Which languages do you speak? – I speak Italian, German and a little Spanish.",
+          "ru": "На каких языках ты говоришь? – По-итальянски, по-немецки и немного по-испански.",
+          "es": "¿Qué idiomas hablas? – Hablo italiano, alemán y un poco de español.",
+          "context": "informal"
         },
         {
-          "it": "madre",
-          "en": "mother",
-          "ru": "мать",
-          "es": "madre"
+          "it": "Che lingue parla?",
+          "en": "Which languages do you speak?",
+          "ru": "На каких языках вы говорите?",
+          "es": "¿Qué idiomas habla usted?",
+          "context": "formal"
         },
         {
-          "it": "figlio",
-          "en": "son",
-          "ru": "сын",
-          "es": "hijo"
+          "it": "Parlo benissimo il francese, ma poco l'inglese.",
+          "en": "I speak French very well, but not much English.",
+          "ru": "Я отлично говорю по-французски, а по-английски — мало.",
+          "es": "Hablo muy bien francés, pero poco inglés."
         },
         {
-          "it": "sorella",
-          "en": "sister",
-          "ru": "сестра",
-          "es": "hermana"
+          "it": "Uso l'inglese per lavoro.",
+          "en": "I use English for work.",
+          "ru": "Я использую английский по работе.",
+          "es": "Uso el inglés para el trabajo."
+        },
+        {
+          "it": "In Germania parlano il tedesco.",
+          "en": "In Germany they speak German.",
+          "ru": "В Германии говорят по-немецки.",
+          "es": "En Alemania hablan alemán."
         }
       ]
     },
     {
+      "id": "A1-L3-4-R06",
       "category": {
-        "en": "Reading",
-        "ru": "Чтение",
-        "es": "Lectura"
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
       },
       "rule": {
-        "en": "Short ads and profile-style texts",
-        "ru": "Короткие объявления и профили",
-        "es": "Anuncios cortos y textos estilo perfil."
+        "en": "Saying what you prefer: di più",
+        "ru": "Как сказать, что нравится больше: di più",
+        "es": "Expresar preferencias: di più"
       },
       "description": {
-        "en": "Classified-style descriptions usually combine age, city, job, language skills, and what a person is looking for.",
-        "ru": "Текст формата объявления обычно сочетает возраст, город, работу, языки и то, что человек ищет.",
-        "es": "Las descripciones de estilo clasificado suelen combinar edad, ciudad, trabajo, habilidades lingüísticas y lo que busca una persona."
+        "en": "After amare or desiderare, di più means 'more' and lets you choose between two things: Ami di più i dolci o il fast food? To agree, say Anch'io!; to say what you don't like, put non before the verb: Non amo i lunedì.",
+        "ru": "После amare или desiderare выражение di più значит «больше» и помогает выбрать одно из двух: Ami di più i dolci o il fast food? Чтобы согласиться, скажите Anch'io!; чтобы сказать, что вам что-то не нравится, поставьте non перед глаголом: Non amo i lunedì.",
+        "es": "Después de amare o desiderare, di più significa «más» y sirve para elegir entre dos cosas: Ami di più i dolci o il fast food? Para estar de acuerdo, di Anch'io!; para decir lo que no te gusta, pon non delante del verbo: Non amo i lunedì."
       },
       "examples": [
         {
-          "it": "Mi chiamo David. Ho 28 anni e sono australiano, ma abito e lavoro a Roma.",
-          "en": "My name is David. I am 28 and I am Australian, but I live and work in Rome.",
-          "ru": "Меня зовут Давид. Мне 28 лет, я австралиец, но живу и работаю в Риме.",
-          "es": "Mi nombre es David. Tengo 28 años y soy australiano, pero vivo y trabajo en Roma."
+          "it": "In questo momento desideri di più un gelato o un panino?",
+          "en": "Right now, do you want an ice cream or a sandwich more?",
+          "ru": "Чего тебе сейчас хочется больше: мороженого или бутерброда?",
+          "es": "Ahora mismo, ¿te apetece más un helado o un bocadillo?",
+          "context": "informal"
         },
         {
-          "it": "Ciao, mi chiamo Cristina. Ho 27 anni, sono tedesca e cerco una ragazza italiana per uno scambio italo-tedesco.",
-          "en": "Hi, my name is Cristina. I am 27, I am German and I am looking for an Italian girl for an Italian-German exchange.",
-          "ru": "Привет, меня зовут Кристина. Мне 27 лет, я немка и ищу итальянскую девушку для итало-немецкого обмена.",
-          "es": "Hola, mi nombre es Cristina. Tengo 27 años, soy alemana y busco una chica italiana para un intercambio italiano-alemán."
+          "it": "Amo di più la pizza.",
+          "en": "I love pizza more.",
+          "ru": "Я больше люблю пиццу.",
+          "es": "Me encanta más la pizza."
+        },
+        {
+          "it": "Anch'io amo di più i dolci.",
+          "en": "I love sweets more too.",
+          "ru": "Я тоже больше люблю сладкое.",
+          "es": "A mí también me gustan más los dulces."
+        },
+        {
+          "it": "Non amo i lunedì: il lunedì è un giorno difficile.",
+          "en": "I don't love Mondays: Monday is a difficult day.",
+          "ru": "Не люблю понедельники: понедельник — тяжёлый день.",
+          "es": "No me gustan los lunes: el lunes es un día difícil."
+        },
+        {
+          "it": "Amo molto l'Italia.",
+          "en": "I love Italy very much.",
+          "ru": "Я очень люблю Италию.",
+          "es": "Me encanta Italia."
+        }
+      ]
+    },
+    {
+      "id": "A1-L3-4-R07",
+      "category": {
+        "en": "Pronunciation",
+        "ru": "Произношение",
+        "es": "Pronunciación"
+      },
+      "rule": {
+        "en": "Stress and the hard c and g",
+        "ru": "Ударение и твёрдые c и g",
+        "es": "El acento y la c y g duras"
+      },
+      "description": {
+        "en": "In verbs like cercare and pagare the h keeps the sound hard: cerchi [k], paghi [g], preghiamo [g]. Watch the stress in long words: desìderi, àbitano, pàrlano, stùdiano, automòbile, àutobus, apòstrofo. The loro form of a verb is stressed on the same syllable as the io form.",
+        "ru": "В глаголах cercare и pagare буква h сохраняет твёрдое произношение: cerchi [к], paghi [г], preghiamo [г]. Следите за ударением в длинных словах: desìderi, àbitano, pàrlano, stùdiano, automòbile, àutobus, apòstrofo. В форме loro ударение падает на тот же слог, что и в форме io.",
+        "es": "En verbos como cercare y pagare la h mantiene el sonido duro: cerchi [k], paghi [g], preghiamo [g]. Atención al acento en las palabras largas: desìderi, àbitano, pàrlano, stùdiano, automòbile, àutobus, apòstrofo. La forma de loro lleva el acento en la misma sílaba que la de io."
+      },
+      "examples": [
+        {
+          "it": "giochi",
+          "en": "you play (hard g: ghi)",
+          "ru": "ты играешь (твёрдое g)",
+          "es": "juegas (g dura)"
+        },
+        {
+          "it": "preghiamo",
+          "en": "we pray (hard g: ghia)",
+          "ru": "мы молимся (твёрдое g)",
+          "es": "rezamos (g dura)"
+        },
+        {
+          "it": "Studiano l'italiano.",
+          "en": "They study Italian (stress: stùdiano).",
+          "ru": "Они учат итальянский (ударение: stùdiano).",
+          "es": "Estudian italiano (acento: stùdiano)."
+        },
+        {
+          "it": "Prendo l'autobus.",
+          "en": "I take the bus (stress: àutobus).",
+          "ru": "Я еду на автобусе (ударение: àutobus).",
+          "es": "Tomo el autobús (acento: àutobus)."
+        },
+        {
+          "it": "Che cosa desideri?",
+          "en": "What would you like? (stress: desìderi)",
+          "ru": "Чего ты хочешь? (ударение: desìderi)",
+          "es": "¿Qué deseas? (acento: desìderi)"
+        }
+      ]
+    },
+    {
+      "id": "A1-L3-4-R08",
+      "category": {
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
+      },
+      "rule": {
+        "en": "Language exchange",
+        "ru": "Языковой обмен",
+        "es": "El intercambio de idiomas"
+      },
+      "description": {
+        "en": "A popular way to practise Italian is the scambio conversazione (a language exchange or tandem): two people meet and talk half the time in one language and half in the other. Ads say what people look for: una persona madrelingua, a native speaker. Madrelingua means both 'mother tongue' and 'native speaker'.",
+        "ru": "Популярный способ практиковать итальянский — scambio conversazione (языковой обмен, тандем): два человека встречаются и половину времени говорят на одном языке, половину — на другом. В объявлениях пишут, кого ищут: una persona madrelingua, носителя языка. Madrelingua значит и «родной язык», и «носитель языка».",
+        "es": "Una forma muy popular de practicar italiano es el scambio conversazione (intercambio de idiomas o tándem): dos personas quedan y hablan la mitad del tiempo en un idioma y la otra mitad en el otro. Los anuncios dicen qué se busca: una persona madrelingua, un hablante nativo. Madrelingua significa a la vez «lengua materna» y «hablante nativo»."
+      },
+      "examples": [
+        {
+          "it": "Cerco una persona per scambio conversazione.",
+          "en": "I'm looking for someone for a conversation exchange.",
+          "ru": "Ищу партнёра для языкового обмена.",
+          "es": "Busco a alguien para un intercambio de conversación."
+        },
+        {
+          "it": "Offro italiano in cambio di tedesco.",
+          "en": "I offer Italian in exchange for German.",
+          "ru": "Предлагаю итальянский в обмен на немецкий.",
+          "es": "Ofrezco italiano a cambio de alemán."
+        },
+        {
+          "it": "Sono madrelingua spagnola.",
+          "en": "I'm a native Spanish speaker.",
+          "ru": "Мой родной язык — испанский.",
+          "es": "Soy hablante nativa de español."
+        },
+        {
+          "it": "Desidero perfezionare il mio italiano.",
+          "en": "I want to improve my Italian.",
+          "ru": "Я хочу усовершенствовать свой итальянский.",
+          "es": "Deseo perfeccionar mi italiano."
         }
       ]
     }
   ],
   "flashcards": [
     {
-      "term": "un",
-      "en": "a, an (masculine)",
-      "ru": "неопределённый артикль мужского рода",
+      "id": "w_desiderio",
+      "term": "il desiderio",
+      "en": "wish, desire",
+      "ru": "желание",
+      "es": "deseo",
       "type": {
-        "en": "article",
-        "ru": "артикль",
-        "es": "artículo"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "a, an (masculino)"
+      "lemma": "desiderio",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "desideri",
+      "category": "emotions",
+      "example": {
+        "it": "Il mio desiderio è visitare Roma.",
+        "en": "My wish is to visit Rome.",
+        "ru": "Моё желание — побывать в Риме.",
+        "es": "Mi deseo es visitar Roma."
+      }
     },
     {
-      "term": "uno",
-      "en": "a, an (masculine before special consonant groups)",
-      "ru": "неопределённый артикль мужского рода перед особыми сочетаниями",
+      "id": "w_torta",
+      "term": "la torta",
+      "en": "cake",
+      "ru": "торт",
+      "es": "pastel, tarta",
       "type": {
-        "en": "article",
-        "ru": "артикль",
-        "es": "artículo"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "a, an (masculino antes de grupos de consonantes especiales)"
+      "lemma": "torta",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "torte",
+      "category": "food",
+      "example": {
+        "it": "Per il compleanno faccio una torta al cioccolato.",
+        "en": "For the birthday I'm making a chocolate cake.",
+        "ru": "На день рождения я пеку шоколадный торт.",
+        "es": "Para el cumpleaños hago una tarta de chocolate."
+      }
     },
     {
-      "term": "una",
-      "en": "a, an (feminine)",
-      "ru": "неопределённый артикль женского рода",
+      "id": "w_hamburger",
+      "term": "l'hamburger",
+      "en": "hamburger",
+      "ru": "гамбургер",
+      "es": "hamburguesa",
       "type": {
-        "en": "article",
-        "ru": "артикль",
-        "es": "artículo"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "a, an (femenino)"
+      "lemma": "hamburger",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "hamburger",
+      "category": "food",
+      "example": {
+        "it": "Marco mangia un hamburger con le patatine.",
+        "en": "Marco eats a hamburger with fries.",
+        "ru": "Марко ест гамбургер с картошкой фри.",
+        "es": "Marco come una hamburguesa con papas fritas."
+      }
     },
     {
-      "term": "un'",
-      "en": "a, an (feminine before vowel)",
-      "ru": "сокращённая форма женского артикля перед гласной",
+      "id": "w_fast_food",
+      "term": "il fast food",
+      "en": "fast food, fast-food restaurant",
+      "ru": "фастфуд",
+      "es": "comida rápida",
       "type": {
-        "en": "article",
-        "ru": "артикль",
-        "es": "artículo"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "a, an (femenino antes de vocal)"
+      "lemma": "fast food",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "fast food",
+      "category": "food",
+      "example": {
+        "it": "Non mangio spesso al fast food.",
+        "en": "I don't often eat at fast-food places.",
+        "ru": "Я нечасто ем в фастфуде.",
+        "es": "No como a menudo en restaurantes de comida rápida."
+      }
     },
     {
-      "term": "studente",
-      "en": "student",
-      "ru": "студент",
-      "type": {
-        "en": "people",
-        "ru": "люди",
-        "es": "gente"
-      },
-      "es": "alumno"
-    },
-    {
-      "term": "straniero",
-      "en": "foreigner",
-      "ru": "иностранец",
-      "type": {
-        "en": "people",
-        "ru": "люди",
-        "es": "gente"
-      },
-      "es": "extranjero"
-    },
-    {
-      "term": "amica",
-      "en": "female friend",
-      "ru": "подруга",
-      "type": {
-        "en": "people",
-        "ru": "люди",
-        "es": "gente"
-      },
-      "es": "amiga"
-    },
-    {
-      "term": "ragazza italiana",
-      "en": "Italian girl",
-      "ru": "итальянская девушка",
-      "type": {
-        "en": "people",
-        "ru": "люди",
-        "es": "gente"
-      },
-      "es": "chica italiana"
-    },
-    {
-      "term": "lingua",
-      "en": "language",
-      "ru": "язык",
-      "type": {
-        "en": "vocabulary",
-        "ru": "лексика",
-        "es": "vocabulario"
-      },
-      "es": "idioma"
-    },
-    {
-      "term": "parlare",
-      "en": "to speak",
-      "ru": "говорить",
+      "id": "w_amare",
+      "term": "amare",
+      "en": "to love",
+      "ru": "любить",
+      "es": "amar",
       "type": {
         "en": "verb",
         "ru": "глагол",
         "es": "verbo"
       },
-      "es": "hablar"
+      "lemma": "amare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "emotions",
+      "example": {
+        "it": "Amo la cucina italiana.",
+        "en": "I love Italian cooking.",
+        "ru": "Я люблю итальянскую кухню.",
+        "es": "Amo la cocina italiana."
+      }
     },
     {
-      "term": "italiano",
-      "en": "Italian",
-      "ru": "итальянский",
-      "type": {
-        "en": "language",
-        "ru": "язык",
-        "es": "idioma"
-      },
-      "es": "italiano"
-    },
-    {
-      "term": "tedesco",
-      "en": "German",
-      "ru": "немецкий",
-      "type": {
-        "en": "language",
-        "ru": "язык",
-        "es": "idioma"
-      },
-      "es": "Alemán"
-    },
-    {
-      "term": "spagnolo",
-      "en": "Spanish",
-      "ru": "испанский",
-      "type": {
-        "en": "language",
-        "ru": "язык",
-        "es": "idioma"
-      },
-      "es": "Español"
-    },
-    {
-      "term": "francese",
-      "en": "French",
-      "ru": "французский",
-      "type": {
-        "en": "language",
-        "ru": "язык",
-        "es": "idioma"
-      },
-      "es": "Francés"
-    },
-    {
-      "term": "scambio",
-      "en": "exchange",
-      "ru": "обмен",
-      "type": {
-        "en": "education",
-        "ru": "образование",
-        "es": "educación"
-      },
-      "es": "intercambio"
-    },
-    {
-      "term": "annuncio",
-      "en": "advert, listing",
-      "ru": "объявление",
-      "type": {
-        "en": "reading vocabulary",
-        "ru": "лексика чтения",
-        "es": "leer vocabulario"
-      },
-      "es": "anuncio, listado"
-    },
-    {
-      "term": "padre",
-      "en": "father",
-      "ru": "отец",
-      "type": {
-        "en": "family",
-        "ru": "семья",
-        "es": "familia"
-      },
-      "es": "padre"
-    },
-    {
-      "term": "madre",
-      "en": "mother",
-      "ru": "мать",
-      "type": {
-        "en": "family",
-        "ru": "семья",
-        "es": "familia"
-      },
-      "es": "madre"
-    },
-    {
-      "term": "figlio",
-      "en": "son",
-      "ru": "сын",
-      "type": {
-        "en": "family",
-        "ru": "семья",
-        "es": "familia"
-      },
-      "es": "hijo"
-    },
-    {
-      "term": "sorella",
-      "en": "sister",
-      "ru": "сестра",
-      "type": {
-        "en": "family",
-        "ru": "семья",
-        "es": "familia"
-      },
-      "es": "hermana"
-    },
-    {
-      "term": "un annuncio",
-      "en": "an advertisement",
-      "ru": "объявление",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "un anuncio"
-    },
-    {
-      "term": "cercare",
-      "en": "to look for",
-      "ru": "искать",
+      "id": "w_desiderare",
+      "term": "desiderare",
+      "en": "to wish, to want, to desire",
+      "ru": "желать, хотеть",
+      "es": "desear",
       "type": {
         "en": "verb",
         "ru": "глагол",
         "es": "verbo"
       },
-      "es": "buscar"
+      "lemma": "desiderare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Cosa desidera da bere, signora?",
+        "en": "What would you like to drink, madam?",
+        "ru": "Что желаете выпить, синьора?",
+        "es": "¿Qué desea beber, señora?"
+      }
     },
     {
-      "term": "trovare",
-      "en": "to find",
-      "ru": "находить",
-      "type": {
-        "en": "verb",
-        "ru": "глагол",
-        "es": "verbo"
-      },
-      "es": "encontrar"
-    },
-    {
-      "term": "la lingua",
-      "en": "language",
-      "ru": "язык",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "idioma"
-    },
-    {
-      "term": "il paese",
-      "en": "country",
-      "ru": "страна",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "país"
-    },
-    {
-      "term": "madrelingua",
-      "en": "native speaker",
-      "ru": "носитель языка",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "hablante nativo"
-    },
-    {
-      "term": "il gioco dei verbi",
-      "en": "verb game",
-      "ru": "игра с глаголами",
+      "id": "w_di_piu",
+      "term": "di più",
+      "en": "more",
+      "ru": "больше",
+      "es": "más",
       "type": {
         "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
+        "ru": "выражение",
+        "es": "expresión"
       },
-      "es": "juego de verbos"
+      "lemma": "di più",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "Mi piace di più il tè.",
+        "en": "I like tea more.",
+        "ru": "Мне больше нравится чай.",
+        "es": "Me gusta más el té."
+      }
+    },
+    {
+      "id": "w_anchio",
+      "term": "anch'io",
+      "en": "me too",
+      "ru": "я тоже",
+      "es": "yo también",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "anch'io",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Sono stanco. – Anch'io!",
+        "en": "I'm tired. – Me too!",
+        "ru": "Я устал. – Я тоже!",
+        "es": "Estoy cansado. – ¡Yo también!"
+      }
+    },
+    {
+      "id": "w_lunedi",
+      "term": "il lunedì",
+      "en": "Monday",
+      "ru": "понедельник",
+      "es": "lunes",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "lunedì",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "lunedì",
+      "category": "time_calendar",
+      "example": {
+        "it": "Il lunedì ho lezione di italiano.",
+        "en": "On Mondays I have Italian class.",
+        "ru": "По понедельникам у меня урок итальянского.",
+        "es": "Los lunes tengo clase de italiano."
+      }
+    },
+    {
+      "id": "w_giorno",
+      "term": "il giorno",
+      "en": "day",
+      "ru": "день",
+      "es": "día",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "giorno",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "giorni",
+      "category": "time_calendar",
+      "example": {
+        "it": "Che giorno è oggi?",
+        "en": "What day is it today?",
+        "ru": "Какой сегодня день?",
+        "es": "¿Qué día es hoy?"
+      }
+    },
+    {
+      "id": "w_annuncio",
+      "term": "l'annuncio",
+      "en": "ad, announcement, notice",
+      "ru": "объявление",
+      "es": "anuncio",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "annuncio",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "annunci",
+      "category": "communication",
+      "example": {
+        "it": "Leggo gli annunci di lavoro sul giornale.",
+        "en": "I read the job ads in the newspaper.",
+        "ru": "Я читаю объявления о работе в газете.",
+        "es": "Leo los anuncios de trabajo en el periódico."
+      }
+    },
+    {
+      "id": "w_annunciare",
+      "term": "annunciare",
+      "en": "to announce",
+      "ru": "объявлять",
+      "es": "anunciar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "annunciare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Lucia annuncia il suo matrimonio.",
+        "en": "Lucia announces her wedding.",
+        "ru": "Лючия объявляет о своей свадьбе.",
+        "es": "Lucía anuncia su boda."
+      }
+    },
+    {
+      "id": "w_cercare",
+      "term": "cercare",
+      "en": "to look for, to search",
+      "ru": "искать",
+      "es": "buscar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "cercare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Cerco un appartamento in centro.",
+        "en": "I'm looking for a flat in the centre.",
+        "ru": "Я ищу квартиру в центре.",
+        "es": "Busco un apartamento en el centro."
+      }
+    },
+    {
+      "id": "w_scambio",
+      "term": "lo scambio",
+      "en": "exchange",
+      "ru": "обмен",
+      "es": "intercambio",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "scambio",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": "scambi",
+      "category": "communication",
+      "example": {
+        "it": "Faccio uno scambio di conversazione con Anna.",
+        "en": "I do a conversation exchange with Anna.",
+        "ru": "Я занимаюсь языковым обменом с Анной.",
+        "es": "Hago un intercambio de conversación con Anna."
+      }
+    },
+    {
+      "id": "w_madrelingua",
+      "term": "il/la madrelingua",
+      "en": "native speaker, mother tongue",
+      "ru": "носитель языка, родной язык",
+      "es": "hablante nativo, lengua materna",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "madrelingua",
+      "pos": "noun",
+      "article": "il/la",
+      "gender": "mf",
+      "plural": "madrelingua",
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Cerco un insegnante madrelingua.",
+        "en": "I'm looking for a native-speaker teacher.",
+        "ru": "Я ищу преподавателя — носителя языка.",
+        "es": "Busco un profesor nativo."
+      },
+      "note": "article/gender corrected: il/la madrelingua = native speaker; la madrelingua = mother tongue (plural also madrelingue)"
+    },
+    {
+      "id": "w_conversazione",
+      "term": "la conversazione",
+      "en": "conversation",
+      "ru": "разговор, беседа",
+      "es": "conversación",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "conversazione",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "conversazioni",
+      "category": "communication",
+      "example": {
+        "it": "Questa conversazione è molto utile.",
+        "en": "This conversation is very useful.",
+        "ru": "Этот разговор очень полезен.",
+        "es": "Esta conversación es muy útil."
+      }
+    },
+    {
+      "id": "w_in_cambio_di",
+      "term": "in cambio di",
+      "en": "in exchange for",
+      "ru": "в обмен на",
+      "es": "a cambio de",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "in cambio di",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Insegno inglese in cambio di lezioni di italiano.",
+        "en": "I teach English in exchange for Italian lessons.",
+        "ru": "Я преподаю английский в обмен на уроки итальянского.",
+        "es": "Enseño inglés a cambio de clases de italiano."
+      }
+    },
+    {
+      "id": "w_perfezionare",
+      "term": "perfezionare",
+      "en": "to perfect, to improve",
+      "ru": "совершенствовать",
+      "es": "perfeccionar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "perfezionare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Voglio perfezionare il mio italiano.",
+        "en": "I want to perfect my Italian.",
+        "ru": "Я хочу усовершенствовать свой итальянский.",
+        "es": "Quiero perfeccionar mi italiano."
+      }
+    },
+    {
+      "id": "w_origine",
+      "term": "l'origine",
+      "en": "origin",
+      "ru": "происхождение",
+      "es": "origen",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "origine",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "origini",
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Paolo è di origine spagnola.",
+        "en": "Paolo is of Spanish origin.",
+        "ru": "Паоло испанского происхождения.",
+        "es": "Paolo es de origen español."
+      }
+    },
+    {
+      "id": "w_ingegnere",
+      "term": "l'ingegnere",
+      "en": "engineer",
+      "ru": "инженер",
+      "es": "ingeniero",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "ingegnere",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "mf",
+      "plural": "ingegneri",
+      "category": "work_professions",
+      "example": {
+        "it": "Mia sorella fa l'ingegnere.",
+        "en": "My sister is an engineer.",
+        "ru": "Моя сестра работает инженером.",
+        "es": "Mi hermana es ingeniera."
+      },
+      "note": "gender set to mf: l'ingegnere is used for men and women"
+    },
+    {
+      "id": "w_partner_ideale",
+      "term": "il/la partner ideale",
+      "en": "ideal partner",
+      "ru": "идеальный партнёр",
+      "es": "pareja ideal",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "partner ideale",
+      "pos": "noun",
+      "article": "il/la",
+      "gender": "mf",
+      "plural": "partner ideali",
+      "category": "people",
+      "example": {
+        "it": "Com'è il tuo partner ideale?",
+        "en": "What is your ideal partner like?",
+        "ru": "Какой у тебя идеальный партнёр?",
+        "es": "¿Cómo es tu pareja ideal?"
+      },
+      "note": "gender corrected to mf (il/la partner)"
+    },
+    {
+      "id": "w_parlare_bene",
+      "term": "parlare bene",
+      "en": "to speak well",
+      "ru": "хорошо говорить",
+      "es": "hablar bien",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "parlare bene",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Laura parla bene il francese.",
+        "en": "Laura speaks French well.",
+        "ru": "Лаура хорошо говорит по-французски.",
+        "es": "Laura habla bien francés."
+      }
+    },
+    {
+      "id": "w_parlare_benissimo",
+      "term": "parlare benissimo",
+      "en": "to speak very well",
+      "ru": "очень хорошо говорить",
+      "es": "hablar muy bien",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "parlare benissimo",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Tom parla benissimo l'italiano.",
+        "en": "Tom speaks Italian very well.",
+        "ru": "Том очень хорошо говорит по-итальянски.",
+        "es": "Tom habla muy bien italiano."
+      }
+    },
+    {
+      "id": "w_parlare_poco",
+      "term": "parlare poco",
+      "en": "to speak little, to not speak much",
+      "ru": "мало говорить, плохо говорить",
+      "es": "hablar poco",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "parlare poco",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Parlo poco il tedesco.",
+        "en": "I speak little German.",
+        "ru": "Я плохо говорю по-немецки.",
+        "es": "Hablo poco alemán."
+      }
+    },
+    {
+      "id": "w_parlare_un_po",
+      "term": "parlare un po'",
+      "en": "to speak a little",
+      "ru": "немного говорить",
+      "es": "hablar un poco",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "parlare un po'",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Parlo un po' di spagnolo.",
+        "en": "I speak a little Spanish.",
+        "ru": "Я немного говорю по-испански.",
+        "es": "Hablo un poco de español."
+      }
+    },
+    {
+      "id": "w_usare",
+      "term": "usare",
+      "en": "to use",
+      "ru": "использовать, пользоваться",
+      "es": "usar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "usare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Uso il computer tutti i giorni.",
+        "en": "I use the computer every day.",
+        "ru": "Я пользуюсь компьютером каждый день.",
+        "es": "Uso la computadora todos los días."
+      }
+    },
+    {
+      "id": "w_pagare",
+      "term": "pagare",
+      "en": "to pay",
+      "ru": "платить",
+      "es": "pagar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "pagare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Posso pagare con la carta?",
+        "en": "Can I pay by card?",
+        "ru": "Можно заплатить картой?",
+        "es": "¿Puedo pagar con tarjeta?"
+      }
+    },
+    {
+      "id": "w_giocare",
+      "term": "giocare",
+      "en": "to play (games, sports)",
+      "ru": "играть",
+      "es": "jugar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "giocare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "I bambini giocano nel parco.",
+        "en": "The children play in the park.",
+        "ru": "Дети играют в парке.",
+        "es": "Los niños juegan en el parque."
+      }
+    },
+    {
+      "id": "w_pregare",
+      "term": "pregare",
+      "en": "to pray, to beg",
+      "ru": "молиться, просить",
+      "es": "rezar, rogar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "pregare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "La nonna prega in chiesa.",
+        "en": "Grandma prays in church.",
+        "ru": "Бабушка молится в церкви.",
+        "es": "La abuela reza en la iglesia."
+      }
+    },
+    {
+      "id": "w_italiano_noun",
+      "term": "l'italiano",
+      "en": "Italian (language)",
+      "ru": "итальянский язык",
+      "es": "italiano",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "italiano",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Studio l'italiano da un anno.",
+        "en": "I've been studying Italian for a year.",
+        "ru": "Я учу итальянский уже год.",
+        "es": "Estudio italiano desde hace un año."
+      }
+    },
+    {
+      "id": "w_tedesco_noun",
+      "term": "il tedesco",
+      "en": "German (language)",
+      "ru": "немецкий язык",
+      "es": "alemán",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "tedesco",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Il tedesco è una lingua difficile.",
+        "en": "German is a difficult language.",
+        "ru": "Немецкий — трудный язык.",
+        "es": "El alemán es un idioma difícil."
+      }
+    },
+    {
+      "id": "w_spagnolo_noun",
+      "term": "lo spagnolo",
+      "en": "Spanish (language)",
+      "ru": "испанский язык",
+      "es": "español",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "spagnolo",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Parli spagnolo?",
+        "en": "Do you speak Spanish?",
+        "ru": "Ты говоришь по-испански?",
+        "es": "¿Hablas español?"
+      }
+    },
+    {
+      "id": "w_svedese_noun",
+      "term": "lo svedese",
+      "en": "Swedish (language)",
+      "ru": "шведский язык",
+      "es": "sueco",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "svedese",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Erik parla svedese e inglese.",
+        "en": "Erik speaks Swedish and English.",
+        "ru": "Эрик говорит по-шведски и по-английски.",
+        "es": "Erik habla sueco e inglés."
+      }
+    },
+    {
+      "id": "w_slovacco",
+      "term": "lo slovacco",
+      "en": "Slovak (language)",
+      "ru": "словацкий язык",
+      "es": "eslovaco",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "slovacco",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Il mio collega parla slovacco.",
+        "en": "My colleague speaks Slovak.",
+        "ru": "Мой коллега говорит по-словацки.",
+        "es": "Mi colega habla eslovaco."
+      }
+    },
+    {
+      "id": "w_inglese_noun",
+      "term": "l'inglese",
+      "en": "English (language)",
+      "ru": "английский язык",
+      "es": "inglés",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "inglese",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Uso l'inglese al lavoro.",
+        "en": "I use English at work.",
+        "ru": "Я использую английский на работе.",
+        "es": "Uso el inglés en el trabajo."
+      }
+    },
+    {
+      "id": "w_francese_noun",
+      "term": "il francese",
+      "en": "French (language)",
+      "ru": "французский язык",
+      "es": "francés",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "francese",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Mia madre insegna francese.",
+        "en": "My mother teaches French.",
+        "ru": "Моя мама преподаёт французский.",
+        "es": "Mi madre enseña francés."
+      }
+    },
+    {
+      "id": "w_gran_bretagna",
+      "term": "Gran Bretagna",
+      "en": "Great Britain",
+      "ru": "Великобритания",
+      "es": "Gran Bretaña",
+      "type": {
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
+      },
+      "lemma": "Gran Bretagna",
+      "pos": "proper_noun",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "Londra è in Gran Bretagna.",
+        "en": "London is in Great Britain.",
+        "ru": "Лондон находится в Великобритании.",
+        "es": "Londres está en Gran Bretaña."
+      }
+    },
+    {
+      "id": "w_olanda",
+      "term": "Olanda",
+      "en": "Holland, the Netherlands",
+      "ru": "Голландия, Нидерланды",
+      "es": "Holanda, Países Bajos",
+      "type": {
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
+      },
+      "lemma": "Olanda",
+      "pos": "proper_noun",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "Amsterdam è la capitale dell'Olanda.",
+        "en": "Amsterdam is the capital of the Netherlands.",
+        "ru": "Амстердам — столица Нидерландов.",
+        "es": "Ámsterdam es la capital de los Países Bajos."
+      },
+      "note": "official name: i Paesi Bassi"
+    },
+    {
+      "id": "w_slovacchia",
+      "term": "Slovacchia",
+      "en": "Slovakia",
+      "ru": "Словакия",
+      "es": "Eslovaquia",
+      "type": {
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
+      },
+      "lemma": "Slovacchia",
+      "pos": "proper_noun",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "Bratislava è in Slovacchia.",
+        "en": "Bratislava is in Slovakia.",
+        "ru": "Братислава находится в Словакии.",
+        "es": "Bratislava está en Eslovaquia."
+      }
+    },
+    {
+      "id": "w_impiegato",
+      "term": "l'impiegato",
+      "en": "office worker, clerk, employee",
+      "ru": "служащий, офисный работник",
+      "es": "empleado, oficinista",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "impiegato",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "impiegati",
+      "category": "work_professions",
+      "example": {
+        "it": "Mio fratello è impiegato in banca.",
+        "en": "My brother is a bank clerk.",
+        "ru": "Мой брат — служащий в банке.",
+        "es": "Mi hermano es empleado de banco."
+      }
+    },
+    {
+      "id": "w_agenzia_di_spedizioni",
+      "term": "l'agenzia di spedizioni",
+      "en": "shipping agency",
+      "ru": "транспортное агентство",
+      "es": "agencia de envíos, agencia de transporte",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "agenzia di spedizioni",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "agenzie di spedizioni",
+      "category": "work_professions",
+      "example": {
+        "it": "Lavoro in un'agenzia di spedizioni.",
+        "en": "I work at a shipping agency.",
+        "ru": "Я работаю в транспортном агентстве.",
+        "es": "Trabajo en una agencia de envíos."
+      }
+    },
+    {
+      "id": "w_lingue_orientali",
+      "term": "le lingue orientali",
+      "en": "Oriental languages, Asian languages",
+      "ru": "восточные языки",
+      "es": "lenguas orientales",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "lingue orientali",
+      "pos": "noun",
+      "article": "le",
+      "gender": "f",
+      "plural": "lingue orientali",
+      "category": "school_classroom",
+      "example": {
+        "it": "Studio lingue orientali all'università.",
+        "en": "I study Asian languages at university.",
+        "ru": "Я изучаю восточные языки в университете.",
+        "es": "Estudio lenguas orientales en la universidad."
+      }
+    },
+    {
+      "id": "w_pub",
+      "term": "il pub",
+      "en": "pub",
+      "ru": "паб",
+      "es": "pub",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "pub",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "pub",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Stasera andiamo al pub?",
+        "en": "Shall we go to the pub tonight?",
+        "ru": "Пойдём сегодня вечером в паб?",
+        "es": "¿Vamos al pub esta noche?"
+      }
+    },
+    {
+      "id": "w_bar",
+      "term": "il bar",
+      "en": "café, bar",
+      "ru": "кафе-бар, бар",
+      "es": "bar, cafetería",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "bar",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "bar",
+      "category": "drinks_bar",
+      "example": {
+        "it": "La mattina prendo un caffè al bar.",
+        "en": "In the morning I have a coffee at the bar.",
+        "ru": "Утром я пью кофе в баре.",
+        "es": "Por la mañana tomo un café en el bar."
+      }
+    },
+    {
+      "id": "w_foto",
+      "term": "la foto",
+      "en": "photo",
+      "ru": "фото",
+      "es": "foto",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "foto",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "foto",
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Guarda questa foto di Venezia!",
+        "en": "Look at this photo of Venice!",
+        "ru": "Посмотри на это фото Венеции!",
+        "es": "¡Mira esta foto de Venecia!"
+      }
+    },
+    {
+      "id": "w_biglietto",
+      "term": "il biglietto",
+      "en": "ticket, greeting card",
+      "ru": "билет, открытка",
+      "es": "billete, boleto, tarjeta",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "biglietto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "biglietti",
+      "category": "city_transport",
+      "example": {
+        "it": "Compro due biglietti per il treno.",
+        "en": "I buy two train tickets.",
+        "ru": "Я покупаю два билета на поезд.",
+        "es": "Compro dos billetes de tren."
+      }
+    },
+    {
+      "id": "w_aranciata",
+      "term": "l'aranciata",
+      "en": "orange soda, orangeade",
+      "ru": "апельсиновая газировка",
+      "es": "naranjada, refresco de naranja",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "aranciata",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "aranciate",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Un'aranciata, per favore.",
+        "en": "An orange soda, please.",
+        "ru": "Апельсиновую газировку, пожалуйста.",
+        "es": "Una naranjada, por favor."
+      }
+    },
+    {
+      "id": "w_ombrello",
+      "term": "l'ombrello",
+      "en": "umbrella",
+      "ru": "зонт",
+      "es": "paraguas",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "ombrello",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "ombrelli",
+      "category": "weather_seasons",
+      "example": {
+        "it": "Oggi piove: prendi l'ombrello!",
+        "en": "It's raining today: take the umbrella!",
+        "ru": "Сегодня дождь: возьми зонт!",
+        "es": "Hoy llueve: ¡lleva el paraguas!"
+      }
+    },
+    {
+      "id": "w_zoo",
+      "term": "lo zoo",
+      "en": "zoo",
+      "ru": "зоопарк",
+      "es": "zoológico, zoo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "zoo",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": "zoo",
+      "category": "city_transport",
+      "example": {
+        "it": "Domenica portiamo i bambini allo zoo.",
+        "en": "On Sunday we're taking the kids to the zoo.",
+        "ru": "В воскресенье мы ведём детей в зоопарк.",
+        "es": "El domingo llevamos a los niños al zoo."
+      }
+    },
+    {
+      "id": "w_leone",
+      "term": "il leone",
+      "en": "lion",
+      "ru": "лев",
+      "es": "león",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "leone",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "leoni",
+      "category": "other",
+      "example": {
+        "it": "Il leone dorme sotto l'albero.",
+        "en": "The lion sleeps under the tree.",
+        "ru": "Лев спит под деревом.",
+        "es": "El león duerme bajo el árbol."
+      }
+    },
+    {
+      "id": "w_rinoceronte",
+      "term": "il rinoceronte",
+      "en": "rhinoceros, rhino",
+      "ru": "носорог",
+      "es": "rinoceronte",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "rinoceronte",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "rinoceronti",
+      "category": "other",
+      "example": {
+        "it": "Il rinoceronte è molto grande.",
+        "en": "The rhino is very big.",
+        "ru": "Носорог очень большой.",
+        "es": "El rinoceronte es muy grande."
+      }
+    },
+    {
+      "id": "w_orso",
+      "term": "l'orso",
+      "en": "bear",
+      "ru": "медведь",
+      "es": "oso",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "orso",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "orsi",
+      "category": "other",
+      "example": {
+        "it": "Nel bosco c'è un orso.",
+        "en": "There's a bear in the woods.",
+        "ru": "В лесу есть медведь.",
+        "es": "En el bosque hay un oso."
+      }
+    },
+    {
+      "id": "w_struzzo",
+      "term": "lo struzzo",
+      "en": "ostrich",
+      "ru": "страус",
+      "es": "avestruz",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "struzzo",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": "struzzi",
+      "category": "other",
+      "example": {
+        "it": "Lo struzzo corre molto veloce.",
+        "en": "The ostrich runs very fast.",
+        "ru": "Страус бегает очень быстро.",
+        "es": "El avestruz corre muy rápido."
+      }
+    },
+    {
+      "id": "w_pantera",
+      "term": "la pantera",
+      "en": "panther",
+      "ru": "пантера",
+      "es": "pantera",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "pantera",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "pantere",
+      "category": "other",
+      "example": {
+        "it": "La pantera è nera.",
+        "en": "The panther is black.",
+        "ru": "Пантера чёрная.",
+        "es": "La pantera es negra."
+      }
+    },
+    {
+      "id": "w_giraffa",
+      "term": "la giraffa",
+      "en": "giraffe",
+      "ru": "жираф",
+      "es": "jirafa",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "giraffa",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "giraffe",
+      "category": "other",
+      "example": {
+        "it": "La giraffa ha il collo lungo.",
+        "en": "The giraffe has a long neck.",
+        "ru": "У жирафа длинная шея.",
+        "es": "La jirafa tiene el cuello largo."
+      }
+    },
+    {
+      "id": "w_scimmia",
+      "term": "la scimmia",
+      "en": "monkey",
+      "ru": "обезьяна",
+      "es": "mono",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "scimmia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "scimmie",
+      "category": "other",
+      "example": {
+        "it": "La scimmia mangia una banana.",
+        "en": "The monkey is eating a banana.",
+        "ru": "Обезьяна ест банан.",
+        "es": "El mono come un plátano."
+      }
+    },
+    {
+      "id": "w_aquila",
+      "term": "l'aquila",
+      "en": "eagle",
+      "ru": "орёл",
+      "es": "águila",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "aquila",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "aquile",
+      "category": "other",
+      "example": {
+        "it": "L'aquila vola sopra le montagne.",
+        "en": "The eagle flies over the mountains.",
+        "ru": "Орёл летает над горами.",
+        "es": "El águila vuela sobre las montañas."
+      }
+    },
+    {
+      "id": "w_antilope",
+      "term": "l'antilope",
+      "en": "antelope",
+      "ru": "антилопа",
+      "es": "antílope",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "antilope",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "antilopi",
+      "category": "other",
+      "example": {
+        "it": "L'antilope beve al fiume.",
+        "en": "The antelope drinks at the river.",
+        "ru": "Антилопа пьёт у реки.",
+        "es": "El antílope bebe en el río."
+      }
     }
   ],
   "classroom_instructions": [
     {
-      "it": "Completate.",
-      "en": "Complete.",
-      "ru": "Дополните.",
-      "es": "Completo."
-    },
-    {
-      "it": "Abbinate.",
-      "en": "Match.",
-      "ru": "Сопоставьте.",
-      "es": "Fósforo."
-    },
-    {
       "it": "Leggete e rispondete.",
       "en": "Read and answer.",
       "ru": "Прочитайте и ответьте.",
-      "es": "Lee y responde."
+      "es": "Leed y responded."
     },
     {
-      "it": "Ascoltate.",
-      "en": "Listen.",
-      "ru": "Послушайте.",
-      "es": "Escuchar."
+      "it": "Associate.",
+      "en": "Match.",
+      "ru": "Соотнесите.",
+      "es": "Relacionad."
     },
     {
-      "it": "Comunicate in classe.",
-      "en": "Communicate in class.",
-      "ru": "Поработайте устно в классе.",
-      "es": "Comunicarse en clase."
+      "it": "Rispondete.",
+      "en": "Answer.",
+      "ru": "Ответьте.",
+      "es": "Responded."
     },
     {
-      "it": "Che lingue parli?",
-      "en": "What languages do you speak?",
-      "ru": "На каких языках ты говоришь?",
-      "es": "¿Qué idiomas hablas?"
+      "it": "Completate.",
+      "en": "Complete.",
+      "ru": "Дополните.",
+      "es": "Completad."
+    },
+    {
+      "it": "Completate e abbinate.",
+      "en": "Complete and match.",
+      "ru": "Дополните и соотнесите.",
+      "es": "Completad y relacionad."
+    },
+    {
+      "it": "Ascoltate e scrivete.",
+      "en": "Listen and write.",
+      "ru": "Послушайте и запишите.",
+      "es": "Escuchad y escribid."
+    },
+    {
+      "it": "Soluzioni.",
+      "en": "Answers.",
+      "ru": "Ответы.",
+      "es": "Soluciones."
     }
   ],
   "dialogues": [
@@ -575,293 +2002,643 @@
       "title": "Che lingue parli?",
       "register": "informal",
       "context": {
-        "en": "Two classmates talk about the languages they know.",
-        "ru": "Два однокурсника говорят о языках, которые они знают.",
-        "es": "Dos compañeros hablan de los idiomas que conocen."
+        "en": "At a language-exchange evening in Milan, Marta meets Jonas, a Swedish man who is looking for a native Italian speaker. They talk about the languages they speak.",
+        "ru": "На вечере языкового обмена в Милане Марта знакомится с Йонасом, шведом, который ищет носителя итальянского. Они говорят о языках, которые знают.",
+        "es": "En una velada de intercambio de idiomas en Milán, Marta conoce a Jonas, un sueco que busca a un hablante nativo de italiano. Hablan de los idiomas que saben."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Marta",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Jonas",
+          "gender": "male"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Che lingue parli?",
-          "en": "What languages do you speak?",
-          "ru": "На каких языках ты говоришь?",
-          "es": "¿Qué idiomas hablas?"
+          "it": "Ciao! Sei qui per lo scambio conversazione?",
+          "en": "Hi! Are you here for the language exchange?",
+          "ru": "Привет! Ты здесь на языковой обмен?",
+          "es": "¡Hola! ¿Estás aquí por el intercambio de idiomas?"
         },
         {
           "speaker": "B",
-          "it": "Parlo l'italiano, il tedesco e un po' lo spagnolo.",
-          "en": "I speak Italian, German and a little Spanish.",
-          "ru": "Я говорю по-итальянски, по-немецки и немного по-испански.",
-          "es": "Hablo italiano, alemán y un poco de español."
+          "it": "Sì! Mi chiamo Jonas, sono svedese. Cerco una persona madrelingua italiana.",
+          "en": "Yes! My name is Jonas, I'm Swedish. I'm looking for a native Italian speaker.",
+          "ru": "Да! Меня зовут Йонас, я швед. Ищу носителя итальянского.",
+          "es": "¡Sí! Me llamo Jonas, soy sueco. Busco a una persona nativa de italiano."
         },
         {
           "speaker": "A",
-          "it": "Parli bene il francese?",
-          "en": "Do you speak French well?",
-          "ru": "Ты хорошо говоришь по-французски?",
-          "es": "¿Hablas bien francés?"
+          "it": "Perfetto, io sono italiana! Mi chiamo Marta. Che lingue parli?",
+          "en": "Perfect, I'm Italian! My name is Marta. Which languages do you speak?",
+          "ru": "Отлично, я итальянка! Меня зовут Марта. На каких языках ты говоришь?",
+          "es": "¡Perfecto, yo soy italiana! Me llamo Marta. ¿Qué idiomas hablas?"
         },
         {
           "speaker": "B",
-          "it": "No, non lo parlo bene.",
-          "en": "No, I don't speak it well.",
-          "ru": "Нет, я не очень хорошо на нём говорю.",
-          "es": "No, no lo hablo bien."
+          "it": "Parlo lo svedese, naturalmente, e l'inglese. Parlo anche un po' il tedesco.",
+          "en": "I speak Swedish, of course, and English. I also speak a little German.",
+          "ru": "Говорю по-шведски, конечно, и по-английски. Ещё немного по-немецки.",
+          "es": "Hablo sueco, claro, e inglés. También hablo un poco de alemán."
+        },
+        {
+          "speaker": "A",
+          "it": "E l'italiano?",
+          "en": "And Italian?",
+          "ru": "А по-итальянски?",
+          "es": "¿Y el italiano?"
+        },
+        {
+          "speaker": "B",
+          "it": "Parlo poco, ma studio ogni giorno. L'italiano è difficile!",
+          "en": "I don't speak much, but I study every day. Italian is difficult!",
+          "ru": "Говорю мало, но занимаюсь каждый день. Итальянский — трудный язык!",
+          "es": "Hablo poco, pero estudio todos los días. ¡El italiano es difícil!"
+        },
+        {
+          "speaker": "A",
+          "it": "Ma no, parli bene! Io studio lo svedese da un anno.",
+          "en": "Not at all, you speak well! I've been studying Swedish for a year.",
+          "ru": "Да нет, ты хорошо говоришь! А я учу шведский уже год.",
+          "es": "¡Qué va, hablas bien! Yo estudio sueco desde hace un año."
+        },
+        {
+          "speaker": "B",
+          "it": "Davvero? Perché?",
+          "en": "Really? Why?",
+          "ru": "Правда? Почему?",
+          "es": "¿De verdad? ¿Por qué?"
+        },
+        {
+          "speaker": "A",
+          "it": "Lavoro in un'agenzia di spedizioni con una collega svedese. Uso l'inglese per lavoro, ma desidero parlare svedese con lei.",
+          "en": "I work in a shipping agency with a Swedish colleague. I use English for work, but I want to speak Swedish with her.",
+          "ru": "Я работаю в транспортной компании вместе со шведской коллегой. По работе я пользуюсь английским, но хочу говорить с ней по-шведски.",
+          "es": "Trabajo en una agencia de transportes con una compañera sueca. Uso el inglés para el trabajo, pero deseo hablar sueco con ella."
+        },
+        {
+          "speaker": "B",
+          "it": "Allora io parlo italiano con te e tu parli svedese con me!",
+          "en": "So I'll speak Italian with you and you'll speak Swedish with me!",
+          "ru": "Тогда я говорю с тобой по-итальянски, а ты со мной — по-шведски!",
+          "es": "¡Entonces yo hablo italiano contigo y tú hablas sueco conmigo!"
+        },
+        {
+          "speaker": "A",
+          "it": "Ottima idea! Il lunedì sera?",
+          "en": "Great idea! Monday evenings?",
+          "ru": "Отличная идея! По понедельникам вечером?",
+          "es": "¡Muy buena idea! ¿Los lunes por la noche?"
+        },
+        {
+          "speaker": "B",
+          "it": "Il lunedì no, è un giorno difficile. Il giovedì?",
+          "en": "Not Mondays, it's a difficult day. Thursdays?",
+          "ru": "Только не в понедельник, это тяжёлый день. В четверг?",
+          "es": "Los lunes no, es un día difícil. ¿Los jueves?"
+        },
+        {
+          "speaker": "A",
+          "it": "Va bene, ma questa settimana no. Qual è il tuo indirizzo email?",
+          "en": "OK, but not this week. What's your email address?",
+          "ru": "Хорошо, но не на этой неделе. Какой у тебя адрес почты?",
+          "es": "Vale, pero esta semana no. ¿Cuál es tu dirección de correo?"
+        },
+        {
+          "speaker": "B",
+          "it": "Jonas punto berg chiocciola gmail punto com. A presto, Marta!",
+          "en": "Jonas dot berg at gmail dot com. See you soon, Marta!",
+          "ru": "Jonas точка berg собака gmail точка com. До скорого, Марта!",
+          "es": "Jonas punto berg arroba gmail punto com. ¡Hasta pronto, Marta!"
         }
       ],
       "practice_prompts": [
         {
           "cue": {
-            "en": "Ask which languages someone speaks",
-            "ru": "Спросить, на каких языках говорит человек",
-            "es": "Preguntar qué idiomas habla alguien"
+            "en": "Ask Marta which languages she speaks",
+            "ru": "Спросите Марту, на каких языках она говорит",
+            "es": "Pregúntale a Marta qué idiomas habla"
           },
-          "expected_it": "Che lingue parli?"
+          "expected_it": "Che lingue parli?",
+          "accepted_it": [
+            "Che lingue parli?",
+            "Quali lingue parli?",
+            "Tu che lingue parli?"
+          ]
         },
         {
           "cue": {
-            "en": "Say you speak a language a little",
-            "ru": "Сказать, что вы немного говорите на языке",
-            "es": "Digamos que hablas un poco un idioma"
+            "en": "Say you speak English well and a little German",
+            "ru": "Скажите, что хорошо говорите по-английски и немного по-немецки",
+            "es": "Di que hablas bien inglés y un poco de alemán"
           },
-          "expected_it": "Parlo un po' lo/la ..."
+          "expected_it": "Parlo bene l'inglese e un po' il tedesco.",
+          "accepted_it": [
+            "Parlo bene l'inglese e un po' il tedesco.",
+            "Parlo bene inglese e un po' tedesco.",
+            "Io parlo bene l'inglese e un po' il tedesco.",
+            "Parlo l'inglese bene e un po' il tedesco."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you are looking for a native speaker",
+            "ru": "Скажите, что ищете носителя языка",
+            "es": "Di que buscas a un hablante nativo"
+          },
+          "expected_it": "Cerco una persona madrelingua.",
+          "accepted_it": [
+            "Cerco una persona madrelingua.",
+            "Io cerco una persona madrelingua.",
+            "Cerco un madrelingua.",
+            "Cerco una persona madrelingua italiana."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say Monday is a difficult day",
+            "ru": "Скажите, что понедельник — тяжёлый день",
+            "es": "Di que el lunes es un día difícil"
+          },
+          "expected_it": "Il lunedì è un giorno difficile.",
+          "accepted_it": [
+            "Il lunedì è un giorno difficile.",
+            "Lunedì è un giorno difficile.",
+            "Il lunedì no, è un giorno difficile."
+          ]
         }
       ]
     },
     {
       "id": "D-A1L3-4-02",
-      "title": "Che lingue parli?",
-      "register": "informal",
+      "title": "L'annuncio",
+      "register": "formal",
       "context": {
-        "en": "Two classmates compare languages and ask for explanations about grammar.",
-        "ru": "Два одноклассника сравнивают языки и просят объяснить грамматику.",
-        "es": "Dos compañeros comparan idiomas y piden explicaciones sobre gramática."
+        "en": "Thomas, an English engineer living in Parma, phones Mrs Ferri about her ad: she is looking for a native English speaker for a conversation exchange.",
+        "ru": "Томас, английский инженер, который живёт в Парме, звонит синьоре Ферри по объявлению: она ищет носителя английского для языкового обмена.",
+        "es": "Thomas, un ingeniero inglés que vive en Parma, llama a la señora Ferri por su anuncio: busca a un hablante nativo de inglés para un intercambio de conversación."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Giulia Ferri",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Thomas",
+          "gender": "male"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Ciao, Marta. Che lingue parli?",
-          "en": "Hi, Marta. What languages do you speak?",
-          "ru": "Привет, Марта. На каких языках ты говоришь?",
-          "es": "Hola Marta. ¿Qué idiomas hablas?"
+          "it": "Pronto?",
+          "en": "Hello?",
+          "ru": "Алло?",
+          "es": "¿Diga?"
         },
         {
           "speaker": "B",
-          "it": "Parlo italiano, inglese e un po' francese.",
-          "en": "I speak Italian, English, and a little French.",
-          "ru": "Говорю по-итальянски, по-английски и немного по-французски.",
-          "es": "Hablo italiano, inglés y un poco de francés."
+          "it": "Buongiorno, sono Thomas Clark. Chiamo per l'annuncio. Lei cerca una persona madrelingua inglese?",
+          "en": "Good morning, this is Thomas Clark. I'm calling about the ad. Are you looking for a native English speaker?",
+          "ru": "Здравствуйте, это Томас Кларк. Я звоню по объявлению. Вы ищете носителя английского?",
+          "es": "Buenos días, soy Thomas Clark. Llamo por el anuncio. ¿Busca usted a un hablante nativo de inglés?"
         },
         {
           "speaker": "A",
-          "it": "Io parlo russo, inglese e studio italiano.",
-          "en": "I speak Russian, English, and I'm studying Italian.",
-          "ru": "Я говорю по-русски, по-английски и учу итальянский.",
-          "es": "Hablo ruso, inglés y estoy estudiando italiano."
+          "it": "Sì, buongiorno! Lei è inglese?",
+          "en": "Yes, good morning! Are you English?",
+          "ru": "Да, здравствуйте! Вы англичанин?",
+          "es": "¡Sí, buenos días! ¿Es usted inglés?"
         },
         {
           "speaker": "B",
-          "it": "Il russo è difficile?",
-          "en": "Is Russian difficult?",
-          "ru": "Русский сложный?",
-          "es": "¿Es el ruso difícil?"
+          "it": "Sì, sono di Londra, ma abito a Parma da due anni.",
+          "en": "Yes, I'm from London, but I've been living in Parma for two years.",
+          "ru": "Да, я из Лондона, но уже два года живу в Парме.",
+          "es": "Sí, soy de Londres, pero vivo en Parma desde hace dos años."
         },
         {
           "speaker": "A",
-          "it": "Sì, un po'. L'italiano è difficile per te?",
-          "en": "Yes, a little. Is Italian difficult for you?",
-          "ru": "Да, немного. Итальянский для тебя сложный?",
-          "es": "Sí, un poco. ¿El italiano te resulta difícil?"
+          "it": "Che lavoro fa?",
+          "en": "What do you do?",
+          "ru": "Кем вы работаете?",
+          "es": "¿A qué se dedica?"
         },
         {
           "speaker": "B",
-          "it": "Sì, soprattutto gli articoli.",
-          "en": "Yes, especially the articles.",
-          "ru": "Да, особенно артикли.",
-          "es": "Sí, especialmente los artículos."
+          "it": "Sono ingegnere. Lavoro in un ufficio in centro.",
+          "en": "I'm an engineer. I work in an office in the centre.",
+          "ru": "Я инженер. Работаю в офисе в центре.",
+          "es": "Soy ingeniero. Trabajo en una oficina en el centro."
         },
         {
           "speaker": "A",
-          "it": "Sono d'accordo. Anche per me sono difficili.",
-          "en": "I agree. They're difficult for me too.",
-          "ru": "Согласен. Для меня тоже сложные.",
-          "es": "Estoy de acuerdo. A mí también me resultan difíciles."
+          "it": "E parla bene l'italiano?",
+          "en": "And do you speak Italian well?",
+          "ru": "А по-итальянски вы хорошо говорите?",
+          "es": "¿Y habla bien italiano?"
         },
         {
           "speaker": "B",
-          "it": "Perché studi italiano?",
-          "en": "Why are you studying Italian?",
-          "ru": "Почему ты учишь итальянский?",
-          "es": "¿Por qué estás estudiando italiano?"
+          "it": "Parlo un po'. Uso l'italiano per lavoro, ma desidero perfezionare la conversazione.",
+          "en": "A little. I use Italian for work, but I want to improve my conversation.",
+          "ru": "Немного. Я пользуюсь итальянским по работе, но хочу улучшить разговорную речь.",
+          "es": "Un poco. Uso el italiano para el trabajo, pero deseo perfeccionar la conversación."
         },
         {
           "speaker": "A",
-          "it": "Perché amo l'Italia.",
-          "en": "Because I love Italy.",
-          "ru": "Потому что люблю Италию.",
-          "es": "Porque amo Italia."
+          "it": "Benissimo. Io sono insegnante di matematica e studio l'inglese la sera.",
+          "en": "Excellent. I'm a maths teacher and I study English in the evening.",
+          "ru": "Прекрасно. Я учительница математики и по вечерам учу английский.",
+          "es": "Estupendo. Yo soy profesora de matemáticas y estudio inglés por la noche."
         },
         {
           "speaker": "B",
-          "it": "Io studio italiano per viaggiare.",
-          "en": "I'm studying Italian to travel.",
-          "ru": "Я учу итальянский, чтобы путешествовать.",
-          "es": "Estoy estudiando italiano para viajar."
+          "it": "Allora un'ora di italiano in cambio di un'ora di inglese?",
+          "en": "So an hour of Italian in exchange for an hour of English?",
+          "ru": "Тогда час итальянского в обмен на час английского?",
+          "es": "¿Entonces una hora de italiano a cambio de una hora de inglés?"
         },
         {
           "speaker": "A",
-          "it": "Non capisco una cosa.",
-          "en": "I don't understand something.",
-          "ru": "Я не понимаю одну вещь.",
-          "es": "No entiendo algo."
+          "it": "Perfetto! Il martedì sera, in un bar in piazza Garibaldi?",
+          "en": "Perfect! Tuesday evenings, in a café in Piazza Garibaldi?",
+          "ru": "Отлично! По вторникам вечером, в кафе на площади Гарибальди?",
+          "es": "¡Perfecto! ¿Los martes por la noche, en un bar de la plaza Garibaldi?"
         },
         {
           "speaker": "B",
-          "it": "Dimmi.",
-          "en": "Tell me.",
-          "ru": "Скажи.",
-          "es": "Dime."
+          "it": "Va bene. Il caffè lo pago io!",
+          "en": "Fine. I'll pay for the coffee!",
+          "ru": "Хорошо. За кофе плачу я!",
+          "es": "De acuerdo. ¡El café lo pago yo!"
         },
         {
           "speaker": "A",
-          "it": "Quando uso \"un\" e quando uso \"una\"?",
-          "en": "When do I use \"un\" and when do I use \"una\"?",
-          "ru": "Когда использовать «un», а когда «una»?",
-          "es": "¿Cuándo uso \"un\" y cuándo uso \"una\"?"
+          "it": "Grazie, Lei è molto gentile. A martedì, signor Clark!",
+          "en": "Thank you, that's very kind of you. See you on Tuesday, Mr Clark!",
+          "ru": "Спасибо, вы очень любезны. До вторника, господин Кларк!",
+          "es": "Gracias, es usted muy amable. ¡Hasta el martes, señor Clark!"
         },
         {
           "speaker": "B",
-          "it": "Dipende dal genere della parola.",
-          "en": "It depends on the gender of the word.",
-          "ru": "Зависит от рода слова.",
-          "es": "Depende del género de la palabra."
+          "it": "A martedì, signora. Arrivederci!",
+          "en": "See you on Tuesday, madam. Goodbye!",
+          "ru": "До вторника, синьора. До свидания!",
+          "es": "Hasta el martes, señora. ¡Adiós!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask Mrs Ferri politely which languages she speaks",
+            "ru": "Вежливо спросите синьору Ферри, на каких языках она говорит",
+            "es": "Pregúntale con cortesía a la señora Ferri qué idiomas habla"
+          },
+          "expected_it": "Che lingue parla?",
+          "accepted_it": [
+            "Che lingue parla?",
+            "Quali lingue parla?",
+            "Lei che lingue parla?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you use Italian for work",
+            "ru": "Скажите, что пользуетесь итальянским по работе",
+            "es": "Di que usas el italiano para el trabajo"
+          },
+          "expected_it": "Uso l'italiano per lavoro.",
+          "accepted_it": [
+            "Uso l'italiano per lavoro.",
+            "Io uso l'italiano per lavoro.",
+            "Uso italiano per lavoro.",
+            "Per lavoro uso l'italiano."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Propose an hour of Italian in exchange for an hour of English",
+            "ru": "Предложите час итальянского в обмен на час английского",
+            "es": "Propón una hora de italiano a cambio de una hora de inglés"
+          },
+          "expected_it": "Un'ora di italiano in cambio di un'ora di inglese?",
+          "accepted_it": [
+            "Un'ora di italiano in cambio di un'ora di inglese?",
+            "Un'ora di italiano in cambio di un'ora di inglese.",
+            "Un'ora d'italiano in cambio di un'ora d'inglese?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L3-4-03",
+      "title": "Un panino, per favore!",
+      "register": "neutral",
+      "context": {
+        "en": "Anna and Bruno stop at the station café before their train. They order food and drinks and decide who pays.",
+        "ru": "Анна и Бруно заходят в кафе на вокзале перед поездом. Они заказывают еду и напитки и решают, кто платит.",
+        "es": "Anna y Bruno pasan por el bar de la estación antes de su tren. Piden comida y bebida y deciden quién paga."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Roberto",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Anna",
+          "gender": "female"
+        },
+        {
+          "id": "C",
+          "name": "Bruno",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Buongiorno! Desiderate?",
+          "en": "Good morning! What would you like?",
+          "ru": "Доброе утро! Что желаете?",
+          "es": "¡Buenos días! ¿Qué desean?"
+        },
+        {
+          "speaker": "B",
+          "it": "Buongiorno! Per me un cappuccino e una brioche, per favore.",
+          "en": "Good morning! A cappuccino and a croissant for me, please.",
+          "ru": "Доброе утро! Мне капучино и круассан, пожалуйста.",
+          "es": "¡Buenos días! Para mí un capuchino y un cruasán, por favor."
+        },
+        {
+          "speaker": "C",
+          "it": "Io desidero un panino e un'aranciata.",
+          "en": "I'd like a sandwich and an orange soda.",
+          "ru": "А мне бутерброд и апельсиновую газировку.",
+          "es": "Yo quiero un bocadillo y una naranjada."
         },
         {
           "speaker": "A",
-          "it": "Ah, quindi \"un libro\" ma \"una penna\"?",
-          "en": "Ah, so \"un libro\" but \"una penna\"?",
-          "ru": "А, значит «un libro», но «una penna»?",
-          "es": "Ah, ¿entonces \"un libro\" pero \"una penna\"?"
+          "it": "Un panino con il prosciutto o con il formaggio?",
+          "en": "A ham sandwich or a cheese sandwich?",
+          "ru": "Бутерброд с ветчиной или с сыром?",
+          "es": "¿Un bocadillo de jamón o de queso?"
+        },
+        {
+          "speaker": "C",
+          "it": "Con il formaggio, grazie. E anche uno yogurt per il treno.",
+          "en": "Cheese, thanks. And a yogurt for the train too.",
+          "ru": "С сыром, спасибо. И ещё йогурт в поезд.",
+          "es": "De queso, gracias. Y también un yogur para el tren."
         },
         {
           "speaker": "B",
-          "it": "Esatto.",
-          "en": "Exactly.",
-          "ru": "Точно.",
-          "es": "Exactamente."
+          "it": "Uno yogurt? Bruno, tu ami di più lo yogurt o i dolci?",
+          "en": "A yogurt? Bruno, do you love yogurt or sweets more?",
+          "ru": "Йогурт? Бруно, ты что больше любишь: йогурт или сладкое?",
+          "es": "¿Un yogur? Bruno, ¿qué te gusta más, el yogur o los dulces?"
+        },
+        {
+          "speaker": "C",
+          "it": "Amo di più i dolci, ma oggi no!",
+          "en": "I love sweets more, but not today!",
+          "ru": "Больше люблю сладкое, но только не сегодня!",
+          "es": "Me gustan más los dulces, ¡pero hoy no!"
         },
         {
           "speaker": "A",
-          "it": "Grazie, adesso capisco.",
-          "en": "Thanks, now I understand.",
-          "ru": "Спасибо, теперь понимаю.",
-          "es": "Gracias, ahora lo entiendo."
+          "it": "Ecco: un cappuccino, una brioche, un panino, un'aranciata e uno yogurt.",
+          "en": "Here you are: a cappuccino, a croissant, a sandwich, an orange soda and a yogurt.",
+          "ru": "Пожалуйста: капучино, круассан, бутерброд, апельсиновая газировка и йогурт.",
+          "es": "Aquí tienen: un capuchino, un cruasán, un bocadillo, una naranjada y un yogur."
         },
         {
           "speaker": "B",
-          "it": "Tu puoi aiutarmi con la pronuncia?",
-          "en": "Can you help me with pronunciation?",
-          "ru": "Ты можешь помочь мне с произношением?",
-          "es": "¿Puedes ayudarme con la pronunciación?"
+          "it": "Grazie. Quanto paghiamo?",
+          "en": "Thank you. How much do we owe?",
+          "ru": "Спасибо. Сколько с нас?",
+          "es": "Gracias. ¿Cuánto pagamos?"
         },
         {
           "speaker": "A",
-          "it": "Sì, certo.",
-          "en": "Yes, of course.",
-          "ru": "Да, конечно.",
-          "es": "Sí, claro."
+          "it": "Dodici euro, per favore.",
+          "en": "Twelve euros, please.",
+          "ru": "Двенадцать евро, пожалуйста.",
+          "es": "Doce euros, por favor."
+        },
+        {
+          "speaker": "C",
+          "it": "Pago io!",
+          "en": "I'll pay!",
+          "ru": "Я заплачу!",
+          "es": "¡Pago yo!"
         },
         {
           "speaker": "B",
-          "it": "Allora facciamo pratica insieme.",
-          "en": "Then let's practice together.",
-          "ru": "Тогда давай практиковаться вместе.",
-          "es": "Entonces practiquemos juntos."
+          "it": "Grazie, Bruno! Allora domani pago io.",
+          "en": "Thanks, Bruno! Then tomorrow I'll pay.",
+          "ru": "Спасибо, Бруно! Тогда завтра плачу я.",
+          "es": "¡Gracias, Bruno! Entonces mañana pago yo."
         },
         {
           "speaker": "A",
-          "it": "Io leggo una frase e tu ascolti.",
-          "en": "I'll read a sentence and you listen.",
-          "ru": "Я читаю предложение, а ты слушаешь.",
-          "es": "Yo leo una frase y tú escuchas."
+          "it": "Ecco lo scontrino. Buon viaggio!",
+          "en": "Here's the receipt. Have a good trip!",
+          "ru": "Вот чек. Счастливого пути!",
+          "es": "Aquí tienen el tique. ¡Buen viaje!"
         },
         {
-          "speaker": "B",
-          "it": "Poi io leggo e tu correggi.",
-          "en": "Then I'll read and you correct.",
-          "ru": "Потом я читаю, а ты исправляешь.",
-          "es": "Luego lo leo y tu corriges."
+          "speaker": "C",
+          "it": "Grazie, arrivederci!",
+          "en": "Thank you, goodbye!",
+          "ru": "Спасибо, до свидания!",
+          "es": "¡Gracias, adiós!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Order a cappuccino and a croissant",
+            "ru": "Закажите капучино и круассан",
+            "es": "Pide un capuchino y un cruasán"
+          },
+          "expected_it": "Per me un cappuccino e una brioche, per favore.",
+          "accepted_it": [
+            "Per me un cappuccino e una brioche, per favore.",
+            "Un cappuccino e una brioche, per favore.",
+            "Per me un cappuccino e una brioche."
+          ]
         },
         {
-          "speaker": "A",
-          "it": "Perfetto.",
-          "en": "Perfect.",
-          "ru": "Отлично.",
-          "es": "Perfecto."
+          "cue": {
+            "en": "Order a sandwich and an orange soda",
+            "ru": "Закажите бутерброд и апельсиновую газировку",
+            "es": "Pide un bocadillo y una naranjada"
+          },
+          "expected_it": "Un panino e un'aranciata, per favore.",
+          "accepted_it": [
+            "Un panino e un'aranciata, per favore.",
+            "Desidero un panino e un'aranciata.",
+            "Io desidero un panino e un'aranciata.",
+            "Per me un panino e un'aranciata, per favore."
+          ]
         },
         {
-          "speaker": "B",
-          "it": "Cominciamo adesso?",
-          "en": "Shall we start now?",
-          "ru": "Начнём сейчас?",
-          "es": "¿Empezamos ahora?"
+          "cue": {
+            "en": "Ask how much the two of you have to pay",
+            "ru": "Спросите, сколько вы двое должны заплатить",
+            "es": "Pregunta cuánto tenéis que pagar los dos"
+          },
+          "expected_it": "Quanto paghiamo?",
+          "accepted_it": [
+            "Quanto paghiamo?",
+            "Quanto paghiamo, per favore?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that you will pay",
+            "ru": "Скажите, что платите вы",
+            "es": "Di que pagas tú"
+          },
+          "expected_it": "Pago io!",
+          "accepted_it": [
+            "Pago io!",
+            "Pago io.",
+            "Io pago."
+          ]
         }
       ]
     }
   ],
   "verb_tables": [
     {
-      "infinitive": "essere",
+      "infinitive": "amare",
       "translation": {
-        "en": "to be",
-        "ru": "быть",
-        "es": "ser"
+        "en": "to love",
+        "ru": "любить",
+        "es": "amar, querer"
       },
       "forms": {
-        "io": "sono",
-        "tu": "sei",
-        "lui/lei/Lei": "è",
-        "noi": "siamo",
-        "voi": "siete",
-        "loro": "sono"
-      }
+        "io": "amo",
+        "tu": "ami",
+        "lui/lei/Lei": "ama",
+        "noi": "amiamo",
+        "voi": "amate",
+        "loro": "amano"
+      },
+      "reflexive": false,
+      "irregular": false
     },
     {
-      "infinitive": "avere",
+      "infinitive": "desiderare",
       "translation": {
-        "en": "to have",
-        "ru": "иметь",
-        "es": "tener"
+        "en": "to wish, to desire",
+        "ru": "желать, хотеть",
+        "es": "desear"
       },
       "forms": {
-        "io": "ho",
-        "tu": "hai",
-        "lui/lei/Lei": "ha",
-        "noi": "abbiamo",
-        "voi": "avete",
-        "loro": "hanno"
-      }
+        "io": "desidero",
+        "tu": "desideri",
+        "lui/lei/Lei": "desidera",
+        "noi": "desideriamo",
+        "voi": "desiderate",
+        "loro": "desiderano"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "Common in shops and bars: \"Desidera?\" (What would you like?)."
     },
     {
-      "infinitive": "abitare",
+      "infinitive": "cercare",
       "translation": {
-        "en": "to live / to reside",
-        "ru": "жить / проживать",
-        "es": "vivir / residir"
+        "en": "to look for, to search",
+        "ru": "искать",
+        "es": "buscar"
       },
       "forms": {
-        "io": "abito",
-        "tu": "abiti",
-        "lui/lei/Lei": "abita",
-        "noi": "abitiamo",
-        "voi": "abitate",
-        "loro": "abitano"
-      }
+        "io": "cerco",
+        "tu": "cerchi",
+        "lui/lei/Lei": "cerca",
+        "noi": "cerchiamo",
+        "voi": "cercate",
+        "loro": "cercano"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "Spelling: adds h before i (cerchi, cerchiamo)."
+    },
+    {
+      "infinitive": "pagare",
+      "translation": {
+        "en": "to pay",
+        "ru": "платить",
+        "es": "pagar"
+      },
+      "forms": {
+        "io": "pago",
+        "tu": "paghi",
+        "lui/lei/Lei": "paga",
+        "noi": "paghiamo",
+        "voi": "pagate",
+        "loro": "pagano"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "Spelling: -h- before i (paghi, paghiamo)."
+    },
+    {
+      "infinitive": "giocare",
+      "translation": {
+        "en": "to play",
+        "ru": "играть",
+        "es": "jugar"
+      },
+      "forms": {
+        "io": "gioco",
+        "tu": "giochi",
+        "lui/lei/Lei": "gioca",
+        "noi": "giochiamo",
+        "voi": "giocate",
+        "loro": "giocano"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "Spelling: -h- before i (giochi, giochiamo)."
+    },
+    {
+      "infinitive": "pregare",
+      "translation": {
+        "en": "to pray, to beg",
+        "ru": "молиться, просить",
+        "es": "rezar, rogar"
+      },
+      "forms": {
+        "io": "prego",
+        "tu": "preghi",
+        "lui/lei/Lei": "prega",
+        "noi": "preghiamo",
+        "voi": "pregate",
+        "loro": "pregano"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "h before i: preghi, preghiamo"
     },
     {
       "infinitive": "parlare",
       "translation": {
-        "en": "to speak",
+        "en": "to speak, to talk",
         "ru": "говорить",
         "es": "hablar"
       },
@@ -872,13 +2649,15 @@
         "noi": "parliamo",
         "voi": "parlate",
         "loro": "parlano"
-      }
+      },
+      "reflexive": false,
+      "irregular": false
     },
     {
       "infinitive": "studiare",
       "translation": {
         "en": "to study",
-        "ru": "учиться / изучать",
+        "ru": "учиться, изучать",
         "es": "estudiar"
       },
       "forms": {
@@ -888,7 +2667,63 @@
         "noi": "studiamo",
         "voi": "studiate",
         "loro": "studiano"
-      }
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "usare",
+      "translation": {
+        "en": "to use",
+        "ru": "использовать, пользоваться",
+        "es": "usar, utilizar"
+      },
+      "forms": {
+        "io": "uso",
+        "tu": "usi",
+        "lui/lei/Lei": "usa",
+        "noi": "usiamo",
+        "voi": "usate",
+        "loro": "usano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "perfezionare",
+      "translation": {
+        "en": "to perfect, to improve",
+        "ru": "совершенствовать",
+        "es": "perfeccionar"
+      },
+      "forms": {
+        "io": "perfeziono",
+        "tu": "perfezioni",
+        "lui/lei/Lei": "perfeziona",
+        "noi": "perfezioniamo",
+        "voi": "perfezionate",
+        "loro": "perfezionano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "abitare",
+      "translation": {
+        "en": "to live, to reside",
+        "ru": "жить, проживать",
+        "es": "vivir, habitar"
+      },
+      "forms": {
+        "io": "abito",
+        "tu": "abiti",
+        "lui/lei/Lei": "abita",
+        "noi": "abitiamo",
+        "voi": "abitate",
+        "loro": "abitano"
+      },
+      "reflexive": false,
+      "irregular": false
     },
     {
       "infinitive": "lavorare",
@@ -904,14 +2739,72 @@
         "noi": "lavoriamo",
         "voi": "lavorate",
         "loro": "lavorano"
-      }
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "vedere",
+      "translation": {
+        "en": "to see",
+        "ru": "видеть",
+        "es": "ver"
+      },
+      "forms": {
+        "io": "vedo",
+        "tu": "vedi",
+        "lui/lei/Lei": "vede",
+        "noi": "vediamo",
+        "voi": "vedete",
+        "loro": "vedono"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "Participle also veduto (less common)."
+    },
+    {
+      "infinitive": "essere",
+      "translation": {
+        "en": "to be",
+        "ru": "быть",
+        "es": "ser, estar"
+      },
+      "forms": {
+        "io": "sono",
+        "tu": "sei",
+        "lui/lei/Lei": "è",
+        "noi": "siamo",
+        "voi": "siete",
+        "loro": "sono"
+      },
+      "reflexive": false,
+      "irregular": true
+    },
+    {
+      "infinitive": "avere",
+      "translation": {
+        "en": "to have",
+        "ru": "иметь",
+        "es": "tener, haber"
+      },
+      "forms": {
+        "io": "ho",
+        "tu": "hai",
+        "lui/lei/Lei": "ha",
+        "noi": "abbiamo",
+        "voi": "avete",
+        "loro": "hanno"
+      },
+      "reflexive": false,
+      "irregular": true,
+      "note": "Also the auxiliary verb of the passato prossimo for most transitive verbs."
     },
     {
       "infinitive": "chiamarsi",
       "translation": {
-        "en": "to be called",
-        "ru": "называться / зваться",
-        "es": "ser llamado"
+        "en": "to be called, to be named",
+        "ru": "называться, зваться",
+        "es": "llamarse"
       },
       "forms": {
         "io": "mi chiamo",
@@ -920,23 +2813,969 @@
         "noi": "ci chiamiamo",
         "voi": "vi chiamate",
         "loro": "si chiamano"
-      }
+      },
+      "reflexive": true,
+      "irregular": false
+    }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L3-4-P01",
+      "it": "Che lingue parli?",
+      "en": "Which languages do you speak?",
+      "ru": "На каких языках ты говоришь?",
+      "es": "¿Qué idiomas hablas?",
+      "function": {
+        "en": "asking which languages someone speaks",
+        "ru": "спросить, на каких языках человек говорит",
+        "es": "preguntar qué idiomas habla alguien"
+      },
+      "register": "informal"
     },
     {
-      "infinitive": "amare",
-      "translation": {
-        "en": "to love",
-        "ru": "любить",
-        "es": "amar"
+      "id": "A1-L3-4-P02",
+      "it": "Che lingue parla?",
+      "en": "Which languages do you speak?",
+      "ru": "На каких языках вы говорите?",
+      "es": "¿Qué idiomas habla usted?",
+      "function": {
+        "en": "asking which languages someone speaks politely",
+        "ru": "вежливо спросить о языках",
+        "es": "preguntar con cortesía qué idiomas habla alguien"
       },
-      "forms": {
-        "io": "amo",
-        "tu": "ami",
-        "lui/lei/Lei": "ama",
-        "noi": "amiamo",
-        "voi": "amate",
-        "loro": "amano"
-      }
+      "register": "formal"
+    },
+    {
+      "id": "A1-L3-4-P03",
+      "it": "Parlo l'italiano, il tedesco e un po' lo spagnolo.",
+      "en": "I speak Italian, German and a little Spanish.",
+      "ru": "Я говорю по-итальянски, по-немецки и немного по-испански.",
+      "es": "Hablo italiano, alemán y un poco de español.",
+      "function": {
+        "en": "saying which languages you speak",
+        "ru": "сказать, на каких языках вы говорите",
+        "es": "decir qué idiomas hablas"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-4-P04",
+      "it": "Parlo bene l'inglese, ma poco il francese.",
+      "en": "I speak English well, but not much French.",
+      "ru": "Я хорошо говорю по-английски, а по-французски мало.",
+      "es": "Hablo bien inglés, pero poco francés.",
+      "function": {
+        "en": "saying how well you speak a language",
+        "ru": "сказать, насколько хорошо вы говорите",
+        "es": "decir qué tal hablas un idioma"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-4-P05",
+      "it": "Uso l'inglese per lavoro.",
+      "en": "I use English for work.",
+      "ru": "Я использую английский по работе.",
+      "es": "Uso el inglés para el trabajo.",
+      "function": {
+        "en": "saying what you use a language for",
+        "ru": "сказать, для чего вам нужен язык",
+        "es": "decir para qué usas un idioma"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-4-P06",
+      "it": "In Italia parlano l'italiano.",
+      "en": "In Italy they speak Italian.",
+      "ru": "В Италии говорят по-итальянски.",
+      "es": "En Italia hablan italiano.",
+      "function": {
+        "en": "saying which language is spoken in a country",
+        "ru": "сказать, на каком языке говорят в стране",
+        "es": "decir qué idioma se habla en un país"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-4-P07",
+      "it": "Cerco una persona madrelingua.",
+      "en": "I'm looking for a native speaker.",
+      "ru": "Я ищу носителя языка.",
+      "es": "Busco a una persona nativa.",
+      "function": {
+        "en": "saying who you are looking for",
+        "ru": "сказать, кого вы ищете",
+        "es": "decir a quién buscas"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-4-P08",
+      "it": "Cerco una persona per scambio conversazione.",
+      "en": "I'm looking for someone for a language exchange.",
+      "ru": "Ищу партнёра для языкового обмена.",
+      "es": "Busco a alguien para un intercambio de idiomas.",
+      "function": {
+        "en": "looking for a language exchange partner",
+        "ru": "искать партнёра для языкового обмена",
+        "es": "buscar un compañero de intercambio"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-4-P09",
+      "it": "Il partner ideale per me è Paola, perché parla tedesco.",
+      "en": "The ideal partner for me is Paola, because she speaks German.",
+      "ru": "Идеальный партнёр для меня — Паола, потому что она говорит по-немецки.",
+      "es": "La compañera ideal para mí es Paola, porque habla alemán.",
+      "function": {
+        "en": "giving an opinion with a reason",
+        "ru": "высказать мнение и объяснить почему",
+        "es": "dar una opinión con un motivo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-4-P10",
+      "it": "Chi è il partner ideale per te? Perché?",
+      "en": "Who is the ideal partner for you? Why?",
+      "ru": "Кто для тебя идеальный партнёр? Почему?",
+      "es": "¿Quién es el compañero ideal para ti? ¿Por qué?",
+      "function": {
+        "en": "asking for an opinion and a reason",
+        "ru": "спросить мнение и причину",
+        "es": "pedir una opinión y un motivo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-4-P11",
+      "it": "Come si chiamano? Di dove sono? Che lavoro fanno?",
+      "en": "What are their names? Where are they from? What do they do?",
+      "ru": "Как их зовут? Откуда они? Кем они работают?",
+      "es": "¿Cómo se llaman? ¿De dónde son? ¿A qué se dedican?",
+      "function": {
+        "en": "asking about several people",
+        "ru": "расспросить о нескольких людях",
+        "es": "preguntar por varias personas"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-4-P12",
+      "it": "Desideri di più la torta o l'hamburger?",
+      "en": "Do you want the cake or the burger more?",
+      "ru": "Чего тебе хочется больше: торта или гамбургера?",
+      "es": "¿Te apetece más la tarta o la hamburguesa?",
+      "function": {
+        "en": "asking about preferences",
+        "ru": "спросить о предпочтениях",
+        "es": "preguntar por preferencias"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-4-P13",
+      "it": "Ami di più i dolci o il fast food?",
+      "en": "Do you love sweets or fast food more?",
+      "ru": "Что ты больше любишь: сладкое или фастфуд?",
+      "es": "¿Qué te gusta más, los dulces o la comida rápida?",
+      "function": {
+        "en": "asking what someone prefers",
+        "ru": "спросить, что человеку нравится больше",
+        "es": "preguntar qué prefiere alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-4-P14",
+      "it": "Anch'io!",
+      "en": "Me too!",
+      "ru": "Я тоже!",
+      "es": "¡Yo también!",
+      "function": {
+        "en": "agreeing",
+        "ru": "выразить согласие",
+        "es": "estar de acuerdo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-4-P15",
+      "it": "Non amo i lunedì.",
+      "en": "I don't love Mondays.",
+      "ru": "Не люблю понедельники.",
+      "es": "No me gustan los lunes.",
+      "function": {
+        "en": "saying what you don't like",
+        "ru": "сказать, что вам не нравится",
+        "es": "decir lo que no te gusta"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-4-P16",
+      "it": "Questa settimana no.",
+      "en": "Not this week.",
+      "ru": "На этой неделе нет.",
+      "es": "Esta semana no.",
+      "function": {
+        "en": "declining for now",
+        "ru": "отказаться на этот раз",
+        "es": "rechazar por ahora"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-4-P17",
+      "it": "Voi abitate in Francia, vero?",
+      "en": "You live in France, right?",
+      "ru": "Вы ведь живёте во Франции?",
+      "es": "Vivís en Francia, ¿verdad?",
+      "function": {
+        "en": "asking for confirmation with vero?",
+        "ru": "попросить подтверждения с помощью vero?",
+        "es": "pedir confirmación con vero?"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-4-P18",
+      "it": "Amo molto l'Italia.",
+      "en": "I love Italy very much.",
+      "ru": "Я очень люблю Италию.",
+      "es": "Me encanta Italia.",
+      "function": {
+        "en": "saying what you love",
+        "ru": "сказать, что вы очень любите",
+        "es": "decir lo que te encanta"
+      },
+      "register": "neutral"
     }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L3-4-01",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Scegliete l'articolo indeterminativo.",
+        "en": "Choose the indefinite article.",
+        "ru": "Выберите неопределённый артикль.",
+        "es": "Elegid el artículo indeterminado."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "___ zaino",
+          "options": [
+            "un",
+            "uno",
+            "una",
+            "un'"
+          ],
+          "answer_it": "uno"
+        },
+        {
+          "prompt_it": "___ aranciata",
+          "options": [
+            "un",
+            "uno",
+            "una",
+            "un'"
+          ],
+          "answer_it": "un'"
+        },
+        {
+          "prompt_it": "___ albergo",
+          "options": [
+            "un",
+            "uno",
+            "una",
+            "un'"
+          ],
+          "answer_it": "un"
+        },
+        {
+          "prompt_it": "___ studentessa",
+          "options": [
+            "un",
+            "uno",
+            "una",
+            "un'"
+          ],
+          "answer_it": "una"
+        },
+        {
+          "prompt_it": "___ studente",
+          "options": [
+            "un",
+            "uno",
+            "una",
+            "un'"
+          ],
+          "answer_it": "uno"
+        },
+        {
+          "prompt_it": "___ ombrello",
+          "options": [
+            "un",
+            "uno",
+            "una",
+            "un'"
+          ],
+          "answer_it": "un"
+        },
+        {
+          "prompt_it": "___ automobile",
+          "options": [
+            "un",
+            "uno",
+            "una",
+            "un'"
+          ],
+          "answer_it": "un'"
+        },
+        {
+          "prompt_it": "___ zoo",
+          "options": [
+            "un",
+            "uno",
+            "una",
+            "un'"
+          ],
+          "answer_it": "uno"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-4-02",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con un, uno, una o un'.",
+        "en": "Complete with un, uno, una or un'.",
+        "ru": "Вставьте un, uno, una или un'.",
+        "es": "Completad con un, uno, una o un'."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Cerco ___ persona madrelingua.",
+          "answer_it": "una",
+          "accepted_it": [
+            "una"
+          ]
+        },
+        {
+          "prompt_it": "Lavoro in ___ ufficio in centro.",
+          "answer_it": "un",
+          "accepted_it": [
+            "un"
+          ]
+        },
+        {
+          "prompt_it": "Marco è ___ studente di Bari.",
+          "answer_it": "uno",
+          "accepted_it": [
+            "uno"
+          ]
+        },
+        {
+          "prompt_it": "Giulia è ___ insegnante di inglese.",
+          "answer_it": "un'",
+          "accepted_it": [
+            "un'"
+          ]
+        },
+        {
+          "prompt_it": "Ho ___ amico a Madrid.",
+          "answer_it": "un",
+          "accepted_it": [
+            "un"
+          ]
+        },
+        {
+          "prompt_it": "Prendo ___ aranciata, grazie.",
+          "answer_it": "un'",
+          "accepted_it": [
+            "un'"
+          ]
+        },
+        {
+          "prompt_it": "Ecco ___ zaino nuovo.",
+          "answer_it": "uno",
+          "accepted_it": [
+            "uno"
+          ]
+        },
+        {
+          "prompt_it": "Abito in ___ piccola città.",
+          "answer_it": "una",
+          "accepted_it": [
+            "una"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-4-03",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con il presente del verbo.",
+        "en": "Complete with the present tense of the verb.",
+        "ru": "Вставьте глагол в настоящем времени.",
+        "es": "Completad con el presente del verbo."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Io ___ (cercare) una persona madrelingua.",
+          "answer_it": "cerco",
+          "accepted_it": [
+            "cerco"
+          ]
+        },
+        {
+          "prompt_it": "Tu ___ (giocare) a calcio?",
+          "answer_it": "giochi",
+          "accepted_it": [
+            "giochi"
+          ]
+        },
+        {
+          "prompt_it": "Noi ___ (pagare) il caffè.",
+          "answer_it": "paghiamo",
+          "accepted_it": [
+            "paghiamo"
+          ]
+        },
+        {
+          "prompt_it": "Tu ___ (cercare) casa a Roma?",
+          "answer_it": "cerchi",
+          "accepted_it": [
+            "cerchi"
+          ]
+        },
+        {
+          "prompt_it": "Voi ___ (pagare) con la carta?",
+          "answer_it": "pagate",
+          "accepted_it": [
+            "pagate"
+          ]
+        },
+        {
+          "prompt_it": "I bambini ___ (giocare) ogni giorno.",
+          "answer_it": "giocano",
+          "accepted_it": [
+            "giocano"
+          ]
+        },
+        {
+          "prompt_it": "Noi ___ (cercare) un albergo in centro.",
+          "answer_it": "cerchiamo",
+          "accepted_it": [
+            "cerchiamo"
+          ]
+        },
+        {
+          "prompt_it": "Tu ___ (pagare) sempre!",
+          "answer_it": "paghi",
+          "accepted_it": [
+            "paghi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-4-04",
+      "type": "match",
+      "instruction": {
+        "it": "Abbinate il paese alla lingua.",
+        "en": "Match each country to its language.",
+        "ru": "Соотнесите страну и язык.",
+        "es": "Relacionad cada país con su idioma."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "left": "l'Italia",
+          "right": "l'italiano"
+        },
+        {
+          "left": "la Germania",
+          "right": "il tedesco"
+        },
+        {
+          "left": "la Spagna",
+          "right": "lo spagnolo"
+        },
+        {
+          "left": "la Francia",
+          "right": "il francese"
+        },
+        {
+          "left": "la Svezia",
+          "right": "lo svedese"
+        },
+        {
+          "left": "la Gran Bretagna",
+          "right": "l'inglese"
+        },
+        {
+          "left": "la Slovacchia",
+          "right": "lo slovacco"
+        },
+        {
+          "left": "la Grecia",
+          "right": "il greco"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-4-05",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Ripasso: completate con il presente.",
+        "en": "Review: complete with the present tense.",
+        "ru": "Повторение: вставьте глагол в настоящем времени.",
+        "es": "Repaso: completad con el presente."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Mi ___ (chiamarsi) Sofia.",
+          "answer_it": "chiamo",
+          "accepted_it": [
+            "chiamo"
+          ]
+        },
+        {
+          "prompt_it": "Io ___ (avere) venticinque anni.",
+          "answer_it": "ho",
+          "accepted_it": [
+            "ho"
+          ]
+        },
+        {
+          "prompt_it": "Tu e Marco ___ (parlare) il francese?",
+          "answer_it": "parlate",
+          "accepted_it": [
+            "parlate"
+          ]
+        },
+        {
+          "prompt_it": "Luca e io ___ (studiare) informatica.",
+          "answer_it": "studiamo",
+          "accepted_it": [
+            "studiamo"
+          ]
+        },
+        {
+          "prompt_it": "Dove ___ (lavorare) Elena?",
+          "answer_it": "lavora",
+          "accepted_it": [
+            "lavora"
+          ]
+        },
+        {
+          "prompt_it": "Paolo e Lisa ___ (abitare) a Milano.",
+          "answer_it": "abitano",
+          "accepted_it": [
+            "abitano"
+          ]
+        },
+        {
+          "prompt_it": "Noi ___ (essere) brasiliani.",
+          "answer_it": "siamo",
+          "accepted_it": [
+            "siamo"
+          ]
+        },
+        {
+          "prompt_it": "Tu ___ (vedere) Anna oggi?",
+          "answer_it": "vedi",
+          "accepted_it": [
+            "vedi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-4-06",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traducete in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведите на итальянский.",
+        "es": "Traducid al italiano."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt": {
+            "en": "Which languages do you speak? (to a friend)",
+            "ru": "На каких языках ты говоришь?",
+            "es": "¿Qué idiomas hablas?"
+          },
+          "answer_it": "Che lingue parli?",
+          "accepted_it": [
+            "Che lingue parli?",
+            "Quali lingue parli?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I speak Italian very well and a little Spanish.",
+            "ru": "Я отлично говорю по-итальянски и немного по-испански.",
+            "es": "Hablo italiano muy bien y un poco de español."
+          },
+          "answer_it": "Parlo benissimo l'italiano e un po' lo spagnolo.",
+          "accepted_it": [
+            "Parlo benissimo l'italiano e un po' lo spagnolo.",
+            "Parlo l'italiano benissimo e un po' lo spagnolo.",
+            "Parlo benissimo italiano e un po' spagnolo."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I'm looking for a native speaker.",
+            "ru": "Я ищу носителя языка.",
+            "es": "Busco a un hablante nativo."
+          },
+          "answer_it": "Cerco una persona madrelingua.",
+          "accepted_it": [
+            "Cerco una persona madrelingua.",
+            "Cerco un madrelingua.",
+            "Cerco una madrelingua."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "In Spain they speak Spanish.",
+            "ru": "В Испании говорят по-испански.",
+            "es": "En España hablan español."
+          },
+          "answer_it": "In Spagna parlano lo spagnolo.",
+          "accepted_it": [
+            "In Spagna parlano lo spagnolo.",
+            "In Spagna parlano spagnolo.",
+            "In Spagna si parla spagnolo."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Do you love sweets or fast food more?",
+            "ru": "Ты больше любишь сладкое или фастфуд?",
+            "es": "¿Qué te gusta más, los dulces o la comida rápida?"
+          },
+          "answer_it": "Ami di più i dolci o il fast food?",
+          "accepted_it": [
+            "Ami di più i dolci o il fast food?",
+            "Ami più i dolci o il fast food?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Me too!",
+            "ru": "Я тоже!",
+            "es": "¡Yo también!"
+          },
+          "answer_it": "Anch'io!",
+          "accepted_it": [
+            "Anch'io!",
+            "Anche io!",
+            "Anch'io.",
+            "Anche io."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Not this week.",
+            "ru": "На этой неделе нет.",
+            "es": "Esta semana no."
+          },
+          "answer_it": "Questa settimana no.",
+          "accepted_it": [
+            "Questa settimana no.",
+            "No, questa settimana no."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-4-07",
+      "type": "answer_question",
+      "instruction": {
+        "it": "Rispondete alle domande su di voi.",
+        "en": "Answer the questions about yourself.",
+        "ru": "Ответьте на вопросы о себе.",
+        "es": "Responded a las preguntas sobre vosotros."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "Che lingue parli?",
+          "answer_it": "Parlo l'inglese, lo spagnolo e un po' l'italiano.",
+          "accepted_it": [
+            "Parlo l'inglese, lo spagnolo e un po' l'italiano.",
+            "Parlo il russo e l'inglese.",
+            "Parlo bene lo spagnolo e un po' l'italiano."
+          ]
+        },
+        {
+          "prompt_it": "Usi l'inglese per lavoro?",
+          "answer_it": "Sì, uso l'inglese per lavoro.",
+          "accepted_it": [
+            "Sì, uso l'inglese per lavoro.",
+            "No, non uso l'inglese per lavoro.",
+            "Sì, ogni giorno."
+          ]
+        },
+        {
+          "prompt_it": "Chi è il partner ideale per te? Perché?",
+          "answer_it": "Il partner ideale per me è Marco, perché parla tedesco.",
+          "accepted_it": [
+            "Il partner ideale per me è Marco, perché parla tedesco.",
+            "Per me è Paola, perché è madrelingua italiana."
+          ]
+        },
+        {
+          "prompt_it": "Desideri di più un caffè o un'aranciata?",
+          "answer_it": "Desidero di più un caffè.",
+          "accepted_it": [
+            "Desidero di più un caffè.",
+            "Un'aranciata!",
+            "Desidero di più un'aranciata."
+          ]
+        },
+        {
+          "prompt_it": "Ami di più i dolci o il fast food?",
+          "answer_it": "Amo di più i dolci.",
+          "accepted_it": [
+            "Amo di più i dolci.",
+            "Amo di più il fast food.",
+            "Anch'io amo di più i dolci."
+          ]
+        },
+        {
+          "prompt_it": "Cerchi una persona per scambio conversazione?",
+          "answer_it": "Sì, cerco una persona madrelingua italiana.",
+          "accepted_it": [
+            "Sì, cerco una persona madrelingua italiana.",
+            "No, grazie.",
+            "Sì, cerco un madrelingua."
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L3-4-01",
+      "title": {
+        "it": "Scambio conversazione",
+        "en": "First meeting with a language partner",
+        "ru": "Первая встреча с языковым партнёром",
+        "es": "Primer encuentro con un compañero de intercambio"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A café in Turin. You answered an online ad and are meeting Francesca, an Italian who wants to practise your language in exchange for Italian.",
+        "ru": "Кафе в Турине. Вы ответили на объявление в интернете и встречаетесь с Франческой, итальянкой, которая хочет практиковать ваш язык в обмен на итальянский.",
+        "es": "Un bar en Turín. Has respondido a un anuncio en internet y quedas con Francesca, una italiana que quiere practicar tu idioma a cambio de italiano."
+      },
+      "ai_role": {
+        "name": "Francesca",
+        "gender": "female",
+        "description": {
+          "en": "A cheerful Italian office worker who loves languages. She asks which languages you speak, how well, and why you study Italian.",
+          "ru": "Весёлая итальянская офисная сотрудница, которая любит языки. Она спрашивает, на каких языках вы говорите, насколько хорошо и почему учите итальянский.",
+          "es": "Una empleada italiana alegre a la que le encantan los idiomas. Te pregunta qué idiomas hablas, qué tal y por qué estudias italiano."
+        }
+      },
+      "learner_role": {
+        "en": "A learner of Italian meeting an exchange partner for the first time.",
+        "ru": "Изучающий итальянский, который впервые встречается с партнёром по обмену.",
+        "es": "Un estudiante de italiano que conoce por primera vez a su compañero de intercambio."
+      },
+      "goals": [
+        {
+          "en": "Introduce yourself: name, nationality, city and job",
+          "ru": "Представиться: имя, национальность, город и работа",
+          "es": "Presentarte: nombre, nacionalidad, ciudad y trabajo"
+        },
+        {
+          "en": "Say which languages you speak and how well",
+          "ru": "Сказать, на каких языках и насколько хорошо вы говорите",
+          "es": "Decir qué idiomas hablas y qué tal"
+        },
+        {
+          "en": "Ask which languages she speaks",
+          "ru": "Спросить, на каких языках говорит она",
+          "es": "Preguntarle qué idiomas habla"
+        },
+        {
+          "en": "Agree on a day for the exchange",
+          "ru": "Договориться о дне встречи",
+          "es": "Acordar un día para el intercambio"
+        }
+      ],
+      "target_vocabulary": [
+        "lingua",
+        "madrelingua",
+        "scambio",
+        "conversazione",
+        "parlare",
+        "studiare",
+        "usare",
+        "cercare",
+        "lunedì",
+        "settimana"
+      ],
+      "target_structures": [
+        "Che lingue parli?",
+        "Parlo bene / un po' / poco...",
+        "Uso l'inglese per lavoro.",
+        "Cerco una persona madrelingua.",
+        "un / uno / una / un'"
+      ],
+      "opening_it": "Ciao! Sei tu per lo scambio conversazione? Io sono Francesca.",
+      "hints_it": [
+        "Sì, sono io! Mi chiamo...",
+        "Parlo bene... e un po'...",
+        "Studio l'italiano perché...",
+        "E tu, che lingue parli?",
+        "Il lunedì no. Il giovedì?"
+      ]
+    },
+    {
+      "id": "S-A1L3-4-02",
+      "title": {
+        "it": "Che cosa desideri di più?",
+        "en": "What do you prefer?",
+        "ru": "Что тебе нравится больше?",
+        "es": "¿Qué prefieres?"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A café in the afternoon. Your Italian friend Luca can't decide what to order and asks you what you prefer.",
+        "ru": "Кафе, вторая половина дня. Ваш итальянский друг Лука не может решить, что заказать, и спрашивает, что вам нравится больше.",
+        "es": "Un bar por la tarde. Tu amigo italiano Luca no sabe qué pedir y te pregunta qué prefieres."
+      },
+      "ai_role": {
+        "name": "Luca",
+        "gender": "male",
+        "description": {
+          "en": "A relaxed friend who asks 'Desideri di più... o...?' questions and reacts to your answers.",
+          "ru": "Спокойный друг, который задаёт вопросы «Desideri di più... o...?» и реагирует на ваши ответы.",
+          "es": "Un amigo tranquilo que hace preguntas del tipo «Desideri di più... o...?» y reacciona a tus respuestas."
+        }
+      },
+      "learner_role": {
+        "en": "A friend saying what they like and ordering at the bar.",
+        "ru": "Друг, который говорит, что ему нравится, и делает заказ.",
+        "es": "Un amigo que dice lo que le gusta y pide en el bar."
+      },
+      "goals": [
+        {
+          "en": "Say what you want or love more with di più",
+          "ru": "Сказать, чего вам хочется или что вы любите больше, с di più",
+          "es": "Decir qué te apetece o te gusta más con di più"
+        },
+        {
+          "en": "Agree with Anch'io or say what you don't love",
+          "ru": "Согласиться (Anch'io) или сказать, что вам не нравится",
+          "es": "Estar de acuerdo con Anch'io o decir lo que no te gusta"
+        },
+        {
+          "en": "Order with the right article: un, uno, una, un'",
+          "ru": "Сделать заказ с правильным артиклем: un, uno, una, un'",
+          "es": "Pedir con el artículo correcto: un, uno, una, un'"
+        }
+      ],
+      "target_vocabulary": [
+        "desiderare",
+        "amare",
+        "di più",
+        "anch'io",
+        "torta",
+        "dolce",
+        "panino",
+        "aranciata",
+        "gelato",
+        "pagare"
+      ],
+      "target_structures": [
+        "Desidero di più...",
+        "Amo di più...",
+        "Anch'io!",
+        "Non amo...",
+        "un / uno / una / un'"
+      ],
+      "opening_it": "Allora, che cosa desideri di più: un caffè o un'aranciata?",
+      "hints_it": [
+        "Desidero di più...",
+        "Amo di più i dolci.",
+        "Anch'io!",
+        "Per me un panino e un'aranciata.",
+        "Pago io!"
+      ]
+    }
+  ],
+  "review_vocabulary": [
+    "w_gelato",
+    "w_vino",
+    "w_stazione",
+    "w_piazza",
+    "w_albergo",
+    "w_famiglia",
+    "w_lezione",
+    "w_studente",
+    "w_insegnante",
+    "w_parlare",
+    "w_studiare",
+    "w_lingua",
+    "w_difficile",
+    "w_citta",
+    "w_banca",
+    "w_sera",
+    "w_italiano_adje",
+    "w_penna",
+    "w_zaino",
+    "w_matita",
+    "w_studentessa",
+    "w_collega",
+    "w_compagno_di_gruppo",
+    "w_medico",
+    "w_dolce_noun",
+    "w_persona",
+    "w_piccolo",
+    "w_italia_prop",
+    "w_francia_prop",
+    "w_grecia",
+    "w_germania_prop",
+    "w_svezia_prop",
+    "w_francese_adje",
+    "w_cinese_adje",
+    "w_indiano",
+    "w_australiano",
+    "w_tedesco_adje",
+    "w_brasiliano",
+    "w_inglese_adje",
+    "w_svedese_adje",
+    "w_ufficio",
+    "w_pneumatico",
+    "w_panino",
+    "w_ospedale",
+    "w_automobile",
+    "w_ristorante",
+    "w_informatica",
+    "w_universita",
+    "w_spagna_prop",
+    "w_autobus",
+    "w_film",
+    "w_vedere",
+    "w_marito",
+    "w_settimana"
   ]
 }

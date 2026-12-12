@@ -3,765 +3,1540 @@
     "id": "A1-L1-7",
     "title": "Piacere!",
     "level": "A1",
+    "unit": 1,
+    "session": 7,
+    "unit_title": {
+      "it": "Piacere!",
+      "en": "Nice to meet you!",
+      "ru": "Очень приятно!",
+      "es": "¡Mucho gusto!"
+    },
     "objectives": {
       "it": [
         "Comprensione orale: In giro per l'Italia",
-        "Le preposizioni",
+        "Grammatica: le preposizioni",
         "Attività comunicativa: Qual è il tuo numero?",
         "Fonetica: lettera Q"
       ],
       "en": [
-        "Listening comprehension: Around Italy",
-        "Prepositions",
-        "Communicative activity: What is your number?",
-        "Phonetics: letter Q"
+        "Listening: In giro per l'Italia (Around Italy)",
+        "Grammar: prepositions",
+        "Speaking activity: Qual è il tuo numero? (What's your number?)",
+        "Pronunciation: the letter Q"
       ],
       "ru": [
-        "Аудирование: In giro per l'Italia",
-        "Предлоги",
-        "Коммуникативное задание: Qual è il tuo numero?",
-        "Фонетика: буква Q"
+        "Аудирование: «In giro per l'Italia» (По Италии)",
+        "Грамматика: предлоги",
+        "Коммуникативное задание: «Qual è il tuo numero?» (Какой у тебя номер?)",
+        "Произношение: буква Q"
       ],
       "es": [
-        "Comprensión auditiva: Por Italia",
-        "Preposiciones",
-        "Actividad comunicativa: ¿Cuál es tu número?",
-        "Fonética: letra Q"
+        "Comprensión auditiva: «In giro per l'Italia» (Por Italia)",
+        "Gramática: las preposiciones",
+        "Actividad comunicativa: «Qual è il tuo numero?» (¿Cuál es tu número?)",
+        "Pronunciación: la letra Q"
       ]
+    },
+    "order": 6,
+    "source": {
+      "deck": "L1-7",
+      "note": null
     }
   },
   "language_rules": [
     {
+      "id": "A1-L1-7-R01",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "Preposition 'di'",
-        "ru": "Предлог 'di'",
-        "es": "Preposición 'di'"
+        "en": "Review: essere and chiamarsi",
+        "ru": "Повторение: essere и chiamarsi",
+        "es": "Repaso: essere y chiamarsi"
       },
       "description": {
-        "en": "The preposition 'di' is used for possession, belonging, and specification.",
-        "ru": "Предлог 'di' используется для выражения принадлежности, владения и уточнения.",
-        "es": "La preposición 'di' se utiliza para posesión, pertenencia y especificación."
+        "en": "'Essere' (to be) and 'chiamarsi' (to be called) are irregular in the present tense, so learn all six forms. 'Chiamarsi' is reflexive: it always has a small pronoun before the verb (mi, ti, si, ci, vi, si). Formal 'Lei' (you) uses the same form as 'lui' and 'lei': Lei è, Lei si chiama.",
+        "ru": "Глаголы essere (быть) и chiamarsi (называться, зваться) неправильные в настоящем времени, поэтому выучите все шесть форм. Chiamarsi — возвратный глагол: перед ним всегда стоит местоимение (mi, ti, si, ci, vi, si). Вежливое Lei (вы) имеет ту же форму, что и lui / lei: Lei è, Lei si chiama.",
+        "es": "«Essere» (ser, estar) y «chiamarsi» (llamarse) son irregulares en presente, así que conviene aprender las seis formas. «Chiamarsi» es reflexivo: siempre lleva un pronombre delante del verbo (mi, ti, si, ci, vi, si). El «Lei» formal (usted) usa la misma forma que «lui» y «lei»: Lei è, Lei si chiama."
+      },
+      "table": {
+        "headers": [
+          "",
+          "essere",
+          "chiamarsi"
+        ],
+        "rows": [
+          [
+            "io",
+            "sono",
+            "mi chiamo"
+          ],
+          [
+            "tu",
+            "sei",
+            "ti chiami"
+          ],
+          [
+            "lui / lei / Lei",
+            "è",
+            "si chiama"
+          ],
+          [
+            "noi",
+            "siamo",
+            "ci chiamiamo"
+          ],
+          [
+            "voi",
+            "siete",
+            "vi chiamate"
+          ],
+          [
+            "loro",
+            "sono",
+            "si chiamano"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Io sono Anna, e tu?",
+          "en": "I'm Anna, and you?",
+          "ru": "Я Анна, а ты?",
+          "es": "Yo soy Anna, ¿y tú?"
+        },
+        {
+          "it": "Lui si chiama Bruno.",
+          "en": "His name is Bruno.",
+          "ru": "Его зовут Бруно.",
+          "es": "Él se llama Bruno."
+        },
+        {
+          "it": "Noi siamo studenti.",
+          "en": "We are students.",
+          "ru": "Мы студенты.",
+          "es": "Nosotros somos estudiantes."
+        },
+        {
+          "it": "Come si chiamano loro?",
+          "en": "What are their names?",
+          "ru": "Как их зовут?",
+          "es": "¿Cómo se llaman ellos?"
+        },
+        {
+          "it": "Lei come si chiama?",
+          "en": "What is your name? (formal)",
+          "ru": "Как вас зовут?",
+          "es": "¿Cómo se llama usted?",
+          "context": "formal"
+        }
+      ],
+      "conjugations": {
+        "io": "sono",
+        "tu": "sei",
+        "lui/lei/Lei": "è",
+        "noi": "siamo",
+        "voi": "siete",
+        "loro": "sono"
       }
     },
     {
+      "id": "A1-L1-7-R02",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "Demonstratives: questo, questa, questi, queste",
-        "ru": "Указательные местоимения: questo, questa, questi, queste",
-        "es": "Demostrativos: questo, questa, questi, queste"
+        "en": "The preposition 'di': whose it is and what kind",
+        "ru": "Предлог di: чей это и какой",
+        "es": "La preposición «di»: de quién es y de qué tipo"
       },
       "description": {
-        "en": "Demonstratives agree with the gender and number of the noun they modify.",
-        "ru": "Указательные местоимения согласуются с родом и числом существительного, к которому относятся.",
-        "es": "Los demostrativos concuerdan con el género y número del sustantivo que modifican."
+        "en": "'Di' shows who something belongs to: 'il gatto di Fiona' (Fiona's cat). Italian has no 's, so the owner always comes after 'di'. 'Di' also specifies what kind of thing it is: 'il numero di telefono', 'il corso d'italiano'. Before a vowel 'di' can become d'. To ask who owns something, say 'Di chi è?'.",
+        "ru": "Предлог di показывает, кому что-то принадлежит: il gatto di Fiona (кот Фионы). Владелец всегда стоит после di. Di также уточняет, что это за предмет: il numero di telefono (номер телефона), il corso d'italiano (курс итальянского). Перед гласной di может превращаться в d'. Чтобы спросить, чья это вещь, говорят: Di chi è?",
+        "es": "«Di» indica a quién pertenece algo: «il gatto di Fiona» (el gato de Fiona), igual que «de» en español. También especifica de qué tipo es algo: «il numero di telefono», «il corso d'italiano». Delante de vocal «di» puede convertirse en d'. Para preguntar de quién es algo se dice «Di chi è?»."
       },
       "examples": [
         {
-          "it": "questo libro",
-          "en": "this book",
-          "ru": "эта книга",
-          "es": "este libro"
+          "it": "Il cellulare di Stefano è nuovo.",
+          "en": "Stefano's mobile phone is new.",
+          "ru": "Мобильный Стефано новый.",
+          "es": "El celular de Stefano es nuevo."
         },
         {
-          "it": "questa valigia",
-          "en": "this suitcase",
-          "ru": "этот чемодан",
-          "es": "esta maleta"
+          "it": "Questa è la macchina di Mario.",
+          "en": "This is Mario's car.",
+          "ru": "Это машина Марио.",
+          "es": "Este es el auto de Mario."
         },
         {
-          "it": "questi ragazzi",
-          "en": "these boys",
-          "ru": "эти мальчики",
-          "es": "estos chicos"
+          "it": "Di chi è questo libro?",
+          "en": "Whose book is this?",
+          "ru": "Чья это книга?",
+          "es": "¿De quién es este libro?"
         },
         {
-          "it": "queste scarpe",
-          "en": "these shoes",
-          "ru": "эти туфли",
-          "es": "estos zapatos"
+          "it": "È il libro di Carla.",
+          "en": "It's Carla's book.",
+          "ru": "Это книга Карлы.",
+          "es": "Es el libro de Carla."
+        },
+        {
+          "it": "Il corso d'italiano è facile.",
+          "en": "The Italian course is easy.",
+          "ru": "Курс итальянского лёгкий.",
+          "es": "El curso de italiano es fácil."
+        },
+        {
+          "it": "Qual è il numero di telefono di Gianni?",
+          "en": "What is Gianni's phone number?",
+          "ru": "Какой номер телефона у Джанни?",
+          "es": "¿Cuál es el número de teléfono de Gianni?"
         }
       ]
     },
     {
+      "id": "A1-L1-7-R03",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "Prepositions 'a' and 'in'",
-        "ru": "Предлоги 'a' и 'in'",
-        "es": "Preposiciones 'a' y 'en'"
+        "en": "Questo, questa, questi, queste (this, these)",
+        "ru": "Questo, questa, questi, queste (этот, эта, эти)",
+        "es": "Questo, questa, questi, queste (este, esta, estos, estas)"
       },
       "description": {
-        "en": "The lesson introduces the location prepositions 'a' and 'in', especially in talking about cities, regions, and places in Italy.",
-        "ru": "Урок знакомит с предлогами места 'a' и 'in', особенно в контексте разговора о городах, регионах и местах в Италии.",
-        "es": "La lección presenta las preposiciones de ubicación 'a' y 'in', especialmente al hablar de ciudades, regiones y lugares de Italia."
+        "en": "'Questo' means 'this' and changes its ending like an adjective in -o: it agrees with the noun in gender and number. Use it to point at things and identify them: 'Questa è la borsa di Alice.' With a feminine noun use questa, with masculine plural questi, with feminine plural queste.",
+        "ru": "Questo значит «этот» и изменяется как прилагательное на -o: согласуется с существительным в роде и числе. Его используют, чтобы показать и назвать предмет: Questa è la borsa di Alice. — Это сумка Алисы. С женским родом — questa, с мужским во множественном числе — questi, с женским во множественном — queste.",
+        "es": "«Questo» significa «este» y cambia como un adjetivo en -o: concuerda con el sustantivo en género y número. Se usa para señalar e identificar cosas: «Questa è la borsa di Alice.» Con un sustantivo femenino se usa questa; en masculino plural, questi; en femenino plural, queste."
+      },
+      "table": {
+        "headers": [
+          "",
+          "singolare",
+          "plurale"
+        ],
+        "rows": [
+          [
+            "maschile",
+            "questo libro",
+            "questi ragazzi"
+          ],
+          [
+            "femminile",
+            "questa valigia",
+            "queste scarpe"
+          ]
+        ]
       },
       "examples": [
         {
-          "it": "a Roma",
-          "en": "in/to Rome",
-          "ru": "в Риме / в Рим",
-          "es": "en/hacia Roma"
+          "it": "Questo libro è di Gianni.",
+          "en": "This book is Gianni's.",
+          "ru": "Эта книга — Джанни.",
+          "es": "Este libro es de Gianni."
         },
         {
-          "it": "in Italia",
-          "en": "in Italy",
-          "ru": "в Италии",
-          "es": "en italia"
+          "it": "Questa valigia è grande.",
+          "en": "This suitcase is big.",
+          "ru": "Этот чемодан большой.",
+          "es": "Esta maleta es grande."
+        },
+        {
+          "it": "Questi ragazzi sono italiani.",
+          "en": "These boys are Italian.",
+          "ru": "Эти ребята итальянцы.",
+          "es": "Estos chicos son italianos."
+        },
+        {
+          "it": "Queste scarpe sono di Carla.",
+          "en": "These shoes are Carla's.",
+          "ru": "Эти туфли — Карлы.",
+          "es": "Estos zapatos son de Carla."
+        },
+        {
+          "it": "Questa è la chitarra di Massimo.",
+          "en": "This is Massimo's guitar.",
+          "ru": "Это гитара Массимо.",
+          "es": "Esta es la guitarra de Massimo."
         }
       ]
     },
     {
+      "id": "A1-L1-7-R04",
       "category": {
-        "en": "Pragmatics",
-        "ru": "Прагматика",
-        "es": "Pragmática"
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
       },
       "rule": {
-        "en": "Asking for a phone number: formal vs informal",
-        "ru": "Запрос номера телефона: официальная и неформальная формы",
-        "es": "Pedir un número de teléfono: formal vs informal"
+        "en": "'A' with cities, 'in' with countries and regions",
+        "ru": "A с городами, in со странами и регионами",
+        "es": "«A» con ciudades, «in» con países y regiones"
       },
       "description": {
-        "en": "Italian distinguishes between informal 'tu' and formal 'Lei' when asking for a phone or cellphone number.",
-        "ru": "В итальянском языке различаются неформальная форма 'tu' и официальная форма 'Lei' при вопросе о номере телефона или мобильного.",
-        "es": "El italiano distingue entre 'tu' informal y 'Lei' formal cuando se pide un número de teléfono o de móvil."
+        "en": "To say where someone or something is, use 'a' before the name of a city and 'in' before a country, a region or a large island. So: 'a Venezia', 'a Milano', but 'in Italia', 'in Toscana', 'in Sicilia'. You can combine them: 'Sono a Firenze, in Toscana.'",
+        "ru": "Чтобы сказать, где кто-то или что-то находится, перед названием города ставят a, а перед страной, регионом или большим островом — in. Поэтому: a Venezia, a Milano, но in Italia, in Toscana, in Sicilia. Их можно сочетать: Sono a Firenze, in Toscana. — Я во Флоренции, в Тоскане.",
+        "es": "Para decir dónde está alguien o algo, se usa «a» delante del nombre de una ciudad e «in» delante de un país, una región o una isla grande. Así: «a Venezia», «a Milano», pero «in Italia», «in Toscana», «in Sicilia». En español ambas se traducen por «en»: «Sono a Firenze, in Toscana» (Estoy en Florencia, en la Toscana)."
+      },
+      "table": {
+        "headers": [
+          "",
+          "preposizione",
+          "esempio"
+        ],
+        "rows": [
+          [
+            "città",
+            "a",
+            "a Venezia, a Torino"
+          ],
+          [
+            "paese",
+            "in",
+            "in Italia, in Spagna"
+          ],
+          [
+            "regione",
+            "in",
+            "in Toscana, in Puglia"
+          ],
+          [
+            "isola grande",
+            "in",
+            "in Sicilia, in Sardegna"
+          ]
+        ]
       },
       "examples": [
         {
-          "context": "informal",
+          "it": "Il Colosseo è a Roma.",
+          "en": "The Colosseum is in Rome.",
+          "ru": "Колизей находится в Риме.",
+          "es": "El Coliseo está en Roma."
+        },
+        {
+          "it": "Roma è in Italia.",
+          "en": "Rome is in Italy.",
+          "ru": "Рим находится в Италии.",
+          "es": "Roma está en Italia."
+        },
+        {
+          "it": "L'Etna è in Sicilia.",
+          "en": "Etna is in Sicily.",
+          "ru": "Этна находится на Сицилии.",
+          "es": "El Etna está en Sicilia."
+        },
+        {
+          "it": "Anna è a Venezia.",
+          "en": "Anna is in Venice.",
+          "ru": "Анна в Венеции.",
+          "es": "Anna está en Venecia."
+        },
+        {
+          "it": "Siamo a Firenze, in Toscana.",
+          "en": "We are in Florence, in Tuscany.",
+          "ru": "Мы во Флоренции, в Тоскане.",
+          "es": "Estamos en Florencia, en la Toscana."
+        }
+      ]
+    },
+    {
+      "id": "A1-L1-7-R05",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Asking for and giving a phone number",
+        "ru": "Как спросить и назвать номер телефона",
+        "es": "Pedir y dar un número de teléfono"
+      },
+      "description": {
+        "en": "With a friend ask 'Qual è il tuo numero?', with a stranger or in a formal situation ask 'Qual è il Suo numero?'. Answer with 'Il mio numero è...' and say the digits one by one, in small groups: 'tre tre tre, uno due tre...'. To ask for someone else's number, use di: 'Qual è il numero di Marco?'. Reply to 'Grazie!' with 'Prego!'.",
+        "ru": "Другу говорят: Qual è il tuo numero?, незнакомому человеку или в официальной ситуации — Qual è il Suo numero? Отвечают: Il mio numero è... и называют цифры по одной, небольшими группами: tre tre tre, uno due tre... Чтобы узнать номер другого человека, используют di: Qual è il numero di Marco? На Grazie! отвечают Prego!",
+        "es": "A un amigo se le pregunta «Qual è il tuo numero?»; a un desconocido o en una situación formal, «Qual è il Suo numero?». Se responde «Il mio numero è...» y se dicen las cifras una a una, en grupos pequeños: «tre tre tre, uno due tre...». Para pedir el número de otra persona se usa di: «Qual è il numero di Marco?». A «Grazie!» se responde «Prego!»."
+      },
+      "table": {
+        "headers": [
+          "",
+          "informale (tu)",
+          "formale (Lei)"
+        ],
+        "rows": [
+          [
+            "telefono",
+            "Qual è il tuo numero di telefono?",
+            "Qual è il Suo numero di telefono?"
+          ],
+          [
+            "cellulare",
+            "Qual è il tuo numero di cellulare?",
+            "Qual è il Suo numero di cellulare?"
+          ]
+        ]
+      },
+      "examples": [
+        {
           "it": "Qual è il tuo numero di telefono?",
-          "en": "What is your telephone number?",
+          "en": "What's your phone number?",
           "ru": "Какой у тебя номер телефона?",
-          "es": "¿Cuál es tu número de teléfono?"
+          "es": "¿Cuál es tu número de teléfono?",
+          "context": "informal"
         },
         {
-          "context": "formal",
-          "it": "Qual è il Suo numero di telefono?",
-          "en": "What is your telephone number? (formal)",
-          "ru": "Какой у вас номер телефона? (формально)",
-          "es": "¿Cuál es tu número de teléfono? (formal)"
-        },
-        {
-          "context": "informal",
-          "it": "Qual è il tuo numero di cellulare?",
-          "en": "What is your cellphone number?",
-          "ru": "Какой у тебя номер мобильного?",
-          "es": "¿Cuál es tu número de celular?"
-        },
-        {
-          "context": "formal",
           "it": "Qual è il Suo numero di cellulare?",
-          "en": "What is your cellphone number? (formal)",
-          "ru": "Какой у вас номер мобильного? (формально)",
-          "es": "¿Cuál es tu número de celular? (formal)"
+          "en": "What is your mobile number?",
+          "ru": "Какой у вас номер мобильного?",
+          "es": "¿Cuál es su número de celular?",
+          "context": "formal"
         },
         {
-          "context": "answer",
-          "it": "Il mio numero di telefono è...",
-          "en": "My telephone number is...",
-          "ru": "Мой номер телефона — ...",
-          "es": "Mi número de teléfono es..."
+          "it": "Il mio numero di cellulare è tre tre tre, uno due tre, quattro cinque sei.",
+          "en": "My mobile number is 333 123 456.",
+          "ru": "Мой номер мобильного: 333 123 456.",
+          "es": "Mi número de celular es el 333 123 456."
         },
         {
-          "context": "answer",
-          "it": "Il mio numero di cellulare è...",
-          "en": "My cellphone number is...",
-          "ru": "Мой номер мобильного — ...",
-          "es": "Mi número de celular es..."
+          "it": "Qual è il numero di telefono di Alice?",
+          "en": "What is Alice's phone number?",
+          "ru": "Какой номер телефона у Алисы?",
+          "es": "¿Cuál es el número de teléfono de Alice?"
+        },
+        {
+          "it": "Grazie! – Prego!",
+          "en": "Thank you! – You're welcome!",
+          "ru": "Спасибо! – Пожалуйста!",
+          "es": "¡Gracias! – ¡De nada!"
         }
       ]
     },
     {
+      "id": "A1-L1-7-R06",
       "category": {
-        "en": "Phonetics",
-        "ru": "Фонетика",
-        "es": "Fonética"
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
       },
       "rule": {
-        "en": "Letter Q and related qu/gu combinations",
-        "ru": "Буква Q и сочетания qu/gu",
-        "es": "Letra Q y combinaciones relacionadas qu/gu"
+        "en": "Choosing between two things: ... o ...?",
+        "ru": "Выбор из двух: ... o ...?",
+        "es": "Elegir entre dos cosas: ... o ...?"
       },
       "description": {
-        "en": "In the lesson, 'qu' and some 'gu' combinations before vowels are practiced with a [kw] or [gw] sound.",
-        "ru": "На уроке отрабатываются сочетания 'qu' и некоторые сочетания 'gu' перед гласными, которые произносятся как [kw] или [gw].",
-        "es": "En la lección, se practican combinaciones de 'qu' y algunas combinaciones de 'gu' antes de las vocales con un sonido [kw] o [gw]."
+        "en": "To ask which of two things someone prefers, just put 'o' (or) between them: 'Caffè o tè?'. Answer with your choice and return the question: 'Tè, e per te?'. If you agree, say 'Anche per me.'; if not, say 'Per me, invece, ...'.",
+        "ru": "Чтобы спросить, что человек предпочитает из двух вариантов, поставьте между ними o (или): Caffè o tè? Ответьте своим выбором и верните вопрос: Tè, e per te? Если вы согласны, скажите Anche per me. (Мне тоже.), если нет — Per me, invece, ... (А мне...).",
+        "es": "Para preguntar qué prefiere alguien entre dos cosas, basta con poner «o» entre ellas: «Caffè o tè?». Responde con tu elección y devuelve la pregunta: «Tè, e per te?». Si coincides, di «Anche per me.»; si no, «Per me, invece, ...»."
       },
       "examples": [
         {
-          "it": "questo",
-          "en": "this",
-          "ru": "этот / эта",
-          "es": "este"
+          "it": "Mare o monti?",
+          "en": "Sea or mountains?",
+          "ru": "Море или горы?",
+          "es": "¿Mar o montaña?",
+          "context": "informal"
         },
         {
-          "it": "quello",
-          "en": "that",
-          "ru": "тот / та",
-          "es": "eso"
+          "it": "Mare, e per te?",
+          "en": "The sea, and for you?",
+          "ru": "Море, а для тебя?",
+          "es": "Mar, ¿y para ti?",
+          "context": "informal"
         },
         {
-          "it": "qui",
-          "en": "here",
-          "ru": "здесь",
-          "es": "aquí"
+          "it": "Anche per me.",
+          "en": "Same for me.",
+          "ru": "Мне тоже.",
+          "es": "Para mí también.",
+          "context": "informal"
         },
         {
-          "it": "acqua",
-          "en": "water",
-          "ru": "вода",
-          "es": "agua"
+          "it": "Per me, invece, i monti.",
+          "en": "For me, on the other hand, the mountains.",
+          "ru": "А мне больше нравятся горы.",
+          "es": "Para mí, en cambio, la montaña.",
+          "context": "informal"
         },
         {
-          "it": "quartiere",
-          "en": "neighborhood",
-          "ru": "район",
-          "es": "vecindario"
+          "it": "Alba o tramonto?",
+          "en": "Sunrise or sunset?",
+          "ru": "Рассвет или закат?",
+          "es": "¿Amanecer o atardecer?",
+          "context": "informal"
+        }
+      ]
+    },
+    {
+      "id": "A1-L1-7-R07",
+      "category": {
+        "en": "Pronunciation",
+        "ru": "Произношение",
+        "es": "Pronunciación"
+      },
+      "rule": {
+        "en": "The letter Q: qu, gu and cq",
+        "ru": "Буква Q: qu, gu и cq",
+        "es": "La letra Q: qu, gu y cq"
+      },
+      "description": {
+        "en": "In Italian Q is always followed by U, and 'qu' + vowel sounds [kw], as in English 'quick': questo, quattro, quindici. In the same way 'gu' + vowel sounds [gw]: guardare, lingua, guida. In a few words the sound [kw] is written 'cq', with a longer k: acqua, acquedotto.",
+        "ru": "В итальянском за Q всегда следует U, и qu + гласная читается как [кв]: questo, quattro, quindici. Так же gu + гласная читается как [гв]: guardare, lingua, guida. В некоторых словах звук [кв] пишется как cq, с более долгим [к]: acqua, acquedotto.",
+        "es": "En italiano la Q siempre va seguida de U, y «qu» + vocal se pronuncia [kw], como en español «cuatro»: questo, quattro, quindici. Del mismo modo «gu» + vocal suena [gw], como en «guante»: guardare, lingua, guida. Ojo: «qui» se dice [kwi], no [ki] como en español. En algunas palabras el sonido [kw] se escribe «cq», con una k más larga: acqua, acquedotto."
+      },
+      "examples": [
+        {
+          "it": "questo, qui, quindici",
+          "en": "this, here, fifteen",
+          "ru": "этот, здесь, пятнадцать",
+          "es": "este, aquí, quince"
         },
         {
-          "it": "guardare",
-          "en": "to look",
-          "ru": "смотреть",
-          "es": "mirar"
+          "it": "quaderno, quadro, quartiere",
+          "en": "exercise book, painting, neighbourhood",
+          "ru": "тетрадь, картина, район",
+          "es": "cuaderno, cuadro, barrio"
         },
         {
-          "it": "guidare",
-          "en": "to drive",
-          "ru": "водить машину",
-          "es": "conducir"
+          "it": "lingua, guardare, guida",
+          "en": "language, to look, guide",
+          "ru": "язык, смотреть, гид",
+          "es": "lengua, mirar, guía"
+        },
+        {
+          "it": "acqua, acquedotto",
+          "en": "water, aqueduct",
+          "ru": "вода, акведук",
+          "es": "agua, acueducto"
+        },
+        {
+          "it": "Questa è l'acqua di Pasquale.",
+          "en": "This is Pasquale's water.",
+          "ru": "Это вода Паскуале.",
+          "es": "Esta es el agua de Pasquale."
+        }
+      ]
+    },
+    {
+      "id": "A1-L1-7-R08",
+      "category": {
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
+      },
+      "rule": {
+        "en": "Around Italy: regions, cities and landmarks",
+        "ru": "По Италии: регионы, города и достопримечательности",
+        "es": "Por Italia: regiones, ciudades y monumentos"
+      },
+      "description": {
+        "en": "Italy has 20 regions. Its capital is Rome, and its two biggest islands are Sicily and Sardinia. Many cities have a famous symbol: gondolas in Venice, the opera house La Scala and the Duomo in Milan, the Arena in Verona (the city of Romeo and Juliet), the Mole Antonelliana in Turin. The volcano Etna is in Sicily, while Vesuvius is near Naples.",
+        "ru": "В Италии 20 регионов. Столица — Рим, а два самых больших острова — Сицилия и Сардиния. У многих городов есть знаменитый символ: гондолы в Венеции, оперный театр Ла Скала и Дуомо в Милане, Арена в Вероне (городе Ромео и Джульетты), Моле Антонеллиана в Турине. Вулкан Этна находится на Сицилии, а Везувий — рядом с Неаполем.",
+        "es": "Italia tiene 20 regiones. Su capital es Roma y sus dos islas más grandes son Sicilia y Cerdeña. Muchas ciudades tienen un símbolo famoso: las góndolas en Venecia, el teatro de la ópera La Scala y el Duomo en Milán, la Arena en Verona (la ciudad de Romeo y Julieta), la Mole Antonelliana en Turín. El volcán Etna está en Sicilia, mientras que el Vesubio está cerca de Nápoles."
+      },
+      "table": {
+        "headers": [
+          "città",
+          "simbolo"
+        ],
+        "rows": [
+          [
+            "Roma",
+            "il Colosseo"
+          ],
+          [
+            "Milano",
+            "il Duomo, il Teatro alla Scala"
+          ],
+          [
+            "Venezia",
+            "la gondola"
+          ],
+          [
+            "Pisa",
+            "la Torre pendente"
+          ],
+          [
+            "Torino",
+            "la Mole Antonelliana"
+          ],
+          [
+            "Verona",
+            "l'Arena"
+          ],
+          [
+            "Caserta",
+            "la Reggia"
+          ],
+          [
+            "Agrigento",
+            "la Valle dei Templi"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "La capitale d'Italia è Roma.",
+          "en": "The capital of Italy is Rome.",
+          "ru": "Столица Италии — Рим.",
+          "es": "La capital de Italia es Roma."
+        },
+        {
+          "it": "Le regioni sono venti.",
+          "en": "There are twenty regions.",
+          "ru": "Регионов двадцать.",
+          "es": "Las regiones son veinte."
+        },
+        {
+          "it": "Le isole grandi si chiamano Sicilia e Sardegna.",
+          "en": "The big islands are called Sicily and Sardinia.",
+          "ru": "Большие острова называются Сицилия и Сардиния.",
+          "es": "Las islas grandes se llaman Sicilia y Cerdeña."
+        },
+        {
+          "it": "La Torre pendente è a Pisa.",
+          "en": "The Leaning Tower is in Pisa.",
+          "ru": "Падающая башня находится в Пизе.",
+          "es": "La Torre inclinada está en Pisa."
+        },
+        {
+          "it": "La Valle dei Templi è in Sicilia.",
+          "en": "The Valley of the Temples is in Sicily.",
+          "ru": "Долина храмов находится на Сицилии.",
+          "es": "El Valle de los Templos está en Sicilia."
         }
       ]
     }
   ],
   "flashcards": [
     {
-      "term": "telefono",
-      "en": "telephone",
-      "ru": "телефон",
-      "type": {
-        "en": "vocabulary",
-        "ru": "лексика",
-        "es": "vocabulario"
-      },
-      "es": "teléfono"
-    },
-    {
-      "term": "cellulare",
-      "en": "cellphone",
-      "ru": "мобильный телефон",
-      "type": {
-        "en": "vocabulary",
-        "ru": "лексика",
-        "es": "vocabulario"
-      },
-      "es": "Teléfono móvil"
-    },
-    {
-      "term": "numero di telefono",
-      "en": "telephone number",
-      "ru": "номер телефона",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "número telefónico"
-    },
-    {
-      "term": "numero di cellulare",
-      "en": "cellphone number",
-      "ru": "номер мобильного телефона",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "numero de celular"
-    },
-    {
-      "term": "qual è il tuo numero di telefono?",
-      "en": "what is your telephone number?",
-      "ru": "какой у тебя номер телефона?",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "cual es tu numero de telefono?"
-    },
-    {
-      "term": "qual è il Suo numero di telefono?",
-      "en": "what is your telephone number? (formal)",
-      "ru": "какой у вас номер телефона? (формально)",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "cual es tu numero de telefono? (formal)"
-    },
-    {
-      "term": "qual è il tuo numero di cellulare?",
-      "en": "what is your cellphone number?",
-      "ru": "какой у тебя номер мобильного?",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "cual es tu numero de celular?"
-    },
-    {
-      "term": "qual è il Suo numero di cellulare?",
-      "en": "what is your cellphone number? (formal)",
-      "ru": "какой у вас номер мобильного? (формально)",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "cual es tu numero de celular? (formal)"
-    },
-    {
-      "term": "il mio numero di telefono è...",
-      "en": "my telephone number is...",
-      "ru": "мой номер телефона...",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "mi número de teléfono es..."
-    },
-    {
-      "term": "il mio numero di cellulare è...",
-      "en": "my cellphone number is...",
-      "ru": "мой номер мобильного...",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "mi número de celular es..."
-    },
-    {
-      "term": "di",
-      "en": "of",
-      "ru": "из; от; о",
-      "type": {
-        "en": "preposition",
-        "ru": "предлог",
-        "es": "preposición"
-      },
-      "es": "de"
-    },
-    {
-      "term": "a",
-      "en": "to; at; in",
-      "ru": "в; к; на",
-      "type": {
-        "en": "preposition",
-        "ru": "предлог",
-        "es": "preposición"
-      },
-      "es": "a; en; en"
-    },
-    {
-      "term": "in",
-      "en": "in; to",
-      "ru": "в; на",
-      "type": {
-        "en": "preposition",
-        "ru": "предлог",
-        "es": "preposición"
-      },
-      "es": "en; a"
-    },
-    {
-      "term": "questo",
-      "en": "this (masculine singular)",
-      "ru": "этот (мужской род, единственное число)",
-      "type": {
-        "en": "demonstrative",
-        "ru": "указательное",
-        "es": "demostrativo"
-      },
-      "es": "esto (masculino singular)"
-    },
-    {
-      "term": "questa",
-      "en": "this (feminine singular)",
-      "ru": "эта (женский род, единственное число)",
-      "type": {
-        "en": "demonstrative",
-        "ru": "указательное",
-        "es": "demostrativo"
-      },
-      "es": "esto (femenino singular)"
-    },
-    {
-      "term": "questi",
-      "en": "these (masculine plural)",
-      "ru": "эти (мужской род, множественное число)",
-      "type": {
-        "en": "demonstrative",
-        "ru": "указательное",
-        "es": "demostrativo"
-      },
-      "es": "estos (plural masculino)"
-    },
-    {
-      "term": "queste",
-      "en": "these (feminine plural)",
-      "ru": "эти (женский род, множественное число)",
-      "type": {
-        "en": "demonstrative",
-        "ru": "указательное",
-        "es": "demostrativo"
-      },
-      "es": "estos (plural femenino)"
-    },
-    {
-      "term": "libro",
-      "en": "book",
-      "ru": "книга",
+      "id": "w_alba",
+      "term": "l'alba",
+      "en": "dawn, sunrise",
+      "ru": "рассвет",
+      "es": "amanecer, alba",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "libro"
+      "lemma": "alba",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "albe",
+      "category": "weather_seasons",
+      "example": {
+        "it": "Al mare guardiamo l'alba.",
+        "en": "At the seaside we watch the sunrise.",
+        "ru": "На море мы встречаем рассвет.",
+        "es": "En el mar miramos el amanecer."
+      }
     },
     {
-      "term": "valigia",
+      "id": "w_tramonto",
+      "term": "il tramonto",
+      "en": "sunset",
+      "ru": "закат",
+      "es": "atardecer, puesta de sol",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "tramonto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "tramonti",
+      "category": "weather_seasons",
+      "example": {
+        "it": "Il tramonto sul mare è bellissimo.",
+        "en": "The sunset over the sea is beautiful.",
+        "ru": "Закат над морем прекрасен.",
+        "es": "El atardecer sobre el mar es precioso."
+      }
+    },
+    {
+      "id": "w_caffe",
+      "term": "il caffè",
+      "en": "coffee (espresso); café",
+      "ru": "кофе; кафе",
+      "es": "café",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "caffè",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "caffè",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Prendiamo un caffè al bar?",
+        "en": "Shall we have a coffee at the bar?",
+        "ru": "Выпьем кофе в баре?",
+        "es": "¿Tomamos un café en el bar?"
+      },
+      "note": "in Italy 'un caffè' is an espresso"
+    },
+    {
+      "id": "w_te",
+      "term": "il tè",
+      "en": "tea",
+      "ru": "чай",
+      "es": "té",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "tè",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "tè",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Il pomeriggio bevo un tè.",
+        "en": "In the afternoon I drink tea.",
+        "ru": "Днём я пью чай.",
+        "es": "Por la tarde tomo un té."
+      }
+    },
+    {
+      "id": "w_monti",
+      "term": "il monte",
+      "en": "mountain, mount",
+      "ru": "гора",
+      "es": "monte",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "monte",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "monti",
+      "category": "countries_places",
+      "example": {
+        "it": "Il monte Bianco è molto alto.",
+        "en": "Mont Blanc is very high.",
+        "ru": "Монблан очень высокий.",
+        "es": "El Mont Blanc es muy alto."
+      },
+      "note": "lemma given in the singular; candidate was the plural 'monti'"
+    },
+    {
+      "id": "w_caldo_noun",
+      "term": "il caldo",
+      "en": "heat, hot weather",
+      "ru": "жара, тепло",
+      "es": "calor",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "caldo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "weather_seasons",
+      "example": {
+        "it": "Oggi fa molto caldo.",
+        "en": "It's very hot today.",
+        "ru": "Сегодня очень жарко.",
+        "es": "Hoy hace mucho calor."
+      },
+      "note": "fare caldo = to be hot (weather); also an adjective"
+    },
+    {
+      "id": "w_freddo_noun",
+      "term": "il freddo",
+      "en": "cold, cold weather",
+      "ru": "холод",
+      "es": "frío",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "freddo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "weather_seasons",
+      "example": {
+        "it": "A gennaio fa freddo.",
+        "en": "It's cold in January.",
+        "ru": "В январе холодно.",
+        "es": "En enero hace frío."
+      },
+      "note": "fare freddo = to be cold (weather); also an adjective"
+    },
+    {
+      "id": "w_telefono",
+      "term": "il telefono",
+      "en": "telephone, phone",
+      "ru": "телефон",
+      "es": "teléfono",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "telefono",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "telefoni",
+      "category": "communication",
+      "example": {
+        "it": "Il telefono squilla.",
+        "en": "The phone is ringing.",
+        "ru": "Звонит телефон.",
+        "es": "El teléfono suena."
+      }
+    },
+    {
+      "id": "w_numero_di_telefono_expr",
+      "term": "il numero di telefono",
+      "en": "phone number",
+      "ru": "номер телефона",
+      "es": "número de teléfono",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "numero di telefono",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "numeri di telefono",
+      "category": "communication",
+      "example": {
+        "it": "Mi dai il tuo numero di telefono?",
+        "en": "Will you give me your phone number?",
+        "ru": "Дашь мне свой номер телефона?",
+        "es": "¿Me das tu número de teléfono?"
+      },
+      "note": "pos changed from expression to noun (noun phrase with article)"
+    },
+    {
+      "id": "w_scarpe",
+      "term": "la scarpa",
+      "en": "shoe",
+      "ru": "туфля, ботинок; (мн.) обувь",
+      "es": "zapato",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "scarpa",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "scarpe",
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Queste scarpe sono nuove.",
+        "en": "These shoes are new.",
+        "ru": "Эти туфли новые.",
+        "es": "Estos zapatos son nuevos."
+      },
+      "note": "lemma given in the singular; candidate was the plural 'scarpe'"
+    },
+    {
+      "id": "w_valigia",
+      "term": "la valigia",
       "en": "suitcase",
       "ru": "чемодан",
+      "es": "maleta",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "maleta"
+      "lemma": "valigia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "valigie",
+      "category": "travel_holidays",
+      "example": {
+        "it": "La mia valigia è pronta.",
+        "en": "My suitcase is ready.",
+        "ru": "Мой чемодан собран.",
+        "es": "Mi maleta está lista."
+      }
     },
     {
-      "term": "ragazzi",
-      "en": "boys",
-      "ru": "мальчики; ребята",
+      "id": "w_chitarra",
+      "term": "la chitarra",
+      "en": "guitar",
+      "ru": "гитара",
+      "es": "guitarra",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "chicos"
+      "lemma": "chitarra",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "chitarre",
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Suono la chitarra la sera.",
+        "en": "I play the guitar in the evening.",
+        "ru": "Вечером я играю на гитаре.",
+        "es": "Toco la guitarra por la noche."
+      }
     },
     {
-      "term": "scarpe",
-      "en": "shoes",
-      "ru": "туфли; обувь",
+      "id": "w_corso_ditaliano",
+      "term": "il corso d'italiano",
+      "en": "Italian course",
+      "ru": "курс итальянского языка",
+      "es": "curso de italiano",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "zapatos"
+      "lemma": "corso d'italiano",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "corsi d'italiano",
+      "category": "school_classroom",
+      "example": {
+        "it": "Il corso d'italiano comincia lunedì.",
+        "en": "The Italian course starts on Monday.",
+        "ru": "Курс итальянского начинается в понедельник.",
+        "es": "El curso de italiano empieza el lunes."
+      },
+      "note": "pos changed from expression to noun (noun phrase with article)"
     },
     {
-      "term": "borsa",
-      "en": "bag",
-      "ru": "сумка",
+      "id": "w_italia_prop",
+      "term": "Italia",
+      "en": "Italy",
+      "ru": "Италия",
+      "es": "Italia",
+      "type": {
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
+      },
+      "lemma": "Italia",
+      "pos": "proper_noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "L'Italia ha venti regioni.",
+        "en": "Italy has twenty regions.",
+        "ru": "В Италии двадцать регионов.",
+        "es": "Italia tiene veinte regiones."
+      }
+    },
+    {
+      "id": "w_cartina",
+      "term": "la cartina",
+      "en": "map",
+      "ru": "карта (географическая)",
+      "es": "mapa",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "bolsa"
+      "lemma": "cartina",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "cartine",
+      "category": "travel_holidays",
+      "example": {
+        "it": "Guarda la cartina dell'Italia.",
+        "en": "Look at the map of Italy.",
+        "ru": "Посмотри на карту Италии.",
+        "es": "Mira el mapa de Italia."
+      }
     },
     {
-      "term": "mare",
-      "en": "sea",
-      "ru": "море",
+      "id": "w_regione",
+      "term": "la regione",
+      "en": "region",
+      "ru": "регион, область",
+      "es": "región",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "mar"
+      "lemma": "regione",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "regioni",
+      "category": "countries_places",
+      "example": {
+        "it": "La Toscana è una regione bellissima.",
+        "en": "Tuscany is a very beautiful region.",
+        "ru": "Тоскана — очень красивый регион.",
+        "es": "La Toscana es una región bellísima."
+      }
     },
     {
-      "term": "isola",
+      "id": "w_isola",
+      "term": "l'isola",
       "en": "island",
       "ru": "остров",
+      "es": "isla",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "isla"
+      "lemma": "isola",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "isole",
+      "category": "countries_places",
+      "example": {
+        "it": "La Sicilia è un'isola grande.",
+        "en": "Sicily is a big island.",
+        "ru": "Сицилия — большой остров.",
+        "es": "Sicilia es una isla grande."
+      }
     },
     {
-      "term": "cartina d'Italia",
-      "en": "map of Italy",
-      "ru": "карта Италии",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "mapa de italia"
-    },
-    {
-      "term": "Nord",
+      "id": "w_nord",
+      "term": "il nord",
       "en": "north",
       "ru": "север",
+      "es": "norte",
       "type": {
-        "en": "geography",
-        "ru": "география",
-        "es": "geografía"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "norte"
+      "lemma": "nord",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "Torino è nel nord dell'Italia.",
+        "en": "Turin is in the north of Italy.",
+        "ru": "Турин находится на севере Италии.",
+        "es": "Turín está en el norte de Italia."
+      },
+      "note": "lowercase lemma; capitalised for the region (il Nord Italia)"
     },
     {
-      "term": "Sud",
+      "id": "w_sud",
+      "term": "il sud",
       "en": "south",
       "ru": "юг",
+      "es": "sur",
       "type": {
-        "en": "geography",
-        "ru": "география",
-        "es": "geografía"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "sur"
+      "lemma": "sud",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "Napoli è nel sud dell'Italia.",
+        "en": "Naples is in the south of Italy.",
+        "ru": "Неаполь находится на юге Италии.",
+        "es": "Nápoles está en el sur de Italia."
+      },
+      "note": "lowercase lemma; capitalised for the region (il Sud Italia)"
     },
     {
-      "term": "regione",
-      "en": "region",
-      "ru": "регион",
-      "type": {
-        "en": "geography",
-        "ru": "география",
-        "es": "geografía"
-      },
-      "es": "región"
-    },
-    {
-      "term": "capitale",
-      "en": "capital city",
-      "ru": "столица",
-      "type": {
-        "en": "geography",
-        "ru": "география",
-        "es": "geografía"
-      },
-      "es": "ciudad capital"
-    },
-    {
-      "term": "Roma",
-      "en": "Rome",
-      "ru": "Рим",
-      "type": {
-        "en": "place",
-        "ru": "место",
-        "es": "lugar"
-      },
-      "es": "Roma"
-    },
-    {
-      "term": "Milano",
-      "en": "Milan",
-      "ru": "Милан",
-      "type": {
-        "en": "place",
-        "ru": "место",
-        "es": "lugar"
-      },
-      "es": "Milán"
-    },
-    {
-      "term": "Verona",
-      "en": "Verona",
-      "ru": "Верона",
-      "type": {
-        "en": "place",
-        "ru": "место",
-        "es": "lugar"
-      },
-      "es": "Verona"
-    },
-    {
-      "term": "Pisa",
-      "en": "Pisa",
-      "ru": "Пиза",
-      "type": {
-        "en": "place",
-        "ru": "место",
-        "es": "lugar"
-      },
-      "es": "Pisa"
-    },
-    {
-      "term": "Torino",
-      "en": "Turin",
-      "ru": "Турин",
-      "type": {
-        "en": "place",
-        "ru": "место",
-        "es": "lugar"
-      },
-      "es": "Turín"
-    },
-    {
-      "term": "Agrigento",
-      "en": "Agrigento",
-      "ru": "Агридженто",
-      "type": {
-        "en": "place",
-        "ru": "место",
-        "es": "lugar"
-      },
-      "es": "Agrigento"
-    },
-    {
-      "term": "Caserta",
-      "en": "Caserta",
-      "ru": "Казерта",
-      "type": {
-        "en": "place",
-        "ru": "место",
-        "es": "lugar"
-      },
-      "es": "Caserta"
-    },
-    {
-      "term": "L'Etna",
-      "en": "Mount Etna",
-      "ru": "Этна",
-      "type": {
-        "en": "place",
-        "ru": "место",
-        "es": "lugar"
-      },
-      "es": "Monte Etna"
-    },
-    {
+      "id": "w_venti",
       "term": "venti",
       "en": "twenty",
       "ru": "двадцать",
+      "es": "veinte",
       "type": {
         "en": "number",
         "ru": "числительное",
-        "es": "número"
+        "es": "numeral"
       },
-      "es": "veinte"
+      "lemma": "venti",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Ho venti euro nel portafoglio.",
+        "en": "I have twenty euros in my wallet.",
+        "ru": "У меня в кошельке двадцать евро.",
+        "es": "Tengo veinte euros en la cartera."
+      }
     },
     {
-      "term": "quindici",
-      "en": "fifteen",
-      "ru": "пятнадцать",
+      "id": "w_capitale",
+      "term": "la capitale",
+      "en": "capital (city)",
+      "ru": "столица",
+      "es": "capital",
       "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "quince"
+      "lemma": "capitale",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "capitali",
+      "category": "countries_places",
+      "example": {
+        "it": "Roma è la capitale d'Italia.",
+        "en": "Rome is the capital of Italy.",
+        "ru": "Рим — столица Италии.",
+        "es": "Roma es la capital de Italia."
+      }
     },
     {
-      "term": "quaderno",
-      "en": "notebook",
-      "ru": "тетрадь",
+      "id": "w_teatro",
+      "term": "il teatro",
+      "en": "theatre",
+      "ru": "театр",
+      "es": "teatro",
       "type": {
-        "en": "vocabulary",
-        "ru": "лексика",
-        "es": "vocabulario"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "computadora portátil"
+      "lemma": "teatro",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "teatri",
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Sabato andiamo a teatro.",
+        "en": "On Saturday we're going to the theatre.",
+        "ru": "В субботу мы идём в театр.",
+        "es": "El sábado vamos al teatro."
+      }
     },
     {
-      "term": "acqua",
+      "id": "w_gondola",
+      "term": "la gondola",
+      "en": "gondola",
+      "ru": "гондола",
+      "es": "góndola",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "gondola",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "gondole",
+      "category": "travel_holidays",
+      "example": {
+        "it": "A Venezia facciamo un giro in gondola.",
+        "en": "In Venice we take a gondola ride.",
+        "ru": "В Венеции мы катаемся на гондоле.",
+        "es": "En Venecia damos un paseo en góndola."
+      }
+    },
+    {
+      "id": "w_spiaggia",
+      "term": "la spiaggia",
+      "en": "beach",
+      "ru": "пляж",
+      "es": "playa",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "spiaggia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "spiagge",
+      "category": "travel_holidays",
+      "example": {
+        "it": "La spiaggia è piena di gente.",
+        "en": "The beach is full of people.",
+        "ru": "Пляж полон людей.",
+        "es": "La playa está llena de gente."
+      }
+    },
+    {
+      "id": "w_famoso",
+      "term": "famoso",
+      "en": "famous",
+      "ru": "знаменитый, известный",
+      "es": "famoso",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "famoso",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Verona è famosa per l'Arena.",
+        "en": "Verona is famous for the Arena.",
+        "ru": "Верона знаменита своей Ареной.",
+        "es": "Verona es famosa por la Arena."
+      }
+    },
+    {
+      "id": "w_grande",
+      "term": "grande",
+      "en": "big, large; great",
+      "ru": "большой; великий",
+      "es": "grande",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "grande",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "La mia casa è grande.",
+        "en": "My house is big.",
+        "ru": "Мой дом большой.",
+        "es": "Mi casa es grande."
+      }
+    },
+    {
+      "id": "w_paese",
+      "term": "il paese",
+      "en": "country; village",
+      "ru": "страна; деревня, посёлок",
+      "es": "país; pueblo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "paese",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "paesi",
+      "category": "countries_places",
+      "example": {
+        "it": "Mia nonna abita in un piccolo paese.",
+        "en": "My grandmother lives in a small village.",
+        "ru": "Моя бабушка живёт в маленькой деревне.",
+        "es": "Mi abuela vive en un pueblo pequeño."
+      }
+    },
+    {
+      "id": "w_vero",
+      "term": "vero",
+      "en": "true, real",
+      "ru": "верный, настоящий, правдивый",
+      "es": "verdadero",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "vero",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "È vero, hai ragione.",
+        "en": "It's true, you're right.",
+        "ru": "Это правда, ты прав.",
+        "es": "Es verdad, tienes razón."
+      }
+    },
+    {
+      "id": "w_falso",
+      "term": "falso",
+      "en": "false, fake",
+      "ru": "ложный, неверный; поддельный",
+      "es": "falso",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "falso",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Vero o falso? Rispondi.",
+        "en": "True or false? Answer.",
+        "ru": "Верно или неверно? Ответь.",
+        "es": "¿Verdadero o falso? Responde."
+      }
+    },
+    {
+      "id": "w_reggia",
+      "term": "Reggia di Caserta",
+      "en": "Royal Palace of Caserta",
+      "ru": "Королевский дворец в Казерте",
+      "es": "Palacio Real de Caserta",
+      "type": {
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
+      },
+      "lemma": "Reggia di Caserta",
+      "pos": "proper_noun",
+      "article": "la",
+      "gender": "f",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "La Reggia di Caserta ha un parco enorme.",
+        "en": "The Royal Palace of Caserta has a huge park.",
+        "ru": "У Королевского дворца в Казерте огромный парк.",
+        "es": "El Palacio Real de Caserta tiene un parque enorme."
+      },
+      "note": "expanded from 'Reggia'; la reggia = royal palace"
+    },
+    {
+      "id": "w_valle_dei_templi",
+      "term": "Valle dei Templi",
+      "en": "Valley of the Temples (Agrigento)",
+      "ru": "Долина храмов (Агридженто)",
+      "es": "Valle de los Templos (Agrigento)",
+      "type": {
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
+      },
+      "lemma": "Valle dei Templi",
+      "pos": "proper_noun",
+      "article": "la",
+      "gender": "f",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "La Valle dei Templi è in Sicilia.",
+        "en": "The Valley of the Temples is in Sicily.",
+        "ru": "Долина храмов находится на Сицилии.",
+        "es": "El Valle de los Templos está en Sicilia."
+      }
+    },
+    {
+      "id": "w_torre_pendente",
+      "term": "Torre pendente",
+      "en": "Leaning Tower (of Pisa)",
+      "ru": "Падающая башня (Пизанская)",
+      "es": "Torre inclinada (de Pisa)",
+      "type": {
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
+      },
+      "lemma": "Torre pendente",
+      "pos": "proper_noun",
+      "article": "la",
+      "gender": "f",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "La Torre pendente è il simbolo di Pisa.",
+        "en": "The Leaning Tower is the symbol of Pisa.",
+        "ru": "Падающая башня — символ Пизы.",
+        "es": "La Torre inclinada es el símbolo de Pisa."
+      }
+    },
+    {
+      "id": "w_colosseo",
+      "term": "Colosseo",
+      "en": "Colosseum (Rome)",
+      "ru": "Колизей",
+      "es": "Coliseo",
+      "type": {
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
+      },
+      "lemma": "Colosseo",
+      "pos": "proper_noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "Il Colosseo è a Roma.",
+        "en": "The Colosseum is in Rome.",
+        "ru": "Колизей находится в Риме.",
+        "es": "El Coliseo está en Roma."
+      }
+    },
+    {
+      "id": "w_mole_antonelliana",
+      "term": "Mole Antonelliana",
+      "en": "Mole Antonelliana (Turin landmark)",
+      "ru": "Моле-Антонеллиана (Турин)",
+      "es": "Mole Antonelliana (Turín)",
+      "type": {
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
+      },
+      "lemma": "Mole Antonelliana",
+      "pos": "proper_noun",
+      "article": "la",
+      "gender": "f",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "La Mole Antonelliana è il simbolo di Torino.",
+        "en": "The Mole Antonelliana is the symbol of Turin.",
+        "ru": "Моле-Антонеллиана — символ Турина.",
+        "es": "La Mole Antonelliana es el símbolo de Turín."
+      }
+    },
+    {
+      "id": "w_arena",
+      "term": "Arena di Verona",
+      "en": "Arena (of Verona)",
+      "ru": "Арена (в Вероне)",
+      "es": "Arena de Verona",
+      "type": {
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
+      },
+      "lemma": "Arena di Verona",
+      "pos": "proper_noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "D'estate c'è l'opera all'Arena di Verona.",
+        "en": "In summer there's opera at the Verona Arena.",
+        "ru": "Летом в Арене Вероны идёт опера.",
+        "es": "En verano hay ópera en la Arena de Verona."
+      },
+      "note": "expanded from 'Arena'"
+    },
+    {
+      "id": "w_duomo_prop",
+      "term": "Duomo di Milano",
+      "en": "Milan Cathedral",
+      "ru": "Миланский собор",
+      "es": "catedral de Milán",
+      "type": {
+        "en": "proper noun",
+        "ru": "имя собственное",
+        "es": "nombre propio"
+      },
+      "lemma": "Duomo di Milano",
+      "pos": "proper_noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "countries_places",
+      "example": {
+        "it": "Il Duomo di Milano è enorme.",
+        "en": "Milan Cathedral is huge.",
+        "ru": "Миланский собор огромный.",
+        "es": "La catedral de Milán es enorme."
+      },
+      "note": "expanded from 'Duomo'; il duomo = cathedral"
+    },
+    {
+      "id": "w_goccia",
+      "term": "la goccia",
+      "en": "drop",
+      "ru": "капля",
+      "es": "gota",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "goccia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "gocce",
+      "category": "other",
+      "example": {
+        "it": "Un caffè con una goccia di latte.",
+        "en": "A coffee with a drop of milk.",
+        "ru": "Кофе с каплей молока.",
+        "es": "Un café con una gota de leche."
+      }
+    },
+    {
+      "id": "w_acqua",
+      "term": "l'acqua",
       "en": "water",
       "ru": "вода",
+      "es": "agua",
       "type": {
-        "en": "vocabulary",
-        "ru": "лексика",
-        "es": "vocabulario"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "agua"
-    },
-    {
-      "term": "quartiere",
-      "en": "neighborhood",
-      "ru": "район",
-      "type": {
-        "en": "vocabulary",
-        "ru": "лексика",
-        "es": "vocabulario"
-      },
-      "es": "vecindario"
-    },
-    {
-      "term": "squadra",
-      "en": "team",
-      "ru": "команда",
-      "type": {
-        "en": "vocabulary",
-        "ru": "лексика",
-        "es": "vocabulario"
-      },
-      "es": "equipo"
-    },
-    {
-      "term": "guanti",
-      "en": "gloves",
-      "ru": "перчатки",
-      "type": {
-        "en": "vocabulary",
-        "ru": "лексика",
-        "es": "vocabulario"
-      },
-      "es": "guantes"
-    },
-    {
-      "term": "guida",
-      "en": "guide",
-      "ru": "гид; путеводитель",
-      "type": {
-        "en": "vocabulary",
-        "ru": "лексика",
-        "es": "vocabulario"
-      },
-      "es": "guía"
-    },
-    {
-      "term": "guardare",
-      "en": "to look; to watch",
-      "ru": "смотреть; наблюдать",
-      "type": {
-        "en": "verb",
-        "ru": "глагол",
-        "es": "verbo"
-      },
-      "es": "mirar; mirar"
-    },
-    {
-      "term": "guidare",
-      "en": "to drive",
-      "ru": "водить машину",
-      "type": {
-        "en": "verb",
-        "ru": "глагол",
-        "es": "verbo"
-      },
-      "es": "conducir"
+      "lemma": "acqua",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "acque",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Una bottiglia d'acqua, per favore.",
+        "en": "A bottle of water, please.",
+        "ru": "Бутылку воды, пожалуйста.",
+        "es": "Una botella de agua, por favor."
+      }
     }
   ],
   "classroom_instructions": [
@@ -769,573 +1544,513 @@
       "it": "Lavorate in coppia.",
       "en": "Work in pairs.",
       "ru": "Работайте в парах.",
-      "es": "Trabajar en parejas."
+      "es": "Trabajen en parejas."
     },
     {
       "it": "Rispondete.",
       "en": "Answer.",
       "ru": "Ответьте.",
-      "es": "Respuesta."
+      "es": "Respondan."
     },
     {
       "it": "Leggete e rispondete.",
       "en": "Read and answer.",
       "ru": "Прочитайте и ответьте.",
-      "es": "Lee y responde."
+      "es": "Lean y respondan."
     },
     {
       "it": "Guardate e verificate.",
       "en": "Look and check.",
       "ru": "Посмотрите и проверьте.",
-      "es": "Mira y comprueba."
+      "es": "Miren y comprueben."
     },
     {
       "it": "Abbinate.",
       "en": "Match.",
-      "ru": "Сопоставьте.",
-      "es": "Fósforo."
+      "ru": "Соотнесите.",
+      "es": "Relacionen."
     },
     {
       "it": "Leggete le parole.",
       "en": "Read the words.",
       "ru": "Прочитайте слова.",
-      "es": "Lee las palabras."
-    },
-    {
-      "it": "Qual è il tuo numero di telefono?",
-      "en": "What is your telephone number?",
-      "ru": "Какой у тебя номер телефона?",
-      "es": "¿Cuál es tu número de teléfono?"
-    },
-    {
-      "it": "Qual è il Suo numero di telefono?",
-      "en": "What is your telephone number? (formal)",
-      "ru": "Какой у вас номер телефона? (формально)",
-      "es": "¿Cuál es tu número de teléfono? (formal)"
-    },
-    {
-      "it": "Qual è il tuo numero di cellulare?",
-      "en": "What is your cellphone number?",
-      "ru": "Какой у тебя номер мобильного?",
-      "es": "¿Cuál es tu número de celular?"
-    },
-    {
-      "it": "Qual è il Suo numero di cellulare?",
-      "en": "What is your cellphone number? (formal)",
-      "ru": "Какой у вас номер мобильного? (формально)",
-      "es": "¿Cuál es tu número de celular? (formal)"
+      "es": "Lean las palabras."
     }
   ],
   "dialogues": [
     {
       "id": "D-A1L1-7-01",
-      "title": "Qual è il numero di telefono?",
+      "title": "Qual è il numero di Davide?",
       "register": "informal",
       "context": {
-        "en": "One student asks another for a third person's phone number",
-        "ru": "Один студент спрашивает другого о номере телефона третьего человека",
-        "es": "Un estudiante le pide a otro el número de teléfono de una tercera persona"
+        "en": "Matteo wants to call a classmate, Davide, and asks Sara for his numbers.",
+        "ru": "Маттео нужно позвонить однокурснику Давиде, и он спрашивает у Сары его номера.",
+        "es": "Matteo tiene que llamar a su compañero Davide y le pide a Sara sus números."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Matteo",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Sara",
+          "gender": "female"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Ciao, Paola! Qual è il numero di telefono di Fabrizio?",
-          "en": "Hi, Paola! What is Fabrizio's phone number?",
-          "ru": "Привет, Паола! Какой номер телефона у Фабрицио?",
-          "es": "¡Hola Paola! ¿Cuál es el número de teléfono de Fabricio?"
+          "it": "Ciao, Sara! Scusa, qual è il numero di telefono di Davide?",
+          "en": "Hi, Sara! Sorry, what's Davide's phone number?",
+          "ru": "Привет, Сара! Извини, какой номер телефона у Давиде?",
+          "es": "¡Hola, Sara! Perdona, ¿cuál es el número de teléfono de Davide?"
         },
         {
           "speaker": "B",
-          "it": "Ciao, Giorgio! Il numero di telefono di Fabrizio è zero tre due, cinque sei sette, otto nove uno.",
-          "en": "Hi, Giorgio! Fabrizio's phone number is 032 567 891.",
-          "ru": "Привет, Джорджо! Номер телефона Фабрицио: 032 567 891.",
-          "es": "Hola Giorgio! El número de teléfono de Fabricio es 032 567 891."
+          "it": "Ciao, Matteo! Il numero di Davide è zero tre due, cinque sei sette, otto nove uno.",
+          "en": "Hi, Matteo! Davide's number is 032 567 891.",
+          "ru": "Привет, Маттео! Номер Давиде: 032 567 891.",
+          "es": "¡Hola, Matteo! El número de Davide es el 032 567 891."
         },
         {
           "speaker": "A",
-          "it": "Grazie!",
-          "en": "Thank you!",
-          "ru": "Спасибо!",
-          "es": "¡Gracias!"
+          "it": "Zero tre due, cinque sei sette, otto nove uno?",
+          "en": "032 567 891?",
+          "ru": "032 567 891?",
+          "es": "¿032 567 891?"
         },
         {
           "speaker": "B",
-          "it": "Prego!",
-          "en": "You're welcome!",
-          "ru": "Пожалуйста!",
-          "es": "¡De nada!"
+          "it": "Sì, esatto. È il numero di casa.",
+          "en": "Yes, exactly. It's the home number.",
+          "ru": "Да, точно. Это домашний номер.",
+          "es": "Sí, exacto. Es el número de casa."
+        },
+        {
+          "speaker": "A",
+          "it": "E qual è il numero di cellulare di Davide?",
+          "en": "And what's Davide's mobile number?",
+          "ru": "А какой номер мобильного у Давиде?",
+          "es": "¿Y cuál es el número de celular de Davide?"
+        },
+        {
+          "speaker": "B",
+          "it": "Il cellulare di Davide è tre quattro sette, due due zero, sei uno otto.",
+          "en": "Davide's mobile is 347 220 618.",
+          "ru": "Мобильный Давиде: 347 220 618.",
+          "es": "El celular de Davide es el 347 220 618."
+        },
+        {
+          "speaker": "A",
+          "it": "Perfetto. E qual è il tuo numero, Sara?",
+          "en": "Perfect. And what's your number, Sara?",
+          "ru": "Отлично. А какой у тебя номер, Сара?",
+          "es": "Perfecto. ¿Y cuál es tu número, Sara?"
+        },
+        {
+          "speaker": "B",
+          "it": "Il mio numero di cellulare è tre tre nove, otto cinque cinque, quattro zero due.",
+          "en": "My mobile number is 339 855 402.",
+          "ru": "Мой номер мобильного: 339 855 402.",
+          "es": "Mi número de celular es el 339 855 402."
+        },
+        {
+          "speaker": "A",
+          "it": "Grazie, Sara!",
+          "en": "Thank you, Sara!",
+          "ru": "Спасибо, Сара!",
+          "es": "¡Gracias, Sara!"
+        },
+        {
+          "speaker": "B",
+          "it": "Prego! Ciao, Matteo!",
+          "en": "You're welcome! Bye, Matteo!",
+          "ru": "Пожалуйста! Пока, Маттео!",
+          "es": "¡De nada! ¡Chao, Matteo!"
         }
       ],
       "practice_prompts": [
         {
           "cue": {
-            "en": "Ask for someone's phone number (informal)",
-            "ru": "Спросите чей-то номер телефона (неформально)",
-            "es": "Pedir el número de teléfono de alguien (informal)"
+            "en": "Ask Sara for Davide's phone number",
+            "ru": "Спросите у Сары номер телефона Давиде",
+            "es": "Pregúntale a Sara el número de teléfono de Davide"
           },
-          "expected_it": "Qual è il tuo numero di telefono?"
+          "expected_it": "Qual è il numero di telefono di Davide?",
+          "accepted_it": [
+            "Qual è il numero di telefono di Davide?",
+            "Qual è il numero di Davide?",
+            "Scusa, qual è il numero di telefono di Davide?"
+          ]
         },
         {
           "cue": {
-            "en": "Ask for a third person's phone number",
-            "ru": "Спросите номер телефона третьего человека",
-            "es": "Solicitar el número de teléfono de una tercera persona"
+            "en": "Ask a friend for their mobile number",
+            "ru": "Спросите у друга номер его мобильного",
+            "es": "Pregúntale a un amigo su número de celular"
           },
-          "expected_it": "Qual è il numero di telefono di [nome]?"
+          "expected_it": "Qual è il tuo numero di cellulare?",
+          "accepted_it": [
+            "Qual è il tuo numero di cellulare?",
+            "Qual è il tuo numero?",
+            "Qual è il tuo cellulare?"
+          ]
         },
         {
           "cue": {
-            "en": "Give a phone number",
-            "ru": "Назовите номер телефона",
-            "es": "dar un numero de telefono"
+            "en": "Say: My mobile number is 333 123 456",
+            "ru": "Скажите: Мой номер мобильного 333 123 456",
+            "es": "Di: Mi número de celular es el 333 123 456"
           },
-          "expected_it": "Il mio numero di telefono è [numero]."
+          "expected_it": "Il mio numero di cellulare è tre tre tre, uno due tre, quattro cinque sei.",
+          "accepted_it": [
+            "Il mio numero di cellulare è tre tre tre, uno due tre, quattro cinque sei.",
+            "Il mio numero è tre tre tre, uno due tre, quattro cinque sei.",
+            "Il mio cellulare è tre tre tre, uno due tre, quattro cinque sei.",
+            "Il mio numero di cellulare è tre tre tre uno due tre quattro cinque sei."
+          ]
         }
       ]
     },
     {
       "id": "D-A1L1-7-02",
-      "title": "Qual è il Suo numero? (formale)",
+      "title": "Qual è il Suo numero?",
       "register": "formal",
       "context": {
-        "en": "A formal exchange asking for a cellphone number",
-        "ru": "Официальный обмен с просьбой назвать номер мобильного телефона",
-        "es": "Un intercambio formal pidiendo un número de teléfono celular."
+        "en": "At the office of a language school in Rome, the secretary registers a new student for the Italian course.",
+        "ru": "В секретариате языковой школы в Риме секретарь записывает нового студента на курс итальянского.",
+        "es": "En la secretaría de una escuela de idiomas de Roma, la secretaria inscribe a un nuevo estudiante en el curso de italiano."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Signora Conti",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Daniel",
+          "gender": "male"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Buongiorno. Qual è il Suo numero di cellulare?",
-          "en": "Good morning. What is your cellphone number?",
-          "ru": "Доброе утро. Какой у вас номер мобильного телефона?",
-          "es": "Buen día. ¿Cuál es tu número de celular?"
+          "it": "Buongiorno! Lei è uno studente?",
+          "en": "Good morning! Are you a student?",
+          "ru": "Доброе утро! Вы студент?",
+          "es": "¡Buenos días! ¿Es usted estudiante?"
+        },
+        {
+          "speaker": "B",
+          "it": "Buongiorno! Sì, sono studente. Questo è il corso d'italiano, vero?",
+          "en": "Good morning! Yes, I'm a student. This is the Italian course, isn't it?",
+          "ru": "Доброе утро! Да, я студент. Это курс итальянского, верно?",
+          "es": "¡Buenos días! Sí, soy estudiante. Este es el curso de italiano, ¿verdad?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, è il corso d'italiano. Come si chiama?",
+          "en": "Yes, it's the Italian course. What's your name?",
+          "ru": "Да, это курс итальянского. Как вас зовут?",
+          "es": "Sí, es el curso de italiano. ¿Cómo se llama?"
+        },
+        {
+          "speaker": "B",
+          "it": "Mi chiamo Daniel Weber.",
+          "en": "My name is Daniel Weber.",
+          "ru": "Меня зовут Даниэль Вебер.",
+          "es": "Me llamo Daniel Weber."
+        },
+        {
+          "speaker": "A",
+          "it": "Lei è di Berlino?",
+          "en": "Are you from Berlin?",
+          "ru": "Вы из Берлина?",
+          "es": "¿Es usted de Berlín?"
+        },
+        {
+          "speaker": "B",
+          "it": "No, sono di Vienna, ma adesso sono qui a Roma.",
+          "en": "No, I'm from Vienna, but now I'm here in Rome.",
+          "ru": "Нет, я из Вены, но сейчас я здесь, в Риме.",
+          "es": "No, soy de Viena, pero ahora estoy aquí en Roma."
+        },
+        {
+          "speaker": "A",
+          "it": "Qual è il Suo numero di cellulare?",
+          "en": "What is your mobile number?",
+          "ru": "Какой у вас номер мобильного?",
+          "es": "¿Cuál es su número de celular?"
         },
         {
           "speaker": "B",
           "it": "Il mio numero di cellulare è tre tre tre, uno due tre, quattro cinque sei.",
-          "en": "My cellphone number is 333 123 456.",
+          "en": "My mobile number is 333 123 456.",
           "ru": "Мой номер мобильного: 333 123 456.",
-          "es": "Mi número de celular es 333 123 456."
+          "es": "Mi número de celular es el 333 123 456."
         },
         {
           "speaker": "A",
-          "it": "Grazie mille.",
-          "en": "Thank you very much.",
-          "ru": "Большое спасибо.",
-          "es": "Muchas gracias."
+          "it": "Tre tre tre, uno due tre, quattro cinque sei. Giusto?",
+          "en": "333 123 456. Is that right?",
+          "ru": "333 123 456. Верно?",
+          "es": "333 123 456. ¿Correcto?"
         },
         {
           "speaker": "B",
-          "it": "Prego.",
-          "en": "You're welcome.",
-          "ru": "Пожалуйста.",
-          "es": "De nada."
+          "it": "Sì, giusto.",
+          "en": "Yes, that's right.",
+          "ru": "Да, верно.",
+          "es": "Sí, correcto."
+        },
+        {
+          "speaker": "A",
+          "it": "Benissimo. Questo è il libro d'italiano.",
+          "en": "Very good. This is the Italian book.",
+          "ru": "Отлично. Вот учебник итальянского.",
+          "es": "Muy bien. Este es el libro de italiano."
+        },
+        {
+          "speaker": "B",
+          "it": "Grazie mille!",
+          "en": "Thank you very much!",
+          "ru": "Большое спасибо!",
+          "es": "¡Muchas gracias!"
+        },
+        {
+          "speaker": "A",
+          "it": "Prego. Arrivederci!",
+          "en": "You're welcome. Goodbye!",
+          "ru": "Пожалуйста. До свидания!",
+          "es": "De nada. ¡Hasta luego!"
         }
       ],
       "practice_prompts": [
         {
           "cue": {
-            "en": "Ask for someone's cellphone number (formal)",
-            "ru": "Спросите номер мобильного телефона (официально)",
-            "es": "Pedir el número de celular de alguien (formal)"
+            "en": "Ask the secretary for her mobile number (formal)",
+            "ru": "Спросите секретаря о её номере мобильного (вежливо)",
+            "es": "Pregúntale a la secretaria su número de celular (formal)"
           },
-          "expected_it": "Qual è il Suo numero di cellulare?"
+          "expected_it": "Qual è il Suo numero di cellulare?",
+          "accepted_it": [
+            "Qual è il Suo numero di cellulare?",
+            "Qual è il Suo numero?",
+            "Scusi, qual è il Suo numero di cellulare?"
+          ]
         },
         {
           "cue": {
-            "en": "Give your cellphone number",
-            "ru": "Назовите свой номер мобильного",
-            "es": "Da tu número de celular"
+            "en": "Say you are from Vienna but now you are in Rome",
+            "ru": "Скажите, что вы из Вены, но сейчас в Риме",
+            "es": "Di que eres de Viena, pero ahora estás en Roma"
           },
-          "expected_it": "Il mio numero di cellulare è [numero]."
+          "expected_it": "Sono di Vienna, ma adesso sono a Roma.",
+          "accepted_it": [
+            "Sono di Vienna, ma adesso sono a Roma.",
+            "Io sono di Vienna, ma adesso sono a Roma.",
+            "Sono di Vienna, ma adesso sono qui a Roma.",
+            "Sono di Vienna, ma ora sono a Roma."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask a stranger politely what their name is",
+            "ru": "Вежливо спросите незнакомого человека, как его зовут",
+            "es": "Pregunta a un desconocido, de forma educada, cómo se llama"
+          },
+          "expected_it": "Come si chiama?",
+          "accepted_it": [
+            "Come si chiama?",
+            "Lei come si chiama?",
+            "Scusi, come si chiama?",
+            "Come si chiama Lei?"
+          ]
         }
       ]
     },
     {
-      "id": "D-A1L1-7-03",
-      "title": "Numero di telefono e compito",
+      "id": "D-A1L1-7-05",
+      "title": "In giro per l'Italia",
       "register": "informal",
       "context": {
-        "en": "Two classmates exchange phone numbers and plan to share homework notes.",
-        "ru": "Два одноклассника обмениваются номерами телефонов и планируют поделиться конспектами.",
-        "es": "Dos compañeros de clase intercambian números de teléfono y planean compartir notas de tareas."
+        "en": "After class, Anna and Bruno test each other with a quiz on Italy, using a map someone left on the desk.",
+        "ru": "После урока Анна и Бруно устраивают друг другу викторину об Италии по карте, которую кто-то оставил на парте.",
+        "es": "Después de clase, Anna y Bruno se hacen preguntas sobre Italia con un mapa que alguien dejó en la mesa."
       },
-      "turns": [
+      "speakers": [
         {
-          "speaker": "A",
-          "it": "Ciao, Paola. Hai un minuto?",
-          "en": "Hi, Paola. Do you have a minute?",
-          "ru": "Привет, Паола. У тебя есть минутка?",
-          "es": "Hola paola. ¿Tienes un minuto?"
+          "id": "A",
+          "name": "Anna",
+          "gender": "female"
         },
         {
-          "speaker": "B",
-          "it": "Ciao, Giorgio. Sì, certo.",
-          "en": "Hi, Giorgio. Yes, of course.",
-          "ru": "Привет, Джорджо. Да, конечно.",
-          "es": "Hola Giorgio. Sí, claro."
-        },
-        {
-          "speaker": "A",
-          "it": "Qual è il tuo numero di telefono?",
-          "en": "What's your phone number?",
-          "ru": "Какой у тебя номер телефона?",
-          "es": "¿Cuál es tu número de teléfono?"
-        },
-        {
-          "speaker": "B",
-          "it": "Il mio numero è tre tre tre, uno due tre, quattro cinque sei.",
-          "en": "My number is three three three, one two three, four five six.",
-          "ru": "Мой номер — три три три, один два три, четыре пять шесть.",
-          "es": "Mi número es tres tres tres, uno dos tres, cuatro cinco seis."
-        },
-        {
-          "speaker": "A",
-          "it": "Aspetta, ripeto: tre tre tre, uno due tre, quattro cinque sei?",
-          "en": "Wait, I'll repeat: three three three, one two three, four five six?",
-          "ru": "Подожди, повторю: три три три, один два три, четыре пять шесть?",
-          "es": "Espera, te repito: ¿tres tres tres, uno dos tres, cuatro cinco seis?"
-        },
-        {
-          "speaker": "B",
-          "it": "Sì, esatto. E il tuo numero?",
-          "en": "Yes, exactly. And your number?",
-          "ru": "Да, точно. А твой номер?",
-          "es": "Sí, exactamente. ¿Y tu número?"
-        },
-        {
-          "speaker": "A",
-          "it": "Zero tre due, cinque sei sette, otto nove uno.",
-          "en": "Zero three two, five six seven, eight nine one.",
-          "ru": "Ноль три два, пять шесть семь, восемь девять один.",
-          "es": "Cero tres dos, cinco seis siete, ocho nueve uno."
-        },
-        {
-          "speaker": "B",
-          "it": "Perfetto. Come si scrive il tuo cognome?",
-          "en": "Perfect. How do you spell your surname?",
-          "ru": "Отлично. Как пишется твоя фамилия?",
-          "es": "Perfecto. ¿Cómo se escribe tu apellido?"
-        },
-        {
-          "speaker": "A",
-          "it": "Rossi: erre, o, esse, esse, i.",
-          "en": "Rossi: R, O, S, S, I.",
-          "ru": "Росси: эрре, о, эссе, эссе, и.",
-          "es": "Rossi: R, O, S, S, I."
-        },
-        {
-          "speaker": "B",
-          "it": "Grazie. Io sono Bianchi: bi, i, a, enne, ci, acca, i.",
-          "en": "Thanks. I'm Bianchi: B, I, A, N, C, H, I.",
-          "ru": "Спасибо. Я Бьянки: би, и, а, энне, чи, акка, и.",
-          "es": "Gracias. Soy Bianchi: B, I, A, N, C, H, I."
-        },
-        {
-          "speaker": "A",
-          "it": "Ho capito. Quanti anni hai?",
-          "en": "Got it. How old are you?",
-          "ru": "Понял. Сколько тебе лет?",
-          "es": "Entiendo. ¿Cuántos años tiene?"
-        },
-        {
-          "speaker": "B",
-          "it": "Ho ventiquattro anni. E tu?",
-          "en": "I'm twenty-four. And you?",
-          "ru": "Мне двадцать четыре. А тебе?",
-          "es": "Tengo veinticuatro años. ¿Y tú?"
-        },
-        {
-          "speaker": "A",
-          "it": "Ho ventotto anni.",
-          "en": "I'm twenty-eight.",
-          "ru": "Мне двадцать восемь.",
-          "es": "Tengo veintiocho años."
-        },
-        {
-          "speaker": "B",
-          "it": "Hai gli appunti della lezione?",
-          "en": "Do you have the lesson notes?",
-          "ru": "У тебя есть конспекты урока?",
-          "es": "¿Tienes los apuntes de la lección?"
-        },
-        {
-          "speaker": "A",
-          "it": "Sì, ho gli appunti sul verbo avere.",
-          "en": "Yes, I have notes on the verb avere.",
-          "ru": "Да, у меня есть конспекты по глаголу avere.",
-          "es": "Sí, tengo notas sobre el verbo avere."
-        },
-        {
-          "speaker": "B",
-          "it": "Puoi mandarmi una foto?",
-          "en": "Can you send me a photo?",
-          "ru": "Можешь прислать мне фото?",
-          "es": "¿Puedes enviarme una foto?"
-        },
-        {
-          "speaker": "A",
-          "it": "Sì, ti mando una foto stasera.",
-          "en": "Yes, I'll send you a photo tonight.",
-          "ru": "Да, пришлю тебе фото вечером.",
-          "es": "Sí, te enviaré una foto esta noche."
-        },
-        {
-          "speaker": "B",
-          "it": "Grazie. Io ti mando il compito.",
-          "en": "Thanks. I'll send you the homework.",
-          "ru": "Спасибо. Я пришлю тебе домашнее задание.",
-          "es": "Gracias. Te enviaré la tarea."
-        },
-        {
-          "speaker": "A",
-          "it": "Ottimo. A che ora studi?",
-          "en": "Great. What time do you study?",
-          "ru": "Отлично. Во сколько ты учишься?",
-          "es": "Excelente. ¿A qué hora estudias?"
-        },
-        {
-          "speaker": "B",
-          "it": "Studio alle sette.",
-          "en": "I study at seven.",
-          "ru": "Учусь в семь.",
-          "es": "Yo estudio a las siete."
-        },
-        {
-          "speaker": "A",
-          "it": "Allora ti scrivo alle sette.",
-          "en": "Then I'll write to you at seven.",
-          "ru": "Тогда напишу тебе в семь.",
-          "es": "Entonces te escribiré a las siete."
-        },
-        {
-          "speaker": "B",
-          "it": "Va bene, a dopo.",
-          "en": "Okay, see you later.",
-          "ru": "Хорошо, до встречи.",
-          "es": "Vale, nos vemos luego."
+          "id": "B",
+          "name": "Bruno",
+          "gender": "male"
         }
-      ]
-    },
-    {
-      "id": "D-A1L1-7-04",
-      "title": "In giro per Roma",
-      "register": "informal",
-      "context": {
-        "en": "Two visitors navigate Rome using places, phone numbers, and c'è/ci sono.",
-        "ru": "Двое гостей ориентируются в Риме, используя названия мест, номера телефонов и c'è/ci sono.",
-        "es": "Dos visitantes navegan por Roma utilizando lugares, números de teléfono y c'è/ci sono."
-      },
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Siamo a Roma, ma non so dov'è il bar.",
-          "en": "We're in Rome, but I don't know where the bar is.",
-          "ru": "Мы в Риме, но я не знаю, где бар.",
-          "es": "Estamos en Roma, pero no sé dónde está el bar."
+          "it": "Bruno, di chi è questa cartina?",
+          "en": "Bruno, whose map is this?",
+          "ru": "Бруно, чья это карта?",
+          "es": "Bruno, ¿de quién es este mapa?"
         },
         {
           "speaker": "B",
-          "it": "C'è un bar vicino alla piazza.",
-          "en": "There's a bar near the square.",
-          "ru": "Рядом с площадью есть бар.",
-          "es": "Hay un bar cerca de la plaza."
+          "it": "È la cartina di Carla. Questa è l'Italia!",
+          "en": "It's Carla's map. This is Italy!",
+          "ru": "Это карта Карлы. Это Италия!",
+          "es": "Es el mapa de Carla. ¡Esta es Italia!"
         },
         {
           "speaker": "A",
-          "it": "Dov'è la piazza?",
-          "en": "Where's the square?",
-          "ru": "Где площадь?",
-          "es": "¿Dónde está la plaza?"
+          "it": "Bella! Allora, un quiz: qual è la capitale d'Italia? Firenze?",
+          "en": "Lovely! So, a quiz: what is the capital of Italy? Florence?",
+          "ru": "Красиво! Итак, викторина: какая столица Италии? Флоренция?",
+          "es": "¡Qué bonito! Bueno, un test: ¿cuál es la capital de Italia? ¿Florencia?"
         },
         {
           "speaker": "B",
-          "it": "È a destra, dopo la farmacia.",
-          "en": "It's to the right, past the pharmacy.",
-          "ru": "Направо, после аптеки.",
-          "es": "Está a la derecha, pasando la farmacia."
+          "it": "No, è falso! La capitale è Roma.",
+          "en": "No, that's false! The capital is Rome.",
+          "ru": "Нет, неправда! Столица — Рим.",
+          "es": "¡No, es falso! La capital es Roma."
         },
         {
           "speaker": "A",
-          "it": "C'è anche una libreria?",
-          "en": "Is there also a bookshop?",
-          "ru": "Там ещё есть книжный магазин?",
-          "es": "¿También hay una librería?"
+          "it": "Giusto. E quante sono le regioni?",
+          "en": "Right. And how many regions are there?",
+          "ru": "Верно. А сколько всего регионов?",
+          "es": "Correcto. ¿Y cuántas regiones hay?"
         },
         {
           "speaker": "B",
-          "it": "Sì, c'è una libreria piccola.",
-          "en": "Yes, there's a small bookshop.",
-          "ru": "Да, есть маленький книжный.",
-          "es": "Sí, hay una pequeña librería."
+          "it": "Sono venti.",
+          "en": "There are twenty.",
+          "ru": "Их двадцать.",
+          "es": "Hay veinte."
         },
         {
           "speaker": "A",
-          "it": "Ci sono molti negozi?",
-          "en": "Are there many shops?",
-          "ru": "Там много магазинов?",
-          "es": "¿Hay muchas tiendas?"
+          "it": "Bravo! Come si chiamano le isole grandi?",
+          "en": "Well done! What are the big islands called?",
+          "ru": "Молодец! Как называются большие острова?",
+          "es": "¡Muy bien! ¿Cómo se llaman las islas grandes?"
         },
         {
           "speaker": "B",
-          "it": "Sì, ci sono negozi, una banca e un cinema.",
-          "en": "Yes, there are shops, a bank, and a cinema.",
-          "ru": "Да, есть магазины, банк и кинотеатр.",
-          "es": "Sí, hay tiendas, un banco y un cine."
+          "it": "Si chiamano Sicilia e Sardegna.",
+          "en": "They're called Sicily and Sardinia.",
+          "ru": "Они называются Сицилия и Сардиния.",
+          "es": "Se llaman Sicilia y Cerdeña."
         },
         {
           "speaker": "A",
-          "it": "Andiamo prima in libreria?",
-          "en": "Shall we go to the bookshop first?",
-          "ru": "Пойдём сначала в книжный?",
-          "es": "¿Vamos primero a la librería?"
+          "it": "Adesso tu.",
+          "en": "Now you.",
+          "ru": "Теперь ты.",
+          "es": "Ahora tú."
         },
         {
           "speaker": "B",
-          "it": "Sì, ma dopo prendiamo un caffè.",
-          "en": "Yes, but then let's get a coffee.",
-          "ru": "Да, но потом выпьем кофе.",
-          "es": "Sí, pero luego tomemos un café."
+          "it": "Va bene. L'Etna è a Napoli: vero o falso?",
+          "en": "OK. Etna is in Naples: true or false?",
+          "ru": "Хорошо. Этна находится в Неаполе: правда или нет?",
+          "es": "Vale. El Etna está en Nápoles: ¿verdadero o falso?"
         },
         {
           "speaker": "A",
-          "it": "Va bene. Hai il telefono?",
-          "en": "Okay. Do you have your phone?",
-          "ru": "Хорошо. У тебя есть телефон?",
-          "es": "Bueno. ¿Tienes tu teléfono?"
+          "it": "È falso perché l'Etna è in Sicilia. Il Vesuvio è vicino a Napoli.",
+          "en": "It's false because Etna is in Sicily. Vesuvius is near Naples.",
+          "ru": "Неправда, потому что Этна на Сицилии. Везувий — рядом с Неаполем.",
+          "es": "Es falso porque el Etna está en Sicilia. El Vesubio está cerca de Nápoles."
         },
         {
           "speaker": "B",
-          "it": "Sì, ho il cellulare.",
-          "en": "Yes, I have my mobile.",
-          "ru": "Да, у меня есть мобильный.",
-          "es": "Sí, tengo mi móvil."
+          "it": "Brava! E la Mole Antonelliana è a Torino o a Milano?",
+          "en": "Well done! And is the Mole Antonelliana in Turin or in Milan?",
+          "ru": "Молодец! А Моле Антонеллиана в Турине или в Милане?",
+          "es": "¡Muy bien! ¿Y la Mole Antonelliana está en Turín o en Milán?"
         },
         {
           "speaker": "A",
-          "it": "Qual è il tuo numero?",
-          "en": "What's your number?",
-          "ru": "Какой у тебя номер?",
-          "es": "¿Cuál es tu número?"
+          "it": "È a Torino. Il Duomo, invece, è a Milano.",
+          "en": "It's in Turin. The Duomo, on the other hand, is in Milan.",
+          "ru": "В Турине. А Дуомо — в Милане.",
+          "es": "Está en Turín. El Duomo, en cambio, está en Milán."
         },
         {
           "speaker": "B",
-          "it": "Tre quattro cinque, otto sette sei, due uno zero.",
-          "en": "Three four five, eight seven six, two one zero.",
-          "ru": "Три четыре пять, восемь семь шесть, два один ноль.",
-          "es": "Tres cuatro cinco, ocho siete seis, dos uno cero."
+          "it": "Esatto! Il quiz è facile o difficile?",
+          "en": "Exactly! Is the quiz easy or difficult?",
+          "ru": "Точно! Викторина лёгкая или трудная?",
+          "es": "¡Exacto! ¿El test es fácil o difícil?"
         },
         {
           "speaker": "A",
-          "it": "Ripeto: tre quattro cinque, otto sette sei, due uno zero?",
-          "en": "I'll repeat: three four five, eight seven six, two one zero?",
-          "ru": "Повторю: три четыре пять, восемь семь шесть, два один ноль?",
-          "es": "Repito: ¿tres cuatro cinco, ocho siete seis, dos uno cero?"
+          "it": "Per me è facile!",
+          "en": "For me it's easy!",
+          "ru": "Для меня — лёгкая!",
+          "es": "¡Para mí es fácil!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask whose map this is",
+            "ru": "Спросите, чья это карта",
+            "es": "Pregunta de quién es este mapa"
+          },
+          "expected_it": "Di chi è questa cartina?",
+          "accepted_it": [
+            "Di chi è questa cartina?",
+            "Di chi è la cartina?",
+            "Questa cartina di chi è?"
+          ]
         },
         {
-          "speaker": "B",
-          "it": "Esatto.",
-          "en": "Exactly.",
-          "ru": "Точно.",
-          "es": "Exactamente."
+          "cue": {
+            "en": "Say that the capital of Italy is Rome",
+            "ru": "Скажите, что столица Италии — Рим",
+            "es": "Di que la capital de Italia es Roma"
+          },
+          "expected_it": "La capitale d'Italia è Roma.",
+          "accepted_it": [
+            "La capitale d'Italia è Roma.",
+            "La capitale è Roma.",
+            "Roma è la capitale d'Italia."
+          ]
         },
         {
-          "speaker": "A",
-          "it": "Ti chiamo se ci perdiamo.",
-          "en": "I'll call you if we get lost.",
-          "ru": "Позвоню тебе, если потеряемся.",
-          "es": "Te llamaré si nos perdemos."
+          "cue": {
+            "en": "Say it's false because Etna is in Sicily",
+            "ru": "Скажите, что это неправда, потому что Этна на Сицилии",
+            "es": "Di que es falso porque el Etna está en Sicilia"
+          },
+          "expected_it": "È falso perché l'Etna è in Sicilia.",
+          "accepted_it": [
+            "È falso perché l'Etna è in Sicilia.",
+            "È falso, l'Etna è in Sicilia.",
+            "Falso: l'Etna è in Sicilia."
+          ]
         },
         {
-          "speaker": "B",
-          "it": "Va bene. Hai il mio nome nel cellulare?",
-          "en": "Okay. Do you have my name in your phone?",
-          "ru": "Хорошо. У тебя моё имя в телефоне?",
-          "es": "Bueno. ¿Tienes mi nombre en tu teléfono?"
-        },
-        {
-          "speaker": "A",
-          "it": "Sì, sei \"Marco Roma\".",
-          "en": "Yes, you're \"Marco Roma\".",
-          "ru": "Да, ты записан как «Марко Рим».",
-          "es": "Sí, eres \"Marco Roma\"."
-        },
-        {
-          "speaker": "B",
-          "it": "Perfetto. Ora andiamo verso la piazza.",
-          "en": "Perfect. Now let's head to the square.",
-          "ru": "Отлично. Теперь пойдём к площади.",
-          "es": "Perfecto. Ahora vayamos a la plaza."
-        },
-        {
-          "speaker": "A",
-          "it": "La piazza è lontana?",
-          "en": "Is the square far?",
-          "ru": "Площадь далеко?",
-          "es": "¿Está lejos la plaza?"
-        },
-        {
-          "speaker": "B",
-          "it": "No, è vicina.",
-          "en": "No, it's close.",
-          "ru": "Нет, близко.",
-          "es": "No, está cerca."
-        },
-        {
-          "speaker": "A",
-          "it": "Dopo il bar, dove andiamo?",
-          "en": "After the bar, where do we go?",
-          "ru": "После бара куда пойдём?",
-          "es": "Después del bar, ¿adónde vamos?"
-        },
-        {
-          "speaker": "B",
-          "it": "Andiamo al cinema o al museo.",
-          "en": "Let's go to the cinema or the museum.",
-          "ru": "Пойдём в кино или в музей.",
-          "es": "Vayamos al cine o al museo."
-        },
-        {
-          "speaker": "A",
-          "it": "Preferisco il museo.",
-          "en": "I prefer the museum.",
-          "ru": "Я предпочитаю музей.",
-          "es": "Prefiero el museo."
-        },
-        {
-          "speaker": "B",
-          "it": "Anch'io. Il museo è vicino al bar.",
-          "en": "Me too. The museum is near the bar.",
-          "ru": "Я тоже. Музей рядом с баром.",
-          "es": "Yo también. El museo está cerca del bar."
-        },
-        {
-          "speaker": "A",
-          "it": "Ottimo. Allora facciamo così.",
-          "en": "Great. Then let's do that.",
-          "ru": "Отлично. Тогда так и сделаем.",
-          "es": "Excelente. Entonces hagamos eso."
-        },
-        {
-          "speaker": "B",
-          "it": "Prima libreria, poi bar, poi museo.",
-          "en": "First bookshop, then bar, then museum.",
-          "ru": "Сначала книжный, потом бар, потом музей.",
-          "es": "Primero librería, luego bar, luego museo."
-        },
-        {
-          "speaker": "A",
-          "it": "Perfetto.",
-          "en": "Perfect.",
-          "ru": "Отлично.",
-          "es": "Perfecto."
-        },
-        {
-          "speaker": "B",
-          "it": "Andiamo!",
-          "en": "Let's go!",
-          "ru": "Пойдём!",
-          "es": "¡Vamos!"
+          "cue": {
+            "en": "Ask whether the quiz is easy or difficult",
+            "ru": "Спросите, лёгкая викторина или трудная",
+            "es": "Pregunta si el test es fácil o difícil"
+          },
+          "expected_it": "Il quiz è facile o difficile?",
+          "accepted_it": [
+            "Il quiz è facile o difficile?",
+            "È facile o difficile?"
+          ]
         }
       ]
     }
@@ -1346,7 +2061,7 @@
       "translation": {
         "en": "to be",
         "ru": "быть",
-        "es": "ser"
+        "es": "ser, estar"
       },
       "forms": {
         "io": "sono",
@@ -1355,23 +2070,1011 @@
         "noi": "siamo",
         "voi": "siete",
         "loro": "sono"
-      }
+      },
+      "reflexive": false,
+      "irregular": true
     },
     {
-      "infinitive": "avere",
+      "infinitive": "chiamarsi",
       "translation": {
-        "en": "to have",
-        "ru": "иметь",
-        "es": "tener"
+        "en": "to be called, to be named",
+        "ru": "называться, зваться",
+        "es": "llamarse"
       },
       "forms": {
-        "io": "ho",
-        "tu": "hai",
-        "lui/lei/Lei": "ha",
-        "noi": "abbiamo",
-        "voi": "avete",
-        "loro": "hanno"
-      }
+        "io": "mi chiamo",
+        "tu": "ti chiami",
+        "lui/lei/Lei": "si chiama",
+        "noi": "ci chiamiamo",
+        "voi": "vi chiamate",
+        "loro": "si chiamano"
+      },
+      "reflexive": true,
+      "irregular": false
     }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L1-7-P01",
+      "it": "... o ...?",
+      "en": "... or ...?",
+      "ru": "... или ...?",
+      "es": "¿... o ...?",
+      "function": {
+        "en": "asking someone to choose between two things",
+        "ru": "попросить выбрать из двух вариантов",
+        "es": "pedir a alguien que elija entre dos cosas"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L1-7-P02",
+      "it": "..., e per te?",
+      "en": "..., and for you?",
+      "ru": "..., а для тебя?",
+      "es": "..., ¿y para ti?",
+      "function": {
+        "en": "giving your preference and returning the question",
+        "ru": "назвать свой выбор и вернуть вопрос",
+        "es": "dar tu preferencia y devolver la pregunta"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L1-7-P03",
+      "it": "Anche per me.",
+      "en": "Same for me.",
+      "ru": "Мне тоже.",
+      "es": "Para mí también.",
+      "function": {
+        "en": "agreeing with someone's choice",
+        "ru": "согласиться с чужим выбором",
+        "es": "estar de acuerdo con la elección de alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L1-7-P04",
+      "it": "Per me, invece, ...",
+      "en": "For me, on the other hand, ...",
+      "ru": "А мне ...",
+      "es": "Para mí, en cambio, ...",
+      "function": {
+        "en": "expressing a different preference",
+        "ru": "выразить другое предпочтение",
+        "es": "expresar una preferencia distinta"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L1-7-P05",
+      "it": "Qual è il tuo numero di telefono?",
+      "en": "What's your phone number?",
+      "ru": "Какой у тебя номер телефона?",
+      "es": "¿Cuál es tu número de teléfono?",
+      "function": {
+        "en": "asking a friend for their phone number",
+        "ru": "спросить номер телефона у друга",
+        "es": "pedir el número de teléfono a un amigo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L1-7-P06",
+      "it": "Qual è il Suo numero di telefono?",
+      "en": "What is your phone number?",
+      "ru": "Какой у вас номер телефона?",
+      "es": "¿Cuál es su número de teléfono?",
+      "function": {
+        "en": "asking for a phone number politely",
+        "ru": "вежливо спросить номер телефона",
+        "es": "pedir un número de teléfono de forma educada"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L1-7-P07",
+      "it": "Qual è il tuo numero di cellulare?",
+      "en": "What's your mobile number?",
+      "ru": "Какой у тебя номер мобильного?",
+      "es": "¿Cuál es tu número de celular?",
+      "function": {
+        "en": "asking a friend for their mobile number",
+        "ru": "спросить номер мобильного у друга",
+        "es": "pedir el número de celular a un amigo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L1-7-P08",
+      "it": "Il mio numero di telefono è ...",
+      "en": "My phone number is ...",
+      "ru": "Мой номер телефона ...",
+      "es": "Mi número de teléfono es el ...",
+      "function": {
+        "en": "giving your phone number",
+        "ru": "назвать свой номер телефона",
+        "es": "dar tu número de teléfono"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-7-P09",
+      "it": "Il mio numero di cellulare è ...",
+      "en": "My mobile number is ...",
+      "ru": "Мой номер мобильного ...",
+      "es": "Mi número de celular es el ...",
+      "function": {
+        "en": "giving your mobile number",
+        "ru": "назвать свой номер мобильного",
+        "es": "dar tu número de celular"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-7-P10",
+      "it": "Qual è il numero di telefono di ...?",
+      "en": "What is ...'s phone number?",
+      "ru": "Какой номер телефона у ...?",
+      "es": "¿Cuál es el número de teléfono de ...?",
+      "function": {
+        "en": "asking for another person's number",
+        "ru": "спросить номер другого человека",
+        "es": "pedir el número de otra persona"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-7-P11",
+      "it": "Grazie! – Prego!",
+      "en": "Thank you! – You're welcome!",
+      "ru": "Спасибо! – Пожалуйста!",
+      "es": "¡Gracias! – ¡De nada!",
+      "function": {
+        "en": "thanking and replying to thanks",
+        "ru": "поблагодарить и ответить на благодарность",
+        "es": "dar las gracias y responder"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-7-P12",
+      "it": "Di chi è?",
+      "en": "Whose is it?",
+      "ru": "Чьё это?",
+      "es": "¿De quién es?",
+      "function": {
+        "en": "asking who owns something",
+        "ru": "спросить, кому принадлежит вещь",
+        "es": "preguntar de quién es algo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-7-P13",
+      "it": "È facile o difficile?",
+      "en": "Is it easy or difficult?",
+      "ru": "Это легко или трудно?",
+      "es": "¿Es fácil o difícil?",
+      "function": {
+        "en": "asking whether something is easy or hard",
+        "ru": "спросить, легко это или трудно",
+        "es": "preguntar si algo es fácil o difícil"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-7-P14",
+      "it": "Questa è l'Italia.",
+      "en": "This is Italy.",
+      "ru": "Это Италия.",
+      "es": "Esta es Italia.",
+      "function": {
+        "en": "presenting or identifying something",
+        "ru": "представить или назвать что-либо",
+        "es": "presentar o identificar algo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-7-P15",
+      "it": "Qual è la capitale d'Italia?",
+      "en": "What is the capital of Italy?",
+      "ru": "Какая столица Италии?",
+      "es": "¿Cuál es la capital de Italia?",
+      "function": {
+        "en": "asking about a capital city",
+        "ru": "спросить о столице",
+        "es": "preguntar por una capital"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-7-P16",
+      "it": "Come si chiamano le isole?",
+      "en": "What are the islands called?",
+      "ru": "Как называются острова?",
+      "es": "¿Cómo se llaman las islas?",
+      "function": {
+        "en": "asking the name of things",
+        "ru": "спросить название предметов",
+        "es": "preguntar el nombre de varias cosas"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-7-P17",
+      "it": "Quante sono le regioni?",
+      "en": "How many regions are there?",
+      "ru": "Сколько всего регионов?",
+      "es": "¿Cuántas regiones hay?",
+      "function": {
+        "en": "asking how many there are",
+        "ru": "спросить, сколько их",
+        "es": "preguntar cuántos hay"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-7-P18",
+      "it": "È vero. / È falso perché ...",
+      "en": "That's true. / That's false because ...",
+      "ru": "Это правда. / Это неправда, потому что ...",
+      "es": "Es verdad. / Es falso porque ...",
+      "function": {
+        "en": "saying if a statement is true or false and correcting it",
+        "ru": "сказать, верно ли утверждение, и исправить его",
+        "es": "decir si una afirmación es verdadera o falsa y corregirla"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-7-P19",
+      "it": "Complimenti! Bravissimi!",
+      "en": "Well done! Excellent, everyone!",
+      "ru": "Поздравляю! Молодцы!",
+      "es": "¡Enhorabuena! ¡Muy bien todos!",
+      "function": {
+        "en": "praising a group",
+        "ru": "похвалить группу",
+        "es": "felicitar a un grupo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-7-P20",
+      "it": "Grazie di cuore! Alla prossima!",
+      "en": "Thank you so much! Until next time!",
+      "ru": "Огромное спасибо! До следующего раза!",
+      "es": "¡Muchísimas gracias! ¡Hasta la próxima!",
+      "function": {
+        "en": "thanking warmly and saying goodbye",
+        "ru": "сердечно поблагодарить и попрощаться",
+        "es": "agradecer de corazón y despedirse"
+      },
+      "register": "informal"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L1-7-01",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "instruction": {
+        "it": "Scegli la forma giusta di questo.",
+        "en": "Choose the right form of questo.",
+        "ru": "Выберите правильную форму questo.",
+        "es": "Elige la forma correcta de questo."
+      },
+      "items": [
+        {
+          "prompt_it": "___ borsa è di Alice.",
+          "options": [
+            "Questo",
+            "Questa",
+            "Questi",
+            "Queste"
+          ],
+          "answer_it": "Questa"
+        },
+        {
+          "prompt_it": "___ libro è di Gianni.",
+          "options": [
+            "Questo",
+            "Questa",
+            "Questi",
+            "Queste"
+          ],
+          "answer_it": "Questo"
+        },
+        {
+          "prompt_it": "___ scarpe sono di Carla.",
+          "options": [
+            "Questo",
+            "Questa",
+            "Questi",
+            "Queste"
+          ],
+          "answer_it": "Queste"
+        },
+        {
+          "prompt_it": "___ ragazzi sono studenti.",
+          "options": [
+            "Questo",
+            "Questa",
+            "Questi",
+            "Queste"
+          ],
+          "answer_it": "Questi"
+        },
+        {
+          "prompt_it": "___ chitarra è di Massimo.",
+          "options": [
+            "Questo",
+            "Questa",
+            "Questi",
+            "Queste"
+          ],
+          "answer_it": "Questa"
+        },
+        {
+          "prompt_it": "___ gatto è di Fiona.",
+          "options": [
+            "Questo",
+            "Questa",
+            "Questi",
+            "Queste"
+          ],
+          "answer_it": "Questo"
+        },
+        {
+          "prompt_it": "___ valigie sono grandi.",
+          "options": [
+            "Questo",
+            "Questa",
+            "Questi",
+            "Queste"
+          ],
+          "answer_it": "Queste"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L1-7-02",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "instruction": {
+        "it": "Completa con a o in.",
+        "en": "Complete with a or in.",
+        "ru": "Дополните предлогом a или in.",
+        "es": "Completa con a o in."
+      },
+      "items": [
+        {
+          "prompt_it": "Il Colosseo è ___ Roma.",
+          "answer_it": "a",
+          "accepted_it": [
+            "a"
+          ]
+        },
+        {
+          "prompt_it": "Roma è ___ Italia.",
+          "answer_it": "in",
+          "accepted_it": [
+            "in"
+          ]
+        },
+        {
+          "prompt_it": "L'Etna è ___ Sicilia.",
+          "answer_it": "in",
+          "accepted_it": [
+            "in"
+          ]
+        },
+        {
+          "prompt_it": "La Torre pendente è ___ Pisa.",
+          "answer_it": "a",
+          "accepted_it": [
+            "a"
+          ]
+        },
+        {
+          "prompt_it": "Siamo a Firenze, ___ Toscana.",
+          "answer_it": "in",
+          "accepted_it": [
+            "in"
+          ]
+        },
+        {
+          "prompt_it": "Carla è ___ Venezia.",
+          "answer_it": "a",
+          "accepted_it": [
+            "a"
+          ]
+        },
+        {
+          "prompt_it": "Cagliari è ___ Sardegna.",
+          "answer_it": "in",
+          "accepted_it": [
+            "in"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L1-7-03",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "instruction": {
+        "it": "Completa con essere o chiamarsi.",
+        "en": "Complete with essere or chiamarsi.",
+        "ru": "Дополните глаголом essere или chiamarsi.",
+        "es": "Completa con essere o chiamarsi."
+      },
+      "items": [
+        {
+          "prompt_it": "Io ___ (chiamarsi) Bruno.",
+          "answer_it": "mi chiamo",
+          "accepted_it": [
+            "mi chiamo"
+          ]
+        },
+        {
+          "prompt_it": "Noi ___ (essere) studenti.",
+          "answer_it": "siamo",
+          "accepted_it": [
+            "siamo"
+          ]
+        },
+        {
+          "prompt_it": "Loro ___ (chiamarsi) Anna e Massimo.",
+          "answer_it": "si chiamano",
+          "accepted_it": [
+            "si chiamano"
+          ]
+        },
+        {
+          "prompt_it": "Tu ___ (essere) di Milano?",
+          "answer_it": "sei",
+          "accepted_it": [
+            "sei"
+          ]
+        },
+        {
+          "prompt_it": "Voi come ___ (chiamarsi)?",
+          "answer_it": "vi chiamate",
+          "accepted_it": [
+            "vi chiamate"
+          ]
+        },
+        {
+          "prompt_it": "Lei, signora, come ___ (chiamarsi)?",
+          "answer_it": "si chiama",
+          "accepted_it": [
+            "si chiama"
+          ]
+        },
+        {
+          "prompt_it": "Le regioni ___ (essere) venti.",
+          "answer_it": "sono",
+          "accepted_it": [
+            "sono"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L1-7-04",
+      "type": "translate_to_it",
+      "skill": "grammar",
+      "instruction": {
+        "it": "Traduci in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведите на итальянский.",
+        "es": "Traduce al italiano."
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "This is Carla's bag.",
+            "ru": "Это сумка Карлы.",
+            "es": "Este es el bolso de Carla."
+          },
+          "answer_it": "Questa è la borsa di Carla.",
+          "accepted_it": [
+            "Questa è la borsa di Carla."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Whose suitcase is this?",
+            "ru": "Чей это чемодан?",
+            "es": "¿De quién es esta maleta?"
+          },
+          "answer_it": "Di chi è questa valigia?",
+          "accepted_it": [
+            "Di chi è questa valigia?",
+            "Questa valigia di chi è?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "These shoes are Alice's.",
+            "ru": "Эти туфли — Алисы.",
+            "es": "Estos zapatos son de Alice."
+          },
+          "answer_it": "Queste scarpe sono di Alice.",
+          "accepted_it": [
+            "Queste scarpe sono di Alice."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What is Gianni's phone number?",
+            "ru": "Какой номер телефона у Джанни?",
+            "es": "¿Cuál es el número de teléfono de Gianni?"
+          },
+          "answer_it": "Qual è il numero di telefono di Gianni?",
+          "accepted_it": [
+            "Qual è il numero di telefono di Gianni?",
+            "Qual è il numero di Gianni?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "The Italian course is easy.",
+            "ru": "Курс итальянского лёгкий.",
+            "es": "El curso de italiano es fácil."
+          },
+          "answer_it": "Il corso d'italiano è facile.",
+          "accepted_it": [
+            "Il corso d'italiano è facile.",
+            "Il corso di italiano è facile."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "This is Massimo's car.",
+            "ru": "Это машина Массимо.",
+            "es": "Este es el auto de Massimo."
+          },
+          "answer_it": "Questa è la macchina di Massimo.",
+          "accepted_it": [
+            "Questa è la macchina di Massimo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L1-7-05",
+      "type": "match",
+      "skill": "vocabulary",
+      "instruction": {
+        "it": "Abbina la città al suo simbolo.",
+        "en": "Match each city to its landmark.",
+        "ru": "Соотнесите город и его символ.",
+        "es": "Relaciona cada ciudad con su monumento."
+      },
+      "items": [
+        {
+          "left": "Roma",
+          "right": "il Colosseo"
+        },
+        {
+          "left": "Pisa",
+          "right": "la Torre pendente"
+        },
+        {
+          "left": "Torino",
+          "right": "la Mole Antonelliana"
+        },
+        {
+          "left": "Verona",
+          "right": "l'Arena"
+        },
+        {
+          "left": "Milano",
+          "right": "il Duomo"
+        },
+        {
+          "left": "Caserta",
+          "right": "la Reggia"
+        },
+        {
+          "left": "Agrigento",
+          "right": "la Valle dei Templi"
+        },
+        {
+          "left": "Venezia",
+          "right": "la gondola"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L1-7-06",
+      "type": "reorder",
+      "skill": "communication",
+      "instruction": {
+        "it": "Metti le parole in ordine.",
+        "en": "Put the words in order.",
+        "ru": "Расставьте слова по порядку.",
+        "es": "Ordena las palabras."
+      },
+      "items": [
+        {
+          "words": [
+            "il",
+            "tuo",
+            "numero",
+            "Qual",
+            "è",
+            "di",
+            "telefono?"
+          ],
+          "answer_it": "Qual è il tuo numero di telefono?"
+        },
+        {
+          "words": [
+            "chi",
+            "questa",
+            "è",
+            "Di",
+            "borsa?"
+          ],
+          "answer_it": "Di chi è questa borsa?"
+        },
+        {
+          "words": [
+            "Suo",
+            "è",
+            "il",
+            "numero",
+            "Qual",
+            "cellulare?",
+            "di"
+          ],
+          "answer_it": "Qual è il Suo numero di cellulare?"
+        },
+        {
+          "words": [
+            "capitale",
+            "La",
+            "d'Italia",
+            "è",
+            "Roma."
+          ],
+          "answer_it": "La capitale d'Italia è Roma."
+        },
+        {
+          "words": [
+            "di",
+            "le",
+            "scarpe",
+            "Queste",
+            "sono",
+            "Alice."
+          ],
+          "answer_it": "Queste sono le scarpe di Alice."
+        },
+        {
+          "words": [
+            "per",
+            "Anche",
+            "me."
+          ],
+          "answer_it": "Anche per me."
+        }
+      ]
+    },
+    {
+      "id": "E-A1L1-7-07",
+      "type": "answer_question",
+      "skill": "communication",
+      "instruction": {
+        "it": "Vero o falso? Rispondi e correggi se è falso.",
+        "en": "True or false? Answer and correct it if it's false.",
+        "ru": "Правда или нет? Ответьте и исправьте, если это неправда.",
+        "es": "¿Verdadero o falso? Responde y corrige si es falso."
+      },
+      "items": [
+        {
+          "prompt_it": "La capitale d'Italia è Firenze.",
+          "answer_it": "È falso perché la capitale d'Italia è Roma.",
+          "accepted_it": [
+            "È falso perché la capitale d'Italia è Roma.",
+            "Falso, la capitale è Roma.",
+            "È falso, la capitale d'Italia è Roma."
+          ]
+        },
+        {
+          "prompt_it": "Le regioni italiane sono venti.",
+          "answer_it": "È vero.",
+          "accepted_it": [
+            "È vero.",
+            "Vero.",
+            "Sì, è vero.",
+            "È vero, sono venti."
+          ]
+        },
+        {
+          "prompt_it": "L'Etna è a Napoli.",
+          "answer_it": "È falso perché l'Etna è in Sicilia.",
+          "accepted_it": [
+            "È falso perché l'Etna è in Sicilia.",
+            "Falso, l'Etna è in Sicilia.",
+            "È falso, l'Etna è in Sicilia."
+          ]
+        },
+        {
+          "prompt_it": "La gondola è il simbolo di Venezia.",
+          "answer_it": "È vero.",
+          "accepted_it": [
+            "È vero.",
+            "Vero.",
+            "Sì, è vero."
+          ]
+        },
+        {
+          "prompt_it": "Il Teatro alla Scala è a Roma.",
+          "answer_it": "È falso perché il Teatro alla Scala è a Milano.",
+          "accepted_it": [
+            "È falso perché il Teatro alla Scala è a Milano.",
+            "Falso, è a Milano.",
+            "È falso, la Scala è a Milano."
+          ]
+        },
+        {
+          "prompt_it": "Le isole grandi si chiamano Sicilia e Sardegna.",
+          "answer_it": "È vero.",
+          "accepted_it": [
+            "È vero.",
+            "Vero.",
+            "Sì, è vero."
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L1-7-01",
+      "title": {
+        "it": "Qual è il tuo numero?",
+        "en": "Exchanging numbers",
+        "ru": "Обмен номерами",
+        "es": "Intercambiar números"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "The first evening of an Italian course. During the break a classmate wants to make a class phone list.",
+        "ru": "Первый вечер курса итальянского. На перемене однокурсница хочет составить список телефонов группы.",
+        "es": "La primera tarde de un curso de italiano. En la pausa, una compañera quiere hacer una lista de teléfonos de la clase."
+      },
+      "ai_role": {
+        "name": "Giulia",
+        "gender": "female",
+        "description": {
+          "en": "A cheerful classmate who speaks slowly, repeats numbers back and asks for everyone's number.",
+          "ru": "Весёлая однокурсница, которая говорит медленно, повторяет номера и собирает телефоны всех.",
+          "es": "Una compañera alegre que habla despacio, repite los números y pide el número de todos."
+        }
+      },
+      "learner_role": {
+        "en": "A new student who introduces themselves and exchanges phone numbers.",
+        "ru": "Новый студент, который представляется и обменивается номерами телефона.",
+        "es": "Un estudiante nuevo que se presenta e intercambia números de teléfono."
+      },
+      "goals": [
+        {
+          "en": "Say your name",
+          "ru": "Назвать своё имя",
+          "es": "Decir tu nombre"
+        },
+        {
+          "en": "Give your mobile number digit by digit",
+          "ru": "Назвать свой номер мобильного по цифрам",
+          "es": "Dar tu número de celular cifra por cifra"
+        },
+        {
+          "en": "Ask for Giulia's number and repeat it to check",
+          "ru": "Спросить номер Джулии и повторить его для проверки",
+          "es": "Pedir el número de Giulia y repetirlo para comprobarlo"
+        },
+        {
+          "en": "Ask for the number of another classmate, Marco",
+          "ru": "Спросить номер другого однокурсника, Марко",
+          "es": "Pedir el número de otro compañero, Marco"
+        },
+        {
+          "en": "Thank her and say goodbye",
+          "ru": "Поблагодарить и попрощаться",
+          "es": "Darle las gracias y despedirte"
+        }
+      ],
+      "target_vocabulary": [
+        "numero",
+        "telefono",
+        "cellulare",
+        "numero di telefono",
+        "zero",
+        "grazie",
+        "prego"
+      ],
+      "target_structures": [
+        "Qual è il tuo numero di cellulare?",
+        "Il mio numero è ...",
+        "Qual è il numero di telefono di ...?",
+        "Mi chiamo ..."
+      ],
+      "opening_it": "Ciao! Io mi chiamo Giulia. E tu come ti chiami?",
+      "hints_it": [
+        "Mi chiamo ...",
+        "Il mio numero di cellulare è ...",
+        "Qual è il tuo numero?",
+        "Qual è il numero di Marco?",
+        "Grazie! Ciao!"
+      ]
+    },
+    {
+      "id": "S-A1L1-7-02",
+      "title": {
+        "it": "Quiz: l'Italia",
+        "en": "A quiz on Italy",
+        "ru": "Викторина об Италии",
+        "es": "Un concurso sobre Italia"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A friend has a map of Italy and plays a true-or-false quiz with you about cities, regions and landmarks.",
+        "ru": "У друга есть карта Италии, и он устраивает с вами викторину «правда или нет» о городах, регионах и достопримечательностях.",
+        "es": "Un amigo tiene un mapa de Italia y juega contigo a un concurso de verdadero o falso sobre ciudades, regiones y monumentos."
+      },
+      "ai_role": {
+        "name": "Massimo",
+        "gender": "male",
+        "description": {
+          "en": "A friendly Italian friend who says short sentences about Italy, some true and some false, and praises correct answers.",
+          "ru": "Дружелюбный итальянский друг, который говорит короткие фразы об Италии — верные и неверные — и хвалит за правильные ответы.",
+          "es": "Un amigo italiano simpático que dice frases cortas sobre Italia, algunas verdaderas y otras falsas, y felicita las respuestas correctas."
+        }
+      },
+      "learner_role": {
+        "en": "A student who answers 'vero' or 'falso' and corrects the false sentences.",
+        "ru": "Студент, который отвечает «vero» или «falso» и исправляет неверные утверждения.",
+        "es": "Un estudiante que responde «vero» o «falso» y corrige las frases falsas."
+      },
+      "goals": [
+        {
+          "en": "Say whether each sentence is true or false",
+          "ru": "Сказать, верно ли каждое утверждение",
+          "es": "Decir si cada frase es verdadera o falsa"
+        },
+        {
+          "en": "Correct false sentences with 'è falso perché...'",
+          "ru": "Исправить неверные утверждения с помощью «è falso perché...»",
+          "es": "Corregir las frases falsas con «è falso perché...»"
+        },
+        {
+          "en": "Use 'a' with cities and 'in' with regions",
+          "ru": "Использовать a с городами и in с регионами",
+          "es": "Usar «a» con ciudades e «in» con regiones"
+        },
+        {
+          "en": "Ask Massimo one quiz question yourself",
+          "ru": "Самому задать Массимо вопрос викторины",
+          "es": "Hacerle tú una pregunta a Massimo"
+        }
+      ],
+      "target_vocabulary": [
+        "capitale",
+        "città",
+        "regione",
+        "isola",
+        "vero",
+        "falso",
+        "famoso",
+        "Nord",
+        "Sud"
+      ],
+      "target_structures": [
+        "È vero.",
+        "È falso perché ...",
+        "a + città",
+        "in + regione / paese",
+        "Qual è la capitale d'Italia?"
+      ],
+      "opening_it": "Ciao! Questa è l'Italia. Un quiz! Prima domanda: la capitale d'Italia è Milano. Vero o falso?",
+      "hints_it": [
+        "È vero.",
+        "È falso perché ...",
+        "La capitale è Roma.",
+        "... è a ...",
+        "... è in Sicilia."
+      ]
+    },
+    {
+      "id": "S-A1L1-7-03",
+      "title": {
+        "it": "Di chi è?",
+        "en": "Whose is it?",
+        "ru": "Чьё это?",
+        "es": "¿De quién es?"
+      },
+      "register": "formal",
+      "setting": {
+        "en": "At the end of the lesson some objects are left in the classroom. The school caretaker asks you whose they are.",
+        "ru": "После урока в классе остались вещи. Вахтёр школы спрашивает вас, чьи они.",
+        "es": "Al final de la clase quedan algunos objetos en el aula. El conserje de la escuela te pregunta de quién son."
+      },
+      "ai_role": {
+        "name": "Signor Bassi",
+        "gender": "male",
+        "description": {
+          "en": "A polite school caretaker who holds up objects one by one and asks who they belong to.",
+          "ru": "Вежливый вахтёр школы, который показывает вещи по одной и спрашивает, чьи они.",
+          "es": "Un conserje educado que muestra los objetos uno a uno y pregunta de quién son."
+        }
+      },
+      "learner_role": {
+        "en": "A student who recognises the objects of classmates (Anna, Bruno, Carla) and their own.",
+        "ru": "Студент, который узнаёт вещи однокурсников (Анны, Бруно, Карлы) и свои собственные.",
+        "es": "Un estudiante que reconoce los objetos de sus compañeros (Anna, Bruno, Carla) y los suyos."
+      },
+      "goals": [
+        {
+          "en": "Say whose each object is with 'è di...' / 'sono di...'",
+          "ru": "Сказать, чья каждая вещь, с помощью «è di...» / «sono di...»",
+          "es": "Decir de quién es cada objeto con «è di...» / «sono di...»"
+        },
+        {
+          "en": "Use questo, questa, questi, queste correctly",
+          "ru": "Правильно использовать questo, questa, questi, queste",
+          "es": "Usar bien questo, questa, questi, queste"
+        },
+        {
+          "en": "Speak politely and thank him",
+          "ru": "Говорить вежливо и поблагодарить",
+          "es": "Hablar con cortesía y darle las gracias"
+        }
+      ],
+      "target_vocabulary": [
+        "borsa",
+        "libro",
+        "valigia",
+        "scarpe",
+        "chitarra",
+        "cellulare",
+        "questo"
+      ],
+      "target_structures": [
+        "Di chi è?",
+        "Questo/Questa è di ...",
+        "Queste/Questi sono di ...",
+        "No, è di ..."
+      ],
+      "opening_it": "Buonasera! Scusi, di chi è questa borsa?",
+      "hints_it": [
+        "È di Carla.",
+        "Questa borsa è di ...",
+        "Queste scarpe sono di ...",
+        "No, non è di Anna, è di ...",
+        "Grazie, arrivederci!"
+      ]
+    }
+  ],
+  "review_vocabulary": [
+    "w_pasta",
+    "w_macchina",
+    "w_mare",
+    "w_pizza",
+    "w_facile",
+    "w_difficile",
+    "w_citta",
+    "w_gatto",
+    "w_libro",
+    "w_cellulare",
+    "w_numero",
+    "w_borsa",
+    "w_bello"
   ]
 }

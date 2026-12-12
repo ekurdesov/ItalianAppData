@@ -1,0 +1,12 @@
+# Pipeline work dir (default: pipeline/work/).
+# Regenerable, bulky files are ignored. The agent-written intermediate files
+# (notes/, vocab_in/candidates.json, vocab/, content/, decks.tsv, order.txt,
+# lessons_plan.json) are NOT ignored: incremental updates need them to keep
+# ids stable and to re-assemble the whole dataset, so commit them.
+work/img/
+work/tmp/
+work/vocab_in/tmp_*/
+work/*.log
+work/doctest/
+__pycache__/
+*.pyc

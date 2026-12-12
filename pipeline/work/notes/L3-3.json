@@ -1,0 +1,1923 @@
+{
+  "deck": "L3-3",
+  "unit": 3,
+  "unit_title_it": "I vicini di casa",
+  "session": 3,
+  "page_count": 39,
+  "objectives_it": [
+    "Ripasso: Dove abiti?",
+    "Comprensione scritta: Mi presento",
+    "Grammatica: verbi in -are, -ere",
+    "Chiedere e dire l'indirizzo email"
+  ],
+  "vocabulary": [
+    {
+      "it": "indirizzo",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli indirizzi",
+      "gloss_en": "address",
+      "topic": "address",
+      "pages": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "it": "via",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le vie",
+      "gloss_en": "street",
+      "topic": "address",
+      "pages": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "it": "piazza",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le piazze",
+      "gloss_en": "square",
+      "topic": "address",
+      "pages": [
+        10,
+        12
+      ]
+    },
+    {
+      "it": "corso",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i corsi",
+      "gloss_en": "avenue, main street",
+      "topic": "address",
+      "pages": [
+        12
+      ]
+    },
+    {
+      "it": "vicolo",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i vicoli",
+      "gloss_en": "alley, lane",
+      "topic": "address",
+      "pages": [
+        12
+      ]
+    },
+    {
+      "it": "numero civico",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i numeri civici",
+      "gloss_en": "house/street number",
+      "topic": "address",
+      "pages": [
+        12
+      ]
+    },
+    {
+      "it": "cuoco",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i cuochi",
+      "gloss_en": "cook (f. la cuoca)",
+      "topic": "professions",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "architetto",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli architetti",
+      "gloss_en": "architect",
+      "topic": "professions",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "insegnante",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli insegnanti",
+      "gloss_en": "teacher (m/f)",
+      "topic": "professions",
+      "pages": [
+        15,
+        26
+      ]
+    },
+    {
+      "it": "lavoro",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i lavori",
+      "gloss_en": "job, work",
+      "topic": "professions",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "numero di cellulare",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i numeri di cellulare",
+      "gloss_en": "mobile phone number",
+      "topic": "contact details",
+      "pages": [
+        14,
+        16
+      ]
+    },
+    {
+      "it": "indirizzo e-mail",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli indirizzi e-mail",
+      "gloss_en": "email address",
+      "topic": "contact details",
+      "pages": [
+        14,
+        16,
+        18
+      ]
+    },
+    {
+      "it": "indirizzo di posta elettronica",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli indirizzi di posta elettronica",
+      "gloss_en": "email address (formal term)",
+      "topic": "contact details",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "it": "e-mail",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le e-mail",
+      "gloss_en": "email",
+      "topic": "contact details",
+      "pages": [
+        18,
+        20,
+        28,
+        31
+      ]
+    },
+    {
+      "it": "nome utente",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i nomi utente",
+      "gloss_en": "username",
+      "topic": "contact details",
+      "pages": [
+        15,
+        16
+      ]
+    },
+    {
+      "it": "hobby",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli hobby",
+      "gloss_en": "hobby",
+      "topic": "free time",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "paese",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i paesi",
+      "gloss_en": "country",
+      "topic": "geography",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "it": "Cina",
+      "article": "la",
+      "pos": "proper noun",
+      "gender": "f",
+      "plural": null,
+      "gloss_en": "China",
+      "topic": "countries",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "it": "inglese",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": "inglesi",
+      "gloss_en": "English",
+      "topic": "nationalities",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "argentino",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": "argentini",
+      "gloss_en": "Argentinian",
+      "topic": "nationalities",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "sposato",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": "sposati",
+      "gloss_en": "married",
+      "topic": "marital status",
+      "pages": [
+        15,
+        16
+      ]
+    },
+    {
+      "it": "nuovo",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": "nuovi",
+      "gloss_en": "new",
+      "topic": "description",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "it": "chattare",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to chat online",
+      "topic": "free time",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "it": "conoscere",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to get to know, to meet",
+      "topic": "free time",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "it": "presentarsi",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to introduce oneself (mi presento)",
+      "topic": "personal details",
+      "pages": [
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "it": "chiocciola",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le chiocciole",
+      "gloss_en": "snail; the @ sign",
+      "topic": "email",
+      "pages": [
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "it": "lumaca",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le lumache",
+      "gloss_en": "snail",
+      "topic": "email",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "scala a chiocciola",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le scale a chiocciola",
+      "gloss_en": "spiral staircase",
+      "topic": "email",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "punto",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i punti",
+      "gloss_en": "dot, full stop",
+      "topic": "email",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "trattino",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i trattini",
+      "gloss_en": "hyphen, dash",
+      "topic": "email",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "trattino basso",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i trattini bassi",
+      "gloss_en": "underscore",
+      "topic": "email",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "maiuscola",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le maiuscole",
+      "gloss_en": "capital letter",
+      "topic": "email",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "minuscola",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le minuscole",
+      "gloss_en": "lowercase letter",
+      "topic": "email",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "come si pronuncia?",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "how is it pronounced?",
+      "topic": "classroom language",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "cosa significa?",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "what does it mean?",
+      "topic": "classroom language",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "non ho capito",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "I didn't understand",
+      "topic": "classroom language",
+      "pages": [
+        20,
+        21
+      ]
+    },
+    {
+      "it": "quindi",
+      "article": null,
+      "pos": "conjunction",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "so, therefore",
+      "topic": "connectors",
+      "pages": [
+        20,
+        21
+      ]
+    },
+    {
+      "it": "abitare",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to live (reside)",
+      "topic": "verbs -are",
+      "pages": [
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "it": "parlare",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to speak, to talk",
+      "topic": "verbs -are",
+      "pages": [
+        24,
+        28
+      ]
+    },
+    {
+      "it": "presentare",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to introduce, to present",
+      "topic": "verbs -are",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "regalare",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to give as a gift",
+      "topic": "verbs -are",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "indicare",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to point out, to show",
+      "topic": "verbs -are",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "portare",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to bring, to carry",
+      "topic": "verbs -are",
+      "pages": [
+        26,
+        29
+      ]
+    },
+    {
+      "it": "comprare",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to buy",
+      "topic": "verbs -are",
+      "pages": [
+        26,
+        29
+      ]
+    },
+    {
+      "it": "preparare",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to prepare",
+      "topic": "verbs -are",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "stirare",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to iron",
+      "topic": "verbs -are",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "arrivare",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to arrive",
+      "topic": "verbs -are",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "guardare",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to watch, to look at",
+      "topic": "verbs -are",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "guidare",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to drive",
+      "topic": "verbs -are",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "imparare",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to learn",
+      "topic": "verbs -are",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "passare",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to spend (time); to pass",
+      "topic": "verbs -are",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "cambiare",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to change",
+      "topic": "verbs -are",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "lavorare",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to work",
+      "topic": "verbs -are",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "mangiare",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to eat",
+      "topic": "verbs -are",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "ascoltare",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to listen to",
+      "topic": "verbs -are",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "vedere",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to see",
+      "topic": "verbs -ere",
+      "pages": [
+        25
+      ]
+    },
+    {
+      "it": "vivere",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to live",
+      "topic": "verbs -ere",
+      "pages": [
+        27,
+        28,
+        31
+      ]
+    },
+    {
+      "it": "ricevere",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to receive",
+      "topic": "verbs -ere",
+      "pages": [
+        27,
+        28
+      ]
+    },
+    {
+      "it": "perdere",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to lose",
+      "topic": "verbs -ere",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "scrivere",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to write",
+      "topic": "verbs -ere",
+      "pages": [
+        27,
+        28,
+        31
+      ]
+    },
+    {
+      "it": "prendere",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to take",
+      "topic": "verbs -ere",
+      "pages": [
+        27,
+        28
+      ]
+    },
+    {
+      "it": "mettere",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to put",
+      "topic": "verbs -ere",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "mettere in ordine",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to tidy up",
+      "topic": "home",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "vendere",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to sell",
+      "topic": "verbs -ere",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "chiedere",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to ask",
+      "topic": "verbs -ere",
+      "pages": [
+        27,
+        31
+      ]
+    },
+    {
+      "it": "correre",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to run",
+      "topic": "verbs -ere",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "leggere",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to read",
+      "topic": "verbs -ere",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "chiudere",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to close",
+      "topic": "verbs -ere",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "rispondere",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to answer",
+      "topic": "verbs -ere",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "amico",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli amici",
+      "gloss_en": "friend",
+      "topic": "people",
+      "pages": [
+        26,
+        28
+      ]
+    },
+    {
+      "it": "vigile",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i vigili",
+      "gloss_en": "traffic police officer",
+      "topic": "professions",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "strada",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le strade",
+      "gloss_en": "road, street, way",
+      "topic": "city",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "turista",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i turisti",
+      "gloss_en": "tourist (m/f)",
+      "topic": "people",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "fiore",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i fiori",
+      "gloss_en": "flower",
+      "topic": "objects",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "direttrice",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le direttrici",
+      "gloss_en": "director, headmistress (f)",
+      "topic": "professions",
+      "pages": [
+        26,
+        31
+      ]
+    },
+    {
+      "it": "ospite",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli ospiti",
+      "gloss_en": "guest",
+      "topic": "people",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "camicia",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le camicie",
+      "gloss_en": "shirt",
+      "topic": "clothes",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "marito",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i mariti",
+      "gloss_en": "husband",
+      "topic": "family",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "disco",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i dischi",
+      "gloss_en": "record (music)",
+      "topic": "objects",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "chiave",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le chiavi",
+      "gloss_en": "key",
+      "topic": "objects",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "lettera",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le lettere",
+      "gloss_en": "letter",
+      "topic": "objects",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "amore",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli amori",
+      "gloss_en": "love",
+      "topic": "feelings",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "stanza",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le stanze",
+      "gloss_en": "room",
+      "topic": "home",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "informazione",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le informazioni",
+      "gloss_en": "information",
+      "topic": "other",
+      "pages": [
+        27,
+        31
+      ]
+    },
+    {
+      "it": "regalo",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i regali",
+      "gloss_en": "gift",
+      "topic": "objects",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "giornale",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i giornali",
+      "gloss_en": "newspaper",
+      "topic": "objects",
+      "pages": [
+        29,
+        31
+      ]
+    },
+    {
+      "it": "mattina",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le mattine",
+      "gloss_en": "morning",
+      "topic": "time",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "televisione",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le televisioni",
+      "gloss_en": "television",
+      "topic": "home",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "macchina sportiva",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le macchine sportive",
+      "gloss_en": "sports car",
+      "topic": "transport",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "settimana",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le settimane",
+      "gloss_en": "week",
+      "topic": "time",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "montagna",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le montagne",
+      "gloss_en": "mountain(s)",
+      "topic": "nature",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "fine mese",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": null,
+      "gloss_en": "end of the month",
+      "topic": "time",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "ora",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le ore",
+      "gloss_en": "hour",
+      "topic": "time",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "parco",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i parchi",
+      "gloss_en": "park",
+      "topic": "city",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "negozio",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i negozi",
+      "gloss_en": "shop",
+      "topic": "city",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "telefono",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i telefoni",
+      "gloss_en": "telephone",
+      "topic": "objects",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "libro",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i libri",
+      "gloss_en": "book",
+      "topic": "objects",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "interessante",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": "interessanti",
+      "gloss_en": "interesting",
+      "topic": "description",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "musica classica",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": null,
+      "gloss_en": "classical music",
+      "topic": "free time",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "ogni giorno",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "every day",
+      "topic": "time",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "it": "in fretta",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "quickly, in a hurry",
+      "topic": "time",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "it": "al giorno",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "per day",
+      "topic": "time",
+      "pages": [
+        28,
+        29
+      ]
+    },
+    {
+      "it": "più di quaranta",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "more than forty",
+      "topic": "numbers",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "sempre",
+      "article": null,
+      "pos": "adverb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "always",
+      "topic": "frequency",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "troppo",
+      "article": null,
+      "pos": "adverb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "too much",
+      "topic": "quantity",
+      "pages": [
+        29
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "it": "Dove abiti? / Dove abita?",
+      "function_en": "asking where someone lives (informal / formal)",
+      "register": "neutral",
+      "pages": [
+        12
+      ]
+    },
+    {
+      "it": "Qual è il tuo indirizzo?",
+      "function_en": "asking someone's address",
+      "register": "informal",
+      "pages": [
+        12
+      ]
+    },
+    {
+      "it": "Qual è il Suo indirizzo?",
+      "function_en": "asking someone's address",
+      "register": "formal",
+      "pages": [
+        12
+      ]
+    },
+    {
+      "it": "Il mio indirizzo è via Garibaldi, 8.",
+      "function_en": "giving your address",
+      "register": "neutral",
+      "pages": [
+        12
+      ]
+    },
+    {
+      "it": "No, Carlo abita in via...",
+      "function_en": "correcting wrong information about an address",
+      "register": "neutral",
+      "pages": [
+        10,
+        11
+      ]
+    },
+    {
+      "it": "Mi presento.",
+      "function_en": "introducing yourself",
+      "register": "neutral",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "Il mio numero di cellulare è...",
+      "function_en": "giving your phone number",
+      "register": "neutral",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "it": "Il mio nome utente è...",
+      "function_en": "giving your username",
+      "register": "neutral",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "it": "Mi piace conoscere persone nuove.",
+      "function_en": "saying what you like",
+      "register": "neutral",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "it": "Come si chiama? / Di dov'è? / È sposato?",
+      "function_en": "asking about a third person",
+      "register": "neutral",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "Qual è il suo hobby? – Il suo hobby è...",
+      "function_en": "asking and saying someone's hobby",
+      "register": "neutral",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "Che lavoro fa? – È...",
+      "function_en": "asking and saying someone's job",
+      "register": "neutral",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "it": "Come si pronuncia?",
+      "function_en": "asking how to pronounce something",
+      "register": "neutral",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "Cosa significa?",
+      "function_en": "asking what something means",
+      "register": "neutral",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "Qual è il tuo indirizzo email?",
+      "function_en": "asking for an email address",
+      "register": "informal",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "Qual è il Suo indirizzo email?",
+      "function_en": "asking for an email address",
+      "register": "formal",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "Il mio indirizzo email è...",
+      "function_en": "giving your email address",
+      "register": "neutral",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "it": "Qual è la mail di Mario?",
+      "function_en": "asking for someone else's email",
+      "register": "informal",
+      "pages": [
+        20,
+        21
+      ]
+    },
+    {
+      "it": "Come scusa? Non ho capito.",
+      "function_en": "asking someone to repeat",
+      "register": "informal",
+      "pages": [
+        20,
+        21
+      ]
+    },
+    {
+      "it": "Con chi parli? – Parlo con Maria.",
+      "function_en": "asking and saying who you are talking to",
+      "register": "informal",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "Ciao Luca, come stai? – Sto bene, grazie.",
+      "function_en": "greeting and asking how someone is",
+      "register": "informal",
+      "pages": [
+        3,
+        7
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "topic_it": "dire l'indirizzo (ripasso)",
+      "explanation_en": "Review of asking for and giving an address in informal (tu) and formal (Lei) register: a + city, in + via/piazza/corso + name and number. Learners correct wrong addresses using a map.",
+      "forms_or_table": "Dove abiti? / Dove abita? | Qual è il tuo / il Suo indirizzo? | Abito a Roma in via Garibaldi, 8.",
+      "examples_it": [
+        "Carlo abita a Roma in via...",
+        "Abito a Roma in via Garibaldi, 8.",
+        "Il mio indirizzo è via Garibaldi, 8."
+      ],
+      "pages": [
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "topic_it": "presente indicativo dei verbi regolari in -ARE",
+      "explanation_en": "Regular -are verbs (model: parlare) drop -are and add -o, -i, -a, -iamo, -ate, -ano. Verbs ending in -care/-gare keep the hard sound, and -iare verbs keep one i in the tu form (mangi, cambi).",
+      "forms_or_table": "parlare: io parlo, tu parli, lui/lei parla, noi parliamo, voi parlate, loro parlano",
+      "examples_it": [
+        "Luca presenta gli amici all'insegnante.",
+        "Noi compriamo il gelato.",
+        "Tu guardi troppo la televisione.",
+        "I signori Rossi cambiano casa."
+      ],
+      "pages": [
+        24,
+        26,
+        29,
+        30
+      ]
+    },
+    {
+      "topic_it": "presente indicativo dei verbi regolari in -ERE",
+      "explanation_en": "Regular -ere verbs (model: vedere) drop -ere and add -o, -i, -e, -iamo, -ete, -ono. Verbs like leggere and chiudere follow the same pattern.",
+      "forms_or_table": "vedere: io vedo, tu vedi, lui/lei vede, noi vediamo, voi vedete, loro vedono",
+      "examples_it": [
+        "Noi viviamo in America.",
+        "Marco perde sempre le chiavi di casa.",
+        "Gli studenti prendono l'autobus delle 7.",
+        "Olga e Nunzia leggono un libro interessante."
+      ],
+      "pages": [
+        25,
+        27,
+        31,
+        32
+      ]
+    },
+    {
+      "topic_it": "possessivi mio, tuo, suo / Suo",
+      "explanation_en": "Possessives with the article are used to give personal details: il mio numero, il mio nome utente, il suo hobby (his/her) and il Suo indirizzo (formal 'your').",
+      "forms_or_table": "il mio / il tuo / il suo (di lui/lei) / il Suo (formale)",
+      "examples_it": [
+        "Il mio indirizzo e-mail è...",
+        "Qual è il suo hobby?",
+        "Qual è il Suo indirizzo email?"
+      ],
+      "pages": [
+        14,
+        15,
+        16,
+        18
+      ]
+    },
+    {
+      "topic_it": "compitare un indirizzo email",
+      "explanation_en": "To spell an email address Italians name the letters and the symbols: @ is 'chiocciola' (snail), '.' is 'punto', '-' is 'trattino', '_' is 'trattino basso', and they specify maiuscola or minuscola for capitals and lowercase letters.",
+      "forms_or_table": ". punto | _ trattino basso | - trattino | @ chiocciola | A maiuscola | a minuscola",
+      "examples_it": [
+        "emme, a, erre, i, o, ti, ti, o...",
+        "Il mio indirizzo email è..."
+      ],
+      "pages": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    }
+  ],
+  "verbs_drilled": [
+    {
+      "infinitive": "abitare",
+      "tense": "presente",
+      "evidence": "conjugation pictures p.9 / Dove abiti? correggete gli indirizzi pp.10-11"
+    },
+    {
+      "infinitive": "parlare",
+      "tense": "presente",
+      "evidence": "PRESENTE INDICATIVO VERBI IN -ARE model p.24 / Con chi parli? p.28"
+    },
+    {
+      "infinitive": "vedere",
+      "tense": "presente",
+      "evidence": "PRESENTE INDICATIVO VERBI IN -ERE model p.25"
+    },
+    {
+      "infinitive": "presentare",
+      "tense": "presente",
+      "evidence": "VERBI IN -ARE (presentare) ____ p.26"
+    },
+    {
+      "infinitive": "regalare",
+      "tense": "presente",
+      "evidence": "VERBI IN -ARE (regalare) ____ p.26"
+    },
+    {
+      "infinitive": "indicare",
+      "tense": "presente",
+      "evidence": "VERBI IN -ARE (indicare) ____ p.26"
+    },
+    {
+      "infinitive": "portare",
+      "tense": "presente",
+      "evidence": "VERBI IN -ARE (portare) ____ p.26"
+    },
+    {
+      "infinitive": "comprare",
+      "tense": "presente",
+      "evidence": "VERBI IN -ARE (comprare) ____ p.26"
+    },
+    {
+      "infinitive": "preparare",
+      "tense": "presente",
+      "evidence": "VERBI IN -ARE (preparare) ____ p.26"
+    },
+    {
+      "infinitive": "stirare",
+      "tense": "presente",
+      "evidence": "VERBI IN -ARE (stirare) ____ p.26"
+    },
+    {
+      "infinitive": "arrivare",
+      "tense": "presente",
+      "evidence": "VERBI IN -ARE (arrivare) ____ p.26"
+    },
+    {
+      "infinitive": "guardare",
+      "tense": "presente",
+      "evidence": "VERBI IN -ARE (guardare) ____ pp.29-30"
+    },
+    {
+      "infinitive": "guidare",
+      "tense": "presente",
+      "evidence": "VERBI IN -ARE (guidare) ____ pp.29-30"
+    },
+    {
+      "infinitive": "imparare",
+      "tense": "presente",
+      "evidence": "VERBI IN -ARE (imparare) ____ pp.29-30"
+    },
+    {
+      "infinitive": "passare",
+      "tense": "presente",
+      "evidence": "VERBI IN -ARE (passare) ____ pp.29-30"
+    },
+    {
+      "infinitive": "cambiare",
+      "tense": "presente",
+      "evidence": "VERBI IN -ARE (cambiare) ____ pp.29-30"
+    },
+    {
+      "infinitive": "lavorare",
+      "tense": "presente",
+      "evidence": "VERBI IN -ARE (lavorare) ____ pp.29-30"
+    },
+    {
+      "infinitive": "vivere",
+      "tense": "presente",
+      "evidence": "VERBI IN -ERE (vivere) ____ p.27"
+    },
+    {
+      "infinitive": "ricevere",
+      "tense": "presente",
+      "evidence": "VERBI IN -ERE (ricevere) ____ p.27"
+    },
+    {
+      "infinitive": "perdere",
+      "tense": "presente",
+      "evidence": "VERBI IN -ERE (perdere) ____ p.27"
+    },
+    {
+      "infinitive": "scrivere",
+      "tense": "presente",
+      "evidence": "VERBI IN -ERE (scrivere) ____ p.27"
+    },
+    {
+      "infinitive": "prendere",
+      "tense": "presente",
+      "evidence": "VERBI IN -ERE (prendere) ____ p.27"
+    },
+    {
+      "infinitive": "mettere",
+      "tense": "presente",
+      "evidence": "VERBI IN -ERE (mettere) ____ p.27"
+    },
+    {
+      "infinitive": "vendere",
+      "tense": "presente",
+      "evidence": "VERBI IN -ERE (vendere) ____ p.27"
+    },
+    {
+      "infinitive": "chiedere",
+      "tense": "presente",
+      "evidence": "VERBI IN -ERE (chiedere) ____ p.27"
+    },
+    {
+      "infinitive": "correre",
+      "tense": "presente",
+      "evidence": "VERBI IN -ERE (correre) ____ pp.31-32"
+    },
+    {
+      "infinitive": "leggere",
+      "tense": "presente",
+      "evidence": "VERBI IN -ERE (leggere) ____ pp.31-32"
+    },
+    {
+      "infinitive": "chiudere",
+      "tense": "presente",
+      "evidence": "VERBI IN -ERE (chiudere) ____ pp.31-32"
+    },
+    {
+      "infinitive": "rispondere",
+      "tense": "presente",
+      "evidence": "VERBI IN -ERE (rispondere) ____ pp.31-32"
+    },
+    {
+      "infinitive": "mangiare",
+      "tense": "presente",
+      "evidence": "PRENDO L'AUTOBUS continuate p.28 (question in voi/lei form)"
+    },
+    {
+      "infinitive": "ascoltare",
+      "tense": "presente",
+      "evidence": "PRENDO L'AUTOBUS continuate p.28 (question in voi/lei form)"
+    }
+  ],
+  "classroom_instructions_it": [
+    "Correggete gli indirizzi.",
+    "Leggete e rispondete.",
+    "Rispondete.",
+    "Lavorate in coppia.",
+    "Completate.",
+    "Continuate.",
+    "Soluzioni."
+  ],
+  "exercise_patterns": [
+    {
+      "type": "q_and_a",
+      "instruction_it": "Correggete gli indirizzi.",
+      "skill": "correcting wrong address statements by reading a map (No, X abita in via...)",
+      "pages": [
+        10,
+        11
+      ]
+    },
+    {
+      "type": "q_and_a",
+      "instruction_it": "Leggete e rispondete.",
+      "skill": "reading short self-introductions and answering questions on name, origin, job, contacts and hobbies",
+      "pages": [
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "type": "q_and_a",
+      "instruction_it": "Rispondete.",
+      "skill": "classroom language: asking how a word is pronounced and what it means",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "type": "open_speaking",
+      "instruction_it": "Lavorate in coppia.",
+      "skill": "information gap: asking for and spelling out missing email addresses (Studente A / Studente B)",
+      "pages": [
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Completate.",
+      "skill": "conjugating regular -are verbs in the present",
+      "pages": [
+        26,
+        29,
+        30
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Completate.",
+      "skill": "conjugating regular -ere verbs in the present",
+      "pages": [
+        27,
+        31,
+        32
+      ]
+    },
+    {
+      "type": "q_and_a",
+      "instruction_it": "Continuate.",
+      "skill": "answering questions with -are/-ere verbs using picture prompts (Con chi parli? Parlo con Maria.)",
+      "pages": [
+        28
+      ]
+    }
+  ],
+  "communicative_activities": [
+    {
+      "title_it": "Come stai?",
+      "task_en": "Warm-up: learners say how they are with alternatives to 'sto bene'.",
+      "roles_en": [],
+      "target_language_it": [
+        "Come stai?",
+        "Benissimo!",
+        "Così così.",
+        "Tutto a posto."
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "title_it": "Chiedere l'e-mail",
+      "task_en": "Information-gap pair work: each student has some classmates' email addresses and asks the partner for the missing ones, spelling them out letter by letter and asking for repetition.",
+      "roles_en": [
+        "Studente A",
+        "Studente B"
+      ],
+      "target_language_it": [
+        "Qual è la mail di...?",
+        "Come scusa? Non ho capito.",
+        "chiocciola",
+        "punto",
+        "trattino basso"
+      ],
+      "pages": [
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "title_it": "Mi presento",
+      "task_en": "After reading model introductions, learners ask about and present a person: name, origin, marital status, contacts, hobby and job.",
+      "roles_en": [],
+      "target_language_it": [
+        "Come si chiama?",
+        "Di dov'è?",
+        "Che lavoro fa?",
+        "Qual è il suo hobby?"
+      ],
+      "pages": [
+        16
+      ]
+    },
+    {
+      "title_it": "Momenti di riflessione",
+      "task_en": "Learners reflect on what went well, what was unclear and why.",
+      "roles_en": [],
+      "target_language_it": [
+        "perché?"
+      ],
+      "pages": [
+        34
+      ]
+    }
+  ],
+  "listening_reading": [
+    {
+      "title_it": "Mi presento",
+      "kind": "reading",
+      "summary_en": "Four short speech-bubble introductions in which people give their nationality, job, marital status, hobbies and a phone number, email or social-media username.",
+      "characters": [
+        {
+          "name": "Lidia White",
+          "gender": "female"
+        },
+        {
+          "name": "Oscar Benini",
+          "gender": "male"
+        },
+        {
+          "name": "Li Fang",
+          "gender": "female"
+        },
+        {
+          "name": "John Meyer",
+          "gender": "male"
+        }
+      ],
+      "pages": [
+        14,
+        15
+      ]
+    }
+  ],
+  "pronunciation": [
+    {
+      "topic_it": "chiocciola e accento tonico",
+      "explanation_en": "Learners practise pronouncing 'chiocciola' (the @ sign) and other words where the stress or a vowel is highlighted, e.g. maiùscola, minùscola, vìgile, òspiti, Àngela.",
+      "examples_it": [
+        "chiocciola",
+        "maiuscola",
+        "minuscola",
+        "vigile",
+        "ospiti",
+        "Angela",
+        "ordine",
+        "amici"
+      ]
+    }
+  ],
+  "culture_en": [
+    "In Italian the @ sign is called 'chiocciola' because it looks like a snail; a spiral staircase is also 'scala a chiocciola'.",
+    "When spelling email addresses Italians say 'punto' for the dot and specify 'maiuscola' or 'minuscola' for letter case.",
+    "Common Italian email providers appear in examples: libero.it, virgilio.it, tiscali.it, alongside gmail and hotmail."
+  ],
+  "corrections_it": [],
+  "uncertain": [
+    "p.26: the slide's answer key prints 'ragalate'; the correct form 'regalate' is assumed (typo on the slide).",
+    "p.15: 'TG' appears as a chat platform name (likely Telegram); kept as written.",
+    "p.28 lists picture prompts (a un amico, un gelato, in Francia, musica classica, più di quaranta) for answering the questions; answers are not shown.",
+    "p.35 shows a calendar for April 2026 with '200 USD'; it appears administrative and was ignored.",
+    "Homework slides pp.6-7 ignored. 'l'italiano perfetto' slides pp.4, 8, 13, 23, 33 are empty. p.39 is blank."
+  ]
+}

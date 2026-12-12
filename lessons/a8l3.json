@@ -1,0 +1,2684 @@
+{
+  "lesson_info": {
+    "id": "A1-L8-3",
+    "title": "Al matrimonio",
+    "level": "A1",
+    "unit": 8,
+    "session": 3,
+    "unit_title": {
+      "it": "Al matrimonio",
+      "en": "At the wedding",
+      "ru": "На свадьбе",
+      "es": "En la boda"
+    },
+    "objectives": {
+      "it": [
+        "Ripasso: Un mondo al contrario",
+        "Comprensione orale: Che tipo è?",
+        "Grammatica: i possessivi",
+        "Attività comunicativa: Chi cerca trova"
+      ],
+      "en": [
+        "Review: \"Un mondo al contrario\" (A world upside down)",
+        "Listening: \"Che tipo è?\" (What is he/she like?)",
+        "Grammar: possessives",
+        "Speaking activity: \"Chi cerca trova\" (Seek and you shall find)"
+      ],
+      "ru": [
+        "Повторение: «Un mondo al contrario» (Мир наоборот)",
+        "Аудирование: «Che tipo è?» (Что он/она за человек?)",
+        "Грамматика: притяжательные прилагательные",
+        "Коммуникативное задание: «Chi cerca trova» (Кто ищет, тот найдёт)"
+      ],
+      "es": [
+        "Repaso: «Un mondo al contrario» (Un mundo al revés)",
+        "Comprensión auditiva: «Che tipo è?» (¿Cómo es?)",
+        "Gramática: los posesivos",
+        "Actividad comunicativa: «Chi cerca trova» (Quien busca, encuentra)"
+      ]
+    },
+    "order": 58,
+    "source": {
+      "deck": "L8-3",
+      "note": null
+    }
+  },
+  "language_rules": [
+    {
+      "id": "A1-L8-3-R01",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "A world upside down: opposite adjectives",
+        "ru": "Мир наоборот: прилагательные-антонимы",
+        "es": "Un mundo al revés: adjetivos contrarios"
+      },
+      "description": {
+        "en": "Many adjectives have a clear opposite. When you say the opposite, keep the agreement with the noun: La mia stanza è piccola → La mia stanza è grande; Le valigie sono leggere → Le valigie sono pesanti. Anziano is a polite word for an old person; for things say vecchio.",
+        "ru": "У многих прилагательных есть явный антоним. Когда говорите «наоборот», сохраняйте согласование с существительным: La mia stanza è piccola → La mia stanza è grande; Le valigie sono leggere → Le valigie sono pesanti. Anziano — вежливое слово для пожилого человека; о вещах говорят vecchio.",
+        "es": "Muchos adjetivos tienen un contrario claro. Al decir lo contrario, mantén la concordancia con el sustantivo: La mia stanza è piccola → La mia stanza è grande; Le valigie sono leggere → Le valigie sono pesanti. Anziano es la forma educada de decir que una persona es mayor; para las cosas se dice vecchio."
+      },
+      "table": {
+        "headers": [
+          "",
+          "contrario"
+        ],
+        "rows": [
+          [
+            "piccolo",
+            "grande"
+          ],
+          [
+            "basso",
+            "alto"
+          ],
+          [
+            "giovane",
+            "anziano"
+          ],
+          [
+            "facile",
+            "difficile"
+          ],
+          [
+            "economico",
+            "costoso"
+          ],
+          [
+            "leggero",
+            "pesante"
+          ],
+          [
+            "magro",
+            "grasso"
+          ],
+          [
+            "lungo",
+            "corto"
+          ],
+          [
+            "rumoroso",
+            "tranquillo"
+          ],
+          [
+            "caotico",
+            "organizzato"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Il mio vicino non è giovane, è anziano.",
+          "en": "My neighbour isn't young, he's elderly.",
+          "ru": "Мой сосед не молодой, он пожилой.",
+          "es": "Mi vecino no es joven, es mayor."
+        },
+        {
+          "it": "L'esercizio 1 è facile, l'esercizio 2 è difficile.",
+          "en": "Exercise 1 is easy, exercise 2 is difficult.",
+          "ru": "Упражнение 1 лёгкое, упражнение 2 трудное.",
+          "es": "El ejercicio 1 es fácil; el ejercicio 2 es difícil."
+        },
+        {
+          "it": "Le mie scarpe sono economiche, le tue sono costose.",
+          "en": "My shoes are cheap, yours are expensive.",
+          "ru": "Мои туфли дешёвые, а твои дорогие.",
+          "es": "Mis zapatos son baratos; los tuyos son caros."
+        },
+        {
+          "it": "La mia valigia è pesante!",
+          "en": "My suitcase is heavy!",
+          "ru": "Мой чемодан тяжёлый!",
+          "es": "¡Mi maleta pesa mucho!"
+        },
+        {
+          "it": "Il centro commerciale è rumoroso, il parco è tranquillo.",
+          "en": "The shopping centre is noisy, the park is quiet.",
+          "ru": "В торговом центре шумно, а в парке тихо.",
+          "es": "El centro comercial es ruidoso; el parque es tranquilo."
+        }
+      ]
+    },
+    {
+      "id": "A1-L8-3-R02",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Agreement in the plural (review)",
+        "ru": "Согласование во множественном числе (повторение)",
+        "es": "La concordancia en plural (repaso)"
+      },
+      "description": {
+        "en": "Masculine adjectives: -o → -i (arrabbiato → arrabbiati), -e → -i (sorridente → sorridenti), -ista → -isti (ottimista → ottimisti). Feminine adjectives: -a → -e (contenta → contente), -e → -i (triste → tristi), -ista → -iste (pessimista → pessimiste). For a mixed group of masculine and feminine nouns, use the masculine plural.",
+        "ru": "Мужской род: -o → -i (arrabbiato → arrabbiati), -e → -i (sorridente → sorridenti), -ista → -isti (ottimista → ottimisti). Женский род: -a → -e (contenta → contente), -e → -i (triste → tristi), -ista → -iste (pessimista → pessimiste). Если существительные разного рода, прилагательное ставится в мужском роде множественного числа.",
+        "es": "Masculino: -o → -i (arrabbiato → arrabbiati), -e → -i (sorridente → sorridenti), -ista → -isti (ottimista → ottimisti). Femenino: -a → -e (contenta → contente), -e → -i (triste → tristi), -ista → -iste (pessimista → pessimiste). Si los sustantivos son de géneros distintos, el adjetivo va en masculino plural."
+      },
+      "table": {
+        "headers": [
+          "",
+          "singolare",
+          "plurale"
+        ],
+        "rows": [
+          [
+            "maschile -o",
+            "arrabbiato",
+            "arrabbiati"
+          ],
+          [
+            "maschile -e",
+            "sorridente",
+            "sorridenti"
+          ],
+          [
+            "maschile -ista",
+            "ottimista",
+            "ottimisti"
+          ],
+          [
+            "femminile -a",
+            "contenta",
+            "contente"
+          ],
+          [
+            "femminile -e",
+            "triste",
+            "tristi"
+          ],
+          [
+            "femminile -ista",
+            "pessimista",
+            "pessimiste"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "I ragazzi sono arrabbiati.",
+          "en": "The boys are angry.",
+          "ru": "Ребята сердятся.",
+          "es": "Los chicos están enfadados."
+        },
+        {
+          "it": "Le ragazze sono contente.",
+          "en": "The girls are happy.",
+          "ru": "Девушки довольны.",
+          "es": "Las chicas están contentas."
+        },
+        {
+          "it": "Le mie amiche sono ottimiste.",
+          "en": "My (female) friends are optimistic.",
+          "ru": "Мои подруги — оптимистки.",
+          "es": "Mis amigas son optimistas."
+        },
+        {
+          "it": "Il cappotto e la giacca sono pesanti.",
+          "en": "The coat and the jacket are heavy.",
+          "ru": "Пальто и пиджак тяжёлые.",
+          "es": "El abrigo y la chaqueta pesan mucho."
+        },
+        {
+          "it": "Marco e Giulia sono sorridenti.",
+          "en": "Marco and Giulia are smiling.",
+          "ru": "Марко и Джулия улыбаются.",
+          "es": "Marco y Giulia están sonrientes."
+        }
+      ]
+    },
+    {
+      "id": "A1-L8-3-R03",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "Strengths and flaws",
+        "ru": "Достоинства и недостатки",
+        "es": "Virtudes y defectos"
+      },
+      "description": {
+        "en": "A pregio is a good quality and a difetto is a flaw. Strengths include generoso, altruista (selfless), dinamico, organizzato, curioso and distinto (refined); flaws include cattivo (mean), aggressivo, maleducato and caotico. Some traits, like introverso and estroverso, are not good or bad: it depends! Ask Sono pregi o difetti?",
+        "ru": "Pregio — достоинство, difetto — недостаток. К достоинствам относятся generoso (щедрый), altruista (бескорыстный), dinamico (энергичный), organizzato (организованный), curioso (любознательный) и distinto (утончённый, солидный); к недостаткам — cattivo (злой), aggressivo, maleducato и caotico (безалаберный). Некоторые черты, например introverso (интроверт) и estroverso (экстраверт), ни хорошие, ни плохие: смотря как! Спросите: Sono pregi o difetti?",
+        "es": "Un pregio es una virtud y un difetto es un defecto. Entre las virtudes: generoso, altruista, dinamico, organizzato, curioso y distinto (elegante, educado); entre los defectos: cattivo (malo), aggressivo, maleducato y caotico (desordenado). Algunos rasgos, como introverso y estroverso, no son ni buenos ni malos: ¡depende! Pregunta: Sono pregi o difetti?"
+      },
+      "table": {
+        "headers": [
+          "pregi",
+          "difetti"
+        ],
+        "rows": [
+          [
+            "generoso",
+            "egoista"
+          ],
+          [
+            "altruista",
+            "cattivo"
+          ],
+          [
+            "organizzato",
+            "caotico"
+          ],
+          [
+            "educato",
+            "maleducato"
+          ],
+          [
+            "calmo",
+            "aggressivo"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "La generosità è un pregio.",
+          "en": "Generosity is a good quality.",
+          "ru": "Щедрость — это достоинство.",
+          "es": "La generosidad es una virtud."
+        },
+        {
+          "it": "Il mio difetto? Sono un po' caotico.",
+          "en": "My flaw? I'm a bit messy.",
+          "ru": "Мой недостаток? Я немного безалаберный.",
+          "es": "¿Mi defecto? Soy un poco desordenado."
+        },
+        {
+          "it": "La mia amica è dinamica e curiosa.",
+          "en": "My friend is energetic and curious.",
+          "ru": "Моя подруга энергичная и любознательная.",
+          "es": "Mi amiga es dinámica y curiosa."
+        },
+        {
+          "it": "Lui è introverso, lei è estroversa.",
+          "en": "He's introverted, she's extroverted.",
+          "ru": "Он интроверт, она экстраверт.",
+          "es": "Él es introvertido; ella es extrovertida."
+        },
+        {
+          "it": "Il nuovo capo è distinto e affascinante.",
+          "en": "The new boss is refined and charming.",
+          "ru": "Новый начальник солидный и обаятельный.",
+          "es": "El nuevo jefe es elegante y encantador."
+        }
+      ]
+    },
+    {
+      "id": "A1-L8-3-R04",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Possessives and Di chi è?",
+        "ru": "Притяжательные прилагательные и Di chi è?",
+        "es": "Los posesivos y Di chi è?"
+      },
+      "description": {
+        "en": "To ask who owns something, say Di chi è? for one thing and Di chi sono? for more things. In the answer you can repeat the noun with article and possessive (È la mia borsa) or use the possessive alone, usually without the article (È mia). The possessive agrees with the thing: questi occhiali → Sono miei; queste chiavi → Sono mie.",
+        "ru": "Чтобы спросить, чья вещь, говорят Di chi è? (об одной вещи) и Di chi sono? (о нескольких). В ответе можно повторить существительное с артиклем и притяжательным прилагательным (È la mia borsa) или сказать только притяжательное, обычно без артикля (È mia). Притяжательное согласуется с вещью: questi occhiali → Sono miei; queste chiavi → Sono mie.",
+        "es": "Para preguntar de quién es algo, se dice Di chi è? para una cosa y Di chi sono? para varias. En la respuesta puedes repetir el sustantivo con artículo y posesivo (È la mia borsa) o usar solo el posesivo, normalmente sin artículo (È mia). El posesivo concuerda con la cosa: questi occhiali → Sono miei; queste chiavi → Sono mie."
+      },
+      "table": {
+        "headers": [
+          "domanda",
+          "risposta lunga",
+          "risposta breve"
+        ],
+        "rows": [
+          [
+            "Di chi è?",
+            "È la mia borsa.",
+            "È mia."
+          ],
+          [
+            "Di chi è?",
+            "È il tuo ombrello.",
+            "È tuo."
+          ],
+          [
+            "Di chi sono?",
+            "Sono le sue chiavi.",
+            "Sono sue."
+          ],
+          [
+            "Di chi sono?",
+            "Sono i loro occhiali.",
+            "Sono loro."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "– Di chi è questa borsa? – È mia.",
+          "en": "– Whose bag is this? – It's mine.",
+          "ru": "– Чья это сумка? – Моя.",
+          "es": "– ¿De quién es este bolso? – Es mío."
+        },
+        {
+          "it": "– Di chi sono questi stivali? – Sono di Paolo.",
+          "en": "– Whose boots are these? – They're Paolo's.",
+          "ru": "– Чьи это сапоги? – Паоло.",
+          "es": "– ¿De quién son estas botas? – Son de Paolo."
+        },
+        {
+          "it": "È tua questa cravatta?",
+          "en": "Is this tie yours?",
+          "ru": "Это твой галстук?",
+          "es": "¿Es tuya esta corbata?"
+        },
+        {
+          "it": "Sono le mie borse.",
+          "en": "They're my bags.",
+          "ru": "Это мои сумки.",
+          "es": "Son mis bolsos."
+        },
+        {
+          "it": "– Sono vostri questi documenti? – Sì, sono nostri.",
+          "en": "– Are these documents yours? – Yes, they're ours.",
+          "ru": "– Это ваши документы? – Да, наши.",
+          "es": "– ¿Son vuestros estos documentos? – Sí, son nuestros."
+        }
+      ]
+    },
+    {
+      "id": "A1-L8-3-R05",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "suo, Suo and proprio",
+        "ru": "suo, Suo и proprio",
+        "es": "suo, Suo y proprio"
+      },
+      "description": {
+        "en": "Suo means \"his\" or \"her\": the owner can be a man or a woman. With a capital letter, Suo means \"your\" when you speak formally with Lei: Signora, come sono i Suoi nuovi vicini? Proprio means \"one's own\" and is used in general statements with ognuno, tutti or an impersonal subject: Ognuno ama il proprio Paese.",
+        "ru": "Suo значит «его» или «её»: владелец может быть мужчиной или женщиной. С заглавной буквы Suo значит «ваш» при вежливом обращении на Lei: Signora, come sono i Suoi nuovi vicini? Proprio — «свой собственный»; его употребляют в общих утверждениях с ognuno (каждый), tutti или безличным подлежащим: Ognuno ama il proprio Paese (Каждый любит свою страну).",
+        "es": "Suo significa «su» (de él o de ella): el poseedor puede ser hombre o mujer. Con mayúscula, Suo significa «su» (de usted) cuando hablas de Lei: Signora, come sono i Suoi nuovi vicini? Proprio significa «propio» y se usa en frases generales con ognuno, tutti o un sujeto impersonal: Ognuno ama il proprio Paese."
+      },
+      "examples": [
+        {
+          "it": "Luca ama la sua città.",
+          "en": "Luca loves his city.",
+          "ru": "Лука любит свой город.",
+          "es": "Luca adora su ciudad."
+        },
+        {
+          "it": "Anna parla con il suo collega.",
+          "en": "Anna is talking to her colleague.",
+          "ru": "Анна разговаривает со своим коллегой.",
+          "es": "Anna habla con su compañero de trabajo."
+        },
+        {
+          "it": "Signor Galli, è Suo questo ombrello?",
+          "en": "Mr Galli, is this umbrella yours?",
+          "ru": "Синьор Галли, это ваш зонт?",
+          "es": "Señor Galli, ¿es suyo este paraguas?"
+        },
+        {
+          "it": "Ognuno ama il proprio Paese.",
+          "en": "Everyone loves their own country.",
+          "ru": "Каждый любит свою страну.",
+          "es": "Cada uno quiere a su propio país."
+        }
+      ]
+    },
+    {
+      "id": "A1-L8-3-R06",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Possessive after the noun: a casa mia, mamma mia!",
+        "ru": "Притяжательное после существительного: a casa mia, mamma mia!",
+        "es": "Posesivo detrás del sustantivo: a casa mia, mamma mia!"
+      },
+      "description": {
+        "en": "In some fixed expressions the possessive comes after the noun and there is no article. A casa mia means \"at / to my place\" (also a casa tua, sua, nostra, vostra, loro). Exclamations like Mamma mia!, Dio mio! (surprise or dismay) and Amore mio! (\"my love\") work the same way.",
+        "ru": "В некоторых устойчивых выражениях притяжательное прилагательное стоит после существительного, а артикля нет. A casa mia — «у меня дома» или «ко мне домой» (также a casa tua, sua, nostra, vostra, loro). Так же устроены восклицания Mamma mia! и Dio mio! (удивление или испуг: «Боже мой!») и Amore mio! («любовь моя»).",
+        "es": "En algunas expresiones fijas el posesivo va detrás del sustantivo y sin artículo. A casa mia significa «en / a mi casa» (también a casa tua, sua, nostra, vostra, loro). Las exclamaciones Mamma mia!, Dio mio! (sorpresa o susto) y Amore mio! («amor mío») funcionan igual."
+      },
+      "examples": [
+        {
+          "it": "Stasera cena a casa mia?",
+          "en": "Dinner at my place tonight?",
+          "ru": "Ужин у меня сегодня вечером?",
+          "es": "¿Cenamos esta noche en mi casa?"
+        },
+        {
+          "it": "Le chiavi sono a casa sua.",
+          "en": "The keys are at his / her place.",
+          "ru": "Ключи у него / у неё дома.",
+          "es": "Las llaves están en su casa."
+        },
+        {
+          "it": "Mamma mia, che caos!",
+          "en": "My goodness, what chaos!",
+          "ru": "Мамма миа, какой бардак!",
+          "es": "¡Madre mía, qué caos!"
+        },
+        {
+          "it": "Ciao, amore mio!",
+          "en": "Hi, my love!",
+          "ru": "Привет, любовь моя!",
+          "es": "¡Hola, amor mío!"
+        },
+        {
+          "it": "Dio mio, è tardissimo!",
+          "en": "Oh my God, it's really late!",
+          "ru": "Боже мой, уже очень поздно!",
+          "es": "¡Dios mío, es tardísimo!"
+        }
+      ]
+    },
+    {
+      "id": "A1-L8-3-R07",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Describing people and free time",
+        "ru": "Описание людей и свободное время",
+        "es": "Describir a personas y el tiempo libre"
+      },
+      "description": {
+        "en": "Ask Com'è...? about one person and Come sono...? about several. Give an impression with mi sembra (to me) or le sembra (to her): Mi sembra un po' timido. For free time ask Cosa ti piace fare nel tempo libero? With a reflexive verb after piace, the pronoun changes with the person: Mi piace rilassarmi, Ti piace rilassarti?",
+        "ru": "Об одном человеке спрашивают Com'è...?, о нескольких — Come sono...? Впечатление выражают с mi sembra («мне кажется») или le sembra («ей кажется»): Mi sembra un po' timido. О свободном времени спрашивают Cosa ti piace fare nel tempo libero? Если после piace стоит возвратный глагол, местоимение меняется по лицу: Mi piace rilassarmi (я люблю расслабиться), Ti piace rilassarti?",
+        "es": "Pregunta Com'è...? por una persona y Come sono...? por varias. Para dar una impresión usa mi sembra (me parece) o le sembra (le parece): Mi sembra un po' timido. Para el tiempo libre: Cosa ti piace fare nel tempo libero? Con un verbo reflexivo después de piace, el pronombre cambia según la persona: Mi piace rilassarmi, Ti piace rilassarti?"
+      },
+      "examples": [
+        {
+          "it": "Com'è il tuo nuovo collega?",
+          "en": "What's your new colleague like?",
+          "ru": "Какой у тебя новый коллега?",
+          "es": "¿Cómo es tu nuevo compañero de trabajo?"
+        },
+        {
+          "it": "Come sono i tuoi vicini di casa?",
+          "en": "What are your neighbours like?",
+          "ru": "Какие у тебя соседи?",
+          "es": "¿Cómo son tus vecinos?"
+        },
+        {
+          "it": "Mi sembra un po' timido.",
+          "en": "He seems a bit shy to me.",
+          "ru": "По-моему, он немного застенчивый.",
+          "es": "Me parece un poco tímido."
+        },
+        {
+          "it": "Nel tempo libero mi piace rilassarmi.",
+          "en": "In my free time I like to relax.",
+          "ru": "В свободное время я люблю расслабиться.",
+          "es": "En mi tiempo libre me gusta relajarme."
+        },
+        {
+          "it": "Ti piace rilassarti al mare?",
+          "en": "Do you like relaxing at the seaside?",
+          "ru": "Тебе нравится отдыхать на море?",
+          "es": "¿Te gusta relajarte en la playa?"
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "w_pregio",
+      "term": "il pregio",
+      "en": "strength, good quality, merit",
+      "ru": "достоинство",
+      "es": "virtud, cualidad",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "pregio",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "pregi",
+      "category": "character",
+      "example": {
+        "it": "La pazienza è il mio pregio più grande.",
+        "en": "Patience is my greatest strength.",
+        "ru": "Терпение — моё главное достоинство.",
+        "es": "La paciencia es mi mayor virtud."
+      }
+    },
+    {
+      "id": "w_difetto",
+      "term": "il difetto",
+      "en": "flaw, defect",
+      "ru": "недостаток",
+      "es": "defecto",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "difetto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "difetti",
+      "category": "character",
+      "example": {
+        "it": "Il mio difetto è la pigrizia.",
+        "en": "My flaw is laziness.",
+        "ru": "Мой недостаток — лень.",
+        "es": "Mi defecto es la pereza."
+      }
+    },
+    {
+      "id": "w_introverso",
+      "term": "introverso",
+      "en": "introverted",
+      "ru": "замкнутый, интровертный",
+      "es": "introvertido",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "introverso",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "character",
+      "example": {
+        "it": "Sono un po' introverso.",
+        "en": "I'm a bit introverted.",
+        "ru": "Я немного замкнутый.",
+        "es": "Soy un poco introvertido."
+      }
+    },
+    {
+      "id": "w_estroverso",
+      "term": "estroverso",
+      "en": "extroverted, outgoing",
+      "ru": "общительный, экстравертный",
+      "es": "extrovertido",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "estroverso",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "character",
+      "example": {
+        "it": "Mia sorella è molto estroversa.",
+        "en": "My sister is very outgoing.",
+        "ru": "Моя сестра очень общительная.",
+        "es": "Mi hermana es muy extrovertida."
+      }
+    },
+    {
+      "id": "w_dinamico",
+      "term": "dinamico",
+      "en": "dynamic, energetic",
+      "ru": "энергичный, динамичный",
+      "es": "dinámico",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "dinamico",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "character",
+      "example": {
+        "it": "Cerchiamo una persona dinamica.",
+        "en": "We're looking for a dynamic person.",
+        "ru": "Мы ищем энергичного человека.",
+        "es": "Buscamos una persona dinámica."
+      }
+    },
+    {
+      "id": "w_curioso",
+      "term": "curioso",
+      "en": "curious",
+      "ru": "любопытный",
+      "es": "curioso",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "curioso",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "character",
+      "example": {
+        "it": "I bambini sono molto curiosi.",
+        "en": "Children are very curious.",
+        "ru": "Дети очень любопытные.",
+        "es": "Los niños son muy curiosos."
+      }
+    },
+    {
+      "id": "w_distinto",
+      "term": "distinto",
+      "en": "refined, distinguished, distinct",
+      "ru": "изысканный, солидный, отдельный",
+      "es": "distinguido, elegante, distinto",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "distinto",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "character",
+      "example": {
+        "it": "Quel signore è molto distinto.",
+        "en": "That gentleman is very distinguished.",
+        "ru": "Этот господин выглядит очень солидно.",
+        "es": "Ese señor es muy distinguido."
+      }
+    },
+    {
+      "id": "w_affascinante",
+      "term": "affascinante",
+      "en": "charming, fascinating",
+      "ru": "обаятельный, очаровательный",
+      "es": "encantador, fascinante",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "affascinante",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Venezia è una città affascinante.",
+        "en": "Venice is a fascinating city.",
+        "ru": "Венеция — очаровательный город.",
+        "es": "Venecia es una ciudad fascinante."
+      }
+    },
+    {
+      "id": "w_altruista",
+      "term": "altruista",
+      "en": "selfless, altruistic",
+      "ru": "самоотверженный, альтруистичный",
+      "es": "altruista, generoso",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "altruista",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "character",
+      "example": {
+        "it": "Mia madre è una persona altruista.",
+        "en": "My mother is a selfless person.",
+        "ru": "Моя мама — самоотверженный человек.",
+        "es": "Mi madre es una persona altruista."
+      }
+    },
+    {
+      "id": "w_organizzato",
+      "term": "organizzato",
+      "en": "organized",
+      "ru": "организованный",
+      "es": "organizado",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "organizzato",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "character",
+      "example": {
+        "it": "Sono una persona organizzata.",
+        "en": "I'm an organized person.",
+        "ru": "Я организованный человек.",
+        "es": "Soy una persona organizada."
+      }
+    },
+    {
+      "id": "w_positivo",
+      "term": "positivo",
+      "en": "positive",
+      "ru": "позитивный, положительный",
+      "es": "positivo",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "positivo",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "character",
+      "example": {
+        "it": "Cerco di essere sempre positivo.",
+        "en": "I try to always be positive.",
+        "ru": "Я стараюсь всегда быть позитивным.",
+        "es": "Intento ser siempre positivo."
+      }
+    },
+    {
+      "id": "w_caotico",
+      "term": "caotico",
+      "en": "chaotic",
+      "ru": "хаотичный",
+      "es": "caótico",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "caotico",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Il traffico di Roma è caotico.",
+        "en": "Rome's traffic is chaotic.",
+        "ru": "Движение в Риме хаотичное.",
+        "es": "El tráfico de Roma es caótico."
+      }
+    },
+    {
+      "id": "w_rumoroso",
+      "term": "rumoroso",
+      "en": "noisy",
+      "ru": "шумный",
+      "es": "ruidoso",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "rumoroso",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Il mio quartiere è molto rumoroso.",
+        "en": "My neighbourhood is very noisy.",
+        "ru": "Мой район очень шумный.",
+        "es": "Mi barrio es muy ruidoso."
+      }
+    },
+    {
+      "id": "w_squadra",
+      "term": "la squadra",
+      "en": "team",
+      "ru": "команда",
+      "es": "equipo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "squadra",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "squadre",
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Gioco in una squadra di calcio.",
+        "en": "I play in a football team.",
+        "ru": "Я играю в футбольной команде.",
+        "es": "Juego en un equipo de fútbol."
+      }
+    },
+    {
+      "id": "w_abbigliamento",
+      "term": "l'abbigliamento",
+      "en": "clothing, clothes",
+      "ru": "одежда",
+      "es": "ropa",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "abbigliamento",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": null,
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Spendo poco per l'abbigliamento.",
+        "en": "I spend little on clothing.",
+        "ru": "Я трачу мало на одежду.",
+        "es": "Gasto poco en ropa."
+      }
+    },
+    {
+      "id": "w_giocattolo",
+      "term": "il giocattolo",
+      "en": "toy",
+      "ru": "игрушка",
+      "es": "juguete",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "giocattolo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "giocattoli",
+      "category": "other",
+      "example": {
+        "it": "Il bambino gioca con i giocattoli.",
+        "en": "The child is playing with the toys.",
+        "ru": "Ребёнок играет с игрушками.",
+        "es": "El niño juega con los juguetes."
+      }
+    },
+    {
+      "id": "w_disegno",
+      "term": "il disegno",
+      "en": "drawing",
+      "ru": "рисунок",
+      "es": "dibujo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "disegno",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "disegni",
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Mia figlia fa un disegno per la nonna.",
+        "en": "My daughter is making a drawing for Grandma.",
+        "ru": "Моя дочь рисует картинку для бабушки.",
+        "es": "Mi hija hace un dibujo para la abuela."
+      }
+    },
+    {
+      "id": "w_mano",
+      "term": "la mano",
+      "en": "hand",
+      "ru": "рука, кисть",
+      "es": "mano",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "mano",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "mani",
+      "category": "body_appearance",
+      "example": {
+        "it": "Lavati le mani prima di mangiare!",
+        "en": "Wash your hands before eating!",
+        "ru": "Помой руки перед едой!",
+        "es": "¡Lávate las manos antes de comer!"
+      }
+    },
+    {
+      "id": "w_stivale",
+      "term": "lo stivale",
+      "en": "boot",
+      "ru": "сапог",
+      "es": "bota",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "stivale",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": "stivali",
+      "category": "shopping_clothes",
+      "example": {
+        "it": "D'inverno metto gli stivali.",
+        "en": "In winter I wear boots.",
+        "ru": "Зимой я ношу сапоги.",
+        "es": "En invierno me pongo las botas."
+      }
+    },
+    {
+      "id": "w_cravatta",
+      "term": "la cravatta",
+      "en": "tie",
+      "ru": "галстук",
+      "es": "corbata",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "cravatta",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "cravatte",
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Per il matrimonio metto la cravatta.",
+        "en": "For the wedding I'm wearing a tie.",
+        "ru": "На свадьбу я надену галстук.",
+        "es": "Para la boda me pongo corbata."
+      }
+    },
+    {
+      "id": "w_motorino",
+      "term": "il motorino",
+      "en": "moped, scooter",
+      "ru": "мопед, скутер",
+      "es": "moto, scooter, motoneta",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "motorino",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "motorini",
+      "category": "city_transport",
+      "example": {
+        "it": "Vado al lavoro in motorino.",
+        "en": "I go to work by moped.",
+        "ru": "Я езжу на работу на мопеде.",
+        "es": "Voy al trabajo en moto."
+      }
+    },
+    {
+      "id": "w_maglietta",
+      "term": "la maglietta",
+      "en": "T-shirt",
+      "ru": "футболка",
+      "es": "camiseta",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "maglietta",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "magliette",
+      "category": "shopping_clothes",
+      "example": {
+        "it": "D'estate porto sempre una maglietta.",
+        "en": "In summer I always wear a T-shirt.",
+        "ru": "Летом я всегда ношу футболку.",
+        "es": "En verano siempre llevo camiseta."
+      }
+    },
+    {
+      "id": "w_scarpa",
+      "term": "la scarpa",
+      "en": "shoe",
+      "ru": "туфля, ботинок",
+      "es": "zapato",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "scarpa",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "scarpe",
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Queste scarpe sono comode.",
+        "en": "These shoes are comfortable.",
+        "ru": "Эти туфли удобные.",
+        "es": "Estos zapatos son cómodos."
+      }
+    },
+    {
+      "id": "w_fotocopia",
+      "term": "la fotocopia",
+      "en": "photocopy",
+      "ru": "ксерокопия",
+      "es": "fotocopia",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "fotocopia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "fotocopie",
+      "category": "school_classroom",
+      "example": {
+        "it": "Mi fai una fotocopia del documento?",
+        "en": "Can you make me a photocopy of the document?",
+        "ru": "Сделаешь мне ксерокопию документа?",
+        "es": "¿Me haces una fotocopia del documento?"
+      }
+    },
+    {
+      "id": "w_proprio",
+      "term": "proprio",
+      "en": "one's own",
+      "ru": "собственный, свой",
+      "es": "propio",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "proprio",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "Ognuno ha la propria camera.",
+        "en": "Everyone has their own room.",
+        "ru": "У каждого своя комната.",
+        "es": "Cada uno tiene su propia habitación."
+      },
+      "note": "doubt: only the adjective sense is covered; proprio is also a very common adverb (really, exactly)"
+    }
+  ],
+  "classroom_instructions": [
+    {
+      "it": "Trasforma.",
+      "en": "Transform.",
+      "ru": "Преобразуй.",
+      "es": "Transforma."
+    },
+    {
+      "it": "Completa.",
+      "en": "Complete.",
+      "ru": "Дополни.",
+      "es": "Completa."
+    },
+    {
+      "it": "Rispondi.",
+      "en": "Answer.",
+      "ru": "Ответь.",
+      "es": "Responde."
+    },
+    {
+      "it": "Ascolta e completa.",
+      "en": "Listen and complete.",
+      "ru": "Послушай и дополни.",
+      "es": "Escucha y completa."
+    },
+    {
+      "it": "Lavorate in coppia.",
+      "en": "Work in pairs.",
+      "ru": "Работайте в парах.",
+      "es": "Trabajad en parejas."
+    },
+    {
+      "it": "Abbina.",
+      "en": "Match.",
+      "ru": "Соотнеси.",
+      "es": "Relaciona."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "D-A1L8-3-01",
+      "title": "I nuovi vicini",
+      "register": "formal",
+      "context": {
+        "en": "Mr Galli meets Mrs Rossi on the stairs of their building and asks about her new neighbours.",
+        "ru": "Синьор Галли встречает на лестнице синьору Росси и расспрашивает её о новых соседях.",
+        "es": "El señor Galli se encuentra a la señora Rossi en la escalera de su edificio y le pregunta por sus nuevos vecinos."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Signor Galli",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Signora Rossi",
+          "gender": "female"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Buongiorno, signora Rossi! Come sta?",
+          "en": "Good morning, Mrs Rossi! How are you?",
+          "ru": "Доброе утро, синьора Росси! Как поживаете?",
+          "es": "¡Buenos días, señora Rossi! ¿Cómo está?"
+        },
+        {
+          "speaker": "B",
+          "it": "Bene, grazie. E Lei?",
+          "en": "Fine, thank you. And you?",
+          "ru": "Хорошо, спасибо. А вы?",
+          "es": "Bien, gracias. ¿Y usted?"
+        },
+        {
+          "speaker": "A",
+          "it": "Bene. Allora, come sono i Suoi nuovi vicini di casa?",
+          "en": "Fine. So, what are your new neighbours like?",
+          "ru": "Хорошо. Ну, как ваши новые соседи?",
+          "es": "Bien. Bueno, ¿cómo son sus nuevos vecinos?"
+        },
+        {
+          "speaker": "B",
+          "it": "Mi sembrano simpatici. Lui è un tipo allegro e socievole: sorride sempre.",
+          "en": "They seem nice. He's a cheerful, sociable type: he's always smiling.",
+          "ru": "По-моему, приятные. Он весёлый и общительный: всегда улыбается.",
+          "es": "Me parecen simpáticos. Él es un tipo alegre y sociable: siempre sonríe."
+        },
+        {
+          "speaker": "A",
+          "it": "E la moglie?",
+          "en": "And his wife?",
+          "ru": "А жена?",
+          "es": "¿Y su mujer?"
+        },
+        {
+          "speaker": "B",
+          "it": "Lei mi sembra un po' timida, ma è molto educata e gentile. Fa l'insegnante.",
+          "en": "She seems a bit shy, but she's very polite and kind. She's a teacher.",
+          "ru": "Она, кажется, немного застенчивая, но очень воспитанная и добрая. Работает учительницей.",
+          "es": "Ella me parece un poco tímida, pero es muy educada y amable. Es profesora."
+        },
+        {
+          "speaker": "A",
+          "it": "Hanno figli?",
+          "en": "Do they have children?",
+          "ru": "У них есть дети?",
+          "es": "¿Tienen hijos?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, due bambini piccoli. Sono molto vivaci... e un po' rumorosi!",
+          "en": "Yes, two small children. They're very lively... and a bit noisy!",
+          "ru": "Да, двое маленьких детей. Очень бойкие... и немного шумные!",
+          "es": "Sí, dos niños pequeños. Son muy movidos... ¡y un poco ruidosos!"
+        },
+        {
+          "speaker": "A",
+          "it": "Eh, i bambini sono così! E hanno anche un cane, vero?",
+          "en": "Well, children are like that! And they have a dog too, don't they?",
+          "ru": "Ну, дети есть дети! А ещё у них собака, да?",
+          "es": "¡Bueno, los niños son así! Y también tienen un perro, ¿verdad?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, un cane grande ma tranquillissimo. Dorme tutto il giorno!",
+          "en": "Yes, a big dog but very calm. It sleeps all day!",
+          "ru": "Да, большая, но очень спокойная собака. Спит целыми днями!",
+          "es": "Sí, un perro grande pero tranquilísimo. ¡Duerme todo el día!"
+        },
+        {
+          "speaker": "A",
+          "it": "Fortunata! I miei vicini, invece, sono un vero disastro.",
+          "en": "Lucky you! My neighbours, on the other hand, are a real disaster.",
+          "ru": "Повезло вам! А вот мои соседи — настоящая катастрофа.",
+          "es": "¡Qué suerte! Mis vecinos, en cambio, son un verdadero desastre."
+        },
+        {
+          "speaker": "B",
+          "it": "Davvero? Come mai?",
+          "en": "Really? How come?",
+          "ru": "Правда? Почему?",
+          "es": "¿De verdad? ¿Y eso?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sono maleducati e la loro musica è sempre alta, anche a mezzanotte. Mamma mia!",
+          "en": "They're rude and their music is always loud, even at midnight. My goodness!",
+          "ru": "Они невоспитанные, и у них всегда громко играет музыка, даже в полночь. Ужас!",
+          "es": "Son maleducados y su música siempre está alta, incluso a medianoche. ¡Madre mía!"
+        },
+        {
+          "speaker": "B",
+          "it": "Dio mio! Mi dispiace, signor Galli.",
+          "en": "Oh my goodness! I'm sorry, Mr Galli.",
+          "ru": "Боже мой! Сочувствую, синьор Галли.",
+          "es": "¡Dios mío! Lo siento, señor Galli."
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask Mrs Rossi (formally) what her new neighbours are like.",
+            "ru": "Вежливо спросите синьору Росси, какие у неё новые соседи.",
+            "es": "Pregunta a la señora Rossi (de usted) cómo son sus nuevos vecinos."
+          },
+          "expected_it": "Come sono i Suoi nuovi vicini?",
+          "accepted_it": [
+            "Come sono i Suoi nuovi vicini?",
+            "Come sono i Suoi nuovi vicini di casa?",
+            "Che tipi sono i Suoi nuovi vicini?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that the wife seems a bit shy to you.",
+            "ru": "Скажите, что жена кажется вам немного застенчивой.",
+            "es": "Di que la mujer te parece un poco tímida."
+          },
+          "expected_it": "La moglie mi sembra un po' timida.",
+          "accepted_it": [
+            "La moglie mi sembra un po' timida.",
+            "Mi sembra un po' timida.",
+            "Sembra un po' timida.",
+            "Lei mi sembra un po' timida."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that your neighbours are a real disaster.",
+            "ru": "Скажите, что ваши соседи — настоящая катастрофа.",
+            "es": "Di que tus vecinos son un verdadero desastre."
+          },
+          "expected_it": "I miei vicini sono un vero disastro.",
+          "accepted_it": [
+            "I miei vicini sono un vero disastro.",
+            "I miei vicini sono un vero disastro!",
+            "I miei vicini di casa sono un vero disastro.",
+            "Un vero disastro!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L8-3-02",
+      "title": "Di chi è?",
+      "register": "informal",
+      "context": {
+        "en": "After a party at Alice's flat, Alice and Massimo tidy up and find things the guests left behind.",
+        "ru": "После вечеринки у Алисы дома Алиса и Массимо убираются и находят вещи, которые забыли гости.",
+        "es": "Después de una fiesta en el piso de Alice, Alice y Massimo recogen y encuentran cosas que se han dejado los invitados."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Alice",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Massimo",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Che bella festa! Ma adesso la casa è un vero disastro.",
+          "en": "What a great party! But now the flat is a real disaster.",
+          "ru": "Отличная была вечеринка! Но теперь в квартире полный разгром.",
+          "es": "¡Qué fiesta tan bonita! Pero ahora la casa es un verdadero desastre."
+        },
+        {
+          "speaker": "B",
+          "it": "Tranquilla, siamo in due! Cominciamo.",
+          "en": "Don't worry, there are two of us! Let's start.",
+          "ru": "Не волнуйся, нас двое! Начинаем.",
+          "es": "Tranquila, ¡somos dos! Empecemos."
+        },
+        {
+          "speaker": "A",
+          "it": "Allora... di chi è questo ombrello?",
+          "en": "So... whose umbrella is this?",
+          "ru": "Так... чей это зонт?",
+          "es": "A ver... ¿de quién es este paraguas?"
+        },
+        {
+          "speaker": "B",
+          "it": "È di Carla: lei ha sempre un ombrello rosso.",
+          "en": "It's Carla's: she always has a red umbrella.",
+          "ru": "Это Карлы: у неё всегда красный зонт.",
+          "es": "Es de Carla: ella siempre lleva un paraguas rojo."
+        },
+        {
+          "speaker": "A",
+          "it": "E queste chiavi? Di chi sono?",
+          "en": "And these keys? Whose are they?",
+          "ru": "А эти ключи? Чьи они?",
+          "es": "¿Y estas llaves? ¿De quién son?"
+        },
+        {
+          "speaker": "B",
+          "it": "Mmm... sono mie! Grazie!",
+          "en": "Hmm... they're mine! Thanks!",
+          "ru": "Хм... это мои! Спасибо!",
+          "es": "Mmm... ¡son mías! ¡Gracias!"
+        },
+        {
+          "speaker": "A",
+          "it": "E gli occhiali sul tavolo? Sono tuoi?",
+          "en": "And the glasses on the table? Are they yours?",
+          "ru": "А очки на столе? Твои?",
+          "es": "¿Y las gafas de la mesa? ¿Son tuyas?"
+        },
+        {
+          "speaker": "B",
+          "it": "No, non sono miei. Sono di Bruno, credo.",
+          "en": "No, they're not mine. They're Bruno's, I think.",
+          "ru": "Нет, не мои. Кажется, Бруно.",
+          "es": "No, no son mías. Son de Bruno, creo."
+        },
+        {
+          "speaker": "A",
+          "it": "E questa borsa nera? È di Anna?",
+          "en": "And this black bag? Is it Anna's?",
+          "ru": "А эта чёрная сумка? Анны?",
+          "es": "¿Y este bolso negro? ¿Es de Anna?"
+        },
+        {
+          "speaker": "B",
+          "it": "No, la borsa di Anna è piccola. Questa è di Paola e Lucia: è la loro borsa per la palestra.",
+          "en": "No, Anna's bag is small. This one is Paola and Lucia's: it's their gym bag.",
+          "ru": "Нет, у Анны сумка маленькая. Эта — Паолы и Лючии: это их сумка для спортзала.",
+          "es": "No, el bolso de Anna es pequeño. Este es de Paola y Lucia: es su bolsa del gimnasio."
+        },
+        {
+          "speaker": "A",
+          "it": "E il telefonino sul divano?",
+          "en": "And the mobile phone on the sofa?",
+          "ru": "А телефон на диване?",
+          "es": "¿Y el móvil del sofá?"
+        },
+        {
+          "speaker": "B",
+          "it": "È tuo, Alice!",
+          "en": "It's yours, Alice!",
+          "ru": "Это твой, Алиса!",
+          "es": "¡Es tuyo, Alice!"
+        },
+        {
+          "speaker": "A",
+          "it": "Mio? Ah, sì, è vero! Mamma mia, che testa!",
+          "en": "Mine? Oh yes, that's true! My goodness, what a head I have!",
+          "ru": "Мой? Ой, правда! Мамма миа, ну и голова у меня!",
+          "es": "¿Mío? ¡Ah, sí, es verdad! ¡Madre mía, qué cabeza!"
+        },
+        {
+          "speaker": "B",
+          "it": "Ecco, adesso la casa è perfetta.",
+          "en": "There, now the flat is perfect.",
+          "ru": "Ну вот, теперь в квартире идеальный порядок.",
+          "es": "Listo, ahora la casa está perfecta."
+        },
+        {
+          "speaker": "A",
+          "it": "Grazie, Massimo! A casa mia sei sempre il benvenuto.",
+          "en": "Thanks, Massimo! You're always welcome at my place.",
+          "ru": "Спасибо, Массимо! У меня дома тебе всегда рады.",
+          "es": "¡Gracias, Massimo! En mi casa siempre eres bienvenido."
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask whose umbrella this is.",
+            "ru": "Спросите, чей это зонт.",
+            "es": "Pregunta de quién es este paraguas."
+          },
+          "expected_it": "Di chi è questo ombrello?",
+          "accepted_it": [
+            "Di chi è questo ombrello?",
+            "Di chi è l'ombrello?",
+            "Questo ombrello di chi è?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that the keys are yours.",
+            "ru": "Скажите, что ключи ваши.",
+            "es": "Di que las llaves son tuyas."
+          },
+          "expected_it": "Sono mie.",
+          "accepted_it": [
+            "Sono mie.",
+            "Sono mie!",
+            "Sono le mie chiavi.",
+            "Le chiavi sono mie."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask Massimo if the glasses are his.",
+            "ru": "Спросите Массимо, его ли это очки.",
+            "es": "Pregunta a Massimo si las gafas son suyas."
+          },
+          "expected_it": "Gli occhiali sono tuoi?",
+          "accepted_it": [
+            "Gli occhiali sono tuoi?",
+            "Sono tuoi gli occhiali?",
+            "Sono tuoi?",
+            "Sono i tuoi occhiali?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that the black bag is Paola and Lucia's: it's their bag.",
+            "ru": "Скажите, что чёрная сумка — Паолы и Лючии: это их сумка.",
+            "es": "Di que el bolso negro es de Paola y Lucia: es su bolso."
+          },
+          "expected_it": "È la loro borsa.",
+          "accepted_it": [
+            "È la loro borsa.",
+            "È di Paola e Lucia.",
+            "È la borsa di Paola e Lucia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L8-3-03",
+      "title": "Chi cerca trova",
+      "register": "informal",
+      "context": {
+        "en": "In class, Giorgia plays a find-someone-who game and asks her classmate Luca questions about his life and preferences.",
+        "ru": "На занятии Джорджа играет в игру «найди того, кто...» и задаёт однокласснику Луке вопросы о его жизни и предпочтениях.",
+        "es": "En clase, Giorgia juega a «busca a alguien que...» y le hace preguntas a su compañero Luca sobre su vida y sus preferencias."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Giorgia",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Luca",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Ciao, Luca! Una domanda per il gioco: la tua stanza è molto piccola?",
+          "en": "Hi, Luca! A question for the game: is your room very small?",
+          "ru": "Привет, Лука! Вопрос для игры: у тебя очень маленькая комната?",
+          "es": "¡Hola, Luca! Una pregunta para el juego: ¿tu habitación es muy pequeña?"
+        },
+        {
+          "speaker": "B",
+          "it": "No, la mia stanza è abbastanza grande.",
+          "en": "No, my room is quite big.",
+          "ru": "Нет, у меня довольно большая комната.",
+          "es": "No, mi habitación es bastante grande."
+        },
+        {
+          "speaker": "A",
+          "it": "Peccato! Allora... il tuo attore preferito è italiano?",
+          "en": "Shame! Then... is your favourite actor Italian?",
+          "ru": "Жаль! Тогда... твой любимый актёр — итальянец?",
+          "es": "¡Qué pena! Entonces... ¿tu actor favorito es italiano?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì! È un attore di Roma, molto famoso e affascinante.",
+          "en": "Yes! He's an actor from Rome, very famous and charming.",
+          "ru": "Да! Это актёр из Рима, очень известный и обаятельный.",
+          "es": "¡Sí! Es un actor de Roma, muy famoso y encantador."
+        },
+        {
+          "speaker": "A",
+          "it": "Perfetto, scrivo il tuo nome! E i tuoi vicini di casa sono rumorosi?",
+          "en": "Perfect, I'll write your name! And are your neighbours noisy?",
+          "ru": "Отлично, записываю твоё имя! А твои соседи шумные?",
+          "es": "¡Perfecto, escribo tu nombre! ¿Y tus vecinos son ruidosos?"
+        },
+        {
+          "speaker": "B",
+          "it": "Rumorosi? Un vero disastro! Hanno tre cani e due bambini piccoli.",
+          "en": "Noisy? A real disaster! They have three dogs and two small children.",
+          "ru": "Шумные? Настоящая катастрофа! У них три собаки и двое маленьких детей.",
+          "es": "¿Ruidosos? ¡Un verdadero desastre! Tienen tres perros y dos niños pequeños."
+        },
+        {
+          "speaker": "A",
+          "it": "Ah, anche questa! E qual è la tua squadra preferita?",
+          "en": "Oh, that one too! And what's your favourite team?",
+          "ru": "О, и это есть! А какая твоя любимая команда?",
+          "es": "¡Ah, esta también! ¿Y cuál es tu equipo favorito?"
+        },
+        {
+          "speaker": "B",
+          "it": "La Roma, naturalmente. E la tua?",
+          "en": "Roma, of course. And yours?",
+          "ru": "«Рома», конечно. А твоя?",
+          "es": "La Roma, claro. ¿Y el tuyo?"
+        },
+        {
+          "speaker": "A",
+          "it": "La mia squadra preferita è la Juventus.",
+          "en": "My favourite team is Juventus.",
+          "ru": "Моя любимая команда — «Ювентус».",
+          "es": "Mi equipo favorito es la Juventus."
+        },
+        {
+          "speaker": "B",
+          "it": "Mamma mia! Allora non siamo amici!",
+          "en": "Oh no! Then we're not friends!",
+          "ru": "Мамма миа! Тогда мы не друзья!",
+          "es": "¡Madre mía! ¡Entonces no somos amigos!"
+        },
+        {
+          "speaker": "A",
+          "it": "Ha ha! E cosa ti piace fare nel tempo libero?",
+          "en": "Ha ha! And what do you like doing in your free time?",
+          "ru": "Ха-ха! А что ты любишь делать в свободное время?",
+          "es": "¡Ja, ja! ¿Y qué te gusta hacer en tu tiempo libre?"
+        },
+        {
+          "speaker": "B",
+          "it": "Mi piace rilassarmi a casa mia con un buon libro. E a te?",
+          "en": "I like relaxing at home with a good book. And you?",
+          "ru": "Люблю расслабиться дома с хорошей книгой. А ты?",
+          "es": "Me gusta relajarme en mi casa con un buen libro. ¿Y a ti?"
+        },
+        {
+          "speaker": "A",
+          "it": "A me piace fare sport. Sono molto dinamica!",
+          "en": "I like doing sport. I'm very energetic!",
+          "ru": "А я люблю спорт. Я очень энергичная!",
+          "es": "A mí me gusta hacer deporte. ¡Soy muy dinámica!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask Luca if his room is very small.",
+            "ru": "Спросите Луку, очень ли маленькая у него комната.",
+            "es": "Pregunta a Luca si su habitación es muy pequeña."
+          },
+          "expected_it": "La tua stanza è molto piccola?",
+          "accepted_it": [
+            "La tua stanza è molto piccola?",
+            "La tua stanza è piccola?",
+            "È molto piccola la tua stanza?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask Luca what his favourite team is.",
+            "ru": "Спросите Луку, какая его любимая команда.",
+            "es": "Pregunta a Luca cuál es su equipo favorito."
+          },
+          "expected_it": "Qual è la tua squadra preferita?",
+          "accepted_it": [
+            "Qual è la tua squadra preferita?",
+            "Qual è la tua squadra del cuore?",
+            "Che squadra preferisci?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that you like relaxing at home.",
+            "ru": "Скажите, что любите расслабиться дома.",
+            "es": "Di que te gusta relajarte en casa."
+          },
+          "expected_it": "Mi piace rilassarmi a casa.",
+          "accepted_it": [
+            "Mi piace rilassarmi a casa.",
+            "Mi piace rilassarmi a casa mia.",
+            "A casa mi piace rilassarmi."
+          ]
+        }
+      ]
+    }
+  ],
+  "verb_tables": [
+    {
+      "infinitive": "sembrare",
+      "translation": {
+        "en": "to seem",
+        "ru": "казаться",
+        "es": "parecer"
+      },
+      "forms": {
+        "io": "sembro",
+        "tu": "sembri",
+        "lui/lei/Lei": "sembra",
+        "noi": "sembriamo",
+        "voi": "sembrate",
+        "loro": "sembrano"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "Often used impersonally: mi sembra che... (it seems to me that...)."
+    },
+    {
+      "infinitive": "rilassarsi",
+      "translation": {
+        "en": "to relax",
+        "ru": "расслабляться, отдыхать",
+        "es": "relajarse"
+      },
+      "forms": {
+        "io": "mi rilasso",
+        "tu": "ti rilassi",
+        "lui/lei/Lei": "si rilassa",
+        "noi": "ci rilassiamo",
+        "voi": "vi rilassate",
+        "loro": "si rilassano"
+      },
+      "reflexive": true,
+      "irregular": false
+    }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L8-3-P01",
+      "it": "Com'è il tuo nuovo collega?",
+      "en": "What's your new colleague like?",
+      "ru": "Какой у тебя новый коллега?",
+      "es": "¿Cómo es tu nuevo compañero de trabajo?",
+      "function": {
+        "en": "asking for a description of a person",
+        "ru": "попросить описать человека",
+        "es": "pedir la descripción de una persona"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L8-3-P02",
+      "it": "Come sono i tuoi vicini di casa?",
+      "en": "What are your neighbours like?",
+      "ru": "Какие у тебя соседи?",
+      "es": "¿Cómo son tus vecinos?",
+      "function": {
+        "en": "asking what people are like",
+        "ru": "спросить, что за люди",
+        "es": "preguntar cómo son unas personas"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L8-3-P03",
+      "it": "Mi sembra un po' timido.",
+      "en": "He seems a bit shy to me.",
+      "ru": "По-моему, он немного застенчивый.",
+      "es": "Me parece un poco tímido.",
+      "function": {
+        "en": "giving an impression of someone",
+        "ru": "поделиться впечатлением о человеке",
+        "es": "dar una impresión sobre alguien"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L8-3-P04",
+      "it": "Un vero disastro!",
+      "en": "A real disaster!",
+      "ru": "Настоящая катастрофа!",
+      "es": "¡Un verdadero desastre!",
+      "function": {
+        "en": "expressing a strongly negative opinion",
+        "ru": "дать резко отрицательную оценку",
+        "es": "expresar una opinión muy negativa"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L8-3-P05",
+      "it": "Di chi è?",
+      "en": "Whose is it?",
+      "ru": "Чьё это?",
+      "es": "¿De quién es?",
+      "function": {
+        "en": "asking who owns one thing",
+        "ru": "спросить, кому принадлежит вещь",
+        "es": "preguntar de quién es una cosa"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L8-3-P06",
+      "it": "Di chi sono?",
+      "en": "Whose are they?",
+      "ru": "Чьи это?",
+      "es": "¿De quién son?",
+      "function": {
+        "en": "asking who owns several things",
+        "ru": "спросить, кому принадлежат вещи",
+        "es": "preguntar de quién son varias cosas"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L8-3-P07",
+      "it": "È tua?",
+      "en": "Is it yours?",
+      "ru": "Это твоё?",
+      "es": "¿Es tuya?",
+      "function": {
+        "en": "asking if something is someone's",
+        "ru": "спросить, твоя ли это вещь",
+        "es": "preguntar si algo es de alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L8-3-P08",
+      "it": "Sì, è mia.",
+      "en": "Yes, it's mine.",
+      "ru": "Да, моя.",
+      "es": "Sí, es mía.",
+      "function": {
+        "en": "saying something is yours",
+        "ru": "сказать, что вещь ваша",
+        "es": "decir que algo es tuyo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L8-3-P09",
+      "it": "No, non sono mie.",
+      "en": "No, they're not mine.",
+      "ru": "Нет, они не мои.",
+      "es": "No, no son mías.",
+      "function": {
+        "en": "saying things are not yours",
+        "ru": "сказать, что вещи не ваши",
+        "es": "decir que unas cosas no son tuyas"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L8-3-P10",
+      "it": "Sono pregi o difetti?",
+      "en": "Are they strengths or flaws?",
+      "ru": "Это достоинства или недостатки?",
+      "es": "¿Son virtudes o defectos?",
+      "function": {
+        "en": "asking if traits are good or bad",
+        "ru": "спросить, хорошие это черты или плохие",
+        "es": "preguntar si unos rasgos son buenos o malos"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L8-3-P11",
+      "it": "Qual è il tuo cantante preferito?",
+      "en": "Who's your favourite singer?",
+      "ru": "Кто твой любимый певец?",
+      "es": "¿Cuál es tu cantante favorito?",
+      "function": {
+        "en": "asking about preferences",
+        "ru": "спросить о предпочтениях",
+        "es": "preguntar por las preferencias"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L8-3-P12",
+      "it": "La tua stanza è molto piccola?",
+      "en": "Is your room very small?",
+      "ru": "У тебя очень маленькая комната?",
+      "es": "¿Tu habitación es muy pequeña?",
+      "function": {
+        "en": "asking a find-someone-who question",
+        "ru": "задать вопрос в игре «найди того, кто...»",
+        "es": "hacer una pregunta en el juego «busca a alguien que...»"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L8-3-P13",
+      "it": "Cosa ti piace fare nel tempo libero?",
+      "en": "What do you like doing in your free time?",
+      "ru": "Что ты любишь делать в свободное время?",
+      "es": "¿Qué te gusta hacer en tu tiempo libre?",
+      "function": {
+        "en": "asking about free time",
+        "ru": "спросить о свободном времени",
+        "es": "preguntar por el tiempo libre"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L8-3-P14",
+      "it": "Mi piace rilassarmi.",
+      "en": "I like to relax.",
+      "ru": "Я люблю расслабиться.",
+      "es": "Me gusta relajarme.",
+      "function": {
+        "en": "talking about what you like doing",
+        "ru": "рассказать, что вы любите делать",
+        "es": "hablar de lo que te gusta hacer"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L8-3-P15",
+      "it": "Vieni a casa mia?",
+      "en": "Are you coming to my place?",
+      "ru": "Придёшь ко мне?",
+      "es": "¿Vienes a mi casa?",
+      "function": {
+        "en": "inviting someone home",
+        "ru": "пригласить к себе домой",
+        "es": "invitar a alguien a casa"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L8-3-P16",
+      "it": "Mamma mia!",
+      "en": "My goodness!",
+      "ru": "Мамма миа! / Ничего себе!",
+      "es": "¡Madre mía!",
+      "function": {
+        "en": "expressing surprise",
+        "ru": "выразить удивление",
+        "es": "expresar sorpresa"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L8-3-P17",
+      "it": "Amore mio!",
+      "en": "My love!",
+      "ru": "Любовь моя!",
+      "es": "¡Amor mío!",
+      "function": {
+        "en": "addressing a loved one",
+        "ru": "ласково обратиться к любимому человеку",
+        "es": "dirigirse con cariño a un ser querido"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L8-3-P18",
+      "it": "Chi cerca trova.",
+      "en": "Seek and you shall find.",
+      "ru": "Кто ищет, тот найдёт.",
+      "es": "Quien busca, encuentra.",
+      "function": {
+        "en": "proverb about not giving up",
+        "ru": "поговорка о том, что не надо сдаваться",
+        "es": "refrán sobre no rendirse"
+      },
+      "register": "neutral"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L8-3-01",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Un mondo al contrario: scrivi il contrario.",
+        "en": "A world upside down: write the opposite.",
+        "ru": "Мир наоборот: напиши антоним.",
+        "es": "Un mundo al revés: escribe el contrario."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "prompt_it": "La mia stanza non è grande, è ___.",
+          "answer_it": "piccola",
+          "accepted_it": [
+            "piccola"
+          ]
+        },
+        {
+          "prompt_it": "Le valigie non sono leggere, sono ___.",
+          "answer_it": "pesanti",
+          "accepted_it": [
+            "pesanti"
+          ]
+        },
+        {
+          "prompt_it": "Il mio vicino non è giovane, è ___.",
+          "answer_it": "anziano",
+          "accepted_it": [
+            "anziano"
+          ]
+        },
+        {
+          "prompt_it": "L'esercizio non è facile, è ___.",
+          "answer_it": "difficile",
+          "accepted_it": [
+            "difficile"
+          ]
+        },
+        {
+          "prompt_it": "Queste scarpe non sono economiche, sono ___.",
+          "answer_it": "costose",
+          "accepted_it": [
+            "costose"
+          ]
+        },
+        {
+          "prompt_it": "I miei cugini non sono bassi, sono ___.",
+          "answer_it": "alti",
+          "accepted_it": [
+            "alti"
+          ]
+        },
+        {
+          "prompt_it": "La maglietta non è lunga, è ___.",
+          "answer_it": "corta",
+          "accepted_it": [
+            "corta"
+          ]
+        },
+        {
+          "prompt_it": "Il quartiere non è rumoroso, è ___.",
+          "answer_it": "tranquillo",
+          "accepted_it": [
+            "tranquillo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L8-3-02",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Di chi è? Di chi sono? Scegli la risposta giusta.",
+        "en": "Whose is it? Whose are they? Choose the right answer.",
+        "ru": "Чьё это? Чьи это? Выбери правильный ответ.",
+        "es": "¿De quién es? ¿De quién son? Elige la respuesta correcta."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "– Di chi è questa borsa? – È ___ (di me).",
+          "options": [
+            "mia",
+            "mie",
+            "miei"
+          ],
+          "answer_it": "mia"
+        },
+        {
+          "prompt_it": "– Di chi sono questi occhiali? – Sono ___ (di te).",
+          "options": [
+            "tuo",
+            "tuoi",
+            "tue"
+          ],
+          "answer_it": "tuoi"
+        },
+        {
+          "prompt_it": "– Di chi sono le chiavi? – Sono ___ (di Marco).",
+          "options": [
+            "suoi",
+            "sue",
+            "sua"
+          ],
+          "answer_it": "sue"
+        },
+        {
+          "prompt_it": "– Di chi è il motorino? – È ___ (di noi).",
+          "options": [
+            "nostro",
+            "nostra",
+            "nostri"
+          ],
+          "answer_it": "nostro"
+        },
+        {
+          "prompt_it": "– Di chi è la valigia? – È ___ (di Anna e Pietro).",
+          "options": [
+            "loro",
+            "sua",
+            "sue"
+          ],
+          "answer_it": "loro"
+        },
+        {
+          "prompt_it": "– Di chi sono questi stivali? – Sono ___ (di voi).",
+          "options": [
+            "vostre",
+            "vostri",
+            "vostro"
+          ],
+          "answer_it": "vostri"
+        },
+        {
+          "prompt_it": "– Signora, è ___ questo ombrello?",
+          "options": [
+            "Suo",
+            "Sua",
+            "Suoi"
+          ],
+          "answer_it": "Suo"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L8-3-03",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Pregio o difetto? Scegli.",
+        "en": "Strength or flaw? Choose.",
+        "ru": "Достоинство или недостаток? Выбери.",
+        "es": "¿Virtud o defecto? Elige."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "prompt_it": "Essere generoso è un ___.",
+          "options": [
+            "pregio",
+            "difetto"
+          ],
+          "answer_it": "pregio"
+        },
+        {
+          "prompt_it": "Essere maleducato è un ___.",
+          "options": [
+            "pregio",
+            "difetto"
+          ],
+          "answer_it": "difetto"
+        },
+        {
+          "prompt_it": "Essere egoista è un ___.",
+          "options": [
+            "pregio",
+            "difetto"
+          ],
+          "answer_it": "difetto"
+        },
+        {
+          "prompt_it": "Essere altruista è un ___.",
+          "options": [
+            "pregio",
+            "difetto"
+          ],
+          "answer_it": "pregio"
+        },
+        {
+          "prompt_it": "Essere organizzato è un ___.",
+          "options": [
+            "pregio",
+            "difetto"
+          ],
+          "answer_it": "pregio"
+        },
+        {
+          "prompt_it": "Essere aggressivo è un ___.",
+          "options": [
+            "pregio",
+            "difetto"
+          ],
+          "answer_it": "difetto"
+        },
+        {
+          "prompt_it": "Essere gentile è un ___.",
+          "options": [
+            "pregio",
+            "difetto"
+          ],
+          "answer_it": "pregio"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L8-3-04",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completa con l'articolo e il possessivo.",
+        "en": "Complete with the article and the possessive.",
+        "ru": "Дополни артиклем и притяжательным прилагательным.",
+        "es": "Completa con el artículo y el posesivo."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Marco cerca ___ (lui) chiavi.",
+          "answer_it": "le sue",
+          "accepted_it": [
+            "le sue"
+          ]
+        },
+        {
+          "prompt_it": "Laura, è ___ (tu) valigia?",
+          "answer_it": "la tua",
+          "accepted_it": [
+            "la tua"
+          ]
+        },
+        {
+          "prompt_it": "___ (io) cravatta è nuova.",
+          "answer_it": "La mia",
+          "accepted_it": [
+            "La mia"
+          ]
+        },
+        {
+          "prompt_it": "Ragazzi, ___ (voi) documenti, per favore!",
+          "answer_it": "i vostri",
+          "accepted_it": [
+            "i vostri"
+          ]
+        },
+        {
+          "prompt_it": "Sara e Luca cercano ___ (loro) foto.",
+          "answer_it": "le loro",
+          "accepted_it": [
+            "le loro"
+          ]
+        },
+        {
+          "prompt_it": "Ognuno ama ___ (proprio) paese.",
+          "answer_it": "il proprio",
+          "accepted_it": [
+            "il proprio"
+          ]
+        },
+        {
+          "prompt_it": "Signor Galli, ___ (Lei) motorino è qui.",
+          "answer_it": "il Suo",
+          "accepted_it": [
+            "il Suo",
+            "il suo"
+          ]
+        },
+        {
+          "prompt_it": "___ (noi) stanza è molto piccola.",
+          "answer_it": "La nostra",
+          "accepted_it": [
+            "La nostra"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L8-3-05",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traduci in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведи на итальянский.",
+        "es": "Traduce al italiano."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt": {
+            "en": "Whose umbrella is it? It's mine.",
+            "ru": "Чей это зонт? Мой.",
+            "es": "¿De quién es el paraguas? Es mío."
+          },
+          "answer_it": "Di chi è l'ombrello? È mio.",
+          "accepted_it": [
+            "Di chi è l'ombrello? È mio.",
+            "Di chi è questo ombrello? È mio.",
+            "Di chi è l'ombrello? È il mio."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Whose shoes are these? They're mine.",
+            "ru": "Чьи это туфли? Мои.",
+            "es": "¿De quién son estos zapatos? Son míos."
+          },
+          "answer_it": "Di chi sono queste scarpe? Sono mie.",
+          "accepted_it": [
+            "Di chi sono queste scarpe? Sono mie.",
+            "Di chi sono queste scarpe? Sono le mie."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Are you coming to my place?",
+            "ru": "Придёшь ко мне?",
+            "es": "¿Vienes a mi casa?"
+          },
+          "answer_it": "Vieni a casa mia?",
+          "accepted_it": [
+            "Vieni a casa mia?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "My goodness, what a disaster!",
+            "ru": "Ничего себе, какая катастрофа!",
+            "es": "¡Madre mía, qué desastre!"
+          },
+          "answer_it": "Mamma mia, che disastro!",
+          "accepted_it": [
+            "Mamma mia, che disastro!",
+            "Mamma mia, un vero disastro!"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Everyone loves their own country.",
+            "ru": "Каждый любит свою страну.",
+            "es": "Cada uno quiere a su propio país."
+          },
+          "answer_it": "Ognuno ama il proprio paese.",
+          "accepted_it": [
+            "Ognuno ama il proprio paese.",
+            "Ognuno ama il proprio Paese."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Your new neighbours seem nice (formal, Lei).",
+            "ru": "Ваши новые соседи кажутся приятными (вежливо, Lei).",
+            "es": "Sus nuevos vecinos parecen simpáticos (de usted)."
+          },
+          "answer_it": "I Suoi nuovi vicini sembrano simpatici.",
+          "accepted_it": [
+            "I Suoi nuovi vicini sembrano simpatici.",
+            "I Suoi nuovi vicini mi sembrano simpatici.",
+            "I Suoi nuovi vicini di casa sembrano simpatici."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L8-3-06",
+      "type": "reorder",
+      "instruction": {
+        "it": "Metti in ordine le parole.",
+        "en": "Put the words in order.",
+        "ru": "Расставь слова по порядку.",
+        "es": "Ordena las palabras."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "words": [
+            "è",
+            "di",
+            "chi",
+            "ombrello",
+            "questo"
+          ],
+          "answer_it": "Di chi è questo ombrello?"
+        },
+        {
+          "words": [
+            "sono",
+            "mie",
+            "non"
+          ],
+          "answer_it": "Non sono mie."
+        },
+        {
+          "words": [
+            "tuo",
+            "il",
+            "preferito",
+            "chi",
+            "è",
+            "cantante"
+          ],
+          "answer_it": "Chi è il tuo cantante preferito?"
+        },
+        {
+          "words": [
+            "mi",
+            "rilassarmi",
+            "piace"
+          ],
+          "answer_it": "Mi piace rilassarmi."
+        },
+        {
+          "words": [
+            "i",
+            "miei",
+            "sono",
+            "rumorosi",
+            "vicini"
+          ],
+          "answer_it": "I miei vicini sono rumorosi."
+        },
+        {
+          "words": [
+            "tua",
+            "è",
+            "la",
+            "piccola",
+            "stanza"
+          ],
+          "answer_it": "La tua stanza è piccola?"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L8-3-07",
+      "type": "answer_question",
+      "instruction": {
+        "it": "Rispondi alle domande.",
+        "en": "Answer the questions.",
+        "ru": "Ответь на вопросы.",
+        "es": "Responde a las preguntas."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "Qual è il tuo cantante preferito?",
+          "answer_it": "Il mio cantante preferito è Eros Ramazzotti.",
+          "accepted_it": [
+            "Il mio cantante preferito è Eros Ramazzotti.",
+            "Il mio cantante preferito è italiano.",
+            "La mia cantante preferita è Laura Pausini.",
+            "Non ho un cantante preferito."
+          ]
+        },
+        {
+          "prompt_it": "Com'è la tua stanza?",
+          "answer_it": "La mia stanza è piccola ma tranquilla.",
+          "accepted_it": [
+            "La mia stanza è piccola ma tranquilla.",
+            "La mia stanza è grande.",
+            "È piccola e un po' caotica.",
+            "È grande e luminosa."
+          ]
+        },
+        {
+          "prompt_it": "Come sono i tuoi vicini di casa?",
+          "answer_it": "I miei vicini sono gentili ma un po' rumorosi.",
+          "accepted_it": [
+            "I miei vicini sono gentili ma un po' rumorosi.",
+            "Sono simpatici.",
+            "Mi sembrano tranquilli.",
+            "Sono un vero disastro!"
+          ]
+        },
+        {
+          "prompt_it": "Cosa ti piace fare nel tempo libero?",
+          "answer_it": "Nel tempo libero mi piace rilassarmi e leggere.",
+          "accepted_it": [
+            "Nel tempo libero mi piace rilassarmi e leggere.",
+            "Mi piace fare sport.",
+            "Mi piace rilassarmi a casa.",
+            "Mi piace uscire con gli amici."
+          ]
+        },
+        {
+          "prompt_it": "Hai un pregio e un difetto? Quali?",
+          "answer_it": "Sono generosa, ma un po' caotica.",
+          "accepted_it": [
+            "Sono generosa, ma un po' caotica.",
+            "Sono organizzato, ma un po' pigro.",
+            "Il mio pregio è la pazienza, il mio difetto è la curiosità.",
+            "Sono gentile ma un po' timido."
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L8-3-01",
+      "title": {
+        "it": "Chi cerca trova",
+        "en": "Find someone who...",
+        "ru": "Найди того, кто...",
+        "es": "Busca a alguien que..."
+      },
+      "register": "informal",
+      "setting": {
+        "en": "An Italian class in Florence. Everyone walks around with a list and asks questions to find a classmate who answers yes.",
+        "ru": "Занятие итальянским во Флоренции. Все ходят по классу со списком и задают вопросы, чтобы найти одноклассника, который ответит «да».",
+        "es": "Una clase de italiano en Florencia. Todos pasean por el aula con una lista y hacen preguntas para encontrar a un compañero que responda que sí."
+      },
+      "ai_role": {
+        "name": "Francesca",
+        "gender": "female",
+        "description": {
+          "en": "A chatty classmate who answers your questions about her room, neighbours, favourite actor and team, then asks you the same.",
+          "ru": "Разговорчивая одноклассница: отвечает на ваши вопросы о своей комнате, соседях, любимом актёре и команде, а потом спрашивает о том же вас.",
+          "es": "Una compañera charlatana que responde a tus preguntas sobre su habitación, sus vecinos, su actor y su equipo favoritos, y luego te pregunta lo mismo."
+        }
+      },
+      "learner_role": {
+        "en": "A student playing the game with a list of questions.",
+        "ru": "Студент, который играет в игру со списком вопросов.",
+        "es": "Un estudiante que juega con una lista de preguntas."
+      },
+      "goals": [
+        {
+          "en": "Ask at least four questions with il tuo / la tua / i tuoi",
+          "ru": "Задать хотя бы четыре вопроса с il tuo / la tua / i tuoi",
+          "es": "Hacer al menos cuatro preguntas con il tuo / la tua / i tuoi"
+        },
+        {
+          "en": "Answer with il mio / la mia and an adjective",
+          "ru": "Отвечать с il mio / la mia и прилагательным",
+          "es": "Responder con il mio / la mia y un adjetivo"
+        },
+        {
+          "en": "Say what you like doing in your free time",
+          "ru": "Рассказать, что вы любите делать в свободное время",
+          "es": "Decir qué te gusta hacer en tu tiempo libre"
+        }
+      ],
+      "target_vocabulary": [
+        "stanza",
+        "vicino di casa",
+        "attore",
+        "cantante",
+        "squadra",
+        "piccolo",
+        "grande",
+        "rumoroso",
+        "preferito",
+        "tempo libero"
+      ],
+      "target_structures": [
+        "La tua stanza è...?",
+        "Il tuo / la tua ... preferito/a è...?",
+        "Il mio / la mia...",
+        "Mi piace + infinito"
+      ],
+      "opening_it": "Ciao! Facciamo il gioco? Prima domanda per te: la tua stanza è piccola?",
+      "hints_it": [
+        "No, la mia stanza è grande.",
+        "Il tuo attore preferito è italiano?",
+        "I tuoi vicini sono rumorosi?",
+        "Nel tempo libero mi piace..."
+      ]
+    },
+    {
+      "id": "S-A1L8-3-02",
+      "title": {
+        "it": "Di chi è?",
+        "en": "Whose is it?",
+        "ru": "Чьё это?",
+        "es": "¿De quién es?"
+      },
+      "register": "formal",
+      "setting": {
+        "en": "The reception of a hotel in Venice, at the end of a group trip. The receptionist has a box of things left in the rooms and in the breakfast room.",
+        "ru": "Стойка регистрации в отеле в Венеции в конце групповой поездки. У администратора коробка с вещами, забытыми в номерах и в зале для завтраков.",
+        "es": "La recepción de un hotel en Venecia, al final de un viaje en grupo. El recepcionista tiene una caja con cosas olvidadas en las habitaciones y en la sala de desayunos."
+      },
+      "ai_role": {
+        "name": "Signor Bassi",
+        "gender": "male",
+        "description": {
+          "en": "A polite, patient receptionist who uses Lei, shows one object at a time and asks whose it is.",
+          "ru": "Вежливый и терпеливый администратор: обращается на Lei, показывает вещи по одной и спрашивает, чьи они.",
+          "es": "Un recepcionista educado y paciente que trata de usted, enseña los objetos uno a uno y pregunta de quién son."
+        }
+      },
+      "learner_role": {
+        "en": "A guest from the group who recognises some objects: some are yours, some belong to friends.",
+        "ru": "Гость из группы, который узнаёт некоторые вещи: одни ваши, другие — ваших друзей.",
+        "es": "Un huésped del grupo que reconoce algunos objetos: unos son tuyos y otros de tus amigos."
+      },
+      "goals": [
+        {
+          "en": "Say which objects are yours (È mio / Sono mie...)",
+          "ru": "Сказать, какие вещи ваши (È mio / Sono mie...)",
+          "es": "Decir qué objetos son tuyos (È mio / Sono mie...)"
+        },
+        {
+          "en": "Say which objects belong to friends with di + name, suo or loro",
+          "ru": "Сказать, какие вещи принадлежат друзьям, с помощью di + имя, suo или loro",
+          "es": "Decir qué objetos son de tus amigos con di + nombre, suo o loro"
+        },
+        {
+          "en": "Say which objects are not yours",
+          "ru": "Сказать, какие вещи не ваши",
+          "es": "Decir qué objetos no son tuyos"
+        }
+      ],
+      "target_vocabulary": [
+        "ombrello",
+        "occhiali",
+        "chiave",
+        "borsa",
+        "telefonino",
+        "cravatta",
+        "stivale",
+        "documento"
+      ],
+      "target_structures": [
+        "Di chi è? / Di chi sono?",
+        "È mio / mia",
+        "Sono miei / mie",
+        "È di + nome",
+        "È il suo / il loro..."
+      ],
+      "opening_it": "Buongiorno! Abbiamo alcuni oggetti del Suo gruppo. Questo ombrello è Suo?",
+      "hints_it": [
+        "Sì, è mio, grazie!",
+        "No, non è mio. È di Marco.",
+        "Sono i suoi occhiali.",
+        "Sono le loro chiavi."
+      ]
+    }
+  ],
+  "review_vocabulary": [
+    "w_bravo",
+    "w_facile",
+    "w_difficile",
+    "w_cibo",
+    "w_simpatico",
+    "w_bicchiere",
+    "w_chiave",
+    "w_collega",
+    "w_attrice",
+    "w_borsa",
+    "w_bello",
+    "w_contento",
+    "w_piccolo",
+    "w_educato",
+    "w_carino",
+    "w_fresco",
+    "w_noioso",
+    "w_alto",
+    "w_costoso",
+    "w_allegro",
+    "w_valigia",
+    "w_famoso",
+    "w_grande",
+    "w_arrabbiato",
+    "w_giovane_adje",
+    "w_anziano",
+    "w_triste",
+    "w_tranquillo",
+    "w_attore",
+    "w_bottiglia",
+    "w_vicino_di_casa",
+    "w_intelligente",
+    "w_stanza",
+    "w_foto",
+    "w_ombrello",
+    "w_generoso",
+    "w_antipatico",
+    "w_divertente",
+    "w_nervoso",
+    "w_lungo",
+    "w_corto",
+    "w_grasso",
+    "w_magro",
+    "w_basso",
+    "w_occhiali",
+    "w_sorridente",
+    "w_timido",
+    "w_gentile",
+    "w_telefonino",
+    "w_sporco",
+    "w_rilassarsi",
+    "w_compleanno",
+    "w_dolce_adje",
+    "w_cattivo",
+    "w_leggero",
+    "w_tempo_libero_noun",
+    "w_passatempo",
+    "w_economico",
+    "w_centro_commerciale",
+    "w_documento",
+    "w_viaggio",
+    "w_veloce",
+    "w_socievole",
+    "w_interesse",
+    "w_cantante",
+    "w_pesante",
+    "w_calmo",
+    "w_ottimista",
+    "w_pessimista",
+    "w_maleducato",
+    "w_personalita",
+    "w_aggressivo",
+    "w_sembrare",
+    "w_vivace"
+  ]
+}

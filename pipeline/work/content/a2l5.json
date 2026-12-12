@@ -1,0 +1,1953 @@
+{
+  "lesson_info": {
+    "id": "A1-L2-5",
+    "title": "La classe di Carla",
+    "level": "A1",
+    "unit": 2,
+    "session": 5,
+    "unit_title": {
+      "it": "La classe di Carla",
+      "en": "Carla's class",
+      "ru": "Класс Карлы",
+      "es": "La clase de Carla"
+    },
+    "objectives": {
+      "it": [
+        "Ripasso: i numeri da 10 a 100",
+        "Grammatica: essere e avere (ripasso e ampliamento)",
+        "Lessico: avere + sensazioni (fame, sete, sonno...)",
+        "Attività comunicativa: Come ti chiami? Quanti anni hai? Che numero hai?",
+        "Attività comunicativa: Quante domande!",
+        "Ripasso: formale e informale"
+      ],
+      "en": [
+        "Review: numbers from 10 to 100",
+        "Grammar: essere and avere (review and expansion)",
+        "Vocabulary: avere + sensations (fame, sete, sonno...)",
+        "Speaking activity: \"Come ti chiami? Quanti anni hai? Che numero hai?\"",
+        "Speaking activity: \"Quante domande!\"",
+        "Review: formal and informal address"
+      ],
+      "ru": [
+        "Повторение: числа от 10 до 100",
+        "Грамматика: essere и avere (повторение и расширение)",
+        "Лексика: avere + ощущения (fame, sete, sonno...)",
+        "Коммуникативное задание: «Come ti chiami? Quanti anni hai? Che numero hai?»",
+        "Коммуникативное задание: «Quante domande!»",
+        "Повторение: формальное и неформальное обращение"
+      ],
+      "es": [
+        "Repaso: los números del 10 al 100",
+        "Gramática: essere y avere (repaso y ampliación)",
+        "Vocabulario: avere + sensaciones (fame, sete, sonno...)",
+        "Actividad comunicativa: «Come ti chiami? Quanti anni hai? Che numero hai?»",
+        "Actividad comunicativa: «Quante domande!»",
+        "Repaso: registro formal e informal"
+      ]
+    }
+  },
+  "language_rules": [
+    {
+      "id": "A1-L2-5-R01",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "avere + noun: hunger, thirst, cold...",
+        "ru": "avere + существительное: голод, жажда, холод...",
+        "es": "avere + sustantivo: hambre, sed, frío..."
+      },
+      "description": {
+        "en": "Italian describes many physical sensations with avere (to have) + a noun, where English uses \"to be\": ho fame literally means \"I have hunger\". The noun does not change and takes no article. Only the verb avere changes with the person.",
+        "ru": "Многие физические ощущения итальянцы выражают через avere (иметь) + существительное: ho fame дословно значит «у меня голод». По-русски мы говорим «я хочу есть» или «мне холодно». Существительное не меняется и стоит без артикля, меняется только глагол avere.",
+        "es": "El italiano expresa muchas sensaciones físicas con avere (tener) + un sustantivo, igual que el español: ho fame = tengo hambre, ho freddo = tengo frío. El sustantivo no cambia y va sin artículo; solo cambia el verbo avere según la persona."
+      },
+      "table": {
+        "headers": [
+          "espressione",
+          "esempio"
+        ],
+        "rows": [
+          [
+            "avere fame",
+            "Ho fame."
+          ],
+          [
+            "avere sete",
+            "Hai sete?"
+          ],
+          [
+            "avere sonno",
+            "Ha sonno."
+          ],
+          [
+            "avere freddo",
+            "Abbiamo freddo."
+          ],
+          [
+            "avere caldo",
+            "Avete caldo?"
+          ],
+          [
+            "avere paura",
+            "Hanno paura."
+          ],
+          [
+            "avere fretta",
+            "Ho fretta!"
+          ],
+          [
+            "avere tempo",
+            "Non ho tempo."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Ho fame.",
+          "en": "I'm hungry.",
+          "ru": "Я хочу есть.",
+          "es": "Tengo hambre."
+        },
+        {
+          "it": "Hai sete?",
+          "en": "Are you thirsty?",
+          "ru": "Ты хочешь пить?",
+          "es": "¿Tienes sed?"
+        },
+        {
+          "it": "Signora, ha freddo?",
+          "en": "Are you cold, madam?",
+          "ru": "Синьора, вам холодно?",
+          "es": "Señora, ¿tiene frío?",
+          "context": "formal"
+        },
+        {
+          "it": "Abbiamo fretta!",
+          "en": "We're in a hurry!",
+          "ru": "Мы спешим!",
+          "es": "¡Tenemos prisa!"
+        },
+        {
+          "it": "I bambini hanno sonno.",
+          "en": "The children are sleepy.",
+          "ru": "Дети хотят спать.",
+          "es": "Los niños tienen sueño."
+        },
+        {
+          "it": "Non ho tempo.",
+          "en": "I don't have time.",
+          "ru": "У меня нет времени.",
+          "es": "No tengo tiempo."
+        }
+      ]
+    },
+    {
+      "id": "A1-L2-5-R02",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "essere + adjective, avere + noun",
+        "ru": "essere + прилагательное, avere + существительное",
+        "es": "essere + adjetivo, avere + sustantivo"
+      },
+      "description": {
+        "en": "Both verbs describe how you feel, but with different words. Use essere with adjectives (stanco, contento, arrabbiato, annoiato), and the adjective agrees with the person: Marco è stanco, Anna è stanca. Use avere with nouns (fame, sete, sonno, paura), which never change.",
+        "ru": "Оба глагола описывают самочувствие, но с разными словами. С прилагательными (stanco, contento, arrabbiato, annoiato) используется essere, и прилагательное согласуется с человеком: Marco è stanco, Anna è stanca. С существительными (fame, sete, sonno, paura) используется avere, и они не меняются.",
+        "es": "Los dos verbos describen cómo te sientes, pero con palabras distintas. Con adjetivos (stanco, contento, arrabbiato, annoiato) se usa essere, y el adjetivo concuerda con la persona: Marco è stanco, Anna è stanca. Con sustantivos (fame, sete, sonno, paura) se usa avere, y no cambian."
+      },
+      "table": {
+        "headers": [
+          "essere + aggettivo",
+          "avere + nome"
+        ],
+        "rows": [
+          [
+            "Sono stanco / stanca.",
+            "Ho sonno."
+          ],
+          [
+            "Sei contento / contenta?",
+            "Hai fame?"
+          ],
+          [
+            "È arrabbiato / arrabbiata.",
+            "Ha freddo."
+          ],
+          [
+            "Siamo annoiati.",
+            "Abbiamo fretta."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Sono stanco.",
+          "en": "I'm tired.",
+          "ru": "Я устал.",
+          "es": "Estoy cansado."
+        },
+        {
+          "it": "Sei arrabbiata?",
+          "en": "Are you angry?",
+          "ru": "Ты сердишься?",
+          "es": "¿Estás enfadada?"
+        },
+        {
+          "it": "Luca è annoiato.",
+          "en": "Luca is bored.",
+          "ru": "Луке скучно.",
+          "es": "Luca está aburrido."
+        },
+        {
+          "it": "Siete contenti?",
+          "en": "Are you all happy?",
+          "ru": "Вы довольны?",
+          "es": "¿Estáis contentos?"
+        },
+        {
+          "it": "Ho caldo.",
+          "en": "I'm hot.",
+          "ru": "Мне жарко.",
+          "es": "Tengo calor."
+        },
+        {
+          "it": "Carla ha paura.",
+          "en": "Carla is scared.",
+          "ru": "Карле страшно.",
+          "es": "Carla tiene miedo."
+        }
+      ]
+    },
+    {
+      "id": "A1-L2-5-R03",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Present tense of essere and avere (review)",
+        "ru": "Настоящее время essere и avere (повторение)",
+        "es": "Presente de essere y avere (repaso)"
+      },
+      "description": {
+        "en": "Essere (to be) and avere (to have) are irregular, so learn every form by heart. In avere the h is never pronounced: ho, hai, ha, hanno sound like o, ai, a, anno. The h is important in writing: ho (I have) and o (or) are different words.",
+        "ru": "Essere (быть) и avere (иметь) — неправильные глаголы, их формы нужно выучить наизусть. В avere буква h никогда не читается: ho, hai, ha, hanno звучат как o, ai, a, anno. Но на письме h важна: ho (у меня есть) и o (или) — разные слова.",
+        "es": "Essere (ser/estar) y avere (tener/haber) son irregulares: hay que aprender todas las formas de memoria. En avere la h nunca se pronuncia: ho, hai, ha, hanno suenan o, ai, a, anno. Pero al escribir es importante: ho (tengo) y o (o) son palabras distintas."
+      },
+      "table": {
+        "headers": [
+          "",
+          "essere",
+          "avere"
+        ],
+        "rows": [
+          [
+            "io",
+            "sono",
+            "ho"
+          ],
+          [
+            "tu",
+            "sei",
+            "hai"
+          ],
+          [
+            "lui / lei / Lei",
+            "è",
+            "ha"
+          ],
+          [
+            "noi",
+            "siamo",
+            "abbiamo"
+          ],
+          [
+            "voi",
+            "siete",
+            "avete"
+          ],
+          [
+            "loro",
+            "sono",
+            "hanno"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Io sono italiano e ho trent'anni.",
+          "en": "I'm Italian and I'm thirty.",
+          "ru": "Я итальянец, мне тридцать лет.",
+          "es": "Soy italiano y tengo treinta años."
+        },
+        {
+          "it": "Tu sei stanca o hai sonno?",
+          "en": "Are you tired or sleepy?",
+          "ru": "Ты устала или хочешь спать?",
+          "es": "¿Estás cansada o tienes sueño?"
+        },
+        {
+          "it": "Noi siamo a lezione e abbiamo fame.",
+          "en": "We're in class and we're hungry.",
+          "ru": "Мы на уроке и хотим есть.",
+          "es": "Estamos en clase y tenemos hambre."
+        },
+        {
+          "it": "Loro sono contenti, ma hanno fretta.",
+          "en": "They're happy, but they're in a hurry.",
+          "ru": "Они довольны, но спешат.",
+          "es": "Están contentos, pero tienen prisa."
+        }
+      ]
+    },
+    {
+      "id": "A1-L2-5-R04",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "Numbers from 10 to 100 (review)",
+        "ru": "Числа от 10 до 100 (повторение)",
+        "es": "Los números del 10 al 100 (repaso)"
+      },
+      "description": {
+        "en": "The tens are trenta, quaranta, cinquanta, sessanta, settanta, ottanta, novanta and cento. From 21 you join the ten and the unit in one word. Before uno and otto the ten loses its last vowel (ventuno, trentotto), and tre takes an accent at the end (ventitré). Age is said with avere: Ho ventun anni.",
+        "ru": "Десятки: trenta, quaranta, cinquanta, sessanta, settanta, ottanta, novanta и cento. С 21 десяток и единица пишутся одним словом. Перед uno и otto десяток теряет последнюю гласную (ventuno, trentotto), а tre в конце получает ударение (ventitré). Возраст выражается глаголом avere: Ho ventun anni.",
+        "es": "Las decenas son trenta, quaranta, cinquanta, sessanta, settanta, ottanta, novanta y cento. Desde el 21 la decena y la unidad se escriben juntas. Delante de uno y otto la decena pierde la última vocal (ventuno, trentotto), y tre lleva tilde al final (ventitré). La edad se dice con avere: Ho ventun anni."
+      },
+      "table": {
+        "headers": [
+          "",
+          "+ uno",
+          "+ tre",
+          "+ otto"
+        ],
+        "rows": [
+          [
+            "20 venti",
+            "21 ventuno",
+            "23 ventitré",
+            "28 ventotto"
+          ],
+          [
+            "30 trenta",
+            "31 trentuno",
+            "33 trentatré",
+            "38 trentotto"
+          ],
+          [
+            "40 quaranta",
+            "41 quarantuno",
+            "43 quarantatré",
+            "48 quarantotto"
+          ],
+          [
+            "50 cinquanta",
+            "51 cinquantuno",
+            "53 cinquantatré",
+            "58 cinquantotto"
+          ],
+          [
+            "60 sessanta",
+            "61 sessantuno",
+            "63 sessantatré",
+            "68 sessantotto"
+          ],
+          [
+            "70 settanta",
+            "71 settantuno",
+            "73 settantatré",
+            "78 settantotto"
+          ],
+          [
+            "80 ottanta",
+            "81 ottantuno",
+            "83 ottantatré",
+            "88 ottantotto"
+          ],
+          [
+            "90 novanta",
+            "91 novantuno",
+            "93 novantatré",
+            "98 novantotto"
+          ],
+          [
+            "100 cento",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Ho ventotto anni.",
+          "en": "I'm twenty-eight.",
+          "ru": "Мне двадцать восемь лет.",
+          "es": "Tengo veintiocho años."
+        },
+        {
+          "it": "La signora Bruni ha novantatré anni.",
+          "en": "Mrs Bruni is ninety-three.",
+          "ru": "Синьоре Бруни девяносто три года.",
+          "es": "La señora Bruni tiene noventa y tres años."
+        },
+        {
+          "it": "Quanti anni ha? – Ne ho cinquantuno.",
+          "en": "How old are you? – I'm fifty-one.",
+          "ru": "Сколько вам лет? – Пятьдесят один.",
+          "es": "¿Cuántos años tiene? – Tengo cincuenta y uno.",
+          "context": "formal"
+        },
+        {
+          "it": "Il mio numero è tre, tre, otto, quarantasei, diciannove, settanta.",
+          "en": "My number is three, three, eight, forty-six, nineteen, seventy.",
+          "ru": "Мой номер: три, три, восемь, сорок шесть, девятнадцать, семьдесят.",
+          "es": "Mi número es tres, tres, ocho, cuarenta y seis, diecinueve, setenta."
+        }
+      ]
+    },
+    {
+      "id": "A1-L2-5-R05",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Asking for personal details: tu and Lei",
+        "ru": "Как спросить личные данные: tu и Lei",
+        "es": "Pedir datos personales: tu y Lei"
+      },
+      "description": {
+        "en": "With friends and classmates use tu; with strangers, older people and in offices use Lei. With Lei the verb is in the third person (si chiama, ha) and \"your\" is il Suo, written with a capital S. To return a question, say E tu? or E Lei?",
+        "ru": "С друзьями и одногруппниками говорят на tu, с незнакомыми, пожилыми людьми и в учреждениях — на Lei. С Lei глагол стоит в третьем лице (si chiama, ha), а «ваш» — il Suo, с заглавной S. Чтобы задать встречный вопрос, говорят E tu? или E Lei?",
+        "es": "Con amigos y compañeros se usa tu; con desconocidos, personas mayores y en oficinas, Lei (usted). Con Lei el verbo va en tercera persona (si chiama, ha) y «su» es il Suo, con S mayúscula. Para devolver la pregunta se dice E tu? o E Lei?"
+      },
+      "table": {
+        "headers": [
+          "",
+          "informale (tu)",
+          "formale (Lei)"
+        ],
+        "rows": [
+          [
+            "nome",
+            "Come ti chiami?",
+            "Come si chiama?"
+          ],
+          [
+            "età",
+            "Quanti anni hai?",
+            "Quanti anni ha?"
+          ],
+          [
+            "cellulare",
+            "Che numero di cellulare hai?",
+            "Che numero di cellulare ha?"
+          ],
+          [
+            "domanda di ritorno",
+            "E tu? / E il tuo?",
+            "E Lei? / E il Suo?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Come ti chiami? E di cognome?",
+          "en": "What's your name? And your surname?",
+          "ru": "Как тебя зовут? А фамилия?",
+          "es": "¿Cómo te llamas? ¿Y de apellido?",
+          "context": "informal"
+        },
+        {
+          "it": "Come si chiama? E di cognome?",
+          "en": "What's your name? And your surname?",
+          "ru": "Как вас зовут? А фамилия?",
+          "es": "¿Cómo se llama? ¿Y de apellido?",
+          "context": "formal"
+        },
+        {
+          "it": "Quanti anni hai?",
+          "en": "How old are you?",
+          "ru": "Сколько тебе лет?",
+          "es": "¿Cuántos años tienes?",
+          "context": "informal"
+        },
+        {
+          "it": "Quanti anni ha?",
+          "en": "How old are you?",
+          "ru": "Сколько вам лет?",
+          "es": "¿Cuántos años tiene?",
+          "context": "formal"
+        },
+        {
+          "it": "Che numero di cellulare hai? – Il mio numero è...",
+          "en": "What's your mobile number? – My number is...",
+          "ru": "Какой у тебя номер мобильного? – Мой номер...",
+          "es": "¿Qué número de móvil tienes? – Mi número es...",
+          "context": "informal"
+        },
+        {
+          "it": "Il mio cognome è Neri. E il Suo?",
+          "en": "My surname is Neri. And yours?",
+          "ru": "Моя фамилия Нери. А ваша?",
+          "es": "Mi apellido es Neri. ¿Y el suyo?",
+          "context": "formal"
+        }
+      ]
+    },
+    {
+      "id": "A1-L2-5-R06",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Che cos'hai? and Vorrei...",
+        "ru": "Che cos'hai? и Vorrei...",
+        "es": "Che cos'hai? y Vorrei..."
+      },
+      "description": {
+        "en": "Che cos'hai? means \"What's wrong?\" (literally \"What do you have?\"); the formal form is Che cos'ha? To say politely what you want, use the fixed form vorrei (\"I would like\") + a noun or a verb in the infinitive. Learn vorrei as a ready-made phrase for now.",
+        "ru": "Che cos'hai? значит «Что с тобой?» (дословно «Что у тебя?»); вежливая форма — Che cos'ha? Чтобы вежливо сказать, чего вы хотите, используйте готовую форму vorrei («я бы хотел(а)») + существительное или глагол в инфинитиве. Пока запомните vorrei как готовую фразу.",
+        "es": "Che cos'hai? significa «¿Qué te pasa?» (literalmente «¿Qué tienes?»); la forma formal es Che cos'ha? Para decir con cortesía lo que quieres, usa la forma fija vorrei («quisiera, me gustaría») + un sustantivo o un verbo en infinitivo. De momento, aprende vorrei como una frase hecha."
+      },
+      "examples": [
+        {
+          "it": "Che cos'hai? – Niente, ho solo sonno.",
+          "en": "What's wrong? – Nothing, I'm just sleepy.",
+          "ru": "Что с тобой? – Ничего, просто хочу спать.",
+          "es": "¿Qué te pasa? – Nada, solo tengo sueño.",
+          "context": "informal"
+        },
+        {
+          "it": "Che cos'ha, signora? – Ho freddo.",
+          "en": "What's wrong, madam? – I'm cold.",
+          "ru": "Что с вами, синьора? – Мне холодно.",
+          "es": "¿Qué le pasa, señora? – Tengo frío.",
+          "context": "formal"
+        },
+        {
+          "it": "Ho fame. Vorrei una pizza!",
+          "en": "I'm hungry. I'd like a pizza!",
+          "ru": "Я хочу есть. Я бы съел пиццу!",
+          "es": "Tengo hambre. ¡Quisiera una pizza!"
+        },
+        {
+          "it": "Ho sete. Vorrei un'acqua.",
+          "en": "I'm thirsty. I'd like some water.",
+          "ru": "Я хочу пить. Можно мне воды?",
+          "es": "Tengo sed. Quisiera un agua."
+        },
+        {
+          "it": "Ho sonno. Vorrei dormire.",
+          "en": "I'm sleepy. I'd like to sleep.",
+          "ru": "Я хочу спать. Я бы поспал.",
+          "es": "Tengo sueño. Me gustaría dormir."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L2-5-P01",
+      "it": "Che cos'hai?",
+      "en": "What's wrong?",
+      "ru": "Что с тобой?",
+      "es": "¿Qué te pasa?",
+      "function": {
+        "en": "asking what is wrong",
+        "ru": "спросить, что случилось",
+        "es": "preguntar qué le pasa a alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-5-P02",
+      "it": "Ho fame e ho sete.",
+      "en": "I'm hungry and thirsty.",
+      "ru": "Я хочу есть и пить.",
+      "es": "Tengo hambre y sed.",
+      "function": {
+        "en": "saying you are hungry and thirsty",
+        "ru": "сказать, что хочешь есть и пить",
+        "es": "decir que tienes hambre y sed"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-5-P03",
+      "it": "Ho sonno.",
+      "en": "I'm sleepy.",
+      "ru": "Я хочу спать.",
+      "es": "Tengo sueño.",
+      "function": {
+        "en": "saying you are sleepy",
+        "ru": "сказать, что хочешь спать",
+        "es": "decir que tienes sueño"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-5-P04",
+      "it": "Ha freddo?",
+      "en": "Are you cold?",
+      "ru": "Вам холодно?",
+      "es": "¿Tiene frío?",
+      "function": {
+        "en": "asking if someone is cold (formal)",
+        "ru": "спросить, не холодно ли собеседнику (вежливо)",
+        "es": "preguntar si alguien tiene frío (formal)"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L2-5-P05",
+      "it": "Ho fretta, scusa!",
+      "en": "I'm in a hurry, sorry!",
+      "ru": "Извини, я спешу!",
+      "es": "¡Perdona, tengo prisa!",
+      "function": {
+        "en": "excusing yourself because you are in a hurry",
+        "ru": "извиниться, что спешишь",
+        "es": "disculparse porque tienes prisa"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-5-P06",
+      "it": "Non ho tempo.",
+      "en": "I don't have time.",
+      "ru": "У меня нет времени.",
+      "es": "No tengo tiempo.",
+      "function": {
+        "en": "saying you have no time",
+        "ru": "сказать, что нет времени",
+        "es": "decir que no tienes tiempo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-5-P07",
+      "it": "Sono stanco. / Sono stanca.",
+      "en": "I'm tired.",
+      "ru": "Я устал. / Я устала.",
+      "es": "Estoy cansado. / Estoy cansada.",
+      "function": {
+        "en": "saying you are tired (man / woman)",
+        "ru": "сказать, что устал(а)",
+        "es": "decir que estás cansado o cansada"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-5-P08",
+      "it": "Come ti chiami? E di cognome?",
+      "en": "What's your name? And your surname?",
+      "ru": "Как тебя зовут? А фамилия?",
+      "es": "¿Cómo te llamas? ¿Y de apellido?",
+      "function": {
+        "en": "asking for first name and surname",
+        "ru": "спросить имя и фамилию",
+        "es": "preguntar nombre y apellido"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-5-P09",
+      "it": "Come si chiama?",
+      "en": "What's your name?",
+      "ru": "Как вас зовут?",
+      "es": "¿Cómo se llama?",
+      "function": {
+        "en": "asking someone's name politely",
+        "ru": "вежливо спросить имя",
+        "es": "preguntar el nombre con cortesía"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L2-5-P10",
+      "it": "Quanti anni hai?",
+      "en": "How old are you?",
+      "ru": "Сколько тебе лет?",
+      "es": "¿Cuántos años tienes?",
+      "function": {
+        "en": "asking someone's age",
+        "ru": "спросить возраст",
+        "es": "preguntar la edad"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-5-P11",
+      "it": "Quanti anni ha?",
+      "en": "How old are you?",
+      "ru": "Сколько вам лет?",
+      "es": "¿Cuántos años tiene?",
+      "function": {
+        "en": "asking someone's age politely",
+        "ru": "вежливо спросить возраст",
+        "es": "preguntar la edad con cortesía"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L2-5-P12",
+      "it": "Ho ventun anni.",
+      "en": "I'm twenty-one.",
+      "ru": "Мне двадцать один год.",
+      "es": "Tengo veintiún años.",
+      "function": {
+        "en": "saying your age",
+        "ru": "назвать свой возраст",
+        "es": "decir tu edad"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-5-P13",
+      "it": "Che numero di cellulare hai?",
+      "en": "What's your mobile number?",
+      "ru": "Какой у тебя номер мобильного?",
+      "es": "¿Qué número de móvil tienes?",
+      "function": {
+        "en": "asking for a phone number",
+        "ru": "спросить номер телефона",
+        "es": "pedir el número de teléfono"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-5-P14",
+      "it": "Il mio numero è...",
+      "en": "My number is...",
+      "ru": "Мой номер...",
+      "es": "Mi número es...",
+      "function": {
+        "en": "giving your phone number",
+        "ru": "назвать свой номер",
+        "es": "dar tu número"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-5-P15",
+      "it": "E tu? / E Lei?",
+      "en": "And you?",
+      "ru": "А ты? / А вы?",
+      "es": "¿Y tú? / ¿Y usted?",
+      "function": {
+        "en": "returning the question",
+        "ru": "задать встречный вопрос",
+        "es": "devolver la pregunta"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-5-P16",
+      "it": "Vorrei un caffè, per favore.",
+      "en": "I'd like a coffee, please.",
+      "ru": "Мне, пожалуйста, кофе.",
+      "es": "Quisiera un café, por favor.",
+      "function": {
+        "en": "saying politely what you want",
+        "ru": "вежливо сказать, чего хочешь",
+        "es": "pedir algo con cortesía"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-5-P17",
+      "it": "Cosa desideri quando hai fame?",
+      "en": "What do you want when you're hungry?",
+      "ru": "Чего тебе хочется, когда ты голоден?",
+      "es": "¿Qué te apetece cuando tienes hambre?",
+      "function": {
+        "en": "asking about wishes in a situation",
+        "ru": "спросить о желаниях в ситуации",
+        "es": "preguntar por deseos en una situación"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-5-P18",
+      "it": "Secondo me è facile.",
+      "en": "In my opinion it's easy.",
+      "ru": "По-моему, это легко.",
+      "es": "Para mí es fácil.",
+      "function": {
+        "en": "giving your opinion",
+        "ru": "высказать мнение",
+        "es": "dar tu opinión"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-5-P19",
+      "it": "È facile o difficile?",
+      "en": "Is it easy or difficult?",
+      "ru": "Это легко или трудно?",
+      "es": "¿Es fácil o difícil?",
+      "function": {
+        "en": "asking for an opinion on difficulty",
+        "ru": "спросить мнение о трудности",
+        "es": "preguntar si algo es fácil o difícil"
+      },
+      "register": "neutral"
+    }
+  ],
+  "classroom_instructions": [
+    {
+      "it": "Lavorate in coppia.",
+      "en": "Work in pairs.",
+      "ru": "Работайте в парах.",
+      "es": "Trabajad en parejas."
+    },
+    {
+      "it": "Abbinate.",
+      "en": "Match.",
+      "ru": "Соотнесите.",
+      "es": "Relacionad."
+    },
+    {
+      "it": "Completate.",
+      "en": "Complete.",
+      "ru": "Дополните.",
+      "es": "Completad."
+    },
+    {
+      "it": "Completate con avere o essere.",
+      "en": "Complete with avere or essere.",
+      "ru": "Дополните глаголом avere или essere.",
+      "es": "Completad con avere o essere."
+    },
+    {
+      "it": "Rispondete.",
+      "en": "Answer.",
+      "ru": "Ответьте.",
+      "es": "Responded."
+    },
+    {
+      "it": "Fate le domande al compagno.",
+      "en": "Ask your partner the questions.",
+      "ru": "Задайте вопросы партнёру.",
+      "es": "Haced las preguntas a vuestro compañero."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "D-A1L2-5-01",
+      "title": "Come ti chiami?",
+      "register": "informal",
+      "context": {
+        "en": "Two adults meet on the first evening of an Italian course and swap names, ages and phone numbers.",
+        "ru": "Двое взрослых знакомятся в первый вечер курса итальянского и обмениваются именами, возрастом и номерами телефонов.",
+        "es": "Dos adultos se conocen la primera tarde de un curso de italiano e intercambian nombres, edades y números de teléfono."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Marta",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Paolo",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Ciao! Come ti chiami?",
+          "en": "Hi! What's your name?",
+          "ru": "Привет! Как тебя зовут?",
+          "es": "¡Hola! ¿Cómo te llamas?"
+        },
+        {
+          "speaker": "B",
+          "it": "Mi chiamo Paolo. E tu?",
+          "en": "My name's Paolo. And you?",
+          "ru": "Меня зовут Паоло. А тебя?",
+          "es": "Me llamo Paolo. ¿Y tú?"
+        },
+        {
+          "speaker": "A",
+          "it": "Io sono Marta. E di cognome?",
+          "en": "I'm Marta. And your surname?",
+          "ru": "Я Марта. А как твоя фамилия?",
+          "es": "Yo soy Marta. ¿Y de apellido?"
+        },
+        {
+          "speaker": "B",
+          "it": "Rossi. E il tuo cognome?",
+          "en": "Rossi. And your surname?",
+          "ru": "Росси. А твоя фамилия?",
+          "es": "Rossi. ¿Y tu apellido?"
+        },
+        {
+          "speaker": "A",
+          "it": "Il mio cognome è Bianchi. Quanti anni hai, Paolo?",
+          "en": "My surname is Bianchi. How old are you, Paolo?",
+          "ru": "Моя фамилия Бьянки. Сколько тебе лет, Паоло?",
+          "es": "Mi apellido es Bianchi. ¿Cuántos años tienes, Paolo?"
+        },
+        {
+          "speaker": "B",
+          "it": "Ho ventotto anni. E tu?",
+          "en": "I'm twenty-eight. And you?",
+          "ru": "Мне двадцать восемь. А тебе?",
+          "es": "Tengo veintiocho años. ¿Y tú?"
+        },
+        {
+          "speaker": "A",
+          "it": "Ne ho trentuno.",
+          "en": "I'm thirty-one.",
+          "ru": "Тридцать один.",
+          "es": "Tengo treinta y uno."
+        },
+        {
+          "speaker": "B",
+          "it": "Che numero di cellulare hai?",
+          "en": "What's your mobile number?",
+          "ru": "Какой у тебя номер мобильного?",
+          "es": "¿Qué número de móvil tienes?"
+        },
+        {
+          "speaker": "A",
+          "it": "Tre, quattro, sette... cinquantadue, diciotto, novanta.",
+          "en": "Three, four, seven... fifty-two, eighteen, ninety.",
+          "ru": "Три, четыре, семь... пятьдесят два, восемнадцать, девяносто.",
+          "es": "Tres, cuatro, siete... cincuenta y dos, dieciocho, noventa."
+        },
+        {
+          "speaker": "B",
+          "it": "Scusa, come? Diciotto o diciannove?",
+          "en": "Sorry? Eighteen or nineteen?",
+          "ru": "Прости, как? Восемнадцать или девятнадцать?",
+          "es": "Perdona, ¿cómo? ¿Dieciocho o diecinueve?"
+        },
+        {
+          "speaker": "A",
+          "it": "Diciotto. E il tuo numero?",
+          "en": "Eighteen. And your number?",
+          "ru": "Восемнадцать. А твой номер?",
+          "es": "Dieciocho. ¿Y tu número?"
+        },
+        {
+          "speaker": "B",
+          "it": "Il mio è tre, tre, otto... quarantuno, sessantasei, venti.",
+          "en": "Mine is three, three, eight... forty-one, sixty-six, twenty.",
+          "ru": "Мой — три, три, восемь... сорок один, шестьдесят шесть, двадцать.",
+          "es": "El mío es tres, tres, ocho... cuarenta y uno, sesenta y seis, veinte."
+        },
+        {
+          "speaker": "A",
+          "it": "Perfetto, grazie! A domani, Paolo.",
+          "en": "Perfect, thanks! See you tomorrow, Paolo.",
+          "ru": "Отлично, спасибо! До завтра, Паоло.",
+          "es": "¡Perfecto, gracias! Hasta mañana, Paolo."
+        },
+        {
+          "speaker": "B",
+          "it": "Ciao, Marta! A domani!",
+          "en": "Bye, Marta! See you tomorrow!",
+          "ru": "Пока, Марта! До завтра!",
+          "es": "¡Adiós, Marta! ¡Hasta mañana!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask a classmate's name",
+            "ru": "Спросите, как зовут одногруппника",
+            "es": "Pregunta el nombre a un compañero"
+          },
+          "expected_it": "Come ti chiami?",
+          "accepted_it": [
+            "Come ti chiami?",
+            "Tu come ti chiami?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask for their surname",
+            "ru": "Спросите фамилию",
+            "es": "Pregunta su apellido"
+          },
+          "expected_it": "E di cognome?",
+          "accepted_it": [
+            "E di cognome?",
+            "E il tuo cognome?",
+            "Qual è il tuo cognome?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you are thirty-one",
+            "ru": "Скажите, что вам тридцать один год",
+            "es": "Di que tienes treinta y un años"
+          },
+          "expected_it": "Ho trentun anni.",
+          "accepted_it": [
+            "Ho trentun anni.",
+            "Ho trentuno anni.",
+            "Io ho trentun anni.",
+            "Ne ho trentuno."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask for their mobile number",
+            "ru": "Спросите номер мобильного",
+            "es": "Pregunta su número de móvil"
+          },
+          "expected_it": "Che numero di cellulare hai?",
+          "accepted_it": [
+            "Che numero di cellulare hai?",
+            "Qual è il tuo numero di cellulare?",
+            "Che numero hai?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L2-5-03",
+      "title": "Che cos'hai?",
+      "register": "informal",
+      "context": {
+        "en": "After a long evening class, Bruno notices that Anna looks tired and asks how she feels.",
+        "ru": "После долгого вечернего урока Бруно замечает, что Анна выглядит усталой, и спрашивает, как она себя чувствует.",
+        "es": "Después de una larga clase por la tarde, Bruno ve que Anna parece cansada y le pregunta cómo se siente."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Bruno",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Anna",
+          "gender": "female"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Anna, che cos'hai? Sei stanca?",
+          "en": "Anna, what's wrong? Are you tired?",
+          "ru": "Анна, что с тобой? Ты устала?",
+          "es": "Anna, ¿qué te pasa? ¿Estás cansada?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, sono stanca e ho sonno.",
+          "en": "Yes, I'm tired and sleepy.",
+          "ru": "Да, я устала и хочу спать.",
+          "es": "Sí, estoy cansada y tengo sueño."
+        },
+        {
+          "speaker": "A",
+          "it": "Hai anche fame?",
+          "en": "Are you hungry too?",
+          "ru": "Ты ещё и есть хочешь?",
+          "es": "¿También tienes hambre?"
+        },
+        {
+          "speaker": "B",
+          "it": "No, non ho fame, ma ho sete. E ho freddo!",
+          "en": "No, I'm not hungry, but I'm thirsty. And I'm cold!",
+          "ru": "Нет, есть не хочу, но хочу пить. И мне холодно!",
+          "es": "No, no tengo hambre, pero tengo sed. ¡Y tengo frío!"
+        },
+        {
+          "speaker": "A",
+          "it": "Freddo? Io ho caldo!",
+          "en": "Cold? I'm hot!",
+          "ru": "Холодно? А мне жарко!",
+          "es": "¿Frío? ¡Yo tengo calor!"
+        },
+        {
+          "speaker": "B",
+          "it": "E tu come stai? Sei contento?",
+          "en": "And how are you? Are you happy?",
+          "ru": "А ты как? Ты доволен?",
+          "es": "¿Y tú cómo estás? ¿Estás contento?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, sono contento, ma ho fretta.",
+          "en": "Yes, I'm happy, but I'm in a hurry.",
+          "ru": "Да, я доволен, но спешу.",
+          "es": "Sí, estoy contento, pero tengo prisa."
+        },
+        {
+          "speaker": "B",
+          "it": "Perché hai fretta?",
+          "en": "Why are you in a hurry?",
+          "ru": "Почему ты спешишь?",
+          "es": "¿Por qué tienes prisa?"
+        },
+        {
+          "speaker": "A",
+          "it": "Ho lezione di inglese tra dieci minuti!",
+          "en": "I've got an English class in ten minutes!",
+          "ru": "У меня урок английского через десять минут!",
+          "es": "¡Tengo clase de inglés dentro de diez minutos!"
+        },
+        {
+          "speaker": "B",
+          "it": "Allora vai! Io non ho voglia di studiare stasera...",
+          "en": "Then go! I don't feel like studying tonight...",
+          "ru": "Тогда беги! А мне сегодня вечером не хочется заниматься...",
+          "es": "¡Pues vete! Yo esta noche no tengo ganas de estudiar..."
+        },
+        {
+          "speaker": "A",
+          "it": "Ciao, Anna! Buona serata!",
+          "en": "Bye, Anna! Have a nice evening!",
+          "ru": "Пока, Анна! Хорошего вечера!",
+          "es": "¡Adiós, Anna! ¡Buenas noches!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask a friend what's wrong",
+            "ru": "Спросите друга, что с ним",
+            "es": "Pregunta a un amigo qué le pasa"
+          },
+          "expected_it": "Che cos'hai?",
+          "accepted_it": [
+            "Che cos'hai?",
+            "Cos'hai?",
+            "Che hai?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you are not hungry, but you are thirsty",
+            "ru": "Скажите, что вы не хотите есть, но хотите пить",
+            "es": "Di que no tienes hambre, pero tienes sed"
+          },
+          "expected_it": "Non ho fame, ma ho sete.",
+          "accepted_it": [
+            "Non ho fame, ma ho sete.",
+            "No, non ho fame, ma ho sete.",
+            "Io non ho fame, ma ho sete."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you are in a hurry",
+            "ru": "Скажите, что вы спешите",
+            "es": "Di que tienes prisa"
+          },
+          "expected_it": "Ho fretta.",
+          "accepted_it": [
+            "Ho fretta.",
+            "Io ho fretta.",
+            "Ho fretta!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L2-5-04",
+      "title": "Cosa desideri quando...?",
+      "register": "informal",
+      "context": {
+        "en": "Two classmates do a pair-work game: one names a sensation, the other says what they would like.",
+        "ru": "Двое одногруппников играют в парную игру: один называет ощущение, другой говорит, чего бы ему хотелось.",
+        "es": "Dos compañeros hacen un juego en parejas: uno nombra una sensación y el otro dice qué le gustaría."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Luca",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Sara",
+          "gender": "female"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Sara, cosa desideri quando hai fame?",
+          "en": "Sara, what do you want when you're hungry?",
+          "ru": "Сара, чего тебе хочется, когда ты голодна?",
+          "es": "Sara, ¿qué te apetece cuando tienes hambre?"
+        },
+        {
+          "speaker": "B",
+          "it": "Quando ho fame? Vorrei una pizza!",
+          "en": "When I'm hungry? I'd like a pizza!",
+          "ru": "Когда я голодна? Пиццу!",
+          "es": "¿Cuando tengo hambre? ¡Quisiera una pizza!"
+        },
+        {
+          "speaker": "A",
+          "it": "E quando hai sete?",
+          "en": "And when you're thirsty?",
+          "ru": "А когда хочешь пить?",
+          "es": "¿Y cuando tienes sed?"
+        },
+        {
+          "speaker": "B",
+          "it": "Vorrei un'acqua minerale fresca. E tu?",
+          "en": "I'd like a cold mineral water. And you?",
+          "ru": "Холодной минеральной воды. А ты?",
+          "es": "Quisiera un agua mineral fresquita. ¿Y tú?"
+        },
+        {
+          "speaker": "A",
+          "it": "Io vorrei una birra!",
+          "en": "I'd like a beer!",
+          "ru": "А я бы выпил пива!",
+          "es": "¡Yo quisiera una cerveza!"
+        },
+        {
+          "speaker": "B",
+          "it": "E quando hai freddo?",
+          "en": "And when you're cold?",
+          "ru": "А когда тебе холодно?",
+          "es": "¿Y cuando tienes frío?"
+        },
+        {
+          "speaker": "A",
+          "it": "Vorrei un tè caldo.",
+          "en": "I'd like a hot tea.",
+          "ru": "Горячего чаю.",
+          "es": "Quisiera un té caliente."
+        },
+        {
+          "speaker": "B",
+          "it": "E quando hai sonno?",
+          "en": "And when you're sleepy?",
+          "ru": "А когда хочешь спать?",
+          "es": "¿Y cuando tienes sueño?"
+        },
+        {
+          "speaker": "A",
+          "it": "Vorrei dormire, naturalmente!",
+          "en": "I'd like to sleep, of course!",
+          "ru": "Поспать, конечно!",
+          "es": "¡Dormir, claro!"
+        },
+        {
+          "speaker": "B",
+          "it": "E quando hai paura?",
+          "en": "And when you're scared?",
+          "ru": "А когда тебе страшно?",
+          "es": "¿Y cuando tienes miedo?"
+        },
+        {
+          "speaker": "A",
+          "it": "Quando ho paura... vorrei la mamma!",
+          "en": "When I'm scared... I'd like my mum!",
+          "ru": "Когда мне страшно... хочу к маме!",
+          "es": "Cuando tengo miedo... ¡quiero a mi mamá!"
+        },
+        {
+          "speaker": "B",
+          "it": "Ah ah! Anch'io!",
+          "en": "Ha ha! Me too!",
+          "ru": "Ха-ха! Я тоже!",
+          "es": "¡Ja, ja! ¡Yo también!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask what your partner wants when they're thirsty",
+            "ru": "Спросите партнёра, чего ему хочется, когда он хочет пить",
+            "es": "Pregunta a tu compañero qué le apetece cuando tiene sed"
+          },
+          "expected_it": "Cosa desideri quando hai sete?",
+          "accepted_it": [
+            "Cosa desideri quando hai sete?",
+            "Che cosa desideri quando hai sete?",
+            "E quando hai sete?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you would like a hot tea",
+            "ru": "Скажите, что хотели бы горячего чаю",
+            "es": "Di que quisieras un té caliente"
+          },
+          "expected_it": "Vorrei un tè caldo.",
+          "accepted_it": [
+            "Vorrei un tè caldo.",
+            "Vorrei un tè caldo, per favore.",
+            "Io vorrei un tè caldo."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that when you are sleepy you would like to sleep",
+            "ru": "Скажите, что когда вы хотите спать, вам хочется поспать",
+            "es": "Di que cuando tienes sueño quieres dormir"
+          },
+          "expected_it": "Quando ho sonno, vorrei dormire.",
+          "accepted_it": [
+            "Quando ho sonno, vorrei dormire.",
+            "Quando ho sonno vorrei dormire.",
+            "Vorrei dormire."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L2-5-01",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con avere o essere al presente.",
+        "en": "Complete with avere or essere in the present tense.",
+        "ru": "Дополните формой avere или essere в настоящем времени.",
+        "es": "Completad con avere o essere en presente."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Io ___ (avere) fame.",
+          "answer_it": "ho",
+          "accepted_it": [
+            "ho"
+          ]
+        },
+        {
+          "prompt_it": "Marco ___ (essere) stanco.",
+          "answer_it": "è",
+          "accepted_it": [
+            "è"
+          ]
+        },
+        {
+          "prompt_it": "Noi ___ (avere) fretta.",
+          "answer_it": "abbiamo",
+          "accepted_it": [
+            "abbiamo"
+          ]
+        },
+        {
+          "prompt_it": "Voi ___ (essere) contenti?",
+          "answer_it": "siete",
+          "accepted_it": [
+            "siete"
+          ]
+        },
+        {
+          "prompt_it": "I bambini ___ (avere) sonno.",
+          "answer_it": "hanno",
+          "accepted_it": [
+            "hanno"
+          ]
+        },
+        {
+          "prompt_it": "Tu ___ (avere) freddo?",
+          "answer_it": "hai",
+          "accepted_it": [
+            "hai"
+          ]
+        },
+        {
+          "prompt_it": "Anna e Carla ___ (essere) arrabbiate.",
+          "answer_it": "sono",
+          "accepted_it": [
+            "sono"
+          ]
+        },
+        {
+          "prompt_it": "Signora, Lei ___ (avere) sete?",
+          "answer_it": "ha",
+          "accepted_it": [
+            "ha"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L2-5-02",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Essere o avere? Scegliete.",
+        "en": "Essere or avere? Choose.",
+        "ru": "Essere или avere? Выберите.",
+        "es": "¿Essere o avere? Elegid."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Luca ___ fame.",
+          "options": [
+            "è",
+            "ha"
+          ],
+          "answer_it": "ha"
+        },
+        {
+          "prompt_it": "Carla ___ stanca.",
+          "options": [
+            "è",
+            "ha"
+          ],
+          "answer_it": "è"
+        },
+        {
+          "prompt_it": "Io ___ contenta.",
+          "options": [
+            "sono",
+            "ho"
+          ],
+          "answer_it": "sono"
+        },
+        {
+          "prompt_it": "Io ___ paura!",
+          "options": [
+            "sono",
+            "ho"
+          ],
+          "answer_it": "ho"
+        },
+        {
+          "prompt_it": "Tu ___ arrabbiato?",
+          "options": [
+            "sei",
+            "hai"
+          ],
+          "answer_it": "sei"
+        },
+        {
+          "prompt_it": "Tu ___ caldo?",
+          "options": [
+            "sei",
+            "hai"
+          ],
+          "answer_it": "hai"
+        },
+        {
+          "prompt_it": "Noi ___ annoiati.",
+          "options": [
+            "siamo",
+            "abbiamo"
+          ],
+          "answer_it": "siamo"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L2-5-03",
+      "type": "match",
+      "instruction": {
+        "it": "Abbinate la frase alla sensazione.",
+        "en": "Match each sentence to the feeling.",
+        "ru": "Соотнесите фразу с ощущением.",
+        "es": "Relacionad cada frase con la sensación."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "left": "Una pizza, per favore!",
+          "right": "Ho fame."
+        },
+        {
+          "left": "Un'acqua, per favore!",
+          "right": "Ho sete."
+        },
+        {
+          "left": "Brrr... un tè caldo!",
+          "right": "Ho freddo."
+        },
+        {
+          "left": "Il treno è tra due minuti!",
+          "right": "Ho fretta."
+        },
+        {
+          "left": "È mezzanotte...",
+          "right": "Ho sonno."
+        },
+        {
+          "left": "Uff, trentacinque gradi!",
+          "right": "Ho caldo."
+        },
+        {
+          "left": "Aiuto! Un ragno!",
+          "right": "Ho paura."
+        }
+      ]
+    },
+    {
+      "id": "E-A1L2-5-04",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Scrivete il numero in lettere.",
+        "en": "Write the number in words.",
+        "ru": "Напишите число словами.",
+        "es": "Escribid el número en letras."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "prompt_it": "38 = ___",
+          "answer_it": "trentotto",
+          "accepted_it": [
+            "trentotto"
+          ]
+        },
+        {
+          "prompt_it": "21 = ___",
+          "answer_it": "ventuno",
+          "accepted_it": [
+            "ventuno"
+          ]
+        },
+        {
+          "prompt_it": "23 = ___",
+          "answer_it": "ventitré",
+          "accepted_it": [
+            "ventitré"
+          ]
+        },
+        {
+          "prompt_it": "47 = ___",
+          "answer_it": "quarantasette",
+          "accepted_it": [
+            "quarantasette"
+          ]
+        },
+        {
+          "prompt_it": "56 = ___",
+          "answer_it": "cinquantasei",
+          "accepted_it": [
+            "cinquantasei"
+          ]
+        },
+        {
+          "prompt_it": "71 = ___",
+          "answer_it": "settantuno",
+          "accepted_it": [
+            "settantuno"
+          ]
+        },
+        {
+          "prompt_it": "88 = ___",
+          "answer_it": "ottantotto",
+          "accepted_it": [
+            "ottantotto"
+          ]
+        },
+        {
+          "prompt_it": "100 = ___",
+          "answer_it": "cento",
+          "accepted_it": [
+            "cento"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L2-5-05",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traducete in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведите на итальянский.",
+        "es": "Traducid al italiano."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt": {
+            "en": "I'm hungry and thirsty.",
+            "ru": "Я хочу есть и пить.",
+            "es": "Tengo hambre y sed."
+          },
+          "answer_it": "Ho fame e sete.",
+          "accepted_it": [
+            "Ho fame e sete.",
+            "Ho fame e ho sete.",
+            "Io ho fame e sete.",
+            "Io ho fame e ho sete."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Are you cold? (informal)",
+            "ru": "Тебе холодно?",
+            "es": "¿Tienes frío?"
+          },
+          "answer_it": "Hai freddo?",
+          "accepted_it": [
+            "Hai freddo?",
+            "Tu hai freddo?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "We're in a hurry.",
+            "ru": "Мы спешим.",
+            "es": "Tenemos prisa."
+          },
+          "answer_it": "Abbiamo fretta.",
+          "accepted_it": [
+            "Abbiamo fretta.",
+            "Noi abbiamo fretta."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "She is tired.",
+            "ru": "Она устала.",
+            "es": "Ella está cansada."
+          },
+          "answer_it": "È stanca.",
+          "accepted_it": [
+            "È stanca.",
+            "Lei è stanca."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I'm twenty-one years old.",
+            "ru": "Мне двадцать один год.",
+            "es": "Tengo veintiún años."
+          },
+          "answer_it": "Ho ventun anni.",
+          "accepted_it": [
+            "Ho ventun anni.",
+            "Ho ventuno anni.",
+            "Io ho ventun anni."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What's your mobile number? (formal)",
+            "ru": "Какой у вас номер мобильного?",
+            "es": "¿Qué número de móvil tiene usted?"
+          },
+          "answer_it": "Che numero di cellulare ha?",
+          "accepted_it": [
+            "Che numero di cellulare ha?",
+            "Qual è il Suo numero di cellulare?",
+            "Lei che numero di cellulare ha?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I'd like a coffee, please.",
+            "ru": "Мне кофе, пожалуйста.",
+            "es": "Quisiera un café, por favor."
+          },
+          "answer_it": "Vorrei un caffè, per favore.",
+          "accepted_it": [
+            "Vorrei un caffè, per favore.",
+            "Vorrei un caffè."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L2-5-06",
+      "type": "answer_question",
+      "instruction": {
+        "it": "Rispondete alle domande.",
+        "en": "Answer the questions.",
+        "ru": "Ответьте на вопросы.",
+        "es": "Responded a las preguntas."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "Come ti chiami? E di cognome?",
+          "answer_it": "Mi chiamo Laura, di cognome Conti.",
+          "accepted_it": [
+            "Mi chiamo Laura Conti.",
+            "Mi chiamo Laura. Il mio cognome è Conti.",
+            "Sono Laura Conti."
+          ]
+        },
+        {
+          "prompt_it": "Quanti anni hai?",
+          "answer_it": "Ho trent'anni.",
+          "accepted_it": [
+            "Ho trent'anni.",
+            "Ho trenta anni.",
+            "Ne ho trenta."
+          ]
+        },
+        {
+          "prompt_it": "Che numero di cellulare hai?",
+          "answer_it": "Il mio numero è tre, quattro, nove, venti, trentuno, sessanta.",
+          "accepted_it": [
+            "Il mio numero è...",
+            "È tre, quattro, nove, venti, trentuno, sessanta."
+          ]
+        },
+        {
+          "prompt_it": "Che cos'hai? Sei stanco?",
+          "answer_it": "No, non sono stanco, ma ho fame.",
+          "accepted_it": [
+            "No, non sono stanco, ma ho fame.",
+            "Sì, sono stanco e ho sonno.",
+            "No, sto bene."
+          ]
+        },
+        {
+          "prompt_it": "Cosa desideri quando hai sete?",
+          "answer_it": "Quando ho sete, vorrei un'acqua.",
+          "accepted_it": [
+            "Quando ho sete, vorrei un'acqua.",
+            "Vorrei un'acqua fresca.",
+            "Vorrei una birra."
+          ]
+        },
+        {
+          "prompt_it": "Secondo te, l'italiano è facile o difficile?",
+          "answer_it": "Secondo me è facile.",
+          "accepted_it": [
+            "Secondo me è facile.",
+            "Secondo me è difficile.",
+            "È un po' difficile."
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L2-5-01",
+      "title": {
+        "it": "Quante domande!",
+        "en": "So many questions!",
+        "ru": "Сколько вопросов!",
+        "es": "¡Cuántas preguntas!"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "The first evening of an Italian course in Bologna. During the break a new classmate sits next to you and wants to get to know you.",
+        "ru": "Первый вечер курса итальянского в Болонье. На перерыве рядом с вами садится новая одногруппница и хочет познакомиться.",
+        "es": "Primera tarde de un curso de italiano en Bolonia. En la pausa, una nueva compañera se sienta a tu lado y quiere conocerte."
+      },
+      "ai_role": {
+        "name": "Giulia",
+        "gender": "female",
+        "description": {
+          "en": "A cheerful classmate in her twenties who asks lots of simple questions and answers yours.",
+          "ru": "Весёлая одногруппница лет двадцати с небольшим, которая задаёт много простых вопросов и отвечает на ваши.",
+          "es": "Una compañera alegre de unos veinte años que hace muchas preguntas sencillas y responde a las tuyas."
+        }
+      },
+      "learner_role": {
+        "en": "A new student at the course.",
+        "ru": "Новый студент курса.",
+        "es": "Un estudiante nuevo del curso."
+      },
+      "goals": [
+        {
+          "en": "Say your first name and surname",
+          "ru": "Назвать имя и фамилию",
+          "es": "Decir tu nombre y apellido"
+        },
+        {
+          "en": "Say your age and ask hers",
+          "ru": "Назвать свой возраст и спросить её",
+          "es": "Decir tu edad y preguntar la suya"
+        },
+        {
+          "en": "Exchange mobile numbers, reading the numbers in Italian",
+          "ru": "Обменяться номерами мобильных, называя цифры по-итальянски",
+          "es": "Intercambiar números de móvil diciendo las cifras en italiano"
+        }
+      ],
+      "target_vocabulary": [
+        "nome",
+        "cognome",
+        "anno",
+        "numero",
+        "cellulare"
+      ],
+      "target_structures": [
+        "Come ti chiami?",
+        "E di cognome?",
+        "Quanti anni hai?",
+        "Ho ... anni.",
+        "Il mio numero è...",
+        "E tu?"
+      ],
+      "opening_it": "Ciao! Io sono Giulia. E tu, come ti chiami?",
+      "hints_it": [
+        "Mi chiamo...",
+        "Il mio cognome è...",
+        "Ho ... anni. E tu?",
+        "Il mio numero è...",
+        "Scusa, come?"
+      ]
+    },
+    {
+      "id": "S-A1L2-5-02",
+      "title": {
+        "it": "Che cos'hai?",
+        "en": "What's wrong?",
+        "ru": "Что с тобой?",
+        "es": "¿Qué te pasa?"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "After class, outside the language school. A friend notices that you don't look your best.",
+        "ru": "После урока у языковой школы. Друг замечает, что вы не в лучшей форме.",
+        "es": "Después de clase, a la salida de la escuela de idiomas. Un amigo nota que no tienes buena cara."
+      },
+      "ai_role": {
+        "name": "Massimo",
+        "gender": "male",
+        "description": {
+          "en": "A caring friend who asks how you feel and suggests what you might like.",
+          "ru": "Заботливый друг, который спрашивает о самочувствии и предлагает, чего бы вам хотелось.",
+          "es": "Un amigo atento que te pregunta cómo te sientes y te sugiere qué te podría apetecer."
+        }
+      },
+      "learner_role": {
+        "en": "A student at the end of a long day.",
+        "ru": "Студент в конце долгого дня.",
+        "es": "Un estudiante al final de un día largo."
+      },
+      "goals": [
+        {
+          "en": "Say how you feel with essere + adjective",
+          "ru": "Рассказать о самочувствии с essere + прилагательное",
+          "es": "Decir cómo te sientes con essere + adjetivo"
+        },
+        {
+          "en": "Describe at least two sensations with avere",
+          "ru": "Назвать хотя бы два ощущения с avere",
+          "es": "Describir al menos dos sensaciones con avere"
+        },
+        {
+          "en": "Say what you would like with vorrei",
+          "ru": "Сказать, чего хочется, с vorrei",
+          "es": "Decir qué te gustaría con vorrei"
+        },
+        {
+          "en": "Ask your friend how he feels",
+          "ru": "Спросить друга, как он себя чувствует",
+          "es": "Preguntar a tu amigo cómo se siente"
+        }
+      ],
+      "target_vocabulary": [
+        "fame",
+        "sete",
+        "sonno",
+        "freddo",
+        "fretta",
+        "stanco",
+        "contento"
+      ],
+      "target_structures": [
+        "Che cos'hai?",
+        "Sono + aggettivo",
+        "Ho + fame/sete/sonno...",
+        "Vorrei...",
+        "E tu?"
+      ],
+      "opening_it": "Ciao! Che cos'hai? Hai sonno?",
+      "hints_it": [
+        "Sì, sono stanco/stanca.",
+        "Ho fame e ho sete.",
+        "Non ho fame, ma ho freddo.",
+        "Vorrei un tè caldo.",
+        "E tu? Che cos'hai?"
+      ]
+    },
+    {
+      "id": "S-A1L2-5-03",
+      "title": {
+        "it": "All'iscrizione",
+        "en": "Signing up for a course",
+        "ru": "Запись на курс",
+        "es": "En la inscripción"
+      },
+      "register": "formal",
+      "setting": {
+        "en": "The front desk of a language school in Rome. You want to sign up for an Italian course and the secretary fills in a form.",
+        "ru": "Стойка регистрации языковой школы в Риме. Вы хотите записаться на курс итальянского, а секретарь заполняет анкету.",
+        "es": "La recepción de una escuela de idiomas en Roma. Quieres inscribirte en un curso de italiano y la secretaria rellena un formulario."
+      },
+      "ai_role": {
+        "name": "signora Ferri",
+        "gender": "female",
+        "description": {
+          "en": "A polite secretary who uses Lei and asks for name, surname, age and mobile number, and asks you to repeat numbers.",
+          "ru": "Вежливая секретарша, которая обращается на Lei, спрашивает имя, фамилию, возраст и номер мобильного и просит повторить цифры.",
+          "es": "Una secretaria educada que trata de usted y pide nombre, apellido, edad y número de móvil, y pide repetir los números."
+        }
+      },
+      "learner_role": {
+        "en": "A new student signing up for the course.",
+        "ru": "Новый студент, который записывается на курс.",
+        "es": "Un estudiante nuevo que se inscribe en el curso."
+      },
+      "goals": [
+        {
+          "en": "Give your name and spell your surname if asked",
+          "ru": "Назвать имя и, если попросят, продиктовать фамилию",
+          "es": "Dar tu nombre y deletrear el apellido si te lo piden"
+        },
+        {
+          "en": "Say your age",
+          "ru": "Назвать свой возраст",
+          "es": "Decir tu edad"
+        },
+        {
+          "en": "Give your mobile number clearly",
+          "ru": "Чётко продиктовать номер мобильного",
+          "es": "Dar tu número de móvil con claridad"
+        }
+      ],
+      "target_vocabulary": [
+        "nome",
+        "cognome",
+        "anni",
+        "numero di cellulare"
+      ],
+      "target_structures": [
+        "Come si chiama?",
+        "Quanti anni ha?",
+        "Il mio numero è...",
+        "Mi chiamo..."
+      ],
+      "opening_it": "Buongiorno! Come si chiama, per favore?",
+      "hints_it": [
+        "Mi chiamo...",
+        "Il mio cognome è...",
+        "Ho ... anni.",
+        "Il mio numero è...",
+        "Grazie, arrivederci!"
+      ]
+    }
+  ],
+  "verbs": [
+    "avere",
+    "essere",
+    "chiamarsi"
+  ]
+}

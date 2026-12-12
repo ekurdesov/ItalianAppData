@@ -3,6 +3,14 @@
     "id": "A1-L3-7",
     "title": "I vicini di casa",
     "level": "A1",
+    "unit": 3,
+    "session": 7,
+    "unit_title": {
+      "it": "I vicini di casa",
+      "en": "The neighbours",
+      "ru": "Соседи",
+      "es": "Los vecinos"
+    },
     "objectives": {
       "it": [
         "Lessico: Com'è?",
@@ -11,531 +19,1464 @@
         "Descrivere l'aspetto fisico: È alto, è moro, ha gli occhiali"
       ],
       "en": [
-        "Vocabulary: what is he/she like?",
-        "Listening comprehension: At the party",
-        "Grammar: c'è / ci sono",
-        "Describing physical appearance: He is tall, dark-haired, and wears glasses"
+        "Vocabulary: \"Com'è?\" (What does he/she look like?)",
+        "Listening: \"Alla festa\" (At the party)",
+        "Grammar: c'è / ci sono (there is / there are)",
+        "Describing physical appearance: \"È alto, è moro, ha gli occhiali\" (He's tall, dark-haired, wears glasses)"
       ],
       "ru": [
-        "Лексика: Com'è?",
-        "Аудирование: Alla festa",
-        "Грамматика: c'è / ci sono",
-        "Описание внешности: È alto, è moro, ha gli occhiali"
+        "Лексика: «Com'è?» (Как он/она выглядит?)",
+        "Аудирование: «Alla festa» (На вечеринке)",
+        "Грамматика: c'è / ci sono (есть, находится / находятся)",
+        "Описание внешности: «È alto, è moro, ha gli occhiali» (Он высокий, темноволосый, в очках)"
       ],
       "es": [
-        "Vocabulario: ¿cómo es?",
-        "Comprensión auditiva: en la fiesta",
-        "Gramática: c'è / ci sono",
-        "Describiendo la apariencia física: Es alto, de cabello oscuro y usa anteojos."
+        "Vocabulario: «Com'è?» (¿Cómo es?)",
+        "Comprensión auditiva: «Alla festa» (En la fiesta)",
+        "Gramática: c'è / ci sono (hay)",
+        "Describir el aspecto físico: «È alto, è moro, ha gli occhiali» (Es alto, moreno y lleva gafas)"
       ]
+    },
+    "order": 20,
+    "source": {
+      "deck": "L3-7",
+      "note": null
     }
   },
   "language_rules": [
     {
+      "id": "A1-L3-7-R01",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "c'è and ci sono",
-        "ru": "c'è и ci sono",
-        "es": "c'è y ci sono"
+        "en": "There is / there are: c'è and ci sono",
+        "ru": "Есть, находится: c'è и ci sono",
+        "es": "Hay: c'è y ci sono"
       },
       "description": {
-        "en": "'C'è' (ci + è) means 'there is' for a single item; 'ci sono' (ci + sono) means 'there are' for multiple items.",
-        "ru": "«C'è» (ci + è) означает «есть» для одного предмета; «ci sono» (ci + sono) — «есть» для нескольких.",
-        "es": "'C'è' (ci + è) significa 'hay' para un solo elemento; 'ci sono' (ci + sono) significa 'hay' para varios elementos."
+        "en": "To say that something is in a place or exists, use c'è (ci + è) with a singular noun and ci sono with a plural noun. The infinitive is esserci. In the negative, non goes first: Non c'è parcheggio. In questions the word order stays the same: C'è un bar qui vicino?",
+        "ru": "Чтобы сказать, что что-то находится в каком-то месте или существует, используют c'è (ci + è) с существительным в единственном числе и ci sono — во множественном. Инфинитив — esserci. В отрицании non ставится в начале: Non c'è parcheggio. В вопросе порядок слов не меняется: C'è un bar qui vicino?",
+        "es": "Para decir que algo está en un lugar o existe, se usa c'è (ci + è) con un sustantivo singular y ci sono con uno plural; equivalen a «hay». El infinitivo es esserci. En la negación, non va delante: Non c'è parcheggio. En las preguntas el orden no cambia: C'è un bar qui vicino?"
+      },
+      "table": {
+        "headers": [
+          "",
+          "singolare",
+          "plurale"
+        ],
+        "rows": [
+          [
+            "affermativo",
+            "C'è un libro.",
+            "Ci sono due penne."
+          ],
+          [
+            "negativo",
+            "Non c'è il cellulare.",
+            "Non ci sono le chiavi."
+          ],
+          [
+            "domanda",
+            "C'è un parco?",
+            "Ci sono bar e pizzerie?"
+          ]
+        ]
       },
       "examples": [
         {
-          "it": "In questa foto c'è un signore calvo.",
-          "en": "In this photo there is a bald man.",
-          "ru": "На этой фотографии изображён лысый мужчина.",
-          "es": "En esta foto hay un hombre calvo."
+          "it": "In questa piazza c'è una chiesa antica.",
+          "en": "In this square there's an old church.",
+          "ru": "На этой площади есть старинная церковь.",
+          "es": "En esta plaza hay una iglesia antigua."
         },
         {
-          "it": "In questa foto ci sono due persone anziane.",
-          "en": "In this photo there are two elderly people.",
-          "ru": "На этой фотографии изображены двое пожилых людей.",
-          "es": "En esta foto hay dos personas mayores."
+          "it": "A Roma ci sono molti ristoranti.",
+          "en": "There are lots of restaurants in Rome.",
+          "ru": "В Риме много ресторанов.",
+          "es": "En Roma hay muchos restaurantes."
         },
         {
-          "it": "Nella borsa c'è la chiave di casa.",
-          "en": "In the bag there is the house key.",
-          "ru": "В сумке есть ключ от дома.",
-          "es": "En el bolso está la llave de la casa."
+          "it": "Che cosa c'è sul tavolo? – C'è un libro e ci sono due penne.",
+          "en": "What's on the table? – There's a book and there are two pens.",
+          "ru": "Что лежит на столе? – Книга и две ручки.",
+          "es": "¿Qué hay en la mesa? – Hay un libro y dos bolígrafos."
         },
         {
-          "it": "Sul banco ci sono i quaderni di Lucia.",
-          "en": "On the desk there are Lucia's notebooks.",
-          "ru": "На парте лежат тетради Лючии.",
-          "es": "Sobre el escritorio están los cuadernos de Lucía."
+          "it": "In centro non c'è parcheggio.",
+          "en": "There's no parking in the centre.",
+          "ru": "В центре негде припарковаться.",
+          "es": "En el centro no hay aparcamiento."
+        },
+        {
+          "it": "C'è anche Marco? – No, Marco non c'è.",
+          "en": "Is Marco there too? – No, Marco isn't here.",
+          "ru": "Марко тоже здесь? – Нет, Марко нет.",
+          "es": "¿Está también Marco? – No, Marco no está."
         }
       ]
     },
     {
+      "id": "A1-L3-7-R02",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "essere vs esserci",
-        "ru": "essere vs esserci",
-        "es": "essere vs esserci"
+        "en": "Pointing someone out: quello / quella con...",
+        "ru": "Как указать на человека: quello / quella con...",
+        "es": "Señalar a alguien: quello / quella con..."
       },
       "description": {
-        "en": "Use 'è/sono' to say what something IS or WHERE it is (known location). Use 'c'è/ci sono' to announce the EXISTENCE of something.",
-        "ru": "«È/sono» используется, чтобы сказать, что что-то ЕСТЬ или ГДЕ оно находится (известное место). «C'è/ci sono» — чтобы сообщить о СУЩЕСТВОВАНИИ чего-либо.",
-        "es": "Utilice 'è/sono' para decir qué ES algo o DÓNDE está (ubicación conocida). Utilice 'c'è/ci sono' para anunciar la EXISTENCIA de algo."
+        "en": "To say which person in a group you mean, use quello (for a man) or quella (for a woman) + con + a detail: È quello con il maglione a righe. You can also use quello / quella + adjective (quella bionda) or il signore / la ragazza + adjective (il signore calvo).",
+        "ru": "Чтобы показать, о ком из группы идёт речь, используют quello (о мужчине) или quella (о женщине) + con + деталь: È quello con il maglione a righe («Это тот, что в полосатом свитере»). Можно также сказать quello / quella + прилагательное (quella bionda) или il signore / la ragazza + прилагательное (il signore calvo).",
+        "es": "Para indicar a qué persona de un grupo te refieres, usa quello (para un hombre) o quella (para una mujer) + con + un detalle: È quello con il maglione a righe («Es el del jersey de rayas»). También puedes usar quello / quella + adjetivo (quella bionda) o il signore / la ragazza + adjetivo (il signore calvo)."
       },
       "examples": [
         {
-          "it": "Il libro è sul tavolo.",
-          "en": "The book is on the table.",
-          "ru": "Книга лежит на столе.",
-          "es": "El libro está sobre la mesa."
+          "it": "Federico è quello con il cappello a quadri.",
+          "en": "Federico is the one with the checked hat.",
+          "ru": "Федерико — тот, что в клетчатой шляпе.",
+          "es": "Federico es el del sombrero de cuadros."
         },
         {
-          "it": "Sul tavolo c'è un libro.",
-          "en": "There is a book on the table.",
-          "ru": "На столе лежит книга.",
-          "es": "Hay un libro sobre la mesa."
+          "it": "Irene è quella con gli occhiali.",
+          "en": "Irene is the one with glasses.",
+          "ru": "Ирене — та, что в очках.",
+          "es": "Irene es la de las gafas."
         },
         {
-          "it": "I soldi sono nel portafoglio.",
-          "en": "The money is in the wallet.",
-          "ru": "Деньги в кошельке.",
-          "es": "El dinero está en la billetera."
+          "it": "Il padrone di casa è il signore calvo con i baffi.",
+          "en": "The host is the bald man with the moustache.",
+          "ru": "Хозяин дома — лысый мужчина с усами.",
+          "es": "El anfitrión es el señor calvo con bigote."
         },
         {
-          "it": "Nel portafoglio ci sono i soldi.",
-          "en": "There is money in the wallet.",
-          "ru": "В кошельке есть деньги.",
-          "es": "Hay dinero en la billetera."
+          "it": "Chi è Lucia? – È quella bionda.",
+          "en": "Who's Lucia? – She's the blonde one.",
+          "ru": "Кто Лючия? – Вон та, светловолосая.",
+          "es": "¿Quién es Lucia? – Es la rubia."
         }
       ]
     },
     {
+      "id": "A1-L3-7-R03",
       "category": {
         "en": "Vocabulary",
         "ru": "Лексика",
         "es": "Vocabulario"
       },
       "rule": {
-        "en": "Describing mood and emotional state",
-        "ru": "Описание настроения и эмоционального состояния",
-        "es": "Describir el estado de ánimo y el estado emocional."
+        "en": "More words for appearance",
+        "ru": "Ещё слова для описания внешности",
+        "es": "Más palabras para el aspecto físico"
       },
       "description": {
-        "en": "Italian uses 'essere' + adjective to describe how someone feels.",
-        "ru": "В итальянском для описания состояния используется essere + прилагательное.",
-        "es": "El italiano usa 'essere' + adjetivo para describir cómo se siente alguien."
+        "en": "Hair colour can describe the person directly: è moro (dark-haired), è castano, è biondo, è calvo. Robusto means sturdy or well-built, and grigio is grey: ha i capelli grigi. In everyday speech you can say ha gli occhiali as well as porta gli occhiali. Clothes are introduced with con: con il maglione a righe, con il cappello a quadri.",
+        "ru": "Цвет волос может описывать самого человека: è moro (брюнет), è castano (шатен), è biondo (блондин), è calvo (лысый). Robusto — крепкий, плотного телосложения, grigio — седой, серый: ha i capelli grigi. В разговорной речи говорят и ha gli occhiali, и porta gli occhiali. Одежду вводят через con: con il maglione a righe, con il cappello a quadri.",
+        "es": "El color del pelo puede describir directamente a la persona: è moro (moreno), è castano, è biondo, è calvo. Robusto significa fuerte, corpulento, y grigio es gris: ha i capelli grigi (canoso). En la lengua hablada se dice tanto ha gli occhiali como porta gli occhiali. La ropa se introduce con con: con il maglione a righe, con il cappello a quadri."
+      },
+      "table": {
+        "headers": [
+          "",
+          "lui",
+          "lei"
+        ],
+        "rows": [
+          [
+            "capelli neri",
+            "è moro",
+            "è mora"
+          ],
+          [
+            "capelli castani",
+            "è castano",
+            "è castana"
+          ],
+          [
+            "capelli biondi",
+            "è biondo",
+            "è bionda"
+          ],
+          [
+            "senza capelli",
+            "è calvo",
+            "—"
+          ],
+          [
+            "grande e forte",
+            "è robusto",
+            "è robusta"
+          ]
+        ]
       },
       "examples": [
         {
-          "it": "È arrabbiato.",
-          "en": "He is angry.",
-          "ru": "Он злой.",
-          "es": "Él está enojado."
+          "it": "È alto, è moro e ha gli occhiali.",
+          "en": "He's tall, dark-haired and wears glasses.",
+          "ru": "Он высокий, темноволосый, в очках.",
+          "es": "Es alto, moreno y lleva gafas."
         },
         {
-          "it": "È felice.",
-          "en": "He/She is happy.",
-          "ru": "Он/она счастлив(а).",
-          "es": "Él/Ella está feliz."
+          "it": "La padrona di casa ha i capelli grigi e mossi.",
+          "en": "The hostess has wavy grey hair.",
+          "ru": "У хозяйки дома седые волнистые волосы.",
+          "es": "La anfitriona tiene el pelo gris y ondulado."
         },
         {
-          "it": "È stanco.",
-          "en": "He is tired.",
-          "ru": "Он устал.",
-          "es": "Está cansado."
+          "it": "Luca è un ragazzo alto e robusto.",
+          "en": "Luca is a tall, well-built guy.",
+          "ru": "Лука — высокий крепкий парень.",
+          "es": "Luca es un chico alto y corpulento."
         },
         {
-          "it": "È triste.",
-          "en": "He/She is sad.",
-          "ru": "Он/она грустный(-ая).",
-          "es": "Él/Ella está triste."
-        },
-        {
-          "it": "È preoccupata.",
-          "en": "She is worried.",
-          "ru": "Она обеспокоена.",
-          "es": "Ella está preocupada."
-        },
-        {
-          "it": "È annoiata.",
-          "en": "She is bored.",
-          "ru": "Ей скучно.",
-          "es": "Ella está aburrida."
+          "it": "Chi è il ragazzo con il maglione a righe?",
+          "en": "Who's the guy in the striped sweater?",
+          "ru": "Кто этот парень в полосатом свитере?",
+          "es": "¿Quién es el chico del jersey de rayas?"
         }
       ]
     },
     {
+      "id": "A1-L3-7-R04",
       "category": {
-        "en": "Pragmatics",
-        "ru": "Прагматика",
-        "es": "Pragmática"
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
       },
       "rule": {
-        "en": "Describing a person at a party",
-        "ru": "Описание человека на вечеринке",
-        "es": "Describir a una persona en una fiesta."
+        "en": "Feelings and moods",
+        "ru": "Чувства и настроение",
+        "es": "Sentimientos y estados de ánimo"
       },
       "description": {
-        "en": "Combining physical description with c'è/ci sono to identify people in a group.",
-        "ru": "Сочетание описания внешности с c'è/ci sono для идентификации людей в группе.",
-        "es": "Combinar descripción física con c'è/ci sono para identificar personas en un grupo."
+        "en": "Moods are described with essere + adjective, which agrees with the person: è stanco, è stanca. Useful words: felice (happy), arrabbiato (angry), annoiato (bored), stanco (tired), preoccupato (worried), triste (sad), timido (shy). Stufo means fed up: Sono stufo di lavorare!",
+        "ru": "Настроение описывают с помощью essere + прилагательное, которое согласуется с человеком: è stanco, è stanca. Полезные слова: felice (счастливый), arrabbiato (сердитый), annoiato (скучающий), stanco (усталый), preoccupato (обеспокоенный), triste (грустный), timido (застенчивый). Stufo значит «сытый по горло»: Sono stufo di lavorare!",
+        "es": "El estado de ánimo se describe con essere + adjetivo, que concuerda con la persona: è stanco, è stanca. Palabras útiles: felice (feliz), arrabbiato (enfadado), annoiato (aburrido), stanco (cansado), preoccupato (preocupado), triste (triste), timido (tímido). Stufo significa harto: Sono stufo di lavorare!"
       },
       "examples": [
         {
-          "it": "Il padrone di casa è il signore calvo, con i baffi.",
-          "en": "The host is the bald man with the moustache.",
-          "ru": "Хозяин — лысый мужчина с усами.",
-          "es": "El anfitrión es el hombre calvo con bigote."
+          "it": "Oggi sono felice!",
+          "en": "Today I'm happy!",
+          "ru": "Сегодня я счастлив!",
+          "es": "¡Hoy estoy feliz!"
         },
         {
-          "it": "Marco è quello con il maglione a righe e i capelli lunghi.",
-          "en": "Marco is the one with the striped jumper and long hair.",
-          "ru": "Марко — тот, что в полосатом свитере с длинными волосами.",
-          "es": "Marco es el del jersey a rayas y el pelo largo."
+          "it": "Anna è stanca e un po' annoiata.",
+          "en": "Anna is tired and a bit bored.",
+          "ru": "Анна устала, и ей немного скучно.",
+          "es": "Anna está cansada y un poco aburrida."
         },
         {
-          "it": "Luisa è la ragazza bionda, con i capelli lunghi.",
-          "en": "Luisa is the blond girl with long hair.",
-          "ru": "Луиза — блондинка с длинными волосами.",
-          "es": "Luisa es la chica rubia de pelo largo."
+          "it": "Perché sei arrabbiato?",
+          "en": "Why are you angry?",
+          "ru": "Почему ты сердишься?",
+          "es": "¿Por qué estás enfadado?",
+          "context": "informal"
         },
         {
-          "it": "Sara è quella con gli occhiali e i capelli corti e ricci.",
-          "en": "Sara is the one with glasses and short curly hair.",
-          "ru": "Сара — та, что в очках с короткими кудрявыми волосами.",
-          "es": "Sara es la que tiene gafas y el pelo corto y rizado."
+          "it": "Irene è una ragazza timida.",
+          "en": "Irene is a shy girl.",
+          "ru": "Ирене — застенчивая девушка.",
+          "es": "Irene es una chica tímida."
+        },
+        {
+          "it": "Sono stufa di aspettare!",
+          "en": "I'm fed up with waiting!",
+          "ru": "Мне надоело ждать!",
+          "es": "¡Estoy harta de esperar!"
         }
       ]
     },
     {
+      "id": "A1-L3-7-R05",
       "category": {
-        "en": "Pragmatics",
-        "ru": "Прагматика",
-        "es": "Pragmática"
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
       },
       "rule": {
-        "en": "Asking about mood: Di che umore sei?",
-        "ru": "Спросить о настроении: Di che umore sei?",
-        "es": "Preguntar sobre el estado de ánimo: Di che umore sei?"
+        "en": "How are you? Beyond 'bene'",
+        "ru": "Как дела? Не только «bene»",
+        "es": "¿Cómo estás? Más allá de «bene»"
       },
       "description": {
-        "en": "A common question to ask how someone is feeling today.",
-        "ru": "Распространённый вопрос о том, в каком настроении человек сегодня.",
-        "es": "Una pregunta común sobre cómo se siente alguien hoy."
+        "en": "To ask about someone's mood say Come stai? or Di che umore sei oggi? There are many answers besides bene, from the best to the worst. Alla grande and da Dio are very colloquial: use them only with friends.",
+        "ru": "Чтобы спросить о настроении, говорят Come stai? или Di che umore sei oggi? Кроме bene есть много ответов — от самого лучшего до самого плохого. Alla grande и da Dio очень разговорные: используйте их только с друзьями.",
+        "es": "Para preguntar por el estado de ánimo se dice Come stai? o Di che umore sei oggi? Además de bene hay muchas respuestas, de la mejor a la peor. Alla grande y da Dio son muy coloquiales: úsalas solo con amigos."
+      },
+      "table": {
+        "headers": [
+          "dal meglio al peggio"
+        ],
+        "rows": [
+          [
+            "da Dio / alla grande"
+          ],
+          [
+            "benissimo"
+          ],
+          [
+            "bene / tutto a posto"
+          ],
+          [
+            "non c'è male"
+          ],
+          [
+            "così così / si tira avanti"
+          ],
+          [
+            "non molto bene"
+          ],
+          [
+            "ho visto giorni migliori"
+          ],
+          [
+            "male / proprio male"
+          ]
+        ]
       },
       "examples": [
         {
-          "context": "question",
-          "it": "Di che umore sei oggi?",
-          "en": "What mood are you in today?",
-          "ru": "В каком ты сегодня настроении?",
-          "es": "¿De qué humor estás hoy?"
+          "it": "Come stai? – Alla grande!",
+          "en": "How are you? – Great!",
+          "ru": "Как дела? – Шикарно!",
+          "es": "¿Cómo estás? – ¡Genial!",
+          "context": "informal"
         },
         {
-          "context": "answer",
-          "it": "Sono stanco/a.",
-          "en": "I am tired.",
-          "ru": "Я устал(а).",
-          "es": "Estoy cansado."
+          "it": "Di che umore sei oggi? – Non c'è male.",
+          "en": "What mood are you in today? – Not bad.",
+          "ru": "Какое у тебя сегодня настроение? – Неплохое.",
+          "es": "¿De qué humor estás hoy? – No está mal.",
+          "context": "informal"
         },
         {
-          "context": "answer",
-          "it": "Sono di buon umore.",
-          "en": "I am in a good mood.",
-          "ru": "Я в хорошем настроении.",
-          "es": "Estoy de buen humor."
+          "it": "Come va? – Si tira avanti.",
+          "en": "How's it going? – Getting by.",
+          "ru": "Как жизнь? – Помаленьку.",
+          "es": "¿Qué tal? – Ahí vamos.",
+          "context": "informal"
+        },
+        {
+          "it": "Ho visto giorni migliori.",
+          "en": "I've seen better days.",
+          "ru": "Бывали дни и получше.",
+          "es": "He tenido días mejores."
+        },
+        {
+          "it": "Oggi sto proprio male.",
+          "en": "I feel really bad today.",
+          "ru": "Сегодня мне совсем плохо.",
+          "es": "Hoy estoy fatal."
+        }
+      ]
+    },
+    {
+      "id": "A1-L3-7-R06",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Weekend plans (review)",
+        "ru": "Планы на выходные (повторение)",
+        "es": "Planes para el fin de semana (repaso)"
+      },
+      "description": {
+        "en": "Ask Che cosa pensi di fare sabato e domenica? and answer with penso di + infinitive. With several infinitives you can repeat di or not: Penso di dormire molto, (di) riposare e leggere. Remember lo before s + consonant: lo spagnolo, lo sloveno.",
+        "ru": "Спросите Che cosa pensi di fare sabato e domenica? и ответьте penso di + инфинитив. Если инфинитивов несколько, di можно повторять или нет: Penso di dormire molto, (di) riposare e leggere. Помните: перед s + согласная — lo: lo spagnolo, lo sloveno.",
+        "es": "Pregunta Che cosa pensi di fare sabato e domenica? y responde con penso di + infinitivo. Con varios infinitivos se puede repetir di o no: Penso di dormire molto, (di) riposare e leggere. Recuerda lo delante de s + consonante: lo spagnolo, lo sloveno."
+      },
+      "examples": [
+        {
+          "it": "Che cosa pensi di fare sabato e domenica?",
+          "en": "What are you planning to do on Saturday and Sunday?",
+          "ru": "Что ты собираешься делать в субботу и воскресенье?",
+          "es": "¿Qué piensas hacer el sábado y el domingo?",
+          "context": "informal"
+        },
+        {
+          "it": "Sabato e domenica penso di dormire molto e riposare.",
+          "en": "On Saturday and Sunday I'm planning to sleep a lot and rest.",
+          "ru": "В субботу и воскресенье собираюсь много спать и отдыхать.",
+          "es": "El sábado y el domingo pienso dormir mucho y descansar."
+        },
+        {
+          "it": "Domenica penso di studiare lo sloveno.",
+          "en": "On Sunday I'm planning to study Slovenian.",
+          "ru": "В воскресенье я собираюсь учить словенский.",
+          "es": "El domingo pienso estudiar esloveno."
+        },
+        {
+          "it": "Sabato c'è una festa: penso di ballare!",
+          "en": "There's a party on Saturday: I'm planning to dance!",
+          "ru": "В субботу вечеринка: собираюсь танцевать!",
+          "es": "El sábado hay una fiesta: ¡pienso bailar!"
+        }
+      ]
+    },
+    {
+      "id": "A1-L3-7-R07",
+      "category": {
+        "en": "Pronunciation",
+        "ru": "Произношение",
+        "es": "Pronunciación"
+      },
+      "rule": {
+        "en": "Tricky stress",
+        "ru": "Коварное ударение",
+        "es": "Acentos difíciles"
+      },
+      "description": {
+        "en": "Some words are often stressed in the wrong place. Portatile (laptop) is stressed on the second syllable: portàtile, portàtili. Albero (tree) is stressed on the first: àlbero. Segreteria (office) is stressed on the i, segretaria (secretary) on the a: segreterìa, segretària.",
+        "ru": "В некоторых словах часто ошибаются с ударением. Portatile (ноутбук) — ударение на второй слог: portàtile, portàtili. Albero (дерево) — на первый: àlbero. Segreteria (канцелярия) — ударение на i, segretaria (секретарь) — на a: segreterìa, segretària.",
+        "es": "Algunas palabras se acentúan mal a menudo. Portatile (portátil) lleva el acento en la segunda sílaba: portàtile, portàtili. Albero (árbol), en la primera: àlbero. Segreteria (secretaría) lleva el acento en la i y segretaria (secretaria), en la a: segreterìa, segretària."
+      },
+      "examples": [
+        {
+          "it": "Sul tavolo c'è un portatile.",
+          "en": "There's a laptop on the table (stress: portàtile).",
+          "ru": "На столе ноутбук (ударение: portàtile).",
+          "es": "En la mesa hay un portátil (acento: portàtile)."
+        },
+        {
+          "it": "In giardino c'è un albero.",
+          "en": "There's a tree in the garden (stress: àlbero).",
+          "ru": "В саду есть дерево (ударение: àlbero).",
+          "es": "En el jardín hay un árbol (acento: àlbero)."
+        },
+        {
+          "it": "La segretaria è in segreteria.",
+          "en": "The secretary is in the office (segretària, segreterìa).",
+          "ru": "Секретарь в канцелярии (segretària, segreterìa).",
+          "es": "La secretaria está en la secretaría (segretària, segreterìa)."
+        }
+      ]
+    },
+    {
+      "id": "A1-L3-7-R08",
+      "category": {
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
+      },
+      "rule": {
+        "en": "Milan, neighbourhood by neighbourhood",
+        "ru": "Милан по районам",
+        "es": "Milán, barrio a barrio"
+      },
+      "description": {
+        "en": "Piazza del Duomo, in the heart of Milan, is famous for its cathedral and its many pigeons. Brera is the artistic quarter, full of bars, pizzerias and restaurants; La Scala, the famous opera house, is in via Verdi; the Navigli canals are the place for nightlife. Walk around and you'll also see elegant Liberty (Art Nouveau) buildings.",
+        "ru": "Пьяцца-дель-Дуомо в самом центре Милана знаменита собором и множеством голубей. Брера — квартал художников, полный баров, пиццерий и ресторанов; знаменитый оперный театр Ла Скала находится на виа Верди; каналы Навильи — место ночной жизни. Гуляя по городу, вы увидите и элегантные здания в стиле либерти (модерн).",
+        "es": "La Piazza del Duomo, en el corazón de Milán, es famosa por su catedral y sus muchas palomas. Brera es el barrio artístico, lleno de bares, pizzerías y restaurantes; La Scala, el famoso teatro de ópera, está en la via Verdi; los canales de los Navigli son el lugar de la vida nocturna. Paseando también verás elegantes edificios de estilo Liberty (modernista)."
+      },
+      "examples": [
+        {
+          "it": "A Milano c'è un duomo molto famoso.",
+          "en": "In Milan there's a very famous cathedral.",
+          "ru": "В Милане есть очень знаменитый собор.",
+          "es": "En Milán hay una catedral muy famosa."
+        },
+        {
+          "it": "In piazza Duomo ci sono molti piccioni.",
+          "en": "There are lots of pigeons in Piazza Duomo.",
+          "ru": "На площади Дуомо много голубей.",
+          "es": "En la plaza del Duomo hay muchas palomas."
+        },
+        {
+          "it": "A Brera ci sono molte pizzerie e molti bar.",
+          "en": "In Brera there are lots of pizzerias and bars.",
+          "ru": "В Брере много пиццерий и баров.",
+          "es": "En Brera hay muchas pizzerías y muchos bares."
+        },
+        {
+          "it": "In via Verdi c'è un teatro famoso: la Scala.",
+          "en": "In Via Verdi there's a famous theatre: La Scala.",
+          "ru": "На виа Верди находится знаменитый театр — Ла Скала.",
+          "es": "En la via Verdi hay un teatro famoso: La Scala."
         }
       ]
     }
   ],
   "flashcards": [
     {
-      "term": "c'è",
-      "en": "there is",
-      "ru": "есть (один предмет)",
-      "type": {
-        "en": "grammar structure",
-        "ru": "грамматическая конструкция",
-        "es": "estructura gramatical"
-      },
-      "es": "hay"
-    },
-    {
-      "term": "ci sono",
-      "en": "there are",
-      "ru": "есть (несколько предметов)",
-      "type": {
-        "en": "grammar structure",
-        "ru": "грамматическая конструкция",
-        "es": "estructura gramatical"
-      },
-      "es": "hay"
-    },
-    {
-      "term": "arrabbiato",
-      "en": "angry",
-      "ru": "злой",
-      "type": {
-        "en": "adjective",
-        "ru": "прилагательное",
-        "es": "adjetivo"
-      },
-      "es": "enojado"
-    },
-    {
-      "term": "felice",
-      "en": "happy",
-      "ru": "счастливый",
-      "type": {
-        "en": "adjective",
-        "ru": "прилагательное",
-        "es": "adjetivo"
-      },
-      "es": "feliz"
-    },
-    {
-      "term": "stanco",
-      "en": "tired",
-      "ru": "усталый",
-      "type": {
-        "en": "adjective",
-        "ru": "прилагательное",
-        "es": "adjetivo"
-      },
-      "es": "cansado"
-    },
-    {
-      "term": "triste",
-      "en": "sad",
-      "ru": "грустный",
-      "type": {
-        "en": "adjective",
-        "ru": "прилагательное",
-        "es": "adjetivo"
-      },
-      "es": "triste"
-    },
-    {
-      "term": "preoccupato",
-      "en": "worried",
-      "ru": "обеспокоенный",
-      "type": {
-        "en": "adjective",
-        "ru": "прилагательное",
-        "es": "adjetivo"
-      },
-      "es": "preocupado"
-    },
-    {
-      "term": "annoiato",
-      "en": "bored",
-      "ru": "скучающий",
-      "type": {
-        "en": "adjective",
-        "ru": "прилагательное",
-        "es": "adjetivo"
-      },
-      "es": "aburrido"
-    },
-    {
-      "term": "stufo",
-      "en": "fed up",
-      "ru": "сытый по горло, надоело",
-      "type": {
-        "en": "adjective",
-        "ru": "прилагательное",
-        "es": "adjetivo"
-      },
-      "es": "harto"
-    },
-    {
-      "term": "timido",
-      "en": "shy",
-      "ru": "застенчивый",
-      "type": {
-        "en": "adjective",
-        "ru": "прилагательное",
-        "es": "adjetivo"
-      },
-      "es": "tímido"
-    },
-    {
-      "term": "il padrone di casa",
-      "en": "the host (male)",
-      "ru": "хозяин (мужчина)",
+      "id": "w_umore",
+      "term": "l'umore",
+      "en": "mood",
+      "ru": "настроение",
+      "es": "humor, estado de ánimo",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "el anfitrión (masculino)"
+      "lemma": "umore",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "umori",
+      "category": "emotions",
+      "example": {
+        "it": "Oggi sono di buon umore.",
+        "en": "Today I'm in a good mood.",
+        "ru": "Сегодня у меня хорошее настроение.",
+        "es": "Hoy estoy de buen humor."
+      }
     },
     {
-      "term": "la padrona di casa",
-      "en": "the host (female)",
-      "ru": "хозяйка (женщина)",
+      "id": "w_riposare",
+      "term": "riposare",
+      "en": "to rest",
+      "ru": "отдыхать",
+      "es": "descansar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "riposare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "daily_routine",
+      "example": {
+        "it": "Dopo il lavoro riposo un'ora.",
+        "en": "After work I rest for an hour.",
+        "ru": "После работы я отдыхаю час.",
+        "es": "Después del trabajo descanso una hora."
+      }
+    },
+    {
+      "id": "w_domenica",
+      "term": "la domenica",
+      "en": "Sunday",
+      "ru": "воскресенье",
+      "es": "domingo",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "el anfitrión (mujer)"
+      "lemma": "domenica",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "domeniche",
+      "category": "time_calendar",
+      "example": {
+        "it": "Domenica pranziamo dai nonni.",
+        "en": "On Sunday we have lunch at our grandparents'.",
+        "ru": "В воскресенье мы обедаем у бабушки с дедушкой.",
+        "es": "El domingo almorzamos en casa de los abuelos."
+      }
     },
     {
-      "term": "il maglione a righe",
-      "en": "striped jumper",
-      "ru": "полосатый свитер",
+      "id": "w_sloveno",
+      "term": "lo sloveno",
+      "en": "Slovenian (language)",
+      "ru": "словенский язык",
+      "es": "esloveno",
       "type": {
-        "en": "clothing",
-        "ru": "одежда",
-        "es": "ropa"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "jersey a rayas"
+      "lemma": "sloveno",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Lo sloveno è simile al croato.",
+        "en": "Slovenian is similar to Croatian.",
+        "ru": "Словенский язык похож на хорватский.",
+        "es": "El esloveno es parecido al croata."
+      }
     },
     {
+      "id": "w_moro",
+      "term": "moro",
+      "en": "dark-haired",
+      "ru": "темноволосый",
+      "es": "moreno",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "moro",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "body_appearance",
+      "example": {
+        "it": "Il mio ragazzo è moro.",
+        "en": "My boyfriend is dark-haired.",
+        "ru": "Мой парень — брюнет.",
+        "es": "Mi novio es moreno."
+      }
+    },
+    {
+      "id": "w_robusto",
+      "term": "robusto",
+      "en": "sturdy, stocky, well-built",
+      "ru": "крепкий, коренастый",
+      "es": "robusto, fornido",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "robusto",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "body_appearance",
+      "example": {
+        "it": "Mio fratello è alto e robusto.",
+        "en": "My brother is tall and well-built.",
+        "ru": "Мой брат высокий и крепкий.",
+        "es": "Mi hermano es alto y fornido."
+      }
+    },
+    {
+      "id": "w_grigio",
       "term": "grigio",
       "en": "grey",
       "ru": "серый",
+      "es": "gris",
       "type": {
         "en": "adjective",
         "ru": "прилагательное",
         "es": "adjetivo"
       },
-      "es": "gris"
+      "lemma": "grigio",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "colors",
+      "example": {
+        "it": "Oggi il cielo è grigio.",
+        "en": "The sky is grey today.",
+        "ru": "Сегодня небо серое.",
+        "es": "Hoy el cielo está gris."
+      }
     },
     {
-      "term": "robusto",
-      "en": "stocky, sturdy",
-      "ru": "крепкий, коренастый",
+      "id": "w_maglione_a_righe",
+      "term": "il maglione a righe",
+      "en": "striped sweater",
+      "ru": "свитер в полоску",
+      "es": "suéter de rayas, jersey de rayas",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "maglione a righe",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "maglioni a righe",
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Porto un maglione a righe blu.",
+        "en": "I'm wearing a blue striped sweater.",
+        "ru": "Я в синем свитере в полоску.",
+        "es": "Llevo un suéter de rayas azules."
+      }
+    },
+    {
+      "id": "w_felice",
+      "term": "felice",
+      "en": "happy",
+      "ru": "счастливый",
+      "es": "feliz",
       "type": {
         "en": "adjective",
         "ru": "прилагательное",
         "es": "adjetivo"
       },
-      "es": "fornido, robusto"
+      "lemma": "felice",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "emotions",
+      "example": {
+        "it": "Sono felice di vederti!",
+        "en": "I'm happy to see you!",
+        "ru": "Я рад тебя видеть!",
+        "es": "¡Estoy feliz de verte!"
+      }
     },
     {
-      "term": "il portafoglio",
-      "en": "wallet",
-      "ru": "кошелёк",
+      "id": "w_timido",
+      "term": "timido",
+      "en": "shy",
+      "ru": "застенчивый",
+      "es": "tímido",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "timido",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "character",
+      "example": {
+        "it": "Mio figlio è un po' timido.",
+        "en": "My son is a bit shy.",
+        "ru": "Мой сын немного застенчивый.",
+        "es": "Mi hijo es un poco tímido."
+      }
+    },
+    {
+      "id": "w_stufo",
+      "term": "stufo",
+      "en": "fed up",
+      "ru": "уставший (от чего-то), сытый по горло",
+      "es": "harto",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "stufo",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "emotions",
+      "example": {
+        "it": "Sono stufo di questo freddo!",
+        "en": "I'm fed up with this cold!",
+        "ru": "Мне надоел этот холод!",
+        "es": "¡Estoy harto de este frío!"
+      }
+    },
+    {
+      "id": "w_padrone_di_casa",
+      "term": "il padrone di casa",
+      "en": "host, landlord",
+      "ru": "хозяин дома, домовладелец",
+      "es": "anfitrión, casero, dueño de casa",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "billetera"
+      "lemma": "padrone di casa",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "padroni di casa",
+      "category": "people",
+      "example": {
+        "it": "Il padrone di casa offre il vino.",
+        "en": "The host offers the wine.",
+        "ru": "Хозяин дома угощает вином.",
+        "es": "El anfitrión ofrece el vino."
+      }
     },
     {
-      "term": "la borsa",
-      "en": "bag",
-      "ru": "сумка",
+      "id": "w_padrona_di_casa",
+      "term": "la padrona di casa",
+      "en": "hostess, landlady",
+      "ru": "хозяйка дома, домовладелица",
+      "es": "anfitriona, casera, dueña de casa",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "bolsa"
+      "lemma": "padrona di casa",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "padrone di casa",
+      "category": "people",
+      "example": {
+        "it": "La padrona di casa è molto simpatica.",
+        "en": "The landlady is very nice.",
+        "ru": "Хозяйка очень милая.",
+        "es": "La casera es muy simpática."
+      }
     },
     {
-      "term": "la chiave",
-      "en": "key",
-      "ru": "ключ",
+      "id": "w_esserci",
+      "term": "esserci",
+      "en": "there is/are, to be there",
+      "ru": "быть, иметься (где-то)",
+      "es": "haber, estar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "esserci",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "C'è un bar qui vicino?",
+        "en": "Is there a café near here?",
+        "ru": "Здесь рядом есть кафе?",
+        "es": "¿Hay un bar cerca de aquí?"
+      }
+    },
+    {
+      "id": "w_duomo_noun",
+      "term": "il duomo",
+      "en": "cathedral",
+      "ru": "кафедральный собор",
+      "es": "catedral",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "llave"
+      "lemma": "duomo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "duomi",
+      "category": "city_transport",
+      "example": {
+        "it": "Il duomo di Milano è bellissimo.",
+        "en": "Milan Cathedral is beautiful.",
+        "ru": "Миланский собор очень красивый.",
+        "es": "La catedral de Milán es preciosa."
+      }
     },
     {
+      "id": "w_piccione",
+      "term": "il piccione",
+      "en": "pigeon",
+      "ru": "голубь",
+      "es": "paloma",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "piccione",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "piccioni",
+      "category": "other",
+      "example": {
+        "it": "In piazza ci sono molti piccioni.",
+        "en": "There are lots of pigeons in the square.",
+        "ru": "На площади много голубей.",
+        "es": "En la plaza hay muchas palomas."
+      }
+    },
+    {
+      "id": "w_chiesa",
+      "term": "la chiesa",
+      "en": "church",
+      "ru": "церковь",
+      "es": "iglesia",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "chiesa",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "chiese",
+      "category": "city_transport",
+      "example": {
+        "it": "La chiesa è in centro.",
+        "en": "The church is in the centre.",
+        "ru": "Церковь находится в центре.",
+        "es": "La iglesia está en el centro."
+      }
+    },
+    {
+      "id": "w_pizzeria",
+      "term": "la pizzeria",
+      "en": "pizzeria",
+      "ru": "пиццерия",
+      "es": "pizzería",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "pizzeria",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "pizzerie",
+      "category": "restaurant",
+      "example": {
+        "it": "Stasera andiamo in pizzeria.",
+        "en": "Tonight we're going to the pizzeria.",
+        "ru": "Сегодня вечером мы идём в пиццерию.",
+        "es": "Esta noche vamos a la pizzería."
+      }
+    },
+    {
+      "id": "w_edificio",
+      "term": "l'edificio",
+      "en": "building",
+      "ru": "здание",
+      "es": "edificio",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "edificio",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "edifici",
+      "category": "city_transport",
+      "example": {
+        "it": "Il mio ufficio è in quel grande edificio.",
+        "en": "My office is in that big building.",
+        "ru": "Мой офис в том большом здании.",
+        "es": "Mi oficina está en ese gran edificio."
+      }
+    },
+    {
+      "id": "w_traffico",
+      "term": "il traffico",
+      "en": "traffic",
+      "ru": "дорожное движение, пробки",
+      "es": "tráfico",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "traffico",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "city_transport",
+      "example": {
+        "it": "In città c'è sempre traffico.",
+        "en": "There's always traffic in the city.",
+        "ru": "В городе всегда пробки.",
+        "es": "En la ciudad siempre hay tráfico."
+      }
+    },
+    {
+      "id": "w_parcheggio",
+      "term": "il parcheggio",
+      "en": "car park, parking space",
+      "ru": "парковка",
+      "es": "estacionamiento, aparcamiento",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "parcheggio",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "parcheggi",
+      "category": "city_transport",
+      "example": {
+        "it": "Non trovo parcheggio.",
+        "en": "I can't find a parking space.",
+        "ru": "Я не могу найти парковку.",
+        "es": "No encuentro estacionamiento."
+      }
+    },
+    {
+      "id": "w_vita",
+      "term": "la vita",
+      "en": "life, waist",
+      "ru": "жизнь, талия",
+      "es": "vida, cintura",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "vita",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "vite",
+      "category": "other",
+      "example": {
+        "it": "La vita a Roma è bella.",
+        "en": "Life in Rome is nice.",
+        "ru": "Жизнь в Риме прекрасна.",
+        "es": "La vida en Roma es bonita."
+      }
+    },
+    {
+      "id": "w_uccello",
+      "term": "l'uccello",
+      "en": "bird",
+      "ru": "птица",
+      "es": "pájaro, ave",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "uccello",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "uccelli",
+      "category": "other",
+      "example": {
+        "it": "Un uccello canta sull'albero.",
+        "en": "A bird is singing in the tree.",
+        "ru": "На дереве поёт птица.",
+        "es": "Un pájaro canta en el árbol."
+      }
+    },
+    {
+      "id": "w_pavimento",
+      "term": "il pavimento",
+      "en": "floor",
+      "ru": "пол",
+      "es": "suelo, piso",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "pavimento",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "pavimenti",
+      "category": "home",
+      "example": {
+        "it": "Il gatto dorme sul pavimento.",
+        "en": "The cat sleeps on the floor.",
+        "ru": "Кот спит на полу.",
+        "es": "El gato duerme en el suelo."
+      }
+    },
+    {
+      "id": "w_tappeto",
       "term": "il tappeto",
-      "en": "carpet, rug",
+      "en": "rug, carpet",
       "ru": "ковёр",
+      "es": "alfombra",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "alfombra, tapete"
+      "lemma": "tappeto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "tappeti",
+      "category": "home",
+      "example": {
+        "it": "In salotto c'è un tappeto rosso.",
+        "en": "There's a red rug in the living room.",
+        "ru": "В гостиной лежит красный ковёр.",
+        "es": "En la sala hay una alfombra roja."
+      }
     },
     {
-      "term": "l'armadio",
-      "en": "wardrobe",
-      "ru": "шкаф",
+      "id": "w_giardino",
+      "term": "il giardino",
+      "en": "garden",
+      "ru": "сад",
+      "es": "jardín",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "armario"
+      "lemma": "giardino",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "giardini",
+      "category": "home",
+      "example": {
+        "it": "La nostra casa ha un piccolo giardino.",
+        "en": "Our house has a small garden.",
+        "ru": "У нашего дома есть маленький сад.",
+        "es": "Nuestra casa tiene un pequeño jardín."
+      }
     },
     {
-      "term": "Di che umore sei?",
-      "en": "What mood are you in?",
-      "ru": "В каком ты настроении?",
+      "id": "w_testa",
+      "term": "la testa",
+      "en": "head",
+      "ru": "голова",
+      "es": "cabeza",
       "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "¿De qué humor estás?"
+      "lemma": "testa",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "teste",
+      "category": "body_appearance",
+      "example": {
+        "it": "Ho mal di testa.",
+        "en": "I have a headache.",
+        "ru": "У меня болит голова.",
+        "es": "Me duele la cabeza."
+      }
     },
     {
-      "term": "Sono di buon umore.",
-      "en": "I am in a good mood.",
-      "ru": "Я в хорошем настроении.",
+      "id": "w_cappello_a_quadri",
+      "term": "il cappello a quadri",
+      "en": "checked hat",
+      "ru": "клетчатая шляпа",
+      "es": "sombrero de cuadros",
       "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
       },
-      "es": "Estoy de buen humor."
+      "lemma": "cappello a quadri",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "cappelli a quadri",
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Il nonno porta un cappello a quadri.",
+        "en": "Grandpa wears a checked hat.",
+        "ru": "Дедушка носит клетчатую шляпу.",
+        "es": "El abuelo lleva un sombrero de cuadros."
+      }
+    },
+    {
+      "id": "w_segreteria",
+      "term": "la segreteria",
+      "en": "secretary's office, front office",
+      "ru": "секретариат, приёмная",
+      "es": "secretaría",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "segreteria",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "segreterie",
+      "category": "school_classroom",
+      "example": {
+        "it": "Per l'iscrizione vai in segreteria.",
+        "en": "Go to the office to enrol.",
+        "ru": "Для записи иди в секретариат.",
+        "es": "Para la inscripción ve a la secretaría."
+      }
+    },
+    {
+      "id": "w_segretaria",
+      "term": "la segretaria",
+      "en": "secretary (female)",
+      "ru": "секретарь, секретарша",
+      "es": "secretaria",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "segretaria",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "segretarie",
+      "category": "work_professions",
+      "example": {
+        "it": "La segretaria risponde al telefono.",
+        "en": "The secretary answers the phone.",
+        "ru": "Секретарь отвечает на звонок.",
+        "es": "La secretaria contesta el teléfono."
+      }
+    },
+    {
+      "id": "w_vestiti",
+      "term": "i vestiti",
+      "en": "clothes",
+      "ru": "одежда",
+      "es": "ropa",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "vestiti",
+      "pos": "noun",
+      "article": "i",
+      "gender": "m",
+      "plural": "vestiti",
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Metto i vestiti nell'armadio.",
+        "en": "I put the clothes in the wardrobe.",
+        "ru": "Я кладу одежду в шкаф.",
+        "es": "Pongo la ropa en el armario."
+      }
+    },
+    {
+      "id": "w_chiavetta_usb",
+      "term": "la chiavetta USB",
+      "en": "USB stick, flash drive",
+      "ru": "флешка",
+      "es": "memoria USB, pendrive",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "chiavetta USB",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "chiavette USB",
+      "category": "other",
+      "example": {
+        "it": "Hai una chiavetta USB?",
+        "en": "Do you have a USB stick?",
+        "ru": "У тебя есть флешка?",
+        "es": "¿Tienes una memoria USB?"
+      }
+    },
+    {
+      "id": "w_busta",
+      "term": "la busta",
+      "en": "envelope, bag",
+      "ru": "конверт, пакет",
+      "es": "sobre, bolsa",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "busta",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "buste",
+      "category": "communication",
+      "example": {
+        "it": "Metto la lettera nella busta.",
+        "en": "I put the letter in the envelope.",
+        "ru": "Я кладу письмо в конверт.",
+        "es": "Meto la carta en el sobre."
+      }
+    },
+    {
+      "id": "w_francobollo",
+      "term": "il francobollo",
+      "en": "stamp",
+      "ru": "почтовая марка",
+      "es": "estampilla, sello",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "francobollo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "francobolli",
+      "category": "communication",
+      "example": {
+        "it": "Mi serve un francobollo per la cartolina.",
+        "en": "I need a stamp for the postcard.",
+        "ru": "Мне нужна марка для открытки.",
+        "es": "Necesito un sello para la postal."
+      }
+    },
+    {
+      "id": "w_bottiglia_dacqua",
+      "term": "la bottiglia d'acqua",
+      "en": "bottle of water",
+      "ru": "бутылка воды",
+      "es": "botella de agua",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "bottiglia d'acqua",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "bottiglie d'acqua",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Ho sempre una bottiglia d'acqua nello zaino.",
+        "en": "I always have a bottle of water in my backpack.",
+        "ru": "У меня в рюкзаке всегда бутылка воды.",
+        "es": "Siempre llevo una botella de agua en la mochila."
+      }
+    },
+    {
+      "id": "w_crema",
+      "term": "la crema",
+      "en": "cream, custard",
+      "ru": "крем, заварной крем",
+      "es": "crema",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "crema",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "creme",
+      "category": "other",
+      "example": {
+        "it": "Metto la crema sulle mani.",
+        "en": "I put cream on my hands.",
+        "ru": "Я наношу крем на руки.",
+        "es": "Me pongo crema en las manos."
+      }
+    },
+    {
+      "id": "w_peluche",
+      "term": "il peluche",
+      "en": "soft toy, teddy",
+      "ru": "мягкая игрушка",
+      "es": "peluche",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "peluche",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "peluche",
+      "category": "other",
+      "example": {
+        "it": "Mia figlia dorme con il suo peluche.",
+        "en": "My daughter sleeps with her soft toy.",
+        "ru": "Моя дочь спит со своей мягкой игрушкой.",
+        "es": "Mi hija duerme con su peluche."
+      }
+    },
+    {
+      "id": "w_portatile",
+      "term": "il portatile",
+      "en": "laptop",
+      "ru": "ноутбук",
+      "es": "portátil, laptop",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "portatile",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "portatili",
+      "category": "other",
+      "example": {
+        "it": "Lavoro con il portatile al bar.",
+        "en": "I work on my laptop at the café.",
+        "ru": "Я работаю на ноутбуке в кафе.",
+        "es": "Trabajo con el portátil en el bar."
+      }
+    },
+    {
+      "id": "w_auricolari",
+      "term": "gli auricolari",
+      "en": "earphones",
+      "ru": "наушники",
+      "es": "auriculares, audífonos",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "auricolari",
+      "pos": "noun",
+      "article": "gli",
+      "gender": "m",
+      "plural": "auricolari",
+      "category": "other",
+      "example": {
+        "it": "Ascolto la musica con gli auricolari.",
+        "en": "I listen to music with earphones.",
+        "ru": "Я слушаю музыку в наушниках.",
+        "es": "Escucho música con los auriculares."
+      }
     }
   ],
   "classroom_instructions": [
     {
+      "it": "Scegliete il cane che descrive il vostro umore di oggi.",
+      "en": "Choose the dog that describes your mood today.",
+      "ru": "Выберите собаку, которая описывает ваше сегодняшнее настроение.",
+      "es": "Elegid el perro que describe vuestro estado de ánimo de hoy."
+    },
+    {
+      "it": "Abbinate.",
+      "en": "Match.",
+      "ru": "Соотнесите.",
+      "es": "Relacionad."
+    },
+    {
       "it": "Ascolta e abbina.",
       "en": "Listen and match.",
-      "ru": "Послушайте и соедините.",
-      "es": "Escuchar y combinar."
+      "ru": "Послушай и соотнеси.",
+      "es": "Escucha y relaciona."
     },
     {
       "it": "Riascoltate e completate.",
       "en": "Listen again and complete.",
       "ru": "Послушайте ещё раз и дополните.",
-      "es": "Escuche nuevamente y complete."
-    },
-    {
-      "it": "Abbinate.",
-      "en": "Match.",
-      "ru": "Соедините.",
-      "es": "Fósforo."
+      "es": "Volved a escuchar y completad."
     },
     {
       "it": "Inserite negli spazi c'è o ci sono.",
-      "en": "Insert c'è or ci sono in the spaces.",
+      "en": "Fill in the gaps with c'è or ci sono.",
       "ru": "Вставьте в пропуски c'è или ci sono.",
-      "es": "Inserte c'è o ci sono en los espacios."
+      "es": "Completad los huecos con c'è o ci sono."
     },
     {
       "it": "Lavorate in coppia.",
       "en": "Work in pairs.",
       "ru": "Работайте в парах.",
-      "es": "Trabajar en parejas."
-    },
-    {
-      "it": "Che cosa c'è sul tavolo?",
-      "en": "What is on the table?",
-      "ru": "Что есть на столе?",
-      "es": "¿Qué hay sobre la mesa?"
+      "es": "Trabajad en parejas."
     }
   ],
   "dialogues": [
@@ -544,194 +1485,1435 @@
       "title": "Alla festa",
       "register": "informal",
       "context": {
-        "en": "Two people at a party identify the other guests by their appearance.",
-        "ru": "Двое людей на вечеринке узнают других гостей по внешности.",
-        "es": "En una fiesta, dos personas identifican a los demás invitados por su apariencia."
+        "en": "At Chiara's birthday party, Matteo doesn't know anybody. His friend Valentina points out the guests by their looks and introduces him to Irene.",
+        "ru": "На дне рождения Кьяры Маттео никого не знает. Его подруга Валентина показывает гостей, описывая их внешность, и знакомит его с Ирене.",
+        "es": "En la fiesta de cumpleaños de Chiara, Matteo no conoce a nadie. Su amiga Valentina le señala a los invitados por su aspecto y le presenta a Irene."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Matteo",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Valentina",
+          "gender": "female"
+        },
+        {
+          "id": "C",
+          "name": "Irene",
+          "gender": "female"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Chi è il padrone di casa?",
-          "en": "Who is the host?",
-          "ru": "Кто хозяин?",
-          "es": "¿Quién es el anfitrión?"
+          "it": "Valentina, qui non conosco nessuno! Chi è la padrona di casa?",
+          "en": "Valentina, I don't know anyone here! Who's the hostess?",
+          "ru": "Валентина, я здесь никого не знаю! Кто хозяйка?",
+          "es": "Valentina, ¡aquí no conozco a nadie! ¿Quién es la anfitriona?"
         },
         {
           "speaker": "B",
-          "it": "È il signore calvo, con i baffi.",
-          "en": "He is the bald man with the moustache.",
-          "ru": "Это лысый мужчина с усами.",
-          "es": "Es el hombre calvo del bigote."
+          "it": "È Chiara, quella con i capelli ricci e il vestito rosso.",
+          "en": "It's Chiara, the one with curly hair and the red dress.",
+          "ru": "Это Кьяра, та, что с кудрявыми волосами и в красном платье.",
+          "es": "Es Chiara, la del pelo rizado y el vestido rojo."
         },
         {
           "speaker": "A",
-          "it": "E quella ragazza bionda con i capelli lunghi, chi è?",
-          "en": "And that blond girl with long hair, who is she?",
-          "ru": "А та блондинка с длинными волосами, кто это?",
-          "es": "Y esa chica rubia de pelo largo, ¿quién es?"
+          "it": "È molto carina! E il signore alto e robusto, chi è?",
+          "en": "She's very pretty! And the tall, well-built man, who's he?",
+          "ru": "Она очень милая! А тот высокий крепкий мужчина — кто это?",
+          "es": "¡Es muy guapa! ¿Y el señor alto y corpulento, quién es?"
         },
         {
           "speaker": "B",
-          "it": "È Luisa.",
-          "en": "She is Luisa.",
-          "ru": "Это Луиза.",
-          "es": "Ella es Luisa."
+          "it": "È il papà di Chiara. È simpatico, ma stasera è un po' stanco.",
+          "en": "That's Chiara's dad. He's nice, but tonight he's a bit tired.",
+          "ru": "Это папа Кьяры. Он приятный, но сегодня вечером немного устал.",
+          "es": "Es el padre de Chiara. Es simpático, pero esta noche está un poco cansado."
         },
         {
           "speaker": "A",
-          "it": "C'è anche Marco?",
-          "en": "Is Marco here too?",
-          "ru": "Марко тоже здесь?",
-          "es": "¿Marco también está aquí?"
+          "it": "Ci sono molte persone! C'è anche Federico?",
+          "en": "There are lots of people! Is Federico here too?",
+          "ru": "Как много людей! Федерико тоже здесь?",
+          "es": "¡Hay mucha gente! ¿Está también Federico?"
         },
         {
           "speaker": "B",
-          "it": "Sì, è quello con il maglione a righe e i capelli lunghi.",
-          "en": "Yes, he is the one with the striped jumper and long hair.",
-          "ru": "Да, это тот, что в полосатом свитере с длинными волосами.",
-          "es": "Sí, él es el del jersey de rayas y el pelo largo."
+          "it": "Sì, è quello con il cappello a quadri e la barba.",
+          "en": "Yes, he's the one with the checked hat and the beard.",
+          "ru": "Да, вон тот, в клетчатой шляпе и с бородой.",
+          "es": "Sí, es el del sombrero de cuadros y la barba."
+        },
+        {
+          "speaker": "A",
+          "it": "Ah sì! E quella ragazza mora, chi è?",
+          "en": "Oh yes! And that dark-haired girl, who's she?",
+          "ru": "А, да! А вон та темноволосая девушка — кто она?",
+          "es": "¡Ah, sí! ¿Y esa chica morena, quién es?"
+        },
+        {
+          "speaker": "B",
+          "it": "È Irene, la sorella di Federico. È un po' timida.",
+          "en": "That's Irene, Federico's sister. She's a bit shy.",
+          "ru": "Это Ирене, сестра Федерико. Она немного застенчивая.",
+          "es": "Es Irene, la hermana de Federico. Es un poco tímida."
+        },
+        {
+          "speaker": "A",
+          "it": "E le due signore con i capelli grigi?",
+          "en": "And the two ladies with grey hair?",
+          "ru": "А две дамы с седыми волосами?",
+          "es": "¿Y las dos señoras canosas?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sono le nonne di Chiara. Sono molto divertenti!",
+          "en": "They're Chiara's grandmothers. They're great fun!",
+          "ru": "Это бабушки Кьяры. Они очень весёлые!",
+          "es": "Son las abuelas de Chiara. ¡Son muy divertidas!"
+        },
+        {
+          "speaker": "A",
+          "it": "C'è anche la torta?",
+          "en": "Is there cake too?",
+          "ru": "А торт будет?",
+          "es": "¿Hay tarta también?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, ci sono la torta e lo spumante, ma dopo. Ecco Irene! Irene, questo è Matteo.",
+          "en": "Yes, there's cake and sparkling wine, but later. Here's Irene! Irene, this is Matteo.",
+          "ru": "Да, будут торт и игристое, но позже. А вот и Ирене! Ирене, это Маттео.",
+          "es": "Sí, hay tarta y cava, pero luego. ¡Aquí está Irene! Irene, este es Matteo."
+        },
+        {
+          "speaker": "C",
+          "it": "Ciao Matteo, piacere!",
+          "en": "Hi Matteo, nice to meet you!",
+          "ru": "Привет, Маттео, очень приятно!",
+          "es": "¡Hola, Matteo, encantada!"
+        },
+        {
+          "speaker": "A",
+          "it": "Piacere, Irene! Allora adesso conosco una persona!",
+          "en": "Nice to meet you, Irene! So now I know someone!",
+          "ru": "Очень приятно, Ирене! Ну вот, теперь я хоть кого-то знаю!",
+          "es": "¡Encantado, Irene! ¡Por fin conozco a alguien!"
         }
       ],
       "practice_prompts": [
         {
           "cue": {
-            "en": "Say there is one person",
-            "ru": "Сказать, что есть один человек",
-            "es": "decir que hay una persona"
+            "en": "Ask who the hostess is",
+            "ru": "Спросите, кто хозяйка",
+            "es": "Pregunta quién es la anfitriona"
           },
-          "expected_it": "C'è un/una …"
+          "expected_it": "Chi è la padrona di casa?",
+          "accepted_it": [
+            "Chi è la padrona di casa?",
+            "Scusa, chi è la padrona di casa?"
+          ]
         },
         {
           "cue": {
-            "en": "Say there are several people",
-            "ru": "Сказать, что есть несколько людей",
-            "es": "decir que hay varias personas"
+            "en": "Say Federico is the one with the checked hat",
+            "ru": "Скажите, что Федерико — тот, что в клетчатой шляпе",
+            "es": "Di que Federico es el del sombrero de cuadros"
           },
-          "expected_it": "Ci sono … persone."
+          "expected_it": "È quello con il cappello a quadri.",
+          "accepted_it": [
+            "È quello con il cappello a quadri.",
+            "Federico è quello con il cappello a quadri.",
+            "È quello col cappello a quadri."
+          ]
         },
         {
           "cue": {
-            "en": "Identify someone by appearance",
-            "ru": "Описать кого-то по внешности",
-            "es": "Identificar a alguien por su apariencia"
+            "en": "Ask if Federico is here too",
+            "ru": "Спросите, здесь ли тоже Федерико",
+            "es": "Pregunta si también está Federico"
           },
-          "expected_it": "È quello/quella con … / È il/la … con …"
+          "expected_it": "C'è anche Federico?",
+          "accepted_it": [
+            "C'è anche Federico?",
+            "C'è Federico?",
+            "Federico c'è?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say there are lots of people",
+            "ru": "Скажите, что здесь много людей",
+            "es": "Di que hay mucha gente"
+          },
+          "expected_it": "Ci sono molte persone!",
+          "accepted_it": [
+            "Ci sono molte persone!",
+            "Ci sono molte persone.",
+            "Ci sono tante persone!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L3-7-02",
+      "title": "Dove sono le chiavi?",
+      "register": "informal",
+      "context": {
+        "en": "Massimo is late for work and can't find his keys. His wife Alice helps him look for them.",
+        "ru": "Массимо опаздывает на работу и не может найти ключи. Жена Алиса помогает ему их искать.",
+        "es": "Massimo llega tarde al trabajo y no encuentra las llaves. Su mujer, Alice, le ayuda a buscarlas."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Massimo",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Alice",
+          "gender": "female"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Alice, sono in ritardo e non trovo le chiavi!",
+          "en": "Alice, I'm late and I can't find my keys!",
+          "ru": "Алиса, я опаздываю и не могу найти ключи!",
+          "es": "Alice, ¡llego tarde y no encuentro las llaves!"
+        },
+        {
+          "speaker": "B",
+          "it": "Calma! Che cosa c'è sul tavolo?",
+          "en": "Calm down! What's on the table?",
+          "ru": "Спокойно! Что лежит на столе?",
+          "es": "¡Tranquilo! ¿Qué hay en la mesa?"
+        },
+        {
+          "speaker": "A",
+          "it": "C'è il portatile, c'è un libro e ci sono due penne. Ma le chiavi non ci sono.",
+          "en": "There's the laptop, a book and two pens. But the keys aren't there.",
+          "ru": "Ноутбук, книга и две ручки. А ключей нет.",
+          "es": "Está el portátil, hay un libro y dos bolígrafos. Pero las llaves no están."
+        },
+        {
+          "speaker": "B",
+          "it": "E in borsa?",
+          "en": "And in your bag?",
+          "ru": "А в сумке?",
+          "es": "¿Y en el bolso?"
+        },
+        {
+          "speaker": "A",
+          "it": "In borsa c'è il cellulare, ci sono gli auricolari e c'è una bottiglia d'acqua. Ma niente chiavi!",
+          "en": "In my bag there's my phone, my earphones and a bottle of water. But no keys!",
+          "ru": "В сумке телефон, наушники и бутылка воды. А ключей нет!",
+          "es": "En el bolso está el móvil, están los auriculares y hay una botella de agua. ¡Pero ni rastro de las llaves!"
+        },
+        {
+          "speaker": "B",
+          "it": "E sotto il tappeto?",
+          "en": "And under the rug?",
+          "ru": "А под ковриком?",
+          "es": "¿Y debajo de la alfombra?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sotto il tappeto non c'è niente.",
+          "en": "There's nothing under the rug.",
+          "ru": "Под ковриком ничего нет.",
+          "es": "Debajo de la alfombra no hay nada."
+        },
+        {
+          "speaker": "B",
+          "it": "Massimo... guarda in tasca!",
+          "en": "Massimo... look in your pocket!",
+          "ru": "Массимо... посмотри в кармане!",
+          "es": "Massimo... ¡mira en el bolsillo!"
+        },
+        {
+          "speaker": "A",
+          "it": "In tasca? ... Ah! Ecco le chiavi!",
+          "en": "In my pocket? ... Oh! Here are the keys!",
+          "ru": "В кармане? ... Ой! Вот ключи!",
+          "es": "¿En el bolsillo? ... ¡Ah! ¡Aquí están las llaves!"
+        },
+        {
+          "speaker": "B",
+          "it": "Ecco! Ma che cosa c'è in quella testa la mattina?",
+          "en": "There you go! What goes on in that head of yours in the morning?",
+          "ru": "Ну вот! И что у тебя в голове по утрам?",
+          "es": "¡Ahí están! ¿Pero qué tienes en esa cabeza por las mañanas?"
+        },
+        {
+          "speaker": "A",
+          "it": "Hai ragione, la mattina sono sempre stanco.",
+          "en": "You're right, I'm always tired in the morning.",
+          "ru": "Ты права, по утрам я всегда сонный.",
+          "es": "Tienes razón, por las mañanas siempre estoy cansado."
+        },
+        {
+          "speaker": "B",
+          "it": "E va be'. Allora a stasera!",
+          "en": "Oh well. See you tonight, then!",
+          "ru": "Ну ладно. До вечера!",
+          "es": "Bueno, vale. ¡Hasta esta noche!"
+        },
+        {
+          "speaker": "A",
+          "it": "A stasera, ciao!",
+          "en": "See you tonight, bye!",
+          "ru": "До вечера, пока!",
+          "es": "¡Hasta esta noche, adiós!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask what's on the table",
+            "ru": "Спросите, что лежит на столе",
+            "es": "Pregunta qué hay en la mesa"
+          },
+          "expected_it": "Che cosa c'è sul tavolo?",
+          "accepted_it": [
+            "Che cosa c'è sul tavolo?",
+            "Cosa c'è sul tavolo?",
+            "Che c'è sul tavolo?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say there's a laptop and there are two pens",
+            "ru": "Скажите, что там ноутбук и две ручки",
+            "es": "Di que hay un portátil y dos bolígrafos"
+          },
+          "expected_it": "C'è un portatile e ci sono due penne.",
+          "accepted_it": [
+            "C'è un portatile e ci sono due penne.",
+            "C'è il portatile e ci sono due penne.",
+            "Ci sono due penne e c'è un portatile."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say the keys aren't there",
+            "ru": "Скажите, что ключей нет",
+            "es": "Di que las llaves no están"
+          },
+          "expected_it": "Le chiavi non ci sono.",
+          "accepted_it": [
+            "Le chiavi non ci sono.",
+            "Non ci sono le chiavi.",
+            "Le chiavi non ci sono!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L3-7-03",
+      "title": "Di che umore sei?",
+      "register": "informal",
+      "context": {
+        "en": "On Friday afternoon Carla meets Gianni, who is tired and fed up. They talk about their moods and their weekend plans.",
+        "ru": "В пятницу днём Карла встречает Джанни, который устал и раздражён. Они говорят о настроении и о планах на выходные.",
+        "es": "El viernes por la tarde Carla se encuentra con Gianni, que está cansado y harto. Hablan de su estado de ánimo y de sus planes para el fin de semana."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Carla",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Gianni",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Ciao Gianni! Come stai?",
+          "en": "Hi Gianni! How are you?",
+          "ru": "Привет, Джанни! Как дела?",
+          "es": "¡Hola, Gianni! ¿Cómo estás?"
+        },
+        {
+          "speaker": "B",
+          "it": "Mah... ho visto giorni migliori.",
+          "en": "Well... I've seen better days.",
+          "ru": "Эх... бывали дни и получше.",
+          "es": "Bueno... he tenido días mejores."
+        },
+        {
+          "speaker": "A",
+          "it": "Cioè? Di che umore sei oggi?",
+          "en": "Meaning? What mood are you in today?",
+          "ru": "То есть? Какое у тебя сегодня настроение?",
+          "es": "¿O sea? ¿De qué humor estás hoy?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sono stanco e un po' stufo. Lavoro troppo!",
+          "en": "I'm tired and a bit fed up. I work too much!",
+          "ru": "Я устал, и мне всё надоело. Слишком много работаю!",
+          "es": "Estoy cansado y un poco harto. ¡Trabajo demasiado!"
+        },
+        {
+          "speaker": "A",
+          "it": "Io invece sto alla grande: è venerdì!",
+          "en": "Me, I'm great: it's Friday!",
+          "ru": "А у меня всё шикарно: сегодня пятница!",
+          "es": "Pues yo estoy genial: ¡es viernes!"
+        },
+        {
+          "speaker": "B",
+          "it": "Hai ragione, è venerdì! Allora sto un po' meglio.",
+          "en": "You're right, it's Friday! Then I feel a bit better.",
+          "ru": "Ты права, пятница! Тогда мне уже немного лучше.",
+          "es": "¡Tienes razón, es viernes! Entonces estoy un poco mejor."
+        },
+        {
+          "speaker": "A",
+          "it": "Che cosa pensi di fare sabato e domenica?",
+          "en": "What are you planning to do on Saturday and Sunday?",
+          "ru": "Что ты собираешься делать в субботу и воскресенье?",
+          "es": "¿Qué piensas hacer el sábado y el domingo?"
+        },
+        {
+          "speaker": "B",
+          "it": "Penso di dormire molto, riposare e leggere un libro. E tu?",
+          "en": "I'm planning to sleep a lot, rest and read a book. And you?",
+          "ru": "Собираюсь много спать, отдыхать и почитать книгу. А ты?",
+          "es": "Pienso dormir mucho, descansar y leer un libro. ¿Y tú?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sabato c'è una festa da Luca.",
+          "en": "On Saturday there's a party at Luca's.",
+          "ru": "В субботу у Луки вечеринка.",
+          "es": "El sábado hay una fiesta en casa de Luca."
+        },
+        {
+          "speaker": "B",
+          "it": "Una festa? Ci sono molte persone?",
+          "en": "A party? Are there going to be lots of people?",
+          "ru": "Вечеринка? Там будет много людей?",
+          "es": "¿Una fiesta? ¿Hay mucha gente?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, ci sono i colleghi di Luca e c'è anche la sua vicina, quella con i capelli rossi.",
+          "en": "Yes, Luca's colleagues will be there, and his neighbour too, the one with red hair.",
+          "ru": "Да, будут коллеги Луки и его соседка, та, что с рыжими волосами.",
+          "es": "Sí, están los compañeros de trabajo de Luca y también su vecina, la del pelo pelirrojo."
+        },
+        {
+          "speaker": "B",
+          "it": "Quella simpatica e un po' timida?",
+          "en": "The nice, slightly shy one?",
+          "ru": "Та симпатичная, немного застенчивая?",
+          "es": "¿La simpática y un poco tímida?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, proprio lei!",
+          "en": "Yes, that's her!",
+          "ru": "Да, она самая!",
+          "es": "¡Sí, esa misma!"
+        },
+        {
+          "speaker": "B",
+          "it": "Allora sabato non dormo: festa!",
+          "en": "Then on Saturday I'm not sleeping: party!",
+          "ru": "Тогда в субботу не сплю: вечеринка!",
+          "es": "Entonces el sábado no duermo: ¡fiesta!"
+        },
+        {
+          "speaker": "A",
+          "it": "Bravo! E adesso come stai?",
+          "en": "Good for you! And how are you now?",
+          "ru": "Молодец! А теперь как настроение?",
+          "es": "¡Muy bien! ¿Y ahora cómo estás?"
+        },
+        {
+          "speaker": "B",
+          "it": "Da Dio!",
+          "en": "Fantastic!",
+          "ru": "Просто божественно!",
+          "es": "¡De maravilla!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask Gianni what mood he's in today",
+            "ru": "Спросите Джанни, какое у него сегодня настроение",
+            "es": "Pregúntale a Gianni de qué humor está hoy"
+          },
+          "expected_it": "Di che umore sei oggi?",
+          "accepted_it": [
+            "Di che umore sei oggi?",
+            "Di che umore sei?",
+            "Oggi di che umore sei?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you've seen better days",
+            "ru": "Скажите, что бывали дни и получше",
+            "es": "Di que has tenido días mejores"
+          },
+          "expected_it": "Ho visto giorni migliori.",
+          "accepted_it": [
+            "Ho visto giorni migliori.",
+            "Mah, ho visto giorni migliori."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you're planning to sleep a lot and rest",
+            "ru": "Скажите, что собираетесь много спать и отдыхать",
+            "es": "Di que piensas dormir mucho y descansar"
+          },
+          "expected_it": "Penso di dormire molto e riposare.",
+          "accepted_it": [
+            "Penso di dormire molto e riposare.",
+            "Penso di dormire molto e di riposare.",
+            "Sabato e domenica penso di dormire molto e riposare."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say there's a party at Luca's on Saturday",
+            "ru": "Скажите, что в субботу у Луки вечеринка",
+            "es": "Di que el sábado hay una fiesta en casa de Luca"
+          },
+          "expected_it": "Sabato c'è una festa da Luca.",
+          "accepted_it": [
+            "Sabato c'è una festa da Luca.",
+            "C'è una festa da Luca sabato.",
+            "Sabato da Luca c'è una festa."
+          ]
         }
       ]
     }
   ],
   "verb_tables": [
     {
-      "infinitive": "essere",
+      "infinitive": "esserci",
       "translation": {
-        "en": "to be",
-        "ru": "быть",
-        "es": "ser"
+        "en": "to be there, to exist",
+        "ru": "быть, иметься",
+        "es": "haber, estar"
       },
       "forms": {
-        "io": "sono",
-        "tu": "sei",
-        "lui/lei/Lei": "è",
-        "noi": "siamo",
-        "voi": "siete",
-        "loro": "sono"
-      }
+        "io": "",
+        "tu": "",
+        "lui/lei/Lei": "c'è",
+        "noi": "",
+        "voi": "",
+        "loro": "ci sono"
+      },
+      "reflexive": false,
+      "irregular": true,
+      "note": "c'è = there is, ci sono = there are."
     },
     {
-      "infinitive": "avere",
+      "infinitive": "pensare",
       "translation": {
-        "en": "to have",
-        "ru": "иметь",
-        "es": "tener"
+        "en": "to think",
+        "ru": "думать",
+        "es": "pensar"
       },
       "forms": {
-        "io": "ho",
-        "tu": "hai",
-        "lui/lei/Lei": "ha",
-        "noi": "abbiamo",
-        "voi": "avete",
-        "loro": "hanno"
-      }
+        "io": "penso",
+        "tu": "pensi",
+        "lui/lei/Lei": "pensa",
+        "noi": "pensiamo",
+        "voi": "pensate",
+        "loro": "pensano"
+      },
+      "reflexive": false,
+      "irregular": false
     },
     {
-      "infinitive": "abitare",
+      "infinitive": "riposare",
       "translation": {
-        "en": "to live / to reside",
-        "ru": "жить / проживать",
-        "es": "vivir / residir"
+        "en": "to rest",
+        "ru": "отдыхать",
+        "es": "descansar"
       },
       "forms": {
-        "io": "abito",
-        "tu": "abiti",
-        "lui/lei/Lei": "abita",
-        "noi": "abitiamo",
-        "voi": "abitate",
-        "loro": "abitano"
-      }
-    },
-    {
-      "infinitive": "parlare",
-      "translation": {
-        "en": "to speak",
-        "ru": "говорить",
-        "es": "hablar"
+        "io": "riposo",
+        "tu": "riposi",
+        "lui/lei/Lei": "riposa",
+        "noi": "riposiamo",
+        "voi": "riposate",
+        "loro": "riposano"
       },
-      "forms": {
-        "io": "parlo",
-        "tu": "parli",
-        "lui/lei/Lei": "parla",
-        "noi": "parliamo",
-        "voi": "parlate",
-        "loro": "parlano"
-      }
-    },
-    {
-      "infinitive": "studiare",
-      "translation": {
-        "en": "to study",
-        "ru": "учиться / изучать",
-        "es": "estudiar"
-      },
-      "forms": {
-        "io": "studio",
-        "tu": "studi",
-        "lui/lei/Lei": "studia",
-        "noi": "studiamo",
-        "voi": "studiate",
-        "loro": "studiano"
-      }
-    },
-    {
-      "infinitive": "lavorare",
-      "translation": {
-        "en": "to work",
-        "ru": "работать",
-        "es": "trabajar"
-      },
-      "forms": {
-        "io": "lavoro",
-        "tu": "lavori",
-        "lui/lei/Lei": "lavora",
-        "noi": "lavoriamo",
-        "voi": "lavorate",
-        "loro": "lavorano"
-      }
-    },
-    {
-      "infinitive": "stare",
-      "translation": {
-        "en": "to stay / to be (health)",
-        "ru": "находиться / чувствовать себя",
-        "es": "quedarse / estar (salud)"
-      },
-      "forms": {
-        "io": "sto",
-        "tu": "stai",
-        "lui/lei/Lei": "sta",
-        "noi": "stiamo",
-        "voi": "state",
-        "loro": "stanno"
-      }
+      "reflexive": false,
+      "irregular": false
     }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L3-7-P01",
+      "it": "Come stai? – Alla grande!",
+      "en": "How are you? – Great!",
+      "ru": "Как дела? – Шикарно!",
+      "es": "¿Cómo estás? – ¡Genial!",
+      "function": {
+        "en": "asking how someone is and answering enthusiastically",
+        "ru": "спросить, как дела, и ответить с энтузиазмом",
+        "es": "preguntar cómo está alguien y responder con entusiasmo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-7-P02",
+      "it": "Di che umore sei oggi?",
+      "en": "What mood are you in today?",
+      "ru": "Какое у тебя сегодня настроение?",
+      "es": "¿De qué humor estás hoy?",
+      "function": {
+        "en": "asking about someone's mood",
+        "ru": "спросить о настроении",
+        "es": "preguntar por el estado de ánimo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-7-P03",
+      "it": "Non c'è male.",
+      "en": "Not bad.",
+      "ru": "Неплохо.",
+      "es": "No está mal.",
+      "function": {
+        "en": "saying you are fairly well",
+        "ru": "сказать, что дела неплохо",
+        "es": "decir que estás bastante bien"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-7-P04",
+      "it": "Si tira avanti.",
+      "en": "Getting by.",
+      "ru": "Помаленьку.",
+      "es": "Ahí vamos.",
+      "function": {
+        "en": "saying things are just OK",
+        "ru": "сказать, что дела так себе",
+        "es": "decir que las cosas van tirando"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-7-P05",
+      "it": "Ho visto giorni migliori.",
+      "en": "I've seen better days.",
+      "ru": "Бывали дни и получше.",
+      "es": "He tenido días mejores.",
+      "function": {
+        "en": "saying you are not feeling great",
+        "ru": "сказать, что вам не очень",
+        "es": "decir que no estás muy bien"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-7-P06",
+      "it": "Sono stanco e un po' stufo.",
+      "en": "I'm tired and a bit fed up.",
+      "ru": "Я устал, и мне всё немного надоело.",
+      "es": "Estoy cansado y un poco harto.",
+      "function": {
+        "en": "describing your mood",
+        "ru": "описать своё настроение",
+        "es": "describir tu estado de ánimo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-7-P07",
+      "it": "Che cosa pensi di fare sabato e domenica?",
+      "en": "What are you planning to do on Saturday and Sunday?",
+      "ru": "Что ты собираешься делать в субботу и воскресенье?",
+      "es": "¿Qué piensas hacer el sábado y el domingo?",
+      "function": {
+        "en": "asking about weekend plans",
+        "ru": "спросить о планах на выходные",
+        "es": "preguntar por los planes del fin de semana"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-7-P08",
+      "it": "Sabato e domenica penso di dormire molto e riposare.",
+      "en": "On Saturday and Sunday I'm planning to sleep a lot and rest.",
+      "ru": "В субботу и воскресенье собираюсь много спать и отдыхать.",
+      "es": "El sábado y el domingo pienso dormir mucho y descansar.",
+      "function": {
+        "en": "talking about weekend plans",
+        "ru": "рассказать о планах на выходные",
+        "es": "hablar de los planes del fin de semana"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-7-P09",
+      "it": "È alto, è moro, ha gli occhiali.",
+      "en": "He's tall, dark-haired and wears glasses.",
+      "ru": "Он высокий, темноволосый, в очках.",
+      "es": "Es alto, moreno y lleva gafas.",
+      "function": {
+        "en": "describing someone's appearance",
+        "ru": "описать внешность",
+        "es": "describir el aspecto de alguien"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-7-P10",
+      "it": "È quello con il maglione a righe.",
+      "en": "He's the one in the striped sweater.",
+      "ru": "Это тот, что в полосатом свитере.",
+      "es": "Es el del jersey de rayas.",
+      "function": {
+        "en": "identifying a man by a detail",
+        "ru": "указать на мужчину по детали",
+        "es": "identificar a un hombre por un detalle"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-7-P11",
+      "it": "È quella con gli occhiali.",
+      "en": "She's the one with glasses.",
+      "ru": "Это та, что в очках.",
+      "es": "Es la de las gafas.",
+      "function": {
+        "en": "identifying a woman by a detail",
+        "ru": "указать на женщину по детали",
+        "es": "identificar a una mujer por un detalle"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-7-P12",
+      "it": "Chi è il padrone di casa?",
+      "en": "Who's the host?",
+      "ru": "Кто здесь хозяин?",
+      "es": "¿Quién es el anfitrión?",
+      "function": {
+        "en": "asking who the host is",
+        "ru": "спросить, кто хозяин",
+        "es": "preguntar quién es el anfitrión"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-7-P13",
+      "it": "C'è anche Marco?",
+      "en": "Is Marco here too?",
+      "ru": "Марко тоже здесь?",
+      "es": "¿Está también Marco?",
+      "function": {
+        "en": "asking if someone is present",
+        "ru": "спросить, присутствует ли кто-то",
+        "es": "preguntar si alguien está presente"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-7-P14",
+      "it": "In questa foto c'è un signore calvo.",
+      "en": "In this photo there's a bald man.",
+      "ru": "На этой фотографии лысый мужчина.",
+      "es": "En esta foto hay un señor calvo.",
+      "function": {
+        "en": "describing a photo (singular)",
+        "ru": "описать фотографию (ед. ч.)",
+        "es": "describir una foto (singular)"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-7-P15",
+      "it": "In questa foto ci sono due persone anziane.",
+      "en": "In this photo there are two elderly people.",
+      "ru": "На этой фотографии двое пожилых людей.",
+      "es": "En esta foto hay dos personas mayores.",
+      "function": {
+        "en": "describing a photo (plural)",
+        "ru": "описать фотографию (мн. ч.)",
+        "es": "describir una foto (plural)"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-7-P16",
+      "it": "Che cosa c'è sul tavolo?",
+      "en": "What's on the table?",
+      "ru": "Что лежит на столе?",
+      "es": "¿Qué hay en la mesa?",
+      "function": {
+        "en": "asking what is on a table",
+        "ru": "спросить, что лежит на столе",
+        "es": "preguntar qué hay en una mesa"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-7-P17",
+      "it": "Sul mio tavolo c'è un portatile e ci sono due penne.",
+      "en": "On my table there's a laptop and there are two pens.",
+      "ru": "На моём столе ноутбук и две ручки.",
+      "es": "En mi mesa hay un portátil y dos bolígrafos.",
+      "function": {
+        "en": "saying what is on your table",
+        "ru": "сказать, что лежит на вашем столе",
+        "es": "decir qué hay en tu mesa"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-7-P18",
+      "it": "Le chiavi non ci sono!",
+      "en": "The keys aren't here!",
+      "ru": "Ключей нет!",
+      "es": "¡Las llaves no están!",
+      "function": {
+        "en": "saying something is missing",
+        "ru": "сказать, что чего-то нет",
+        "es": "decir que falta algo"
+      },
+      "register": "neutral"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L3-7-01",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Inserite c'è o ci sono.",
+        "en": "Fill in c'è or ci sono.",
+        "ru": "Вставьте c'è или ci sono.",
+        "es": "Completad con c'è o ci sono."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "In questa piazza ___ una chiesa.",
+          "answer_it": "c'è",
+          "accepted_it": [
+            "c'è"
+          ]
+        },
+        {
+          "prompt_it": "A Roma ___ molti ristoranti.",
+          "answer_it": "ci sono",
+          "accepted_it": [
+            "ci sono"
+          ]
+        },
+        {
+          "prompt_it": "Sul tavolo ___ due penne.",
+          "answer_it": "ci sono",
+          "accepted_it": [
+            "ci sono"
+          ]
+        },
+        {
+          "prompt_it": "In borsa ___ il cellulare.",
+          "answer_it": "c'è",
+          "accepted_it": [
+            "c'è"
+          ]
+        },
+        {
+          "prompt_it": "In classe ___ venti studenti.",
+          "answer_it": "ci sono",
+          "accepted_it": [
+            "ci sono"
+          ]
+        },
+        {
+          "prompt_it": "In giardino ___ un albero.",
+          "answer_it": "c'è",
+          "accepted_it": [
+            "c'è"
+          ]
+        },
+        {
+          "prompt_it": "In centro non ___ parcheggio.",
+          "answer_it": "c'è",
+          "accepted_it": [
+            "c'è"
+          ]
+        },
+        {
+          "prompt_it": "In questo quartiere ___ molti bar e pizzerie.",
+          "answer_it": "ci sono",
+          "accepted_it": [
+            "ci sono"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-7-02",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Alla festa: scegliete quello o quella.",
+        "en": "At the party: choose quello or quella.",
+        "ru": "На вечеринке: выберите quello или quella.",
+        "es": "En la fiesta: elegid quello o quella."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Marco è ___ con il maglione a righe.",
+          "options": [
+            "quello",
+            "quella"
+          ],
+          "answer_it": "quello"
+        },
+        {
+          "prompt_it": "Sara è ___ con gli occhiali.",
+          "options": [
+            "quello",
+            "quella"
+          ],
+          "answer_it": "quella"
+        },
+        {
+          "prompt_it": "La padrona di casa è ___ con i capelli grigi.",
+          "options": [
+            "quello",
+            "quella"
+          ],
+          "answer_it": "quella"
+        },
+        {
+          "prompt_it": "Il padrone di casa è ___ calvo con i baffi.",
+          "options": [
+            "quello",
+            "quella"
+          ],
+          "answer_it": "quello"
+        },
+        {
+          "prompt_it": "Luisa è ___ bionda.",
+          "options": [
+            "quello",
+            "quella"
+          ],
+          "answer_it": "quella"
+        },
+        {
+          "prompt_it": "Federico è ___ con la barba.",
+          "options": [
+            "quello",
+            "quella"
+          ],
+          "answer_it": "quello"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-7-03",
+      "type": "match",
+      "instruction": {
+        "it": "Abbinate lo stato d'animo alla causa.",
+        "en": "Match each mood to its cause.",
+        "ru": "Соотнесите настроение и его причину.",
+        "es": "Relacionad cada estado de ánimo con su causa."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "left": "È arrabbiato.",
+          "right": "Non trova le chiavi."
+        },
+        {
+          "left": "È annoiato.",
+          "right": "Il film è noioso."
+        },
+        {
+          "left": "È stanca.",
+          "right": "Lavora dodici ore al giorno."
+        },
+        {
+          "left": "È preoccupata.",
+          "right": "Il figlio non telefona."
+        },
+        {
+          "left": "È felice.",
+          "right": "Oggi è il suo compleanno."
+        },
+        {
+          "left": "È timido.",
+          "right": "Non parla con le persone nuove."
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-7-04",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con l'aggettivo giusto.",
+        "en": "Complete with the right adjective.",
+        "ru": "Вставьте подходящее прилагательное.",
+        "es": "Completad con el adjetivo adecuado."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "prompt_it": "Non ha capelli: è ___.",
+          "answer_it": "calvo",
+          "accepted_it": [
+            "calvo"
+          ]
+        },
+        {
+          "prompt_it": "Ha i capelli neri: è ___.",
+          "answer_it": "moro",
+          "accepted_it": [
+            "moro"
+          ]
+        },
+        {
+          "prompt_it": "Ha i capelli biondi: è ___.",
+          "answer_it": "biondo",
+          "accepted_it": [
+            "biondo"
+          ]
+        },
+        {
+          "prompt_it": "È grande e forte: è ___.",
+          "answer_it": "robusto",
+          "accepted_it": [
+            "robusto"
+          ]
+        },
+        {
+          "prompt_it": "Ha novant'anni: è ___.",
+          "answer_it": "anziano",
+          "accepted_it": [
+            "anziano",
+            "vecchio"
+          ]
+        },
+        {
+          "prompt_it": "I capelli non sono né lisci né ricci: sono ___.",
+          "answer_it": "mossi",
+          "accepted_it": [
+            "mossi"
+          ]
+        },
+        {
+          "prompt_it": "Lavora troppo e la sera è sempre ___.",
+          "answer_it": "stanco",
+          "accepted_it": [
+            "stanco"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-7-05",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traducete in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведите на итальянский.",
+        "es": "Traducid al italiano."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt": {
+            "en": "There's a park in this neighbourhood.",
+            "ru": "В этом районе есть парк.",
+            "es": "En este barrio hay un parque."
+          },
+          "answer_it": "In questo quartiere c'è un parco.",
+          "accepted_it": [
+            "In questo quartiere c'è un parco.",
+            "C'è un parco in questo quartiere."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "There are lots of pigeons in the square.",
+            "ru": "На площади много голубей.",
+            "es": "En la plaza hay muchas palomas."
+          },
+          "answer_it": "In piazza ci sono molti piccioni.",
+          "accepted_it": [
+            "In piazza ci sono molti piccioni.",
+            "Ci sono molti piccioni in piazza.",
+            "In piazza ci sono tanti piccioni."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "He's tall, dark-haired and wears glasses.",
+            "ru": "Он высокий, темноволосый, в очках.",
+            "es": "Es alto, moreno y lleva gafas."
+          },
+          "answer_it": "È alto, è moro e porta gli occhiali.",
+          "accepted_it": [
+            "È alto, è moro e porta gli occhiali.",
+            "È alto, moro e porta gli occhiali.",
+            "È alto, è moro, ha gli occhiali.",
+            "È alto, moro e ha gli occhiali."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "She's the one with glasses.",
+            "ru": "Это та, что в очках.",
+            "es": "Es la de las gafas."
+          },
+          "answer_it": "È quella con gli occhiali.",
+          "accepted_it": [
+            "È quella con gli occhiali."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What mood are you in today?",
+            "ru": "Какое у тебя сегодня настроение?",
+            "es": "¿De qué humor estás hoy?"
+          },
+          "answer_it": "Di che umore sei oggi?",
+          "accepted_it": [
+            "Di che umore sei oggi?",
+            "Oggi di che umore sei?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Not bad.",
+            "ru": "Неплохо.",
+            "es": "No está mal."
+          },
+          "answer_it": "Non c'è male.",
+          "accepted_it": [
+            "Non c'è male."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What's on the table?",
+            "ru": "Что лежит на столе?",
+            "es": "¿Qué hay en la mesa?"
+          },
+          "answer_it": "Che cosa c'è sul tavolo?",
+          "accepted_it": [
+            "Che cosa c'è sul tavolo?",
+            "Cosa c'è sul tavolo?",
+            "Che c'è sul tavolo?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-7-06",
+      "type": "answer_question",
+      "instruction": {
+        "it": "Rispondete alle domande su di voi.",
+        "en": "Answer the questions about yourself.",
+        "ru": "Ответьте на вопросы о себе.",
+        "es": "Responded a las preguntas sobre vosotros."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "Come stai oggi?",
+          "answer_it": "Non c'è male, grazie.",
+          "accepted_it": [
+            "Non c'è male, grazie.",
+            "Benissimo!",
+            "Così così.",
+            "Alla grande!"
+          ]
+        },
+        {
+          "prompt_it": "Di che umore sei oggi?",
+          "answer_it": "Sono felice, perché è venerdì.",
+          "accepted_it": [
+            "Sono felice, perché è venerdì.",
+            "Sono un po' stanco.",
+            "Sono stanca e un po' stufa."
+          ]
+        },
+        {
+          "prompt_it": "Che cosa c'è sul tuo tavolo?",
+          "answer_it": "Sul mio tavolo c'è un portatile e ci sono due libri.",
+          "accepted_it": [
+            "Sul mio tavolo c'è un portatile e ci sono due libri.",
+            "C'è un quaderno e ci sono tre penne.",
+            "Ci sono le chiavi e il cellulare."
+          ]
+        },
+        {
+          "prompt_it": "Che cosa pensi di fare sabato e domenica?",
+          "answer_it": "Penso di dormire molto e riposare.",
+          "accepted_it": [
+            "Penso di dormire molto e riposare.",
+            "Sabato penso di vedere gli amici.",
+            "Penso di leggere un libro."
+          ]
+        },
+        {
+          "prompt_it": "Che cosa c'è in centro, dove abiti?",
+          "answer_it": "In centro c'è una piazza grande e ci sono molti negozi.",
+          "accepted_it": [
+            "In centro c'è una piazza grande e ci sono molti negozi.",
+            "C'è un duomo e ci sono molti bar.",
+            "Ci sono ristoranti e un teatro."
+          ]
+        },
+        {
+          "prompt_it": "Com'è il tuo compagno di classe?",
+          "answer_it": "È alto, è moro e porta gli occhiali.",
+          "accepted_it": [
+            "È alto, è moro e porta gli occhiali.",
+            "È biondo e molto simpatico.",
+            "È una ragazza alta con i capelli ricci."
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L3-7-01",
+      "title": {
+        "it": "Chi è chi alla festa?",
+        "en": "Who's who at the party?",
+        "ru": "Кто есть кто на вечеринке?",
+        "es": "¿Quién es quién en la fiesta?"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A crowded birthday party in a flat in Turin. You only know your friend Valentina, who is standing next to you.",
+        "ru": "Многолюдный день рождения в квартире в Турине. Вы знаете только подругу Валентину, которая стоит рядом.",
+        "es": "Una fiesta de cumpleaños llena de gente en un piso de Turín. Solo conoces a tu amiga Valentina, que está a tu lado."
+      },
+      "ai_role": {
+        "name": "Valentina",
+        "gender": "female",
+        "description": {
+          "en": "A cheerful friend who knows everybody at the party. She describes the guests by their looks and clothes, and asks you to describe the friend you're waiting for.",
+          "ru": "Весёлая подруга, которая знает на вечеринке всех. Она описывает гостей по внешности и одежде и просит вас описать друга, которого вы ждёте.",
+          "es": "Una amiga alegre que conoce a todo el mundo en la fiesta. Describe a los invitados por su aspecto y su ropa y te pide que describas al amigo al que esperas."
+        }
+      },
+      "learner_role": {
+        "en": "A guest who doesn't know anyone and asks who people are.",
+        "ru": "Гость, который никого не знает и спрашивает, кто есть кто.",
+        "es": "Un invitado que no conoce a nadie y pregunta quién es cada uno."
+      },
+      "goals": [
+        {
+          "en": "Say how you are today",
+          "ru": "Сказать, как у вас сегодня дела",
+          "es": "Decir cómo estás hoy"
+        },
+        {
+          "en": "Ask who at least three guests are",
+          "ru": "Спросить, кто такие хотя бы три гостя",
+          "es": "Preguntar quiénes son al menos tres invitados"
+        },
+        {
+          "en": "Use quello / quella con... to point someone out",
+          "ru": "Указать на человека с помощью quello / quella con...",
+          "es": "Usar quello / quella con... para señalar a alguien"
+        },
+        {
+          "en": "Describe a friend who is coming so Valentina can recognise him or her",
+          "ru": "Описать друга, который должен прийти, чтобы Валентина его узнала",
+          "es": "Describir a un amigo que va a venir para que Valentina lo reconozca"
+        }
+      ],
+      "target_vocabulary": [
+        "festa",
+        "padrone di casa",
+        "padrona di casa",
+        "moro",
+        "calvo",
+        "robusto",
+        "occhiali",
+        "maglione a righe",
+        "timido",
+        "esserci"
+      ],
+      "target_structures": [
+        "Chi è...?",
+        "È quello / quella con...",
+        "C'è anche...?",
+        "Ci sono molte persone.",
+        "È alto, è moro, ha gli occhiali."
+      ],
+      "opening_it": "Ciao! Che bello, sei qui! Come stai? Ci sono molte persone stasera, eh?",
+      "hints_it": [
+        "Alla grande! / Non c'è male.",
+        "Chi è la padrona di casa?",
+        "E il ragazzo alto, chi è?",
+        "C'è anche...?",
+        "Il mio amico è alto, è moro e porta gli occhiali."
+      ]
+    },
+    {
+      "id": "S-A1L3-7-02",
+      "title": {
+        "it": "Che cosa c'è nel tuo quartiere?",
+        "en": "What is there in your neighbourhood?",
+        "ru": "Что есть в твоём районе?",
+        "es": "¿Qué hay en tu barrio?"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A video call. You're thinking of moving to Milan, and your Italian friend Davide, who lives in Brera, tells you about his neighbourhood.",
+        "ru": "Видеозвонок. Вы думаете переехать в Милан, и ваш итальянский друг Давиде, который живёт в Брере, рассказывает о своём районе.",
+        "es": "Una videollamada. Estás pensando en mudarte a Milán y tu amigo italiano Davide, que vive en Brera, te habla de su barrio."
+      },
+      "ai_role": {
+        "name": "Davide",
+        "gender": "male",
+        "description": {
+          "en": "An enthusiastic Milanese who loves his neighbourhood: bars, pizzerias, the Duomo, La Scala and the Navigli. He answers your questions with c'è / ci sono and asks about your neighbourhood.",
+          "ru": "Увлечённый миланец, который обожает свой район: бары, пиццерии, Дуомо, Ла Скала и Навильи. Он отвечает на вопросы с помощью c'è / ci sono и расспрашивает о вашем районе.",
+          "es": "Un milanés entusiasta que adora su barrio: bares, pizzerías, el Duomo, La Scala y los Navigli. Responde a tus preguntas con c'è / ci sono y te pregunta por tu barrio."
+        }
+      },
+      "learner_role": {
+        "en": "Someone planning a move who asks what there is in the area.",
+        "ru": "Человек, который планирует переезд и спрашивает, что есть в районе.",
+        "es": "Alguien que planea mudarse y pregunta qué hay en la zona."
+      },
+      "goals": [
+        {
+          "en": "Ask what there is in his neighbourhood with c'è / ci sono",
+          "ru": "Спросить, что есть в его районе, с помощью c'è / ci sono",
+          "es": "Preguntar qué hay en su barrio con c'è / ci sono"
+        },
+        {
+          "en": "Ask about at least three places (a park, parking, a pizzeria...)",
+          "ru": "Спросить хотя бы о трёх местах (парк, парковка, пиццерия...)",
+          "es": "Preguntar por al menos tres lugares (un parque, aparcamiento, una pizzería...)"
+        },
+        {
+          "en": "Describe your own neighbourhood",
+          "ru": "Описать свой район",
+          "es": "Describir tu propio barrio"
+        }
+      ],
+      "target_vocabulary": [
+        "quartiere",
+        "piazza",
+        "duomo",
+        "parco",
+        "parcheggio",
+        "pizzeria",
+        "teatro",
+        "traffico",
+        "vita",
+        "esserci"
+      ],
+      "target_structures": [
+        "C'è un...?",
+        "Ci sono...?",
+        "Non c'è...",
+        "Nel mio quartiere c'è...",
+        "Penso di abitare a..."
+      ],
+      "opening_it": "Allora, pensi di abitare a Milano? Io abito a Brera: è un quartiere bellissimo!",
+      "hints_it": [
+        "Che cosa c'è a Brera?",
+        "C'è un parco?",
+        "Ci sono molti bar?",
+        "C'è traffico?",
+        "Nel mio quartiere ci sono..."
+      ]
+    }
+  ],
+  "review_vocabulary": [
+    "w_stazione",
+    "w_piazza",
+    "w_treno",
+    "w_cosi_cosi",
+    "w_festa",
+    "w_libro",
+    "w_quaderno",
+    "w_penna",
+    "w_matita",
+    "w_banco",
+    "w_fiore",
+    "w_chiave",
+    "w_cellulare",
+    "w_albero",
+    "w_persona",
+    "w_quartiere",
+    "w_borsa",
+    "w_alto",
+    "w_teatro",
+    "w_aula",
+    "w_bene",
+    "w_male",
+    "w_benissimo",
+    "w_non_ce_male",
+    "w_proprio_male",
+    "w_non_molto_bene",
+    "w_tutto_a_posto",
+    "w_alla_grande",
+    "w_ho_visto_giorni_migliori",
+    "w_si_tira_avanti",
+    "w_da_dio",
+    "w_stanco",
+    "w_arrabbiato",
+    "w_armadio",
+    "w_giovane_adje",
+    "w_anziano",
+    "w_triste",
+    "w_orologio",
+    "w_ristorante",
+    "w_capelli",
+    "w_tavolo",
+    "w_parco",
+    "w_negozio",
+    "w_spagnolo_noun",
+    "w_bar",
+    "w_foto",
+    "w_preoccupato",
+    "w_lungo",
+    "w_corto",
+    "w_grasso",
+    "w_magro",
+    "w_basso",
+    "w_occhiali",
+    "w_baffi",
+    "w_barba",
+    "w_castano",
+    "w_biondo",
+    "w_riccio",
+    "w_liscio",
+    "w_mosso",
+    "w_calvo",
+    "w_vecchio",
+    "w_annoiato"
   ]
 }

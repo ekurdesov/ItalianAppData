@@ -1,0 +1,2064 @@
+{
+  "lesson_info": {
+    "id": "A1-L4-4",
+    "title": "Un incontro",
+    "level": "A1",
+    "unit": 4,
+    "session": 4,
+    "unit_title": {
+      "it": "Un incontro",
+      "en": "A meeting",
+      "ru": "Встреча",
+      "es": "Un encuentro"
+    },
+    "objectives": {
+      "it": [
+        "Ripasso: «Chiedi e rispondo»",
+        "Comprensione orale: «Offro io!»",
+        "Grammatica: verbi irregolari e verbi in -ire (bere, preferire)",
+        "Attività comunicativa: Preferisci...?"
+      ],
+      "en": [
+        "Review: «Chiedi e rispondo» (Ask and answer)",
+        "Listening: «Offro io!»",
+        "Grammar: irregular verbs and -ire verbs (bere, preferire)",
+        "Speaking activity: Preferisci...? (Do you prefer...?)"
+      ],
+      "ru": [
+        "Повторение: «Chiedi e rispondo» («Спрашивай и отвечай»)",
+        "Аудирование: «Offro io!»",
+        "Грамматика: неправильные глаголы и глаголы на -ire (bere, preferire)",
+        "Коммуникативное задание: «Preferisci...?» («Ты предпочитаешь...?»)"
+      ],
+      "es": [
+        "Repaso: «Chiedi e rispondo» («Pregunta y responde»)",
+        "Comprensión auditiva: «Offro io!»",
+        "Gramática: verbos irregulares y verbos en -ire (bere, preferire)",
+        "Actividad comunicativa: «Preferisci...?» («¿Prefieres...?»)"
+      ]
+    }
+  },
+  "language_rules": [
+    {
+      "id": "A1-L4-4-R01",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Review: the present tense in questions with tu",
+        "ru": "Повторение: настоящее время в вопросах на «ты»",
+        "es": "Repaso: el presente en preguntas con tu"
+      },
+      "description": {
+        "en": "Regular verbs follow three patterns: -are (amare), -ere (vivere) and -ire (dormire). In all three the tu form ends in -i, so questions about a friend's habits sound alike: lavori, leggi, dormi? Answer with the io form, which ends in -o: lavoro, leggo, dormo.",
+        "ru": "Правильные глаголы спрягаются по трём образцам: -are (amare), -ere (vivere) и -ire (dormire). У всех трёх форма tu оканчивается на -i, поэтому вопросы о привычках друга звучат похоже: lavori, leggi, dormi? Отвечайте формой io на -o: lavoro, leggo, dormo.",
+        "es": "Los verbos regulares siguen tres modelos: -are (amare), -ere (vivere) e -ire (dormire). En los tres la forma tu termina en -i, así que las preguntas sobre los hábitos de un amigo se parecen: lavori, leggi, dormi? Se responde con la forma io, que termina en -o: lavoro, leggo, dormo."
+      },
+      "table": {
+        "headers": [
+          "",
+          "amare",
+          "vivere",
+          "dormire"
+        ],
+        "rows": [
+          [
+            "io",
+            "amo",
+            "vivo",
+            "dormo"
+          ],
+          [
+            "tu",
+            "ami",
+            "vivi",
+            "dormi"
+          ],
+          [
+            "lui / lei / Lei",
+            "ama",
+            "vive",
+            "dorme"
+          ],
+          [
+            "noi",
+            "amiamo",
+            "viviamo",
+            "dormiamo"
+          ],
+          [
+            "voi",
+            "amate",
+            "vivete",
+            "dormite"
+          ],
+          [
+            "loro",
+            "amano",
+            "vivono",
+            "dormono"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Quante ore lavori al giorno? – Otto ore.",
+          "en": "How many hours a day do you work? – Eight hours.",
+          "ru": "Сколько часов в день ты работаешь? – Восемь часов.",
+          "es": "¿Cuántas horas al día trabajas? – Ocho horas.",
+          "context": "informal"
+        },
+        {
+          "it": "Leggi il giornale la mattina?",
+          "en": "Do you read the newspaper in the morning?",
+          "ru": "Ты читаешь газету по утрам?",
+          "es": "¿Lees el periódico por la mañana?",
+          "context": "informal"
+        },
+        {
+          "it": "Quante ore dormi? – Dormo sette ore.",
+          "en": "How many hours do you sleep? – I sleep seven hours.",
+          "ru": "Сколько часов ты спишь? – Я сплю семь часов.",
+          "es": "¿Cuántas horas duermes? – Duermo siete horas.",
+          "context": "informal"
+        },
+        {
+          "it": "Dove vive, signora?",
+          "en": "Where do you live, madam?",
+          "ru": "Где вы живёте, синьора?",
+          "es": "¿Dónde vive, señora?",
+          "context": "formal"
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-4-R02",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "-ire verbs with and without -isc-",
+        "ru": "Глаголы на -ire с -isc- и без него",
+        "es": "Verbos en -ire con y sin -isc-"
+      },
+      "description": {
+        "en": "Some -ire verbs, such as preferire, finire, capire and pulire, add -isc- between the stem and the ending in all persons except noi and voi. Others, such as dormire, partire, aprire and offrire, do not. The dictionary does not show it with the infinitive, so learn each verb together with its io form (preferisco, but dormo).",
+        "ru": "Некоторые глаголы на -ire, например preferire, finire, capire и pulire, вставляют -isc- между основой и окончанием во всех лицах, кроме noi и voi. Другие, например dormire, partire, aprire и offrire, этого не делают. По инфинитиву этого не видно, поэтому учите глагол вместе с формой io (preferisco, но dormo).",
+        "es": "Algunos verbos en -ire, como preferire, finire, capire y pulire, añaden -isc- entre la raíz y la terminación en todas las personas menos noi y voi. Otros, como dormire, partire, aprire y offrire, no lo hacen. El infinitivo no lo indica, así que aprende cada verbo con su forma io (preferisco, pero dormo)."
+      },
+      "table": {
+        "headers": [
+          "",
+          "dormire",
+          "partire",
+          "preferire",
+          "capire"
+        ],
+        "rows": [
+          [
+            "io",
+            "dormo",
+            "parto",
+            "preferisco",
+            "capisco"
+          ],
+          [
+            "tu",
+            "dormi",
+            "parti",
+            "preferisci",
+            "capisci"
+          ],
+          [
+            "lui / lei / Lei",
+            "dorme",
+            "parte",
+            "preferisce",
+            "capisce"
+          ],
+          [
+            "noi",
+            "dormiamo",
+            "partiamo",
+            "preferiamo",
+            "capiamo"
+          ],
+          [
+            "voi",
+            "dormite",
+            "partite",
+            "preferite",
+            "capite"
+          ],
+          [
+            "loro",
+            "dormono",
+            "partono",
+            "preferiscono",
+            "capiscono"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Preferisci la pasta o la pizza?",
+          "en": "Do you prefer pasta or pizza?",
+          "ru": "Ты предпочитаешь пасту или пиццу?",
+          "es": "¿Prefieres la pasta o la pizza?",
+          "context": "informal"
+        },
+        {
+          "it": "Capisci questa frase?",
+          "en": "Do you understand this sentence?",
+          "ru": "Ты понимаешь это предложение?",
+          "es": "¿Entiendes esta frase?",
+          "context": "informal"
+        },
+        {
+          "it": "Oggi pulisco la casa.",
+          "en": "Today I'm cleaning the house.",
+          "ru": "Сегодня я убираю дом.",
+          "es": "Hoy limpio la casa."
+        },
+        {
+          "it": "Apriamo i regali!",
+          "en": "Let's open the presents!",
+          "ru": "Давайте откроем подарки!",
+          "es": "¡Abramos los regalos!"
+        },
+        {
+          "it": "Parto domani per Roma.",
+          "en": "I'm leaving for Rome tomorrow.",
+          "ru": "Я уезжаю в Рим завтра.",
+          "es": "Me voy a Roma mañana."
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-4-R03",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Irregular verb: bere (review)",
+        "ru": "Неправильный глагол bere (повторение)",
+        "es": "Verbo irregular: bere (repaso)"
+      },
+      "description": {
+        "en": "Bere (to drink) takes the stem bev- in every form and then the regular -ere endings. To invite someone formally, use the Lei form: Beve qualcosa, signora?",
+        "ru": "Глагол bere (пить) во всех формах берёт основу bev- и обычные окончания глаголов на -ere. Чтобы вежливо пригласить кого-то, используйте форму Lei: Beve qualcosa, signora? («Выпьете что-нибудь, синьора?»).",
+        "es": "Bere (beber) usa la raíz bev- en todas las formas y luego las terminaciones regulares de -ere. Para invitar a alguien de forma cortés, usa la forma Lei: Beve qualcosa, signora? («¿Toma algo, señora?»)."
+      },
+      "table": {
+        "headers": [
+          "",
+          "bere"
+        ],
+        "rows": [
+          [
+            "io",
+            "bevo"
+          ],
+          [
+            "tu",
+            "bevi"
+          ],
+          [
+            "lui / lei / Lei",
+            "beve"
+          ],
+          [
+            "noi",
+            "beviamo"
+          ],
+          [
+            "voi",
+            "bevete"
+          ],
+          [
+            "loro",
+            "bevono"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Io bevo il caffè, e tu che cosa bevi?",
+          "en": "I drink coffee, and what do you drink?",
+          "ru": "Я пью кофе, а ты что пьёшь?",
+          "es": "Yo bebo café, ¿y tú qué bebes?",
+          "context": "informal"
+        },
+        {
+          "it": "Beve qualcosa al bar, signor Rossi?",
+          "en": "Will you have a drink at the bar, Mr Rossi?",
+          "ru": "Выпьете что-нибудь в баре, синьор Росси?",
+          "es": "¿Toma algo en el bar, señor Rossi?",
+          "context": "formal"
+        },
+        {
+          "it": "Non bevo alcolici, sono astemia.",
+          "en": "I don't drink alcohol, I'm teetotal.",
+          "ru": "Я не пью алкоголь, я трезвенница.",
+          "es": "No bebo alcohol, soy abstemia."
+        },
+        {
+          "it": "D'estate beviamo delle bibite fresche.",
+          "en": "In summer we drink cold soft drinks.",
+          "ru": "Летом мы пьём прохладные напитки.",
+          "es": "En verano bebemos refrescos fríos."
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-4-R04",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Who pays and what you're having: offrire / prendere",
+        "ru": "Кто платит и кто что берёт: offrire / prendere",
+        "es": "Quién paga y qué tomas: offrire / prendere"
+      },
+      "description": {
+        "en": "Offrire means 'to offer' and, at the bar, 'to treat, to pay for someone': Offro io! (It's on me!). Prendere is the usual verb for what you eat or drink: Prendo un caffè (I'll have a coffee). Friends take turns: Oggi offro io, la prossima volta offri tu.",
+        "ru": "Offrire значит «предлагать», а в баре — «угощать, платить за другого»: Offro io! («Я угощаю!»). Prendere — обычный глагол для того, что вы едите или пьёте: Prendo un caffè («Я возьму кофе»). Друзья угощают по очереди: Oggi offro io, la prossima volta offri tu.",
+        "es": "Offrire significa «ofrecer» y, en el bar, «invitar, pagar por alguien»: Offro io! («¡Invito yo!»). Prendere es el verbo habitual para lo que comes o bebes: Prendo un caffè («Tomo un café»). Los amigos se turnan: Oggi offro io, la prossima volta offri tu."
+      },
+      "table": {
+        "headers": [
+          "",
+          "offrire",
+          "prendere"
+        ],
+        "rows": [
+          [
+            "io",
+            "offro",
+            "prendo"
+          ],
+          [
+            "tu",
+            "offri",
+            "prendi"
+          ],
+          [
+            "lui / lei / Lei",
+            "offre",
+            "prende"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Oggi offro io.",
+          "en": "It's on me today.",
+          "ru": "Сегодня угощаю я.",
+          "es": "Hoy invito yo.",
+          "context": "informal"
+        },
+        {
+          "it": "La prossima volta offri tu.",
+          "en": "Next time it's on you.",
+          "ru": "В следующий раз угощаешь ты.",
+          "es": "La próxima vez invitas tú.",
+          "context": "informal"
+        },
+        {
+          "it": "La prossima volta offre la signora Neri.",
+          "en": "Next time Mrs Neri is paying.",
+          "ru": "В следующий раз угощает синьора Нери.",
+          "es": "La próxima vez invita la señora Neri."
+        },
+        {
+          "it": "Che cosa prende Paola?",
+          "en": "What is Paola having?",
+          "ru": "Что берёт Паола?",
+          "es": "¿Qué toma Paola?"
+        },
+        {
+          "it": "Oggi prendo un panino e un caffè.",
+          "en": "Today I'm having a sandwich and a coffee.",
+          "ru": "Сегодня я возьму бутерброд и кофе.",
+          "es": "Hoy tomo un bocadillo y un café."
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-4-R05",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "How often and how much: frequency expressions",
+        "ru": "Как часто и сколько: выражения частотности",
+        "es": "Con qué frecuencia y cuánto: expresiones de frecuencia"
+      },
+      "description": {
+        "en": "To talk about habits, use normalmente or di solito (usually), quasi mai (hardly ever), in media (on average), ... ore al giorno (hours a day) and ... volte all'anno (times a year). Né... né... means 'neither... nor...' and needs non before the verb. Per lavoro and per piacere say why you do something.",
+        "ru": "Чтобы говорить о привычках, используйте normalmente или di solito (обычно), quasi mai (почти никогда), in media (в среднем), ... ore al giorno (часов в день) и ... volte all'anno (раз в год). Né... né... значит «ни... ни...», при этом перед глаголом нужно non. Per lavoro и per piacere объясняют, зачем вы что-то делаете: по работе или для удовольствия.",
+        "es": "Para hablar de hábitos, usa normalmente o di solito (normalmente), quasi mai (casi nunca), in media (de media), ... ore al giorno (horas al día) y ... volte all'anno (veces al año). Né... né... significa «ni... ni...» y necesita non delante del verbo, como en español. Per lavoro y per piacere explican el motivo: por trabajo o por placer."
+      },
+      "examples": [
+        {
+          "it": "Normalmente lavoro otto ore al giorno.",
+          "en": "I normally work eight hours a day.",
+          "ru": "Обычно я работаю восемь часов в день.",
+          "es": "Normalmente trabajo ocho horas al día."
+        },
+        {
+          "it": "Non leggo quasi mai il giornale.",
+          "en": "I hardly ever read the newspaper.",
+          "ru": "Я почти никогда не читаю газету.",
+          "es": "Casi nunca leo el periódico."
+        },
+        {
+          "it": "Viaggio tre volte all'anno, per lavoro.",
+          "en": "I travel three times a year, for work.",
+          "ru": "Я путешествую три раза в год, по работе.",
+          "es": "Viajo tres veces al año, por trabajo."
+        },
+        {
+          "it": "Non bevo né il caffè né il tè.",
+          "en": "I drink neither coffee nor tea.",
+          "ru": "Я не пью ни кофе, ни чай.",
+          "es": "No bebo ni café ni té."
+        },
+        {
+          "it": "In media dormo sette ore.",
+          "en": "On average I sleep seven hours.",
+          "ru": "В среднем я сплю семь часов.",
+          "es": "De media duermo siete horas."
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-4-R06",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "Avere + noun: hungry, thirsty, in a hurry",
+        "ru": "Avere + существительное: голод, жажда, спешка",
+        "es": "Avere + sustantivo: hambre, sed, prisa"
+      },
+      "description": {
+        "en": "Physical states and needs use avere + noun: avere fame (to be hungry), avere sete (to be thirsty), avere fretta (to be in a hurry), avere bisogno di (to need). Add molto/molta to intensify, or un po' di to soften: Ho molta fame, Ho un po' di fame. In the negative: non ho tempo, non ho appetito.",
+        "ru": "Физические состояния и потребности выражаются через avere + существительное: avere fame (быть голодным), avere sete (хотеть пить), avere fretta (спешить), avere bisogno di (нуждаться). Чтобы усилить, добавьте molto/molta, чтобы смягчить — un po' di: Ho molta fame (очень хочу есть), Ho un po' di fame (немного проголодался). С отрицанием: non ho tempo, non ho appetito.",
+        "es": "Los estados físicos y las necesidades se expresan con avere + sustantivo: avere fame (tener hambre), avere sete (tener sed), avere fretta (tener prisa), avere bisogno di (necesitar). Para intensificar, añade molto/molta; para suavizar, un po' di: Ho molta fame, Ho un po' di fame. En negativo: non ho tempo, non ho appetito."
+      },
+      "examples": [
+        {
+          "it": "Davide ha molta fame: prende un panino al prosciutto.",
+          "en": "Davide is very hungry: he's having a ham sandwich.",
+          "ru": "Давиде очень голоден: он берёт бутерброд с ветчиной.",
+          "es": "Davide tiene mucha hambre: toma un bocadillo de jamón."
+        },
+        {
+          "it": "Anch'io ho un po' di fame.",
+          "en": "I'm a bit hungry too.",
+          "ru": "Я тоже немного проголодался.",
+          "es": "Yo también tengo un poco de hambre."
+        },
+        {
+          "it": "Sara ha sete: vuole un'aranciata.",
+          "en": "Sara is thirsty: she wants an orange soda.",
+          "ru": "Сара хочет пить: она хочет апельсиновую газировку.",
+          "es": "Sara tiene sed: quiere una naranjada."
+        },
+        {
+          "it": "Valeria non ha tempo: prende un caffè al banco.",
+          "en": "Valeria has no time: she has a coffee at the counter.",
+          "ru": "У Валерии нет времени: она пьёт кофе у стойки.",
+          "es": "Valeria no tiene tiempo: toma un café en la barra."
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-4-R07",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Prices in euros: Quant'è?",
+        "ru": "Цены в евро: Quant'è?",
+        "es": "Precios en euros: Quant'è?"
+      },
+      "description": {
+        "en": "To ask the price, say Quant'è? (How much is it?). Prices are read as euros + e + cents, and the comma is used for decimals: 6,90 € = sei euro e novanta. Euro does not change in the plural: un euro, due euro. The answer often starts with Sono...",
+        "ru": "Чтобы узнать цену, спросите Quant'è? («Сколько с меня?»). Цены читаются так: евро + e + центы, а десятичные отделяются запятой: 6,90 € = sei euro e novanta. Слово euro во множественном числе не меняется: un euro, due euro. Ответ часто начинается с Sono...",
+        "es": "Para preguntar el precio, di Quant'è? («¿Cuánto es?»). Los precios se leen euros + e + céntimos, y los decimales van con coma: 6,90 € = sei euro e novanta. Euro no cambia en plural: un euro, due euro. La respuesta suele empezar con Sono..."
+      },
+      "table": {
+        "headers": [
+          "al bar",
+          "prezzo",
+          "si legge"
+        ],
+        "rows": [
+          [
+            "un caffè",
+            "1,00 €",
+            "un euro"
+          ],
+          [
+            "un cappuccino",
+            "1,50 €",
+            "un euro e cinquanta"
+          ],
+          [
+            "un cornetto alla crema",
+            "1,30 €",
+            "un euro e trenta"
+          ],
+          [
+            "un tramezzino al tonno",
+            "3,00 €",
+            "tre euro"
+          ],
+          [
+            "una spremuta d'arancia",
+            "3,50 €",
+            "tre euro e cinquanta"
+          ],
+          [
+            "un aperitivo",
+            "6,90 €",
+            "sei euro e novanta"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Quant'è? – Sei euro e novanta.",
+          "en": "How much is it? – Six euros ninety.",
+          "ru": "Сколько с меня? – Шесть евро девяносто.",
+          "es": "¿Cuánto es? – Seis euros con noventa."
+        },
+        {
+          "it": "Sono tre euro e novanta.",
+          "en": "That's three euros ninety.",
+          "ru": "С вас три евро девяносто.",
+          "es": "Son tres euros con noventa."
+        },
+        {
+          "it": "Un caffè costa un euro.",
+          "en": "A coffee costs one euro.",
+          "ru": "Кофе стоит один евро.",
+          "es": "Un café cuesta un euro."
+        },
+        {
+          "it": "Il caffè lungo, per favore!",
+          "en": "A long coffee, please!",
+          "ru": "Кофе лунго, пожалуйста!",
+          "es": "¡Un café largo, por favor!"
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-4-R08",
+      "category": {
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
+      },
+      "rule": {
+        "en": "The bar price list, the phone and the aperitivo",
+        "ru": "Прейскурант бара, телефон и аперитив",
+        "es": "La lista de precios del bar, el teléfono y el aperitivo"
+      },
+      "description": {
+        "en": "An Italian bar has a price list (il listino prezzi) with coffees (caffè, caffè lungo, macchiato, caffè al ginseng, caffè freddo), cappuccino, hot chocolate, brioche or cornetto plain or filled (alla crema, al cioccolato), panini, tramezzini and piadine; an espresso costs about one euro. A caffè lungo is made with more water, a macchiato has a dash of milk. Italians answer the phone with Pronto?, and Aperol, as in the Aperol spritz, is a very popular aperitif.",
+        "ru": "В итальянском баре есть прейскурант (il listino prezzi): кофе (caffè, caffè lungo, macchiato, кофе с женьшенем, холодный кофе), капучино, горячий шоколад, бриошь или корнетто — простые или с начинкой (с кремом, с шоколадом), панини, трамеццини и пьядины; эспрессо стоит около одного евро. Caffè lungo готовят с большим количеством воды, в macchiato добавляют каплю молока. На телефонный звонок итальянцы отвечают Pronto?, а Aperol (как в Aperol spritz) — очень популярный аперитив.",
+        "es": "Un bar italiano tiene una lista de precios (il listino prezzi) con cafés (caffè, caffè lungo, macchiato, café con ginseng, café frío), capuchino, chocolate caliente, brioche o cornetto solos o rellenos (de crema, de chocolate), panini, tramezzini y piadinas; un expreso cuesta alrededor de un euro. El caffè lungo se hace con más agua y el macchiato lleva un poco de leche. Los italianos contestan al teléfono con Pronto?, y el Aperol, como en el Aperol spritz, es un aperitivo muy popular."
+      },
+      "examples": [
+        {
+          "it": "Un cornetto al cioccolato, per favore.",
+          "en": "A chocolate croissant, please.",
+          "ru": "Круассан с шоколадом, пожалуйста.",
+          "es": "Un cruasán de chocolate, por favor."
+        },
+        {
+          "it": "Prendo un panino con prosciutto crudo e mozzarella.",
+          "en": "I'll have a roll with cured ham and mozzarella.",
+          "ru": "Возьму панино с сыровяленой ветчиной и моцареллой.",
+          "es": "Tomo un bocadillo de jamón serrano y mozzarella."
+        },
+        {
+          "it": "Pronto? – Ciao Mario, sono Gianni!",
+          "en": "Hello? – Hi Mario, it's Gianni!",
+          "ru": "Алло? – Привет, Марио, это Джанни!",
+          "es": "¿Diga? – ¡Hola, Mario, soy Gianni!",
+          "context": "informal"
+        },
+        {
+          "it": "In questo momento preferisco un bicchiere di Aperol.",
+          "en": "Right now I'd prefer a glass of Aperol.",
+          "ru": "Сейчас я бы предпочёл бокал апероля.",
+          "es": "Ahora mismo prefiero una copa de Aperol."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L4-4-P01",
+      "it": "In questo momento preferisco un bicchiere di Aperol. E voi?",
+      "en": "Right now I'd prefer a glass of Aperol. And you?",
+      "ru": "Сейчас я бы предпочёл бокал апероля. А вы?",
+      "es": "Ahora mismo prefiero una copa de Aperol. ¿Y vosotros?",
+      "function": {
+        "en": "stating a current preference and asking others",
+        "ru": "сказать, что предпочитаете сейчас, и спросить других",
+        "es": "decir qué prefieres ahora y preguntar a los demás"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-4-P02",
+      "it": "Avete cose in comune?",
+      "en": "Do you have things in common?",
+      "ru": "У вас есть что-то общее?",
+      "es": "¿Tenéis cosas en común?",
+      "function": {
+        "en": "asking about things in common",
+        "ru": "спросить, есть ли что-то общее",
+        "es": "preguntar si hay cosas en común"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-4-P03",
+      "it": "Preferisci il caffè o il tè?",
+      "en": "Do you prefer coffee or tea?",
+      "ru": "Ты предпочитаешь кофе или чай?",
+      "es": "¿Prefieres café o té?",
+      "function": {
+        "en": "asking about preferences",
+        "ru": "спросить о предпочтениях",
+        "es": "preguntar por las preferencias"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-4-P04",
+      "it": "Ha molto lavoro? – Sì, ho molto lavoro.",
+      "en": "Do you have a lot of work? – Yes, I have a lot of work.",
+      "ru": "У вас много работы? – Да, у меня много работы.",
+      "es": "¿Tiene mucho trabajo? – Sí, tengo mucho trabajo.",
+      "function": {
+        "en": "asking and answering about workload (formal)",
+        "ru": "спросить о загруженности и ответить (вежливо)",
+        "es": "preguntar y responder sobre el trabajo (formal)"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L4-4-P05",
+      "it": "Quanti giorni sta?",
+      "en": "How many days are you staying?",
+      "ru": "Сколько дней вы пробудете?",
+      "es": "¿Cuántos días se queda?",
+      "function": {
+        "en": "asking how long someone is staying (formal)",
+        "ru": "спросить, на сколько дней человек приехал (вежливо)",
+        "es": "preguntar cuántos días se queda alguien (formal)"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L4-4-P06",
+      "it": "Dove vive?",
+      "en": "Where do you live?",
+      "ru": "Где вы живёте?",
+      "es": "¿Dónde vive?",
+      "function": {
+        "en": "asking where someone lives (formal)",
+        "ru": "спросить, где человек живёт (вежливо)",
+        "es": "preguntar dónde vive alguien (formal)"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L4-4-P07",
+      "it": "Non leggo quasi mai il giornale.",
+      "en": "I hardly ever read the newspaper.",
+      "ru": "Я почти никогда не читаю газету.",
+      "es": "Casi nunca leo el periódico.",
+      "function": {
+        "en": "saying you hardly ever do something",
+        "ru": "сказать, что почти никогда что-то не делаете",
+        "es": "decir que casi nunca haces algo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-4-P08",
+      "it": "Io prendo un macchiato e un cornetto.",
+      "en": "I'll have a macchiato and a croissant.",
+      "ru": "Я возьму маккиато и круассан.",
+      "es": "Yo tomo un cortado y un cruasán.",
+      "function": {
+        "en": "ordering",
+        "ru": "сделать заказ",
+        "es": "pedir"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-4-P09",
+      "it": "Tu prendi qualcosa da mangiare?",
+      "en": "Are you having something to eat?",
+      "ru": "Ты будешь что-нибудь есть?",
+      "es": "¿Tú tomas algo de comer?",
+      "function": {
+        "en": "asking if someone wants something to eat",
+        "ru": "спросить, будет ли человек что-нибудь есть",
+        "es": "preguntar si alguien quiere algo de comer"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-4-P10",
+      "it": "Anch'io ho un po' di fame.",
+      "en": "I'm a bit hungry too.",
+      "ru": "Я тоже немного проголодался.",
+      "es": "Yo también tengo un poco de hambre.",
+      "function": {
+        "en": "saying you are a bit hungry too",
+        "ru": "сказать, что вы тоже немного голодны",
+        "es": "decir que tú también tienes un poco de hambre"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-4-P11",
+      "it": "Offro io!",
+      "en": "It's on me!",
+      "ru": "Я угощаю!",
+      "es": "¡Invito yo!",
+      "function": {
+        "en": "offering to pay",
+        "ru": "предложить заплатить",
+        "es": "ofrecerse a pagar"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-4-P12",
+      "it": "Grazie! – Figurati!",
+      "en": "Thanks! – Don't mention it!",
+      "ru": "Спасибо! – Да не за что!",
+      "es": "¡Gracias! – ¡No hay de qué!",
+      "function": {
+        "en": "thanking and replying informally",
+        "ru": "поблагодарить и ответить (неформально)",
+        "es": "dar las gracias y responder (informal)"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-4-P13",
+      "it": "Quant'è? – Sei euro e novanta.",
+      "en": "How much is it? – Six euros ninety.",
+      "ru": "Сколько с меня? – Шесть евро девяносто.",
+      "es": "¿Cuánto es? – Seis euros con noventa.",
+      "function": {
+        "en": "asking and stating the price",
+        "ru": "спросить и назвать цену",
+        "es": "preguntar y decir el precio"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-4-P14",
+      "it": "Il caffè lungo, per favore!",
+      "en": "A long coffee, please!",
+      "ru": "Кофе лунго, пожалуйста!",
+      "es": "¡Un café largo, por favor!",
+      "function": {
+        "en": "specifying an order",
+        "ru": "уточнить заказ",
+        "es": "precisar el pedido"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-4-P15",
+      "it": "Tutto bene? – Benissimo! E tu?",
+      "en": "All good? – Great! And you?",
+      "ru": "Всё хорошо? – Отлично! А у тебя?",
+      "es": "¿Todo bien? – ¡Muy bien! ¿Y tú?",
+      "function": {
+        "en": "asking how things are and answering",
+        "ru": "спросить, как дела, и ответить",
+        "es": "preguntar qué tal y responder"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-4-P16",
+      "it": "Novità?",
+      "en": "Any news?",
+      "ru": "Что нового?",
+      "es": "¿Alguna novedad?",
+      "function": {
+        "en": "asking for news",
+        "ru": "спросить о новостях",
+        "es": "preguntar por novedades"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-4-P17",
+      "it": "Pronto? – Ciao Mario, sono Gianni!",
+      "en": "Hello? – Hi Mario, it's Gianni!",
+      "ru": "Алло? – Привет, Марио, это Джанни!",
+      "es": "¿Diga? – ¡Hola, Mario, soy Gianni!",
+      "function": {
+        "en": "answering the phone and saying who you are",
+        "ru": "ответить на звонок и представиться",
+        "es": "contestar al teléfono y decir quién eres"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-4-P18",
+      "it": "Che cosa prende Paola?",
+      "en": "What is Paola having?",
+      "ru": "Что берёт Паола?",
+      "es": "¿Qué toma Paola?",
+      "function": {
+        "en": "asking what someone is having",
+        "ru": "спросить, что берёт другой человек",
+        "es": "preguntar qué toma otra persona"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-4-P19",
+      "it": "Non bevo alcolici, sono astemia.",
+      "en": "I don't drink alcohol, I'm teetotal.",
+      "ru": "Я не пью алкоголь, я трезвенница.",
+      "es": "No bebo alcohol, soy abstemia.",
+      "function": {
+        "en": "saying you don't drink alcohol (said by a woman)",
+        "ru": "сказать, что не пьёте алкоголь (о женщине)",
+        "es": "decir que no bebes alcohol (mujer)"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-4-P20",
+      "it": "Beve qualcosa al bar, signor Rossi?",
+      "en": "Will you have a drink at the bar, Mr Rossi?",
+      "ru": "Выпьете что-нибудь в баре, синьор Росси?",
+      "es": "¿Toma algo en el bar, señor Rossi?",
+      "function": {
+        "en": "offering a drink formally",
+        "ru": "вежливо предложить выпить",
+        "es": "ofrecer algo de beber (formal)"
+      },
+      "register": "formal"
+    }
+  ],
+  "classroom_instructions": [
+    {
+      "it": "Rispondete.",
+      "en": "Answer.",
+      "ru": "Ответьте.",
+      "es": "Responded."
+    },
+    {
+      "it": "Completate.",
+      "en": "Complete.",
+      "ru": "Дополните.",
+      "es": "Completad."
+    },
+    {
+      "it": "Mettete in ordine.",
+      "en": "Put in order.",
+      "ru": "Расставьте по порядку.",
+      "es": "Ordenad."
+    },
+    {
+      "it": "Leggete e verificate.",
+      "en": "Read and check.",
+      "ru": "Прочитайте и проверьте.",
+      "es": "Leed y comprobad."
+    },
+    {
+      "it": "Formate le frasi.",
+      "en": "Make sentences.",
+      "ru": "Составьте предложения.",
+      "es": "Formad las frases."
+    },
+    {
+      "it": "Abbinate.",
+      "en": "Match.",
+      "ru": "Соотнесите.",
+      "es": "Relacionad."
+    },
+    {
+      "it": "Completate con il verbo bere.",
+      "en": "Complete with the verb bere.",
+      "ru": "Дополните глаголом bere.",
+      "es": "Completad con el verbo bere."
+    },
+    {
+      "it": "Lavorate in coppia.",
+      "en": "Work in pairs.",
+      "ru": "Работайте в парах.",
+      "es": "Trabajad en parejas."
+    },
+    {
+      "it": "Usate il lessico della lezione.",
+      "en": "Use the vocabulary of the lesson.",
+      "ru": "Используйте лексику урока.",
+      "es": "Usad el vocabulario de la lección."
+    },
+    {
+      "it": "Soluzioni.",
+      "en": "Answers.",
+      "ru": "Ответы.",
+      "es": "Soluciones."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "D-A1L4-4-01",
+      "title": "Offro io!",
+      "register": "informal",
+      "context": {
+        "en": "Two friends, Marta and Davide, order a snack at the bar. They both want to pay, but Davide insists and pays at the till.",
+        "ru": "Двое друзей, Марта и Давиде, заказывают перекус в баре. Оба хотят заплатить, но Давиде настаивает и платит на кассе.",
+        "es": "Dos amigos, Marta y Davide, piden algo de comer en el bar. Los dos quieren pagar, pero Davide insiste y paga en caja."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Davide",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Marta",
+          "gender": "female"
+        },
+        {
+          "id": "C",
+          "name": "Rita",
+          "gender": "female"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Allora, Marta, che cosa prendi?",
+          "en": "So, Marta, what are you having?",
+          "ru": "Ну что, Марта, что ты будешь?",
+          "es": "Bueno, Marta, ¿qué tomas?"
+        },
+        {
+          "speaker": "B",
+          "it": "Ho un po' di fame. Prendo un tramezzino al prosciutto cotto e un caffè macchiato.",
+          "en": "I'm a bit hungry. I'll have a cooked ham tramezzino and a caffè macchiato.",
+          "ru": "Я немного проголодалась. Возьму трамеццино с варёной ветчиной и кофе маккиато.",
+          "es": "Tengo un poco de hambre. Tomo un sándwich de jamón york y un café cortado."
+        },
+        {
+          "speaker": "A",
+          "it": "Anch'io ho un po' di fame. Io prendo una piadina al formaggio e un succo di frutta.",
+          "en": "I'm a bit hungry too. I'll have a cheese piadina and a fruit juice.",
+          "ru": "Я тоже немного проголодался. Я возьму пьядину с сыром и фруктовый сок.",
+          "es": "Yo también tengo un poco de hambre. Tomo una piadina de queso y un zumo de frutas."
+        },
+        {
+          "speaker": "B",
+          "it": "Bene. Pago io.",
+          "en": "Good. I'll pay.",
+          "ru": "Хорошо. Я заплачу.",
+          "es": "Bien. Pago yo."
+        },
+        {
+          "speaker": "A",
+          "it": "No, no, oggi offro io!",
+          "en": "No, no, it's on me today!",
+          "ru": "Нет-нет, сегодня угощаю я!",
+          "es": "¡No, no, hoy invito yo!"
+        },
+        {
+          "speaker": "B",
+          "it": "Sei sicuro?",
+          "en": "Are you sure?",
+          "ru": "Ты уверен?",
+          "es": "¿Estás seguro?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, certo. La prossima volta offri tu.",
+          "en": "Yes, of course. Next time it's on you.",
+          "ru": "Да, конечно. В следующий раз угощаешь ты.",
+          "es": "Sí, claro. La próxima vez invitas tú."
+        },
+        {
+          "speaker": "B",
+          "it": "Va bene, grazie!",
+          "en": "OK, thanks!",
+          "ru": "Ладно, спасибо!",
+          "es": "¡Vale, gracias!"
+        },
+        {
+          "speaker": "A",
+          "it": "Buongiorno. Un tramezzino al prosciutto cotto, una piadina al formaggio, un macchiato e un succo di frutta. Quant'è?",
+          "en": "Good morning. A cooked ham tramezzino, a cheese piadina, a macchiato and a fruit juice. How much is it?",
+          "ru": "Добрый день. Трамеццино с варёной ветчиной, пьядину с сыром, маккиато и фруктовый сок. Сколько с меня?",
+          "es": "Buenos días. Un sándwich de jamón york, una piadina de queso, un cortado y un zumo de frutas. ¿Cuánto es?"
+        },
+        {
+          "speaker": "C",
+          "it": "Sono sei euro e novanta.",
+          "en": "That's six euros ninety.",
+          "ru": "С вас шесть евро девяносто.",
+          "es": "Son seis euros con noventa."
+        },
+        {
+          "speaker": "A",
+          "it": "Ecco a Lei.",
+          "en": "Here you are.",
+          "ru": "Вот, пожалуйста.",
+          "es": "Aquí tiene."
+        },
+        {
+          "speaker": "C",
+          "it": "Grazie. Ecco lo scontrino.",
+          "en": "Thank you. Here's the receipt.",
+          "ru": "Спасибо. Вот ваш чек.",
+          "es": "Gracias. Aquí tiene el tique."
+        },
+        {
+          "speaker": "B",
+          "it": "Grazie mille, Davide!",
+          "en": "Thanks a lot, Davide!",
+          "ru": "Огромное спасибо, Давиде!",
+          "es": "¡Muchas gracias, Davide!"
+        },
+        {
+          "speaker": "A",
+          "it": "Figurati!",
+          "en": "Don't mention it!",
+          "ru": "Да не за что!",
+          "es": "¡No hay de qué!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask your friend what they are having",
+            "ru": "Спросите друга, что он будет",
+            "es": "Pregunta a tu amigo qué va a tomar"
+          },
+          "expected_it": "Che cosa prendi?",
+          "accepted_it": [
+            "Che cosa prendi?",
+            "Tu che cosa prendi?",
+            "Cosa prendi?",
+            "Allora, che cosa prendi?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that you're a bit hungry too",
+            "ru": "Скажите, что вы тоже немного проголодались",
+            "es": "Di que tú también tienes un poco de hambre"
+          },
+          "expected_it": "Anch'io ho un po' di fame.",
+          "accepted_it": [
+            "Anch'io ho un po' di fame.",
+            "Anche io ho un po' di fame.",
+            "Ho un po' di fame anch'io."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Insist that it's on you today",
+            "ru": "Настаивайте, что сегодня угощаете вы",
+            "es": "Insiste en que hoy invitas tú"
+          },
+          "expected_it": "No, no, oggi offro io!",
+          "accepted_it": [
+            "No, no, oggi offro io!",
+            "Oggi offro io!",
+            "Offro io!",
+            "No, oggi offro io!"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Reply informally to 'Grazie!'",
+            "ru": "Неформально ответьте на «Grazie!»",
+            "es": "Responde de manera informal a «Grazie!»"
+          },
+          "expected_it": "Figurati!",
+          "accepted_it": [
+            "Figurati!",
+            "Prego!",
+            "Di niente!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L4-4-02",
+      "title": "Al bar",
+      "register": "formal",
+      "context": {
+        "en": "Mrs Bianchi meets her neighbour Mr Rossi and invites him to the bar. They use the formal Lei with each other and with the barista.",
+        "ru": "Синьора Бьянки встречает соседа, синьора Росси, и приглашает его в бар. Они обращаются друг к другу и к бариста на «вы» (Lei).",
+        "es": "La señora Bianchi se encuentra con su vecino, el señor Rossi, y lo invita al bar. Se tratan de usted (Lei) entre ellos y con el camarero."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Signora Bianchi",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Signor Rossi",
+          "gender": "male"
+        },
+        {
+          "id": "C",
+          "name": "Franco",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Buongiorno, signor Rossi! Come sta?",
+          "en": "Good morning, Mr Rossi! How are you?",
+          "ru": "Доброе утро, синьор Росси! Как поживаете?",
+          "es": "¡Buenos días, señor Rossi! ¿Cómo está?"
+        },
+        {
+          "speaker": "B",
+          "it": "Bene, grazie, signora Bianchi. E Lei?",
+          "en": "Fine, thank you, Mrs Bianchi. And you?",
+          "ru": "Хорошо, спасибо, синьора Бьянки. А вы?",
+          "es": "Bien, gracias, señora Bianchi. ¿Y usted?"
+        },
+        {
+          "speaker": "A",
+          "it": "Bene, grazie. Beve qualcosa al bar con me?",
+          "en": "Fine, thanks. Will you have a drink at the bar with me?",
+          "ru": "Хорошо, спасибо. Выпьете со мной что-нибудь в баре?",
+          "es": "Bien, gracias. ¿Toma algo conmigo en el bar?"
+        },
+        {
+          "speaker": "B",
+          "it": "Volentieri! Ma ho un po' di fretta.",
+          "en": "Gladly! But I'm in a bit of a hurry.",
+          "ru": "С удовольствием! Но я немного спешу.",
+          "es": "¡Con mucho gusto! Pero tengo un poco de prisa."
+        },
+        {
+          "speaker": "C",
+          "it": "Buongiorno, signori. Prego?",
+          "en": "Good morning. What can I get you?",
+          "ru": "Добрый день. Что желаете?",
+          "es": "Buenos días. ¿Qué les pongo?"
+        },
+        {
+          "speaker": "A",
+          "it": "Per me un caffè lungo, per favore. Lei che cosa prende, signor Rossi?",
+          "en": "A caffè lungo for me, please. What will you have, Mr Rossi?",
+          "ru": "Мне кофе лунго, пожалуйста. А вы что будете, синьор Росси?",
+          "es": "Para mí un café largo, por favor. ¿Usted qué toma, señor Rossi?"
+        },
+        {
+          "speaker": "B",
+          "it": "Preferisco un tè freddo. Non bevo il caffè dopo pranzo.",
+          "en": "I'd prefer an iced tea. I don't drink coffee after lunch.",
+          "ru": "Я предпочту холодный чай. После обеда я не пью кофе.",
+          "es": "Prefiero un té helado. No tomo café después de comer."
+        },
+        {
+          "speaker": "C",
+          "it": "Benissimo. Desidera anche qualcosa da mangiare?",
+          "en": "Very well. Would you like something to eat as well?",
+          "ru": "Прекрасно. Желаете ещё что-нибудь поесть?",
+          "es": "Muy bien. ¿Desea también algo de comer?"
+        },
+        {
+          "speaker": "B",
+          "it": "No, grazie, non ho appetito.",
+          "en": "No, thank you, I'm not hungry.",
+          "ru": "Нет, спасибо, у меня нет аппетита.",
+          "es": "No, gracias, no tengo apetito."
+        },
+        {
+          "speaker": "A",
+          "it": "Io invece prendo un cornetto alla crema.",
+          "en": "I'll have a custard croissant, though.",
+          "ru": "А я возьму круассан с заварным кремом.",
+          "es": "Yo, en cambio, tomo un cruasán de crema."
+        },
+        {
+          "speaker": "C",
+          "it": "Ecco a Lei, signora: il caffè lungo e il cornetto. E il tè freddo per il signore.",
+          "en": "Here you are, madam: the caffè lungo and the croissant. And the iced tea for the gentleman.",
+          "ru": "Пожалуйста, синьора: кофе лунго и круассан. А холодный чай для синьора.",
+          "es": "Aquí tiene, señora: el café largo y el cruasán. Y el té helado para el señor."
+        },
+        {
+          "speaker": "B",
+          "it": "Quant'è?",
+          "en": "How much is it?",
+          "ru": "Сколько с нас?",
+          "es": "¿Cuánto es?"
+        },
+        {
+          "speaker": "A",
+          "it": "No, no, signor Rossi, offro io!",
+          "en": "No, no, Mr Rossi, it's on me!",
+          "ru": "Нет-нет, синьор Росси, я угощаю!",
+          "es": "¡No, no, señor Rossi, invito yo!"
+        },
+        {
+          "speaker": "B",
+          "it": "Grazie, signora, è molto gentile!",
+          "en": "Thank you, madam, that's very kind of you!",
+          "ru": "Спасибо, синьора, вы очень любезны!",
+          "es": "¡Gracias, señora, es usted muy amable!"
+        },
+        {
+          "speaker": "A",
+          "it": "Prego!",
+          "en": "You're welcome!",
+          "ru": "Не за что!",
+          "es": "¡De nada!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Invite Mr Rossi formally to have a drink at the bar",
+            "ru": "Вежливо пригласите синьора Росси выпить что-нибудь в баре",
+            "es": "Invita formalmente al señor Rossi a tomar algo en el bar"
+          },
+          "expected_it": "Beve qualcosa al bar, signor Rossi?",
+          "accepted_it": [
+            "Beve qualcosa al bar, signor Rossi?",
+            "Signor Rossi, beve qualcosa al bar?",
+            "Beve qualcosa, signor Rossi?",
+            "Prende qualcosa al bar, signor Rossi?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask Mr Rossi formally what he is having",
+            "ru": "Вежливо спросите синьора Росси, что он будет",
+            "es": "Pregunta formalmente al señor Rossi qué toma"
+          },
+          "expected_it": "Lei che cosa prende?",
+          "accepted_it": [
+            "Lei che cosa prende?",
+            "Che cosa prende?",
+            "Cosa prende?",
+            "Lei cosa prende?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Politely refuse food: say you're not hungry",
+            "ru": "Вежливо откажитесь от еды: скажите, что у вас нет аппетита",
+            "es": "Rechaza la comida con cortesía: di que no tienes apetito"
+          },
+          "expected_it": "No, grazie, non ho appetito.",
+          "accepted_it": [
+            "No, grazie, non ho appetito.",
+            "Non ho appetito, grazie.",
+            "No, grazie, non ho fame."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L4-4-04",
+      "title": "Preferisci...?",
+      "register": "informal",
+      "context": {
+        "en": "Alice and Gianni, two classmates, ask each other about their habits and preferences during a break.",
+        "ru": "Алиса и Джанни, однокурсники, на перемене расспрашивают друг друга о привычках и предпочтениях.",
+        "es": "Alice y Gianni, compañeros de clase, se preguntan en una pausa por sus hábitos y preferencias."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Alice",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Gianni",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Gianni, preferisci il caffè o il tè?",
+          "en": "Gianni, do you prefer coffee or tea?",
+          "ru": "Джанни, ты предпочитаешь кофе или чай?",
+          "es": "Gianni, ¿prefieres café o té?"
+        },
+        {
+          "speaker": "B",
+          "it": "Preferisco il caffè. Normalmente bevo tre caffè al giorno.",
+          "en": "I prefer coffee. I normally drink three coffees a day.",
+          "ru": "Я предпочитаю кофе. Обычно я пью три чашки кофе в день.",
+          "es": "Prefiero el café. Normalmente bebo tres cafés al día."
+        },
+        {
+          "speaker": "A",
+          "it": "Tre? E quante ore lavori al giorno?",
+          "en": "Three? And how many hours a day do you work?",
+          "ru": "Три? А сколько часов в день ты работаешь?",
+          "es": "¿Tres? ¿Y cuántas horas al día trabajas?"
+        },
+        {
+          "speaker": "B",
+          "it": "In media nove ore. E finisco sempre tardi.",
+          "en": "Nine hours on average. And I always finish late.",
+          "ru": "В среднем девять часов. И всегда заканчиваю поздно.",
+          "es": "De media nueve horas. Y siempre termino tarde."
+        },
+        {
+          "speaker": "A",
+          "it": "E quante ore dormi?",
+          "en": "And how many hours do you sleep?",
+          "ru": "А сколько часов ты спишь?",
+          "es": "¿Y cuántas horas duermes?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sei ore. Non dormo molto. E tu?",
+          "en": "Six hours. I don't sleep much. And you?",
+          "ru": "Шесть часов. Я сплю мало. А ты?",
+          "es": "Seis horas. No duermo mucho. ¿Y tú?"
+        },
+        {
+          "speaker": "A",
+          "it": "Io dormo otto ore! Leggi il giornale la mattina?",
+          "en": "I sleep eight hours! Do you read the newspaper in the morning?",
+          "ru": "А я сплю восемь часов! Ты читаешь газету по утрам?",
+          "es": "¡Yo duermo ocho horas! ¿Lees el periódico por la mañana?"
+        },
+        {
+          "speaker": "B",
+          "it": "No, non leggo quasi mai il giornale. Navigo su Internet.",
+          "en": "No, I hardly ever read the newspaper. I go on the Internet.",
+          "ru": "Нет, я почти никогда не читаю газету. Я сижу в интернете.",
+          "es": "No, casi nunca leo el periódico. Navego por internet."
+        },
+        {
+          "speaker": "A",
+          "it": "Anch'io! E viaggi molto?",
+          "en": "Me too! And do you travel a lot?",
+          "ru": "Я тоже! А ты много путешествуешь?",
+          "es": "¡Yo también! ¿Y viajas mucho?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, tre o quattro volte all'anno, per lavoro e per piacere.",
+          "en": "Yes, three or four times a year, for work and for pleasure.",
+          "ru": "Да, три-четыре раза в год, по работе и для удовольствия.",
+          "es": "Sí, tres o cuatro veces al año, por trabajo y por placer."
+        },
+        {
+          "speaker": "A",
+          "it": "Io invece non viaggio né per lavoro né per piacere. Non ho tempo!",
+          "en": "I, on the other hand, travel neither for work nor for pleasure. I have no time!",
+          "ru": "А я не путешествую ни по работе, ни для удовольствия. У меня нет времени!",
+          "es": "Yo, en cambio, no viajo ni por trabajo ni por placer. ¡No tengo tiempo!"
+        },
+        {
+          "speaker": "B",
+          "it": "Capisco! Allora prendiamo un caffè insieme? Offro io!",
+          "en": "I understand! So shall we have a coffee together? It's on me!",
+          "ru": "Понимаю! Тогда выпьем кофе вместе? Я угощаю!",
+          "es": "¡Te entiendo! Entonces, ¿tomamos un café juntos? ¡Invito yo!"
+        },
+        {
+          "speaker": "A",
+          "it": "Volentieri, grazie!",
+          "en": "Gladly, thanks!",
+          "ru": "С удовольствием, спасибо!",
+          "es": "¡Con mucho gusto, gracias!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask a friend whether they prefer coffee or tea",
+            "ru": "Спросите друга, что он предпочитает: кофе или чай",
+            "es": "Pregunta a un amigo si prefiere café o té"
+          },
+          "expected_it": "Preferisci il caffè o il tè?",
+          "accepted_it": [
+            "Preferisci il caffè o il tè?",
+            "Tu preferisci il caffè o il tè?",
+            "Preferisci il tè o il caffè?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask how many hours a day they work",
+            "ru": "Спросите, сколько часов в день он работает",
+            "es": "Pregunta cuántas horas al día trabaja"
+          },
+          "expected_it": "Quante ore lavori al giorno?",
+          "accepted_it": [
+            "Quante ore lavori al giorno?",
+            "Quante ore al giorno lavori?",
+            "Quante ore lavori?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that you hardly ever read the newspaper",
+            "ru": "Скажите, что почти никогда не читаете газету",
+            "es": "Di que casi nunca lees el periódico"
+          },
+          "expected_it": "Non leggo quasi mai il giornale.",
+          "accepted_it": [
+            "Non leggo quasi mai il giornale.",
+            "Quasi mai leggo il giornale.",
+            "Non leggo quasi mai i giornali."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that you travel three times a year",
+            "ru": "Скажите, что путешествуете три раза в год",
+            "es": "Di que viajas tres veces al año"
+          },
+          "expected_it": "Viaggio tre volte all'anno.",
+          "accepted_it": [
+            "Viaggio tre volte all'anno.",
+            "Viaggio tre volte l'anno.",
+            "Io viaggio tre volte all'anno."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L4-4-01",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con il presente dei verbi in -ire.",
+        "en": "Complete with the present tense of the -ire verbs.",
+        "ru": "Дополните глаголами на -ire в настоящем времени.",
+        "es": "Completad con el presente de los verbos en -ire."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Tu ___ (preferire) il mare o la montagna?",
+          "answer_it": "preferisci",
+          "accepted_it": [
+            "preferisci"
+          ]
+        },
+        {
+          "prompt_it": "Io non ___ (capire) questa frase.",
+          "answer_it": "capisco",
+          "accepted_it": [
+            "capisco"
+          ]
+        },
+        {
+          "prompt_it": "Oggi Paolo ___ (pulire) la casa.",
+          "answer_it": "pulisce",
+          "accepted_it": [
+            "pulisce"
+          ]
+        },
+        {
+          "prompt_it": "Domani noi ___ (aprire) i regali.",
+          "answer_it": "apriamo",
+          "accepted_it": [
+            "apriamo"
+          ]
+        },
+        {
+          "prompt_it": "Voi ___ (finire) il lavoro tardi?",
+          "answer_it": "finite",
+          "accepted_it": [
+            "finite"
+          ]
+        },
+        {
+          "prompt_it": "Loro ___ (partire) domani per Roma.",
+          "answer_it": "partono",
+          "accepted_it": [
+            "partono"
+          ]
+        },
+        {
+          "prompt_it": "Il sabato Maria ___ (dormire) fino a tardi.",
+          "answer_it": "dorme",
+          "accepted_it": [
+            "dorme"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-4-02",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con il verbo bere.",
+        "en": "Complete with the verb bere.",
+        "ru": "Дополните глаголом bere.",
+        "es": "Completad con el verbo bere."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Signor Rossi, ___ (bere) qualcosa?",
+          "answer_it": "beve",
+          "accepted_it": [
+            "beve"
+          ]
+        },
+        {
+          "prompt_it": "Io non ___ (bere) alcolici: sono astemio.",
+          "answer_it": "bevo",
+          "accepted_it": [
+            "bevo"
+          ]
+        },
+        {
+          "prompt_it": "Tu che cosa ___ (bere) a cena?",
+          "answer_it": "bevi",
+          "accepted_it": [
+            "bevi"
+          ]
+        },
+        {
+          "prompt_it": "Noi ___ (bere) un po' di vino a cena.",
+          "answer_it": "beviamo",
+          "accepted_it": [
+            "beviamo"
+          ]
+        },
+        {
+          "prompt_it": "Luisa e Carlo ___ (bere) sempre un tè dopo pranzo.",
+          "answer_it": "bevono",
+          "accepted_it": [
+            "bevono"
+          ]
+        },
+        {
+          "prompt_it": "Ragazzi, ___ (bere) troppo caffè!",
+          "answer_it": "bevete",
+          "accepted_it": [
+            "bevete"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-4-03",
+      "type": "reorder",
+      "instruction": {
+        "it": "Formate le frasi.",
+        "en": "Make sentences.",
+        "ru": "Составьте предложения.",
+        "es": "Formad las frases."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "words": [
+            "offro",
+            "oggi",
+            "io"
+          ],
+          "answer_it": "Oggi offro io."
+        },
+        {
+          "words": [
+            "volta",
+            "la",
+            "offri",
+            "prossima",
+            "tu"
+          ],
+          "answer_it": "La prossima volta offri tu."
+        },
+        {
+          "words": [
+            "prende",
+            "che",
+            "Paola",
+            "cosa"
+          ],
+          "answer_it": "Che cosa prende Paola?"
+        },
+        {
+          "words": [
+            "un",
+            "prendo",
+            "caffè",
+            "oggi",
+            "e",
+            "panino",
+            "un"
+          ],
+          "answer_it": "Oggi prendo un panino e un caffè."
+        },
+        {
+          "words": [
+            "offre",
+            "la",
+            "Neri",
+            "prossima",
+            "signora",
+            "la",
+            "volta"
+          ],
+          "answer_it": "La prossima volta offre la signora Neri."
+        },
+        {
+          "words": [
+            "qualcosa",
+            "tu",
+            "mangiare",
+            "prendi",
+            "da"
+          ],
+          "answer_it": "Tu prendi qualcosa da mangiare?"
+        },
+        {
+          "words": [
+            "mai",
+            "il",
+            "non",
+            "giornale",
+            "quasi",
+            "leggo"
+          ],
+          "answer_it": "Non leggo quasi mai il giornale."
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-4-04",
+      "type": "match",
+      "instruction": {
+        "it": "Abbinate i prezzi.",
+        "en": "Match the prices.",
+        "ru": "Соотнесите цены.",
+        "es": "Relacionad los precios."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "left": "1,00 €",
+          "right": "un euro"
+        },
+        {
+          "left": "6,90 €",
+          "right": "sei euro e novanta"
+        },
+        {
+          "left": "3,90 €",
+          "right": "tre euro e novanta"
+        },
+        {
+          "left": "2,50 €",
+          "right": "due euro e cinquanta"
+        },
+        {
+          "left": "1,20 €",
+          "right": "un euro e venti"
+        },
+        {
+          "left": "4,80 €",
+          "right": "quattro euro e ottanta"
+        },
+        {
+          "left": "10,00 €",
+          "right": "dieci euro"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-4-05",
+      "type": "match",
+      "instruction": {
+        "it": "Abbinate le domande e le risposte.",
+        "en": "Match the questions and the answers.",
+        "ru": "Соотнесите вопросы и ответы.",
+        "es": "Relacionad las preguntas y las respuestas."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "left": "Pronto?",
+          "right": "Ciao Mario, sono Gianni!"
+        },
+        {
+          "left": "Tutto bene?",
+          "right": "Benissimo! E tu?"
+        },
+        {
+          "left": "Novità?",
+          "right": "No, niente di speciale."
+        },
+        {
+          "left": "Cosa prendi?",
+          "right": "Io prendo un tè."
+        },
+        {
+          "left": "Quant'è?",
+          "right": "Sono tre euro e novanta."
+        },
+        {
+          "left": "Grazie!",
+          "right": "Figurati!"
+        },
+        {
+          "left": "Bevi un aperitivo?",
+          "right": "No, grazie, sono astemia."
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-4-06",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Tu o Lei? Scegliete la forma giusta.",
+        "en": "Tu or Lei? Choose the right form.",
+        "ru": "Tu или Lei? Выберите правильную форму.",
+        "es": "¿Tu o Lei? Elegid la forma correcta."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Signora, ___ il tè o il caffè?",
+          "options": [
+            "preferisci",
+            "preferisce",
+            "preferite"
+          ],
+          "answer_it": "preferisce"
+        },
+        {
+          "prompt_it": "Marco, ___ questa frase?",
+          "options": [
+            "capisci",
+            "capisce",
+            "capite"
+          ],
+          "answer_it": "capisci"
+        },
+        {
+          "prompt_it": "Ragazzi, ___ l'italiano?",
+          "options": [
+            "capite",
+            "capiscono",
+            "capisce"
+          ],
+          "answer_it": "capite"
+        },
+        {
+          "prompt_it": "Signor Rossi, dove ___?",
+          "options": [
+            "vive",
+            "vivi",
+            "vivete"
+          ],
+          "answer_it": "vive"
+        },
+        {
+          "prompt_it": "Quanti giorni ___ a Roma, signora?",
+          "options": [
+            "sta",
+            "stai",
+            "state"
+          ],
+          "answer_it": "sta"
+        },
+        {
+          "prompt_it": "Dottore, ___ molto lavoro oggi?",
+          "options": [
+            "ha",
+            "hai",
+            "avete"
+          ],
+          "answer_it": "ha"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-4-07",
+      "type": "answer_question",
+      "instruction": {
+        "it": "Chiedi e rispondo: rispondete alle domande.",
+        "en": "Ask and answer: answer the questions.",
+        "ru": "Спрашивай и отвечай: ответьте на вопросы.",
+        "es": "Pregunta y responde: contestad a las preguntas."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "Che cosa prendi la mattina al bar?",
+          "answer_it": "Normalmente prendo un cappuccino e un cornetto.",
+          "accepted_it": [
+            "Normalmente prendo un cappuccino e un cornetto.",
+            "Prendo un caffè.",
+            "Di solito prendo un cappuccino."
+          ]
+        },
+        {
+          "prompt_it": "Quante ore lavori al giorno?",
+          "answer_it": "Lavoro otto ore al giorno.",
+          "accepted_it": [
+            "Lavoro otto ore al giorno.",
+            "Lavoro otto ore.",
+            "In media lavoro sette ore al giorno."
+          ]
+        },
+        {
+          "prompt_it": "Quante ore dormi?",
+          "answer_it": "Dormo sette ore.",
+          "accepted_it": [
+            "Dormo sette ore.",
+            "In media dormo otto ore.",
+            "Non dormo molto, sei ore."
+          ]
+        },
+        {
+          "prompt_it": "Leggi il giornale?",
+          "answer_it": "No, non leggo quasi mai il giornale.",
+          "accepted_it": [
+            "No, non leggo quasi mai il giornale.",
+            "Sì, leggo il giornale ogni giorno."
+          ]
+        },
+        {
+          "prompt_it": "Viaggi per lavoro o per piacere?",
+          "answer_it": "Viaggio per piacere, due volte all'anno.",
+          "accepted_it": [
+            "Viaggio per piacere, due volte all'anno.",
+            "Viaggio per lavoro.",
+            "Non viaggio né per lavoro né per piacere."
+          ]
+        },
+        {
+          "prompt_it": "Preferisci il caffè o il tè?",
+          "answer_it": "Preferisco il tè.",
+          "accepted_it": [
+            "Preferisco il tè.",
+            "Preferisco il caffè.",
+            "Non bevo né il caffè né il tè."
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L4-4-01",
+      "title": {
+        "it": "E tu che cosa prendi?",
+        "en": "And what are you having?",
+        "ru": "А ты что будешь?",
+        "es": "¿Y tú qué tomas?"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A bar in Rome at eleven in the morning. There is a price list on the wall: caffè 1 €, cappuccino 1,50 €, cornetto 1,30 €, tramezzino 3 €, piadina 4,50 €, spremuta 3,50 €.",
+        "ru": "Бар в Риме, одиннадцать утра. На стене висит прейскурант: caffè 1 €, cappuccino 1,50 €, cornetto 1,30 €, tramezzino 3 €, piadina 4,50 €, spremuta 3,50 €.",
+        "es": "Un bar de Roma a las once de la mañana. En la pared hay una lista de precios: caffè 1 €, cappuccino 1,50 €, cornetto 1,30 €, tramezzino 3 €, piadina 4,50 €, spremuta 3,50 €."
+      },
+      "ai_role": {
+        "name": "Carla",
+        "gender": "female",
+        "description": {
+          "en": "Your friend Carla, who is a bit hungry, can't decide what to take and tries to pay for both of you.",
+          "ru": "Ваша подруга Карла: она немного проголодалась, не может выбрать, что взять, и пытается заплатить за вас обоих.",
+          "es": "Tu amiga Carla, que tiene un poco de hambre, no sabe qué tomar e intenta pagar por los dos."
+        }
+      },
+      "learner_role": {
+        "en": "A friend who wants to treat Carla today.",
+        "ru": "Друг, который хочет сегодня угостить Карлу.",
+        "es": "Un amigo que hoy quiere invitar a Carla."
+      },
+      "goals": [
+        {
+          "en": "Ask Carla what she is having and suggest something",
+          "ru": "Спросить Карлу, что она будет, и что-нибудь предложить",
+          "es": "Preguntar a Carla qué va a tomar y sugerirle algo"
+        },
+        {
+          "en": "Say what you will have",
+          "ru": "Сказать, что будете вы",
+          "es": "Decir qué vas a tomar tú"
+        },
+        {
+          "en": "Insist on paying and work out the price",
+          "ru": "Настоять на том, чтобы заплатить, и посчитать стоимость",
+          "es": "Insistir en pagar y calcular el precio"
+        },
+        {
+          "en": "Reply to her thanks and agree who pays next time",
+          "ru": "Ответить на её благодарность и договориться, кто платит в следующий раз",
+          "es": "Responder a su agradecimiento y acordar quién paga la próxima vez"
+        }
+      ],
+      "target_vocabulary": [
+        "prendere",
+        "offrire",
+        "cornetto",
+        "tramezzino",
+        "piadina",
+        "spremuta",
+        "avere fame",
+        "euro",
+        "la prossima volta"
+      ],
+      "target_structures": [
+        "Tu che cosa prendi?",
+        "Io prendo...",
+        "Offro io!",
+        "Quant'è? – Sono... euro.",
+        "La prossima volta offri tu."
+      ],
+      "opening_it": "Mmm, ho un po' di fame... Tu che cosa prendi?",
+      "hints_it": [
+        "Io prendo un cappuccino e un cornetto.",
+        "Prendi una piadina?",
+        "No, no, oggi offro io!",
+        "Sono cinque euro e ottanta.",
+        "Figurati!"
+      ]
+    },
+    {
+      "id": "S-A1L4-4-02",
+      "title": {
+        "it": "Chiedi e rispondo",
+        "en": "Ask and answer",
+        "ru": "Спрашивай и отвечай",
+        "es": "Pregunta y responde"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "The first day of an Italian course. During the break you chat with a new classmate and try to find things you have in common.",
+        "ru": "Первый день курса итальянского. На перемене вы болтаете с новым однокурсником и ищете, что у вас общего.",
+        "es": "El primer día de un curso de italiano. En la pausa charlas con un compañero nuevo e intentáis encontrar cosas en común."
+      },
+      "ai_role": {
+        "name": "Luca",
+        "gender": "male",
+        "description": {
+          "en": "A curious classmate who works a lot, sleeps little and loves travelling; he asks and answers simple questions about habits.",
+          "ru": "Любознательный однокурсник: много работает, мало спит и обожает путешествовать; задаёт простые вопросы о привычках и отвечает на них.",
+          "es": "Un compañero curioso que trabaja mucho, duerme poco y adora viajar; hace y responde preguntas sencillas sobre hábitos."
+        }
+      },
+      "learner_role": {
+        "en": "A new student who wants to get to know Luca.",
+        "ru": "Новый студент, который хочет познакомиться с Лукой поближе.",
+        "es": "Un estudiante nuevo que quiere conocer a Luca."
+      },
+      "goals": [
+        {
+          "en": "Ask about his preferences with Preferisci...?",
+          "ru": "Спросить о его предпочтениях с помощью Preferisci...?",
+          "es": "Preguntarle por sus preferencias con Preferisci...?"
+        },
+        {
+          "en": "Ask how many hours he works and sleeps",
+          "ru": "Спросить, сколько часов он работает и спит",
+          "es": "Preguntar cuántas horas trabaja y duerme"
+        },
+        {
+          "en": "Describe your own habits with normalmente, quasi mai, ... volte all'anno",
+          "ru": "Рассказать о своих привычках с normalmente, quasi mai, ... volte all'anno",
+          "es": "Describir tus hábitos con normalmente, quasi mai, ... volte all'anno"
+        },
+        {
+          "en": "Find at least one thing in common",
+          "ru": "Найти хотя бы одну общую черту",
+          "es": "Encontrar al menos una cosa en común"
+        }
+      ],
+      "target_vocabulary": [
+        "preferire",
+        "lavorare",
+        "dormire",
+        "leggere",
+        "viaggiare",
+        "normalmente",
+        "quasi mai",
+        "volte all'anno",
+        "per lavoro",
+        "per piacere"
+      ],
+      "target_structures": [
+        "Preferisci... o...?",
+        "Quante ore lavori al giorno?",
+        "Non... quasi mai",
+        "né... né...",
+        "Anch'io! / Io invece..."
+      ],
+      "opening_it": "Ciao! Io sono Luca. Senti, tu preferisci il caffè o il tè?",
+      "hints_it": [
+        "Preferisco...",
+        "E tu, quante ore lavori al giorno?",
+        "Normalmente dormo... ore.",
+        "Non leggo quasi mai il giornale.",
+        "Anch'io!"
+      ]
+    }
+  ],
+  "verbs": [
+    "bere",
+    "preferire",
+    "finire",
+    "capire",
+    "pulire",
+    "aprire",
+    "partire",
+    "dormire",
+    "offrire",
+    "prendere",
+    "lavorare",
+    "leggere",
+    "viaggiare"
+  ]
+}

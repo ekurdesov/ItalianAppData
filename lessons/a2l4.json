@@ -3,6 +3,14 @@
     "id": "A1-L2-4",
     "title": "La classe di Carla",
     "level": "A1",
+    "unit": 2,
+    "session": 4,
+    "unit_title": {
+      "it": "La classe di Carla",
+      "en": "Carla's class",
+      "ru": "Класс Карлы",
+      "es": "La clase de Carla"
+    },
     "objectives": {
       "it": [
         "Comprensione orale: Ha il ragazzo?",
@@ -11,42 +19,113 @@
         "Attività comunicativa: Quanti anni hai?"
       ],
       "en": [
-        "Listening comprehension: Does she have a boyfriend?",
-        "Grammar: verb avere",
+        "Listening: Ha il ragazzo? (Does she have a boyfriend?)",
+        "Grammar: the verb avere",
         "Vocabulary: numbers from 10 to 100",
-        "Communicative activity: How old are you?"
+        "Speaking activity: Quanti anni hai? (How old are you?)"
       ],
       "ru": [
-        "Аудирование: 'Ha il ragazzo?'",
+        "Аудирование: «Ha il ragazzo?» (У неё есть парень?)",
         "Грамматика: глагол avere",
         "Лексика: числа от 10 до 100",
-        "Коммуникативное задание: quanti anni hai?"
+        "Коммуникативное задание: «Quanti anni hai?» (Сколько тебе лет?)"
       ],
       "es": [
-        "Comprensión auditiva: ¿Tiene novio?",
-        "Gramática: verbo avere",
-        "Vocabulario: números del 10 al 100",
-        "Actividad comunicativa: ¿Cuántos años tienes?"
+        "Comprensión auditiva: «Ha il ragazzo?» (¿Tiene novio?)",
+        "Gramática: el verbo avere",
+        "Vocabulario: los números del 10 al 100",
+        "Actividad comunicativa: «Quanti anni hai?» (¿Cuántos años tienes?)"
       ]
+    },
+    "order": 10,
+    "source": {
+      "deck": "L2-4",
+      "note": null
     }
   },
   "language_rules": [
     {
+      "id": "A1-L2-4-R01",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "Present tense of avere",
-        "ru": "Настоящее время глагола avere",
-        "es": "Tiempo presente de avere"
+        "en": "The verb avere (to have)",
+        "ru": "Глагол avere (иметь)",
+        "es": "El verbo avere (tener)"
       },
       "description": {
-        "en": "The verb 'avere' is used to express possession and age.",
-        "ru": "Глагол «avere» используется для выражения обладания и возраста.",
-        "es": "El verbo 'avere' se utiliza para expresar posesión y edad."
+        "en": "'Avere' is irregular in the present tense. The h in ho, hai, ha, hanno is never pronounced: it only shows the difference from o (or), ai (to the), a (to) and anno (year). Use it for things you have ('Ho una macchina') and for age ('Ho 27 anni').",
+        "ru": "Глагол avere неправильный в настоящем времени. Буква h в формах ho, hai, ha, hanno никогда не читается: она только отличает их от o (или), ai (к), a (в) и anno (год). Он выражает обладание (Ho una macchina — У меня есть машина) и возраст (Ho 27 anni — Мне 27 лет).",
+        "es": "«Avere» es irregular en presente. La h de ho, hai, ha, hanno nunca se pronuncia: solo sirve para distinguirlas de o (o), ai (a los), a (a) y anno (año). Se usa para lo que tienes («Ho una macchina») y para la edad («Ho 27 anni»), como «tener» en español."
       },
+      "table": {
+        "headers": [
+          "",
+          "avere"
+        ],
+        "rows": [
+          [
+            "io",
+            "ho"
+          ],
+          [
+            "tu",
+            "hai"
+          ],
+          [
+            "lui / lei / Lei",
+            "ha"
+          ],
+          [
+            "noi",
+            "abbiamo"
+          ],
+          [
+            "voi",
+            "avete"
+          ],
+          [
+            "loro",
+            "hanno"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Carla ha 27 anni.",
+          "en": "Carla is 27.",
+          "ru": "Карле 27 лет.",
+          "es": "Carla tiene 27 años."
+        },
+        {
+          "it": "Carla non ha il ragazzo.",
+          "en": "Carla doesn't have a boyfriend.",
+          "ru": "У Карлы нет парня.",
+          "es": "Carla no tiene novio."
+        },
+        {
+          "it": "Hai la patente?",
+          "en": "Do you have a driving licence?",
+          "ru": "У тебя есть права?",
+          "es": "¿Tienes carné de conducir?",
+          "context": "informal"
+        },
+        {
+          "it": "Noi non abbiamo tempo.",
+          "en": "We don't have time.",
+          "ru": "У нас нет времени.",
+          "es": "No tenemos tiempo."
+        },
+        {
+          "it": "Loro hanno lezione alle nove.",
+          "en": "They have a lesson at nine.",
+          "ru": "У них урок в девять.",
+          "es": "Tienen clase a las nueve."
+        }
+      ],
       "conjugations": {
         "io": "ho",
         "tu": "hai",
@@ -57,1287 +136,499 @@
       }
     },
     {
+      "id": "A1-L2-4-R02",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "Essere vs avere",
-        "ru": "Essere и avere",
-        "es": "Essere vs avere"
+        "en": "Essere or avere?",
+        "ru": "Essere или avere?",
+        "es": "¿Essere o avere?"
       },
       "description": {
-        "en": "Italian uses 'essere' for identity and description, and 'avere' for possession and age.",
-        "ru": "В итальянском языке «essere» используется для описания тождества и характеристик, а «avere» — для обладания и возраста.",
-        "es": "El italiano utiliza \"essere\" para identidad y descripción, y \"avere\" para posesión y edad."
+        "en": "Use 'essere' for who and what someone is: name, nationality, place, description (è inglese, siamo a casa, sono stanchi). Use 'avere' for what someone has and for age (ho una giacca rossa, ha 19 anni). Careful: English says 'I am 20' and 'I am hungry', but Italian says 'Ho vent'anni' and 'Ho fame'.",
+        "ru": "Essere используется, чтобы сказать, кто или какой человек: имя, национальность, место, описание (è inglese, siamo a casa, sono stanchi). Avere — для того, что у человека есть, и для возраста (ho una giacca rossa, ha 19 anni). Внимание: по-итальянски «мне 20 лет» и «я голоден» — Ho vent'anni и Ho fame, буквально «имею 20 лет», «имею голод».",
+        "es": "«Essere» se usa para decir quién o cómo es alguien: nombre, nacionalidad, lugar, descripción (è inglese, siamo a casa, sono stanchi). «Avere» se usa para lo que alguien tiene y para la edad (ho una giacca rossa, ha 19 anni). Como en español: «Ho vent'anni» (tengo veinte años), «Ho fame» (tengo hambre)."
+      },
+      "table": {
+        "headers": [
+          "essere",
+          "avere"
+        ],
+        "rows": [
+          [
+            "Sono italiano.",
+            "Ho trent'anni."
+          ],
+          [
+            "È a casa.",
+            "Ha una casa."
+          ],
+          [
+            "Sono stanca.",
+            "Ho fame."
+          ],
+          [
+            "Siamo sposati.",
+            "Abbiamo due figli."
+          ]
+        ]
       },
       "examples": [
         {
-          "it": "Carla è bella.",
-          "en": "Carla is beautiful.",
-          "ru": "Карла красивая.",
-          "es": "Carla es hermosa."
+          "it": "Lisa è inglese.",
+          "en": "Lisa is English.",
+          "ru": "Лиза — англичанка.",
+          "es": "Lisa es inglesa."
         },
         {
-          "it": "Carla ha 27 anni.",
-          "en": "Carla is 27 years old.",
-          "ru": "Карле 27 лет.",
-          "es": "Carla tiene 27 años."
+          "it": "Oggi non siamo a casa.",
+          "en": "We aren't at home today.",
+          "ru": "Сегодня нас нет дома.",
+          "es": "Hoy no estamos en casa."
         },
         {
-          "it": "Ho vent'anni.",
-          "en": "I am twenty years old.",
-          "ru": "Мне двадцать лет.",
-          "es": "Tengo veinte años."
+          "it": "Filippo ha diciannove anni.",
+          "en": "Filippo is nineteen.",
+          "ru": "Филиппо девятнадцать лет.",
+          "es": "Filippo tiene diecinueve años."
+        },
+        {
+          "it": "Il posto è libero?",
+          "en": "Is the seat free?",
+          "ru": "Это место свободно?",
+          "es": "¿Está libre el asiento?"
+        },
+        {
+          "it": "Ho una giacca rossa.",
+          "en": "I have a red jacket.",
+          "ru": "У меня красная куртка.",
+          "es": "Tengo una chaqueta roja."
+        },
+        {
+          "it": "Sono stanco e ho fame.",
+          "en": "I'm tired and hungry.",
+          "ru": "Я устал и голоден.",
+          "es": "Estoy cansado y tengo hambre."
         }
       ]
     },
     {
-      "category": {
-        "en": "Pragmatics",
-        "ru": "Прагматика",
-        "es": "Pragmática"
-      },
-      "rule": {
-        "en": "Asking and saying age: formal vs informal",
-        "ru": "Вопрос о возрасте и ответ на него: официально и неформально",
-        "es": "Preguntar y decir edad: formal vs informal"
-      },
-      "description": {
-        "en": "Italian distinguishes between informal 'tu' and formal 'Lei' when asking age.",
-        "ru": "В итальянском языке различаются неформальное «tu» и официальное «Lei» при вопросе о возрасте.",
-        "es": "El italiano distingue entre 'tu' informal y 'Lei' formal cuando se pregunta la edad."
-      },
-      "examples": [
-        {
-          "context": "informal",
-          "it": "Quanti anni hai?",
-          "en": "How old are you?",
-          "ru": "Сколько тебе лет?",
-          "es": "¿Cuántos años tiene?"
-        },
-        {
-          "context": "informal",
-          "it": "E tu?",
-          "en": "And you?",
-          "ru": "А ты?",
-          "es": "¿Y tú?"
-        },
-        {
-          "context": "formal",
-          "it": "Quanti anni ha?",
-          "en": "How old are you? (formal)",
-          "ru": "Сколько вам лет? (официально)",
-          "es": "¿Cuántos años tiene? (formal)"
-        },
-        {
-          "context": "formal",
-          "it": "E Lei?",
-          "en": "And you? (formal)",
-          "ru": "А вы? (официально)",
-          "es": "¿Y tú? (formal)"
-        },
-        {
-          "context": "answer",
-          "it": "Ho ... anni.",
-          "en": "I am ... years old.",
-          "ru": "Мне ... лет.",
-          "es": "Tengo... años."
-        },
-        {
-          "context": "answer",
-          "it": "Ne ho ...",
-          "en": "I am ... years old.",
-          "ru": "Мне ... лет.",
-          "es": "Tengo... años."
-        }
-      ]
-    },
-    {
+      "id": "A1-L2-4-R03",
       "category": {
         "en": "Vocabulary",
         "ru": "Лексика",
         "es": "Vocabulario"
       },
       "rule": {
-        "en": "Talking about same age and age groups",
-        "ru": "Выражения об одном возрасте и возрастных группах",
-        "es": "Hablando de la misma edad y grupos de edad."
+        "en": "Expressions with avere",
+        "ru": "Выражения с avere",
+        "es": "Expresiones con avere"
       },
       "description": {
-        "en": "Italian has common expressions for being the same age and describing age.",
-        "ru": "В итальянском языке есть распространённые выражения для описания одинакового возраста и характеристики возраста.",
-        "es": "El italiano tiene expresiones comunes para tener la misma edad y describir la edad."
+        "en": "Many physical states and feelings use 'avere' + a noun: avere fame (to be hungry), avere caldo (to be hot), avere fretta (to be in a hurry), avere mal di testa (to have a headache), avere tempo (to have time). 'Avere voglia di' means to feel like something: 'Ho voglia di un caffè.' The noun does not change for men or women: 'Marco ha caldo', 'Anna ha caldo'.",
+        "ru": "Многие физические состояния и ощущения выражаются через avere + существительное: avere fame (быть голодным), avere caldo (испытывать жару), avere fretta (спешить), avere mal di testa (болит голова), avere tempo (иметь время). Avere voglia di значит «хотеть чего-то»: Ho voglia di un caffè. — Хочу кофе. Существительное не меняется в зависимости от рода: Marco ha caldo, Anna ha caldo.",
+        "es": "Muchos estados físicos se expresan con «avere» + sustantivo, igual que en español: avere fame (tener hambre), avere caldo (tener calor), avere fretta (tener prisa), avere mal di testa (tener dolor de cabeza), avere tempo (tener tiempo). «Avere voglia di» significa tener ganas de algo: «Ho voglia di un caffè.» El sustantivo no cambia: «Marco ha caldo», «Anna ha caldo»."
+      },
+      "table": {
+        "headers": [
+          "espressione",
+          "esempio"
+        ],
+        "rows": [
+          [
+            "avere fame",
+            "Ho fame."
+          ],
+          [
+            "avere caldo / avere freddo",
+            "Hai caldo?"
+          ],
+          [
+            "avere fretta",
+            "Ha fretta."
+          ],
+          [
+            "avere tempo",
+            "Non abbiamo tempo."
+          ],
+          [
+            "avere mal di testa",
+            "Paolo ha mal di testa."
+          ],
+          [
+            "avere voglia di + nome",
+            "Ho voglia di un caffè."
+          ]
+        ]
       },
       "examples": [
         {
-          "it": "coetaneo / coetanea",
-          "en": "peer; person of the same age",
-          "ru": "ровесник / ровесница; человек одного возраста",
-          "es": "par; persona de la misma edad"
+          "it": "Ho fame!",
+          "en": "I'm hungry!",
+          "ru": "Я голоден!",
+          "es": "¡Tengo hambre!"
         },
         {
-          "it": "Siamo coetanei.",
-          "en": "We are the same age.",
-          "ru": "Мы ровесники.",
-          "es": "Tenemos la misma edad."
+          "it": "Hanno caldo.",
+          "en": "They're hot.",
+          "ru": "Им жарко.",
+          "es": "Tienen calor."
         },
         {
-          "it": "Abbiamo la stessa età.",
-          "en": "We are the same age.",
-          "ru": "Мы одного возраста.",
-          "es": "Tenemos la misma edad."
+          "it": "Hai fretta?",
+          "en": "Are you in a hurry?",
+          "ru": "Ты спешишь?",
+          "es": "¿Tienes prisa?",
+          "context": "informal"
         },
         {
-          "it": "giovane / anziano",
-          "en": "young / elderly",
-          "ru": "молодой / пожилой",
-          "es": "joven / anciano"
+          "it": "Ho voglia di un caffè.",
+          "en": "I feel like a coffee.",
+          "ru": "Хочу кофе.",
+          "es": "Tengo ganas de un café."
+        },
+        {
+          "it": "Paolo ha mal di testa.",
+          "en": "Paolo has a headache.",
+          "ru": "У Паоло болит голова.",
+          "es": "A Paolo le duele la cabeza."
         }
       ]
-    }
-  ],
-  "flashcards": [
+    },
     {
-      "term": "avere",
-      "en": "to have",
-      "ru": "иметь",
-      "type": {
-        "en": "verb",
-        "ru": "глагол",
-        "es": "verbo"
+      "id": "A1-L2-4-R04",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
       },
-      "es": "tener"
-    },
-    {
-      "term": "ho",
-      "en": "I have",
-      "ru": "я имею",
-      "type": {
-        "en": "verb form",
-        "ru": "форма глагола",
-        "es": "forma verbal"
+      "rule": {
+        "en": "Numbers from 0 to 100",
+        "ru": "Числа от 0 до 100",
+        "es": "Los números del 0 al 100"
       },
-      "es": "Tengo"
-    },
-    {
-      "term": "hai",
-      "en": "you have",
-      "ru": "ты имеешь",
-      "type": {
-        "en": "verb form",
-        "ru": "форма глагола",
-        "es": "forma verbal"
+      "description": {
+        "en": "Learn 0 to 20 as separate words. From 21 the tens join with the units in one word: venti + due = ventidue. Before uno and otto the tens lose their final vowel: ventuno, ventotto, trentuno, quarantotto. Tre at the end of a compound takes an accent: ventitré, trentatré. Cento is 100.",
+        "ru": "Числа от 0 до 20 учат как отдельные слова. С 21 десятки и единицы пишутся слитно: venti + due = ventidue. Перед uno и otto десятки теряют конечную гласную: ventuno, ventotto, trentuno, quarantotto. Tre в конце составного числа пишется с ударением: ventitré, trentatré. Сто — cento.",
+        "es": "Aprende del 0 al 20 como palabras sueltas. A partir del 21 las decenas se unen a las unidades en una sola palabra: venti + due = ventidue. Delante de uno y otto las decenas pierden la vocal final: ventuno, ventotto, trentuno, quarantotto. Tre al final de un número compuesto lleva tilde: ventitré, trentatré. Cien es cento."
       },
-      "es": "tienes"
-    },
-    {
-      "term": "ha",
-      "en": "he/she has; you have (formal)",
-      "ru": "он/она имеет; вы имеете (официально)",
-      "type": {
-        "en": "verb form",
-        "ru": "форма глагола",
-        "es": "forma verbal"
+      "table": {
+        "headers": [
+          "",
+          "+1",
+          "+3",
+          "+8"
+        ],
+        "rows": [
+          [
+            "20 venti",
+            "ventuno",
+            "ventitré",
+            "ventotto"
+          ],
+          [
+            "30 trenta",
+            "trentuno",
+            "trentatré",
+            "trentotto"
+          ],
+          [
+            "40 quaranta",
+            "quarantuno",
+            "quarantatré",
+            "quarantotto"
+          ],
+          [
+            "50 cinquanta",
+            "cinquantuno",
+            "cinquantatré",
+            "cinquantotto"
+          ]
+        ]
       },
-      "es": "él/ella tiene; tienes (formal)"
-    },
-    {
-      "term": "abbiamo",
-      "en": "we have",
-      "ru": "мы имеем",
-      "type": {
-        "en": "verb form",
-        "ru": "форма глагола",
-        "es": "forma verbal"
-      },
-      "es": "tenemos"
-    },
-    {
-      "term": "avete",
-      "en": "you all have",
-      "ru": "вы (все) имеете",
-      "type": {
-        "en": "verb form",
-        "ru": "форма глагола",
-        "es": "forma verbal"
-      },
-      "es": "todos ustedes tienen"
-    },
-    {
-      "term": "hanno",
-      "en": "they have",
-      "ru": "они имеют",
-      "type": {
-        "en": "verb form",
-        "ru": "форма глагола",
-        "es": "forma verbal"
-      },
-      "es": "ellos tienen"
-    },
-    {
-      "term": "quanti anni hai?",
-      "en": "how old are you?",
-      "ru": "сколько тебе лет?",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "¿cuántos años tiene?"
-    },
-    {
-      "term": "quanti anni ha?",
-      "en": "how old are you? (formal)",
-      "ru": "сколько вам лет? (официально)",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "¿cuántos años tiene? (formal)"
-    },
-    {
-      "term": "ho ... anni",
-      "en": "I am ... years old",
-      "ru": "мне ... лет",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "tengo... años"
-    },
-    {
-      "term": "ne ho ...",
-      "en": "I am ... years old",
-      "ru": "мне ... лет",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "tengo... años"
-    },
-    {
-      "term": "coetaneo",
-      "en": "peer; same-age person",
-      "ru": "ровесник / человек одного возраста",
-      "type": {
-        "en": "vocabulary",
-        "ru": "лексика",
-        "es": "vocabulario"
-      },
-      "es": "par; persona de la misma edad"
-    },
-    {
-      "term": "la stessa età",
-      "en": "the same age",
-      "ru": "одинаковый возраст",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "la misma edad"
-    },
-    {
-      "term": "giovane",
-      "en": "young",
-      "ru": "молодой",
-      "type": {
-        "en": "adjective",
-        "ru": "прилагательное",
-        "es": "adjetivo"
-      },
-      "es": "joven"
-    },
-    {
-      "term": "anziano",
-      "en": "elderly",
-      "ru": "пожилой",
-      "type": {
-        "en": "adjective",
-        "ru": "прилагательное",
-        "es": "adjetivo"
-      },
-      "es": "anciano"
-    },
-    {
-      "term": "ragazzo",
-      "en": "boy; boyfriend",
-      "ru": "мальчик; парень; молодой человек",
-      "type": {
-        "en": "noun",
-        "ru": "существительное",
-        "es": "sustantivo"
-      },
-      "es": "chico; novio"
-    },
-    {
-      "term": "bella",
-      "en": "beautiful",
-      "ru": "красивая",
-      "type": {
-        "en": "adjective",
-        "ru": "прилагательное",
-        "es": "adjetivo"
-      },
-      "es": "hermoso"
-    },
-    {
-      "term": "carina",
-      "en": "cute; pretty",
-      "ru": "милая; симпатичная",
-      "type": {
-        "en": "adjective",
-        "ru": "прилагательное",
-        "es": "adjetivo"
-      },
-      "es": "lindo; bonito"
-    },
-    {
-      "term": "età",
-      "en": "age",
-      "ru": "возраст",
-      "type": {
-        "en": "vocabulary",
-        "ru": "лексика",
-        "es": "vocabulario"
-      },
-      "es": "edad"
-    },
-    {
-      "term": "dieci",
-      "en": "ten",
-      "ru": "десять",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "diez"
-    },
-    {
-      "term": "undici",
-      "en": "eleven",
-      "ru": "одиннадцать",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "once"
-    },
-    {
-      "term": "dodici",
-      "en": "twelve",
-      "ru": "двенадцать",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "doce"
-    },
-    {
-      "term": "tredici",
-      "en": "thirteen",
-      "ru": "тринадцать",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "trece"
-    },
-    {
-      "term": "quattordici",
-      "en": "fourteen",
-      "ru": "четырнадцать",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "catorce"
-    },
-    {
-      "term": "quindici",
-      "en": "fifteen",
-      "ru": "пятнадцать",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "quince"
-    },
-    {
-      "term": "sedici",
-      "en": "sixteen",
-      "ru": "шестнадцать",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "dieciséis"
-    },
-    {
-      "term": "diciassette",
-      "en": "seventeen",
-      "ru": "семнадцать",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "diecisiete"
-    },
-    {
-      "term": "diciotto",
-      "en": "eighteen",
-      "ru": "восемнадцать",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "dieciocho"
-    },
-    {
-      "term": "diciannove",
-      "en": "nineteen",
-      "ru": "девятнадцать",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "diecinueve"
-    },
-    {
-      "term": "venti",
-      "en": "twenty",
-      "ru": "двадцать",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "veinte"
-    },
-    {
-      "term": "vent'anni",
-      "en": "twenty years old",
-      "ru": "двадцать лет",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "veinte años"
-    },
-    {
-      "term": "ventun anni",
-      "en": "twenty-one years old",
-      "ru": "двадцать один год",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "veintiún años"
-    },
-    {
-      "term": "ventott'anni",
-      "en": "twenty-eight years old",
-      "ru": "двадцать восемь лет",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "veintiocho años"
-    },
-    {
-      "term": "sono contento(a) di vederti",
-      "en": "I am happy to see you",
-      "ru": "я рад(а) тебя видеть",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "estoy feliz de verte"
-    },
-    {
-      "term": "anch'io",
-      "en": "me too",
-      "ru": "я тоже",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "yo también"
-    },
-    {
-      "term": "altrettanto",
-      "en": "likewise",
-      "ru": "взаимно",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "asimismo"
-    },
-    {
-      "term": "non c'è male",
-      "en": "not bad",
-      "ru": "неплохо",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "nada mal"
-    },
-    {
-      "term": "così così",
-      "en": "so-so",
-      "ru": "так себе",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "más o menos"
-    },
-    {
-      "term": "insomma",
-      "en": "so-so; all in all",
-      "ru": "так себе; в общем",
-      "type": {
-        "en": "adverb",
-        "ru": "наречие",
-        "es": "adverbio"
-      },
-      "es": "más o menos; considerándolo todo"
-    },
-    {
-      "term": "week end",
-      "en": "weekend",
-      "ru": "выходные",
-      "type": {
-        "en": "vocabulary",
-        "ru": "лексика",
-        "es": "vocabulario"
-      },
-      "es": "fin de semana"
-    },
-    {
-      "term": "fine settimana",
-      "en": "weekend",
-      "ru": "выходные",
-      "type": {
-        "en": "vocabulary",
-        "ru": "лексика",
-        "es": "vocabulario"
-      },
-      "es": "fin de semana"
-    },
-    {
-      "term": "È quasi week end",
-      "en": "It's almost the weekend",
-      "ru": "Почти выходные",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "ya casi es fin de semana"
-    },
-    {
-      "term": "mah",
-      "en": "hmm; well (expressing uncertainty)",
-      "ru": "хм; ну (выражает неуверенность)",
-      "type": {
-        "en": "interjection",
-        "ru": "междометие",
-        "es": "interjección"
-      },
-      "es": "Mmm; bien (expresando incertidumbre)"
-    },
-    {
-      "term": "boh",
-      "en": "I don't know; beats me",
-      "ru": "не знаю; понятия не имею",
-      "type": {
-        "en": "interjection",
-        "ru": "междометие",
-        "es": "interjección"
-      },
-      "es": "No sé; me gana"
-    },
-    {
-      "term": "troppo",
-      "en": "too; too much",
-      "ru": "слишком; очень много",
-      "type": {
-        "en": "adverb",
-        "ru": "наречие",
-        "es": "adverbio"
-      },
-      "es": "también; demasiado"
-    },
-    {
-      "term": "per",
-      "en": "for",
-      "ru": "для; ради",
-      "type": {
-        "en": "preposition",
-        "ru": "предлог",
-        "es": "preposición"
-      },
-      "es": "para"
-    },
-    {
-      "term": "ma",
-      "en": "but",
-      "ru": "но",
-      "type": {
-        "en": "connector",
-        "ru": "союз",
-        "es": "conector"
-      },
-      "es": "pero"
-    },
-    {
-      "term": "ventidue",
-      "en": "twenty-two",
-      "ru": "двадцать два",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "Veintidós"
-    },
-    {
-      "term": "trenta",
-      "en": "thirty",
-      "ru": "тридцать",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "treinta"
-    },
-    {
-      "term": "quaranta",
-      "en": "forty",
-      "ru": "сорок",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "cuarenta"
-    },
-    {
-      "term": "cinquanta",
-      "en": "fifty",
-      "ru": "пятьдесят",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "cincuenta"
-    },
-    {
-      "term": "sessanta",
-      "en": "sixty",
-      "ru": "шестьдесят",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "sesenta"
-    },
-    {
-      "term": "settanta",
-      "en": "seventy",
-      "ru": "семьдесят",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "setenta"
-    },
-    {
-      "term": "ottanta",
-      "en": "eighty",
-      "ru": "восемьдесят",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "ochenta"
-    },
-    {
-      "term": "novanta",
-      "en": "ninety",
-      "ru": "девяносто",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "noventa"
-    },
-    {
-      "term": "cento",
-      "en": "one hundred",
-      "ru": "сто",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "ciento"
-    }
-  ],
-  "classroom_instructions": [
-    {
-      "it": "Chiudete il libro e ascoltate il dialogo.",
-      "en": "Close the book and listen to the dialogue.",
-      "ru": "Закройте книгу и послушайте диалог.",
-      "es": "Cierra el libro y escucha el diálogo."
-    },
-    {
-      "it": "Rispondete.",
-      "en": "Answer.",
-      "ru": "Отвечайте.",
-      "es": "Respuesta."
-    },
-    {
-      "it": "Di chi parlano i due ragazzi?",
-      "en": "Who are the two boys talking about?",
-      "ru": "О ком говорят двое парней?",
-      "es": "¿De quién están hablando los dos chicos?"
-    },
-    {
-      "it": "Quali aggettivi usano per descrivere questa persona?",
-      "en": "Which adjectives do they use to describe this person?",
-      "ru": "Какие прилагательные они используют для описания этого человека?",
-      "es": "¿Qué adjetivos utilizan para describir a esta persona?"
-    },
-    {
-      "it": "Abbinate.",
-      "en": "Match.",
-      "ru": "Сопоставьте.",
-      "es": "Fósforo."
-    },
-    {
-      "it": "Leggete e verificate.",
-      "en": "Read and check.",
-      "ru": "Прочитайте и проверьте.",
-      "es": "Lee y comprueba."
-    },
-    {
-      "it": "Completate.",
-      "en": "Complete.",
-      "ru": "Заполните / дополните.",
-      "es": "Completo."
-    },
-    {
-      "it": "Completate con avere.",
-      "en": "Complete with 'avere'.",
-      "ru": "Заполните с помощью «avere».",
-      "es": "Completar con 'avere'."
-    },
-    {
-      "it": "Completate con essere.",
-      "en": "Complete with 'essere'.",
-      "ru": "Заполните с помощью «essere».",
-      "es": "Completar con 'essere'."
-    },
-    {
-      "it": "Rimettete in ordine.",
-      "en": "Put in order.",
-      "ru": "Расставьте в правильном порядке.",
-      "es": "Ordenar."
-    },
-    {
-      "it": "Cancellate i numeri sulle schede.",
-      "en": "Cross out the numbers on the cards.",
-      "ru": "Вычеркните числа на карточках.",
-      "es": "Tacha los números de las tarjetas."
-    },
-    {
-      "it": "Dove si completa una riga?",
-      "en": "Where do you complete a row?",
-      "ru": "Где вы заполняете строку?",
-      "es": "¿Dónde completas una fila?"
-    }
-  ],
-  "dialogues": [
-    {
-      "id": "D-A1L2-4-01",
-      "title": "Quanti anni hai? (informal)",
-      "register": "informal",
-      "context": {
-        "en": "Two students compare their ages during a class break",
-        "ru": "Два студента сравнивают возраст во время перерыва на уроке",
-        "es": "Dos estudiantes comparan sus edades durante un receso de clase"
-      },
-      "turns": [
+      "examples": [
         {
-          "speaker": "A",
+          "it": "undici, dodici, tredici, quattordici, quindici",
+          "en": "11, 12, 13, 14, 15",
+          "ru": "11, 12, 13, 14, 15",
+          "es": "11, 12, 13, 14, 15"
+        },
+        {
+          "it": "sedici, diciassette, diciotto, diciannove, venti",
+          "en": "16, 17, 18, 19, 20",
+          "ru": "16, 17, 18, 19, 20",
+          "es": "16, 17, 18, 19, 20"
+        },
+        {
+          "it": "ventuno, ventidue, ventitré, ventotto",
+          "en": "21, 22, 23, 28",
+          "ru": "21, 22, 23, 28",
+          "es": "21, 22, 23, 28"
+        },
+        {
+          "it": "trenta, quaranta, cinquanta, sessanta",
+          "en": "30, 40, 50, 60",
+          "ru": "30, 40, 50, 60",
+          "es": "30, 40, 50, 60"
+        },
+        {
+          "it": "settanta, ottanta, novanta, cento",
+          "en": "70, 80, 90, 100",
+          "ru": "70, 80, 90, 100",
+          "es": "70, 80, 90, 100"
+        },
+        {
+          "it": "trentatré, quarantotto, novantuno",
+          "en": "33, 48, 91",
+          "ru": "33, 48, 91",
+          "es": "33, 48, 91"
+        }
+      ]
+    },
+    {
+      "id": "A1-L2-4-R05",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Asking and saying age",
+        "ru": "Как спросить и сказать возраст",
+        "es": "Preguntar y decir la edad"
+      },
+      "description": {
+        "en": "Ask 'Quanti anni hai?' to a friend and 'Quanti anni ha?' to someone you address as Lei. Answer 'Ho ... anni' or, without repeating anni, 'Ne ho ...'. Before 'anni' some numbers are shortened: vent'anni, ventun anni, ventott'anni, trent'anni. If you are the same age, say 'Siamo coetanei' (coetanee for two women) or 'Abbiamo la stessa età'.",
+        "ru": "Другу говорят Quanti anni hai?, а тому, к кому обращаются на Lei, — Quanti anni ha? Отвечают Ho ... anni или, не повторяя anni, Ne ho ... Перед anni некоторые числа сокращаются: vent'anni, ventun anni, ventott'anni, trent'anni. Если вы ровесники, скажите Siamo coetanei (coetanee — о двух женщинах) или Abbiamo la stessa età.",
+        "es": "A un amigo se le pregunta «Quanti anni hai?» y a alguien a quien tratas de usted, «Quanti anni ha?». Se responde «Ho ... anni» o, sin repetir anni, «Ne ho ...». Delante de «anni» algunos números se acortan: vent'anni, ventun anni, ventott'anni, trent'anni. Si tienen la misma edad, se dice «Siamo coetanei» (coetanee si son dos mujeres) o «Abbiamo la stessa età»."
+      },
+      "table": {
+        "headers": [
+          "",
+          "informale (tu)",
+          "formale (Lei)"
+        ],
+        "rows": [
+          [
+            "chiedere",
+            "Quanti anni hai?",
+            "Quanti anni ha?"
+          ],
+          [
+            "ricambiare",
+            "E tu?",
+            "E Lei?"
+          ],
+          [
+            "rispondere",
+            "Ho ventott'anni. / Ne ho ventotto.",
+            "Ho cinquant'anni. / Ne ho cinquanta."
+          ]
+        ]
+      },
+      "examples": [
+        {
           "it": "Quanti anni hai?",
           "en": "How old are you?",
           "ru": "Сколько тебе лет?",
-          "es": "¿Cuántos años tiene?"
+          "es": "¿Cuántos años tienes?",
+          "context": "informal"
         },
         {
-          "speaker": "B",
-          "it": "Ho venticinque anni. E tu?",
-          "en": "I am twenty-five. And you?",
-          "ru": "Мне двадцать пять. А тебе?",
-          "es": "Tengo veinticinco años. ¿Y tú?"
+          "it": "Quanti anni ha, signora?",
+          "en": "How old are you, madam?",
+          "ru": "Сколько вам лет, синьора?",
+          "es": "¿Cuántos años tiene, señora?",
+          "context": "formal"
         },
         {
-          "speaker": "A",
-          "it": "Ho ventisei anni. Siamo quasi coetanei!",
-          "en": "I am twenty-six. We are almost the same age!",
-          "ru": "Мне двадцать шесть. Мы почти ровесники!",
-          "es": "Tengo veintiséis años. ¡Tenemos casi la misma edad!"
+          "it": "Ho vent'anni.",
+          "en": "I'm twenty.",
+          "ru": "Мне двадцать лет.",
+          "es": "Tengo veinte años."
         },
         {
-          "speaker": "B",
-          "it": "Sì, abbiamo quasi la stessa età!",
-          "en": "Yes, we are almost the same age!",
-          "ru": "Да, мы почти одного возраста!",
-          "es": "¡Sí, tenemos casi la misma edad!"
+          "it": "Ho ventun anni.",
+          "en": "I'm twenty-one.",
+          "ru": "Мне двадцать один год.",
+          "es": "Tengo veintiún años."
+        },
+        {
+          "it": "Ne ho trenta.",
+          "en": "I'm thirty.",
+          "ru": "Мне тридцать.",
+          "es": "Tengo treinta."
+        },
+        {
+          "it": "Siamo coetanei! Abbiamo la stessa età.",
+          "en": "We're the same age!",
+          "ru": "Мы ровесники! Нам одинаково лет.",
+          "es": "¡Somos de la misma edad! Tenemos los mismos años."
+        }
+      ]
+    },
+    {
+      "id": "A1-L2-4-R06",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Chatting like an Italian: boh, mah, scherzo!",
+        "ru": "Говорим как итальянцы: boh, mah, scherzo!",
+        "es": "Hablar como un italiano: boh, mah, scherzo!"
+      },
+      "description": {
+        "en": "In relaxed conversation Italians use short words: 'boh' (dunno), 'mah' (hmm, not sure), 'Ma vai!' (come on! no way!) and 'Scherzo!' (just kidding!). Adding 'no?' at the end asks for agreement: 'Bella Carla, no?'. To greet a friend warmly say 'Sono contento/contenta di vederti!', and remember: the weekend is 'il fine settimana'.",
+        "ru": "В непринуждённом разговоре итальянцы используют короткие слова: boh (без понятия), mah (хм, не уверен), Ma vai! (да ладно!) и Scherzo! (шучу!). No? в конце фразы просит согласия: Bella Carla, no? — Красивая Карла, правда? Чтобы тепло поприветствовать друга, скажите Sono contento/contenta di vederti! (Рад/рада тебя видеть!). И запомните: выходные — il fine settimana.",
+        "es": "En la conversación relajada los italianos usan palabras cortas: «boh» (ni idea), «mah» (pues, no sé), «Ma vai!» (¡anda ya!) y «Scherzo!» (¡es broma!). Añadir «no?» al final pide que el otro esté de acuerdo: «Bella Carla, no?». Para saludar con cariño a un amigo: «Sono contento/contenta di vederti!». Y recuerda: el fin de semana es «il fine settimana»."
+      },
+      "examples": [
+        {
+          "it": "Quanti anni ha? – Boh!",
+          "en": "How old is she? – Dunno!",
+          "ru": "Сколько ей лет? – Без понятия!",
+          "es": "¿Cuántos años tiene? – ¡Ni idea!",
+          "context": "informal"
+        },
+        {
+          "it": "Mah... ventisei, ventisette.",
+          "en": "Hmm... twenty-six, twenty-seven.",
+          "ru": "Хм... двадцать шесть, двадцать семь.",
+          "es": "Pues... veintiséis, veintisiete.",
+          "context": "informal"
+        },
+        {
+          "it": "È troppo bella per te! Scherzo!",
+          "en": "She's too beautiful for you! Just kidding!",
+          "ru": "Она слишком красивая для тебя! Шучу!",
+          "es": "¡Es demasiado guapa para ti! ¡Es broma!",
+          "context": "informal"
+        },
+        {
+          "it": "Bella giornata, no?",
+          "en": "Lovely day, isn't it?",
+          "ru": "Чудесный день, правда?",
+          "es": "Qué día tan bonito, ¿no?",
+          "context": "informal"
+        },
+        {
+          "it": "Sono contenta di vederti!",
+          "en": "I'm happy to see you! (a woman speaking)",
+          "ru": "Рада тебя видеть!",
+          "es": "¡Me alegro de verte!",
+          "context": "informal"
+        },
+        {
+          "it": "È quasi fine settimana!",
+          "en": "It's almost the weekend!",
+          "ru": "Скоро выходные!",
+          "es": "¡Ya casi es fin de semana!"
+        }
+      ]
+    },
+    {
+      "id": "A1-L2-4-R07",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Review: stare, essere, chiamarsi",
+        "ru": "Повторение: stare, essere, chiamarsi",
+        "es": "Repaso: stare, essere, chiamarsi"
+      },
+      "description": {
+        "en": "Now you know four key irregular verbs. 'Chiamarsi' gives your name, 'essere' says who and how you are, 'stare' says how you feel, 'avere' says what you have and your age. A full introduction uses them all: 'Mi chiamo Ana, sono messicana, ho ventidue anni e sto bene!'.",
+        "ru": "Теперь вы знаете четыре главных неправильных глагола. Chiamarsi — имя, essere — кто вы и какой вы, stare — как вы себя чувствуете, avere — что у вас есть и ваш возраст. В полном рассказе о себе используются все: Mi chiamo Ana, sono messicana, ho ventidue anni e sto bene!",
+        "es": "Ya conoces cuatro verbos irregulares clave. «Chiamarsi» da tu nombre, «essere» dice quién y cómo eres, «stare» cómo te sientes y «avere» lo que tienes y tu edad. Una presentación completa los usa todos: «Mi chiamo Ana, sono messicana, ho ventidue anni e sto bene!»."
+      },
+      "table": {
+        "headers": [
+          "",
+          "stare",
+          "essere",
+          "avere",
+          "chiamarsi"
+        ],
+        "rows": [
+          [
+            "io",
+            "sto",
+            "sono",
+            "ho",
+            "mi chiamo"
+          ],
+          [
+            "tu",
+            "stai",
+            "sei",
+            "hai",
+            "ti chiami"
+          ],
+          [
+            "lui / lei / Lei",
+            "sta",
+            "è",
+            "ha",
+            "si chiama"
+          ],
+          [
+            "noi",
+            "stiamo",
+            "siamo",
+            "abbiamo",
+            "ci chiamiamo"
+          ],
+          [
+            "voi",
+            "state",
+            "siete",
+            "avete",
+            "vi chiamate"
+          ],
+          [
+            "loro",
+            "stanno",
+            "sono",
+            "hanno",
+            "si chiamano"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Mi chiamo Ana, sono messicana, ho ventidue anni e sto bene!",
+          "en": "My name is Ana, I'm Mexican, I'm twenty-two and I'm fine!",
+          "ru": "Меня зовут Ана, я мексиканка, мне двадцать два года, и у меня всё хорошо!",
+          "es": "¡Me llamo Ana, soy mexicana, tengo veintidós años y estoy bien!"
+        },
+        {
+          "it": "Come stai? – Sto bene, grazie.",
+          "en": "How are you? – I'm fine, thanks.",
+          "ru": "Как дела? – Хорошо, спасибо.",
+          "es": "¿Cómo estás? – Estoy bien, gracias.",
+          "context": "informal"
+        },
+        {
+          "it": "Loro si chiamano Gianni e Bruno e sono amici.",
+          "en": "Their names are Gianni and Bruno and they're friends.",
+          "ru": "Их зовут Джанни и Бруно, они друзья.",
+          "es": "Se llaman Gianni y Bruno y son amigos."
+        },
+        {
+          "it": "Voi state bene? Avete fame?",
+          "en": "Are you all well? Are you hungry?",
+          "ru": "Как вы? Вы голодны?",
+          "es": "¿Están bien? ¿Tienen hambre?"
         }
       ],
-      "practice_prompts": [
-        {
-          "cue": {
-            "en": "Ask how old someone is (informal)",
-            "ru": "Спросите, сколько кому-то лет (неформально)",
-            "es": "Preguntar cuántos años tiene alguien (informal)"
-          },
-          "expected_it": "Quanti anni hai?"
-        },
-        {
-          "cue": {
-            "en": "Say your age using 'ho'",
-            "ru": "Назовите свой возраст с помощью «ho»",
-            "es": "Di tu edad usando 'ho'"
-          },
-          "expected_it": "Ho [numero] anni."
-        },
-        {
-          "cue": {
-            "en": "Say you are (almost) the same age",
-            "ru": "Скажите, что вы (почти) ровесники",
-            "es": "Di que tienes (casi) la misma edad"
-          },
-          "expected_it": "Siamo coetanei! / Abbiamo la stessa età."
-        }
-      ]
-    },
-    {
-      "id": "D-A1L2-4-02",
-      "title": "Ha il ragazzo? — Carla",
-      "register": "informal",
-      "context": {
-        "en": "Two male friends talk about Carla — the listening dialogue from the lesson",
-        "ru": "Двое друзей-мужчин разговаривают о Карле — диалог для аудирования из урока",
-        "es": "Dos amigos varones hablan sobre Carla: el diálogo de escucha de la lección."
-      },
-      "turns": [
-        {
-          "speaker": "Gianni",
-          "it": "Bella Carla, no?",
-          "en": "Carla is beautiful, isn't she?",
-          "ru": "Карла красивая, правда?",
-          "es": "Carla es hermosa, ¿no?"
-        },
-        {
-          "speaker": "Bruno",
-          "it": "Sì, è molto bella e carina.",
-          "en": "Yes, she is very beautiful and pretty.",
-          "ru": "Да, она очень красивая и милая.",
-          "es": "Sí, ella es muy hermosa y bonita."
-        },
-        {
-          "speaker": "Gianni",
-          "it": "Quanti anni ha?",
-          "en": "How old is she?",
-          "ru": "Сколько ей лет?",
-          "es": "¿Qué edad tiene ella?"
-        },
-        {
-          "speaker": "Bruno",
-          "it": "Mah... 26-27. Boh, perché?",
-          "en": "Hmm... 26-27. I don't know, why?",
-          "ru": "Хм... 26–27. Не знаю, а почему?",
-          "es": "Mmm... 26-27. No lo sé, ¿por qué?"
-        },
-        {
-          "speaker": "Gianni",
-          "it": "Ha il ragazzo?",
-          "en": "Does she have a boyfriend?",
-          "ru": "У неё есть парень?",
-          "es": "¿Tiene novio?"
-        },
-        {
-          "speaker": "Bruno",
-          "it": "No. Ma è troppo bella per te!",
-          "en": "No. But she is too beautiful for you!",
-          "ru": "Нет. Но она слишком красивая для тебя!",
-          "es": "No. ¡Pero ella es demasiado hermosa para ti!"
-        }
-      ],
-      "practice_prompts": [
-        {
-          "cue": {
-            "en": "Ask how old a third person is",
-            "ru": "Спросите, сколько лет третьему лицу",
-            "es": "Preguntar cuántos años tiene una tercera persona."
-          },
-          "expected_it": "Quanti anni ha?"
-        },
-        {
-          "cue": {
-            "en": "Ask if someone has a boyfriend/girlfriend",
-            "ru": "Спросите, есть ли у кого-то парень / девушка",
-            "es": "Preguntar si alguien tiene novio/novia"
-          },
-          "expected_it": "Ha il ragazzo? / Ha la ragazza?"
-        },
-        {
-          "cue": {
-            "en": "Say someone is 27 years old",
-            "ru": "Скажите, что кому-то 27 лет",
-            "es": "Digamos que alguien tiene 27 años."
-          },
-          "expected_it": "Ha 27 anni."
-        }
-      ]
-    },
-    {
-      "id": "D-A1L2-4-03",
-      "title": "Quanti anni ha? (formale)",
-      "register": "formal",
-      "context": {
-        "en": "A formal exchange about age",
-        "ru": "Официальный обмен репликами о возрасте",
-        "es": "Un intercambio formal sobre la edad."
-      },
-      "turns": [
-        {
-          "speaker": "A",
-          "it": "Quanti anni ha, signora Rossi?",
-          "en": "How old are you, Mrs. Rossi?",
-          "ru": "Сколько вам лет, госпожа Росси?",
-          "es": "¿Cuántos años tiene usted, señora Rossi?"
-        },
-        {
-          "speaker": "B",
-          "it": "Ho quarantadue anni. E Lei?",
-          "en": "I am forty-two. And you?",
-          "ru": "Мне сорок два. А вам?",
-          "es": "Tengo cuarenta y dos años. ¿Y tú?"
-        },
-        {
-          "speaker": "A",
-          "it": "Ne ho quarantacinque.",
-          "en": "I am forty-five.",
-          "ru": "Мне сорок пять.",
-          "es": "Tengo cuarenta y cinco años."
-        }
-      ],
-      "practice_prompts": [
-        {
-          "cue": {
-            "en": "Ask age formally using a courtesy title",
-            "ru": "Официально спросите о возрасте, используя вежливое обращение",
-            "es": "Preguntar la edad formalmente usando un título de cortesía."
-          },
-          "expected_it": "Quanti anni ha, signor/signora [cognome]?"
-        },
-        {
-          "cue": {
-            "en": "Give your age using 'ne ho'",
-            "ru": "Назовите свой возраст с помощью «ne ho»",
-            "es": "Da tu edad usando 'ne ho'"
-          },
-          "expected_it": "Ne ho [numero]."
-        }
-      ]
-    },
-    {
-      "id": "D-A1L2-4-04",
-      "title": "Come stai? Sensazioni e bisogni",
-      "register": "informal",
-      "context": {
-        "en": "Two students talk about hunger, thirst, tiredness, fear, and study plans.",
-        "ru": "Два студента говорят о голоде, жажде, усталости, страхе и планах на учёбу.",
-        "es": "Dos estudiantes hablan sobre el hambre, la sed, el cansancio, el miedo y los planes de estudio."
-      },
-      "turns": [
-        {
-          "speaker": "A",
-          "it": "Ciao, Elena. Come stai oggi?",
-          "en": "Hi, Elena. How are you today?",
-          "ru": "Привет, Елена. Как ты сегодня?",
-          "es": "Hola elena. ¿Cómo estás hoy?"
-        },
-        {
-          "speaker": "B",
-          "it": "Così così. Ho sonno e ho fame.",
-          "en": "So-so. I'm sleepy and hungry.",
-          "ru": "Так себе. Хочу спать и есть.",
-          "es": "Más o menos. Tengo sueño y hambre."
-        },
-        {
-          "speaker": "A",
-          "it": "Anch'io ho fame. Hai anche sete?",
-          "en": "I'm hungry too. Are you also thirsty?",
-          "ru": "Я тоже голодный. Ты ещё хочешь пить?",
-          "es": "Yo también tengo hambre. ¿Tú también tienes sed?"
-        },
-        {
-          "speaker": "B",
-          "it": "Sì, ho molta sete.",
-          "en": "Yes, I'm very thirsty.",
-          "ru": "Да, очень хочу пить.",
-          "es": "Sí, tengo mucha sed."
-        },
-        {
-          "speaker": "A",
-          "it": "Ho una bottiglia d'acqua. Vuoi un po'?",
-          "en": "I have a bottle of water. Do you want some?",
-          "ru": "У меня есть бутылка воды. Хочешь немного?",
-          "es": "Tengo una botella de agua. ¿Quieres un poco?"
-        },
-        {
-          "speaker": "B",
-          "it": "Sì, grazie. Sei molto gentile.",
-          "en": "Yes, thanks. You're very kind.",
-          "ru": "Да, спасибо. Ты очень добрый.",
-          "es": "Sí, gracias. Es usted muy amable."
-        },
-        {
-          "speaker": "A",
-          "it": "Prego. Hai freddo?",
-          "en": "You're welcome. Are you cold?",
-          "ru": "Пожалуйста. Тебе холодно?",
-          "es": "De nada. ¿Tienes frío?"
-        },
-        {
-          "speaker": "B",
-          "it": "No, ho caldo. L'aula è calda.",
-          "en": "No, I'm hot. The classroom is warm.",
-          "ru": "Нет, мне жарко. В аудитории тепло.",
-          "es": "No, tengo calor. El aula es cálida."
-        },
-        {
-          "speaker": "A",
-          "it": "È vero. Io ho anche mal di testa.",
-          "en": "That's true. I also have a headache.",
-          "ru": "Это правда. У меня ещё болит голова.",
-          "es": "Eso es cierto. A mí también me duele la cabeza."
-        },
-        {
-          "speaker": "B",
-          "it": "Mi dispiace. Hai un esame oggi?",
-          "en": "I'm sorry. Do you have an exam today?",
-          "ru": "Мне жаль. У тебя сегодня экзамен?",
-          "es": "Lo lamento. ¿Tienes un examen hoy?"
-        },
-        {
-          "speaker": "A",
-          "it": "Sì, ho l'esame di italiano.",
-          "en": "Yes, I have the Italian exam.",
-          "ru": "Да, у меня экзамен по итальянскому.",
-          "es": "Sí, tengo el examen de italiano."
-        },
-        {
-          "speaker": "B",
-          "it": "Hai paura?",
-          "en": "Are you scared?",
-          "ru": "Ты боишься?",
-          "es": "¿Tienes miedo?"
-        },
-        {
-          "speaker": "A",
-          "it": "Un po'. Ho paura dei verbi.",
-          "en": "A little. I'm afraid of the verbs.",
-          "ru": "Немного. Боюсь глаголов.",
-          "es": "Un poco. Tengo miedo de los verbos."
-        },
-        {
-          "speaker": "B",
-          "it": "Io ho paura dei numeri.",
-          "en": "I'm afraid of the numbers.",
-          "ru": "Я боюсь чисел.",
-          "es": "Tengo miedo de los números."
-        },
-        {
-          "speaker": "A",
-          "it": "Possiamo studiare insieme.",
-          "en": "We can study together.",
-          "ru": "Можем учиться вместе.",
-          "es": "Podemos estudiar juntos."
-        },
-        {
-          "speaker": "B",
-          "it": "Sì, volentieri. Quanti anni hai?",
-          "en": "Yes, gladly. How old are you?",
-          "ru": "Да, с удовольствием. Сколько тебе лет?",
-          "es": "Sí, con mucho gusto. ¿Cuántos años tiene?"
-        },
-        {
-          "speaker": "A",
-          "it": "Ho ventotto anni. E tu?",
-          "en": "I'm twenty-eight. And you?",
-          "ru": "Мне двадцать восемь. А тебе?",
-          "es": "Tengo veintiocho años. ¿Y tú?"
-        },
-        {
-          "speaker": "B",
-          "it": "Ho ventidue anni.",
-          "en": "I'm twenty-two.",
-          "ru": "Мне двадцать два.",
-          "es": "Tengo veintidós."
-        },
-        {
-          "speaker": "A",
-          "it": "Bene, cominciamo con domande facili.",
-          "en": "Good, let's start with easy questions.",
-          "ru": "Хорошо, начнём с лёгких вопросов.",
-          "es": "Bien, comencemos con preguntas fáciles."
-        },
-        {
-          "speaker": "B",
-          "it": "Va bene. Qual è il tuo numero di telefono?",
-          "en": "Okay. What's your phone number?",
-          "ru": "Хорошо. Какой у тебя номер телефона?",
-          "es": "Bueno. ¿Cuál es tu número de teléfono?"
-        },
-        {
-          "speaker": "A",
-          "it": "Tre quattro cinque, due uno zero, nove otto sette.",
-          "en": "Three four five, two one zero, nine eight seven.",
-          "ru": "Три четыре пять, два один ноль, девять восемь семь.",
-          "es": "Tres cuatro cinco, dos uno cero, nueve ocho siete."
-        },
-        {
-          "speaker": "B",
-          "it": "Perfetto. Io ti chiamo dopo.",
-          "en": "Perfect. I'll call you later.",
-          "ru": "Отлично. Я тебе позвоню потом.",
-          "es": "Perfecto. Te llamaré más tarde."
-        },
-        {
-          "speaker": "A",
-          "it": "Hai tempo alle cinque?",
-          "en": "Do you have time at five?",
-          "ru": "У тебя есть время в пять?",
-          "es": "¿Tienes tiempo a las cinco?"
-        },
-        {
-          "speaker": "B",
-          "it": "Sì, ho tempo alle cinque.",
-          "en": "Yes, I have time at five.",
-          "ru": "Да, у меня есть время в пять.",
-          "es": "Sí, tengo tiempo a las cinco."
-        },
-        {
-          "speaker": "A",
-          "it": "Studiamo in biblioteca?",
-          "en": "Shall we study in the library?",
-          "ru": "Будем заниматься в библиотеке?",
-          "es": "¿Estudiamos en la biblioteca?"
-        },
-        {
-          "speaker": "B",
-          "it": "Sì, ma prima prendiamo un caffè.",
-          "en": "Yes, but first let's get a coffee.",
-          "ru": "Да, но сначала выпьем кофе.",
-          "es": "Sí, pero primero tomemos un café."
-        },
-        {
-          "speaker": "A",
-          "it": "Buona idea. Ho bisogno di energia.",
-          "en": "Good idea. I need energy.",
-          "ru": "Хорошая идея. Мне нужна энергия.",
-          "es": "Buena idea. Necesito energía."
-        },
-        {
-          "speaker": "B",
-          "it": "Anch'io. Andiamo dopo la lezione.",
-          "en": "Me too. Let's go after the lesson.",
-          "ru": "Мне тоже. Пойдём после урока.",
-          "es": "Yo también. Vayamos después de la lección."
-        }
-      ]
-    }
-  ],
-  "verb_tables": [
-    {
-      "infinitive": "essere",
-      "translation": {
-        "en": "to be",
-        "ru": "быть",
-        "es": "ser"
-      },
-      "forms": {
-        "io": "sono",
-        "tu": "sei",
-        "lui/lei/Lei": "è",
-        "noi": "siamo",
-        "voi": "siete",
-        "loro": "sono"
-      }
-    },
-    {
-      "infinitive": "avere",
-      "translation": {
-        "en": "to have",
-        "ru": "иметь",
-        "es": "tener"
-      },
-      "forms": {
-        "io": "ho",
-        "tu": "hai",
-        "lui/lei/Lei": "ha",
-        "noi": "abbiamo",
-        "voi": "avete",
-        "loro": "hanno"
-      }
-    },
-    {
-      "infinitive": "stare",
-      "translation": {
-        "en": "to stay / to be (health)",
-        "ru": "находиться / чувствовать себя",
-        "es": "quedarse / estar (salud)"
-      },
-      "forms": {
+      "conjugations": {
         "io": "sto",
         "tu": "stai",
         "lui/lei/Lei": "sta",
@@ -1346,5 +637,2829 @@
         "loro": "stanno"
       }
     }
+  ],
+  "flashcards": [
+    {
+      "id": "w_troppo",
+      "term": "troppo",
+      "en": "too, too much",
+      "ru": "слишком",
+      "es": "demasiado",
+      "type": {
+        "en": "adverb",
+        "ru": "наречие",
+        "es": "adverbio"
+      },
+      "lemma": "troppo",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "Questo caffè è troppo caldo.",
+        "en": "This coffee is too hot.",
+        "ru": "Этот кофе слишком горячий.",
+        "es": "Este café está demasiado caliente."
+      },
+      "note": "Also an adjective: troppo/troppa/troppi/troppe (too much, too many)."
+    },
+    {
+      "id": "w_eta",
+      "term": "l'età",
+      "en": "age",
+      "ru": "возраст",
+      "es": "edad",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "età",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "età",
+      "category": "people",
+      "example": {
+        "it": "Qual è la tua età?",
+        "en": "What is your age?",
+        "ru": "Какой у тебя возраст?",
+        "es": "¿Cuál es tu edad?"
+      }
+    },
+    {
+      "id": "w_anno",
+      "term": "l'anno",
+      "en": "year",
+      "ru": "год",
+      "es": "año",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "anno",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "anni",
+      "category": "time_calendar",
+      "example": {
+        "it": "Ho venticinque anni.",
+        "en": "I'm twenty-five years old.",
+        "ru": "Мне двадцать пять лет.",
+        "es": "Tengo veinticinco años."
+      },
+      "note": "avere ... anni = to be ... years old."
+    },
+    {
+      "id": "w_boh",
+      "term": "boh",
+      "en": "dunno, who knows",
+      "ru": "не знаю, кто его знает",
+      "es": "ni idea, quién sabe",
+      "type": {
+        "en": "interjection",
+        "ru": "междометие",
+        "es": "interjección"
+      },
+      "lemma": "boh",
+      "pos": "interjection",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Dov'è Marco? Boh!",
+        "en": "Where's Marco? Dunno!",
+        "ru": "Где Марко? Без понятия!",
+        "es": "¿Dónde está Marco? ¡Ni idea!"
+      },
+      "note": "Colloquial."
+    },
+    {
+      "id": "w_mah",
+      "term": "mah",
+      "en": "well, hmm",
+      "ru": "ну, хм",
+      "es": "bueno, pues",
+      "type": {
+        "en": "interjection",
+        "ru": "междометие",
+        "es": "interjección"
+      },
+      "lemma": "mah",
+      "pos": "interjection",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Ti piace? Mah, non lo so.",
+        "en": "Do you like it? Hmm, I don't know.",
+        "ru": "Тебе нравится? Хм, не знаю.",
+        "es": "¿Te gusta? Bueno, no sé."
+      },
+      "note": "Expresses doubt or uncertainty."
+    },
+    {
+      "id": "w_scherzo",
+      "term": "scherzo",
+      "en": "just kidding",
+      "ru": "шучу",
+      "es": "es broma",
+      "type": {
+        "en": "interjection",
+        "ru": "междометие",
+        "es": "interjección"
+      },
+      "lemma": "scherzo",
+      "pos": "interjection",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Ho novant'anni... scherzo!",
+        "en": "I'm ninety... just kidding!",
+        "ru": "Мне девяносто лет... шучу!",
+        "es": "Tengo noventa años... ¡es broma!"
+      },
+      "note": "Lit. \"I'm joking\" (from scherzare); also a noun: lo scherzo = joke."
+    },
+    {
+      "id": "w_avere",
+      "term": "avere",
+      "en": "to have",
+      "ru": "иметь",
+      "es": "tener, haber",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "avere",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Ho una sorella e un fratello.",
+        "en": "I have a sister and a brother.",
+        "ru": "У меня есть сестра и брат.",
+        "es": "Tengo una hermana y un hermano."
+      }
+    },
+    {
+      "id": "w_occhi_azzurri",
+      "term": "occhi azzurri",
+      "en": "blue eyes",
+      "ru": "голубые глаза",
+      "es": "ojos azules",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "occhi azzurri",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "body_appearance",
+      "example": {
+        "it": "Lucia ha gli occhi azzurri.",
+        "en": "Lucia has blue eyes.",
+        "ru": "У Лючии голубые глаза.",
+        "es": "Lucia tiene los ojos azules."
+      },
+      "note": "Phrase; singular l'occhio azzurro. Candidate pos was noun."
+    },
+    {
+      "id": "w_avere_fame",
+      "term": "avere fame",
+      "en": "to be hungry",
+      "ru": "быть голодным, хотеть есть",
+      "es": "tener hambre",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "avere fame",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Ho fame, mangiamo?",
+        "en": "I'm hungry, shall we eat?",
+        "ru": "Я голоден, поедим?",
+        "es": "Tengo hambre, ¿comemos?"
+      }
+    },
+    {
+      "id": "w_avere_tempo",
+      "term": "avere tempo",
+      "en": "to have time",
+      "ru": "иметь время",
+      "es": "tener tiempo",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "avere tempo",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Oggi non ho tempo.",
+        "en": "Today I don't have time.",
+        "ru": "Сегодня у меня нет времени.",
+        "es": "Hoy no tengo tiempo."
+      }
+    },
+    {
+      "id": "w_bagno",
+      "term": "il bagno",
+      "en": "bathroom",
+      "ru": "ванная, туалет",
+      "es": "baño",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "bagno",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "bagni",
+      "category": "home",
+      "example": {
+        "it": "Scusi, dov'è il bagno?",
+        "en": "Excuse me, where is the bathroom?",
+        "ru": "Извините, где туалет?",
+        "es": "Perdone, ¿dónde está el baño?"
+      }
+    },
+    {
+      "id": "w_fratelli",
+      "term": "il fratello",
+      "en": "brother",
+      "ru": "брат",
+      "es": "hermano",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "fratello",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "fratelli",
+      "category": "family",
+      "example": {
+        "it": "Mio fratello si chiama Paolo.",
+        "en": "My brother's name is Paolo.",
+        "ru": "Моего брата зовут Паоло.",
+        "es": "Mi hermano se llama Paolo."
+      },
+      "note": "Candidate was the plural \"fratelli\"; term set to singular. Plural fratelli also means siblings."
+    },
+    {
+      "id": "w_giacca",
+      "term": "la giacca",
+      "en": "jacket",
+      "ru": "пиджак, куртка",
+      "es": "chaqueta, saco",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "giacca",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "giacche",
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Metto la giacca, fa freddo.",
+        "en": "I'm putting on my jacket, it's cold.",
+        "ru": "Я надену куртку, холодно.",
+        "es": "Me pongo la chaqueta, hace frío."
+      }
+    },
+    {
+      "id": "w_avere_mal_di_testa",
+      "term": "avere mal di testa",
+      "en": "to have a headache",
+      "ru": "иметь головную боль",
+      "es": "tener dolor de cabeza",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "avere mal di testa",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "body_appearance",
+      "example": {
+        "it": "Oggi ho mal di testa.",
+        "en": "Today I have a headache.",
+        "ru": "Сегодня у меня болит голова.",
+        "es": "Hoy tengo dolor de cabeza."
+      }
+    },
+    {
+      "id": "w_armadio",
+      "term": "l'armadio",
+      "en": "wardrobe",
+      "ru": "шкаф",
+      "es": "armario, ropero",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "armadio",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "armadi",
+      "category": "home",
+      "example": {
+        "it": "I vestiti sono nell'armadio.",
+        "en": "The clothes are in the wardrobe.",
+        "ru": "Одежда в шкафу.",
+        "es": "La ropa está en el armario."
+      }
+    },
+    {
+      "id": "w_giornali",
+      "term": "il giornale",
+      "en": "newspaper",
+      "ru": "газета",
+      "es": "periódico, diario",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "giornale",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "giornali",
+      "category": "communication",
+      "example": {
+        "it": "La mattina leggo il giornale.",
+        "en": "In the morning I read the newspaper.",
+        "ru": "Утром я читаю газету.",
+        "es": "Por la mañana leo el periódico."
+      },
+      "note": "Candidate was the plural \"giornali\"; term set to singular."
+    },
+    {
+      "id": "w_sposato",
+      "term": "sposato",
+      "en": "married",
+      "ru": "женатый, замужняя",
+      "es": "casado",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "sposato",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "family",
+      "example": {
+        "it": "Mio fratello è sposato.",
+        "en": "My brother is married.",
+        "ru": "Мой брат женат.",
+        "es": "Mi hermano está casado."
+      }
+    },
+    {
+      "id": "w_amici",
+      "term": "l'amico",
+      "en": "friend",
+      "ru": "друг",
+      "es": "amigo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "amico",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "amici",
+      "category": "people",
+      "example": {
+        "it": "Stasera esco con un amico.",
+        "en": "Tonight I'm going out with a friend.",
+        "ru": "Сегодня вечером я иду гулять с другом.",
+        "es": "Esta noche salgo con un amigo."
+      },
+      "note": "Candidate was the plural \"amici\"; term set to singular. f: l'amica, pl. amiche."
+    },
+    {
+      "id": "w_auto",
+      "term": "l'auto",
+      "en": "car",
+      "ru": "машина, авто",
+      "es": "coche, auto, carro",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "auto",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "auto",
+      "category": "city_transport",
+      "example": {
+        "it": "La mia auto è rossa.",
+        "en": "My car is red.",
+        "ru": "Моя машина красная.",
+        "es": "Mi coche es rojo."
+      },
+      "note": "Short for automobile; invariable."
+    },
+    {
+      "id": "w_bianco",
+      "term": "bianco",
+      "en": "white",
+      "ru": "белый",
+      "es": "blanco",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "bianco",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "colors",
+      "example": {
+        "it": "Ho una camicia bianca.",
+        "en": "I have a white shirt.",
+        "ru": "У меня белая рубашка.",
+        "es": "Tengo una camisa blanca."
+      },
+      "note": "Plural: bianchi, bianche."
+    },
+    {
+      "id": "w_avere_voglia_di_expr",
+      "term": "avere voglia di",
+      "en": "to feel like, to want",
+      "ru": "хотеть, иметь желание",
+      "es": "tener ganas de",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "avere voglia di",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "emotions",
+      "example": {
+        "it": "Ho voglia di un gelato.",
+        "en": "I feel like an ice cream.",
+        "ru": "Мне хочется мороженого.",
+        "es": "Tengo ganas de un helado."
+      }
+    },
+    {
+      "id": "w_bruno",
+      "term": "bruno",
+      "en": "dark-haired, brown",
+      "ru": "темноволосый",
+      "es": "moreno",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "bruno",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "body_appearance",
+      "example": {
+        "it": "Mia sorella è bruna.",
+        "en": "My sister is dark-haired.",
+        "ru": "Моя сестра — брюнетка.",
+        "es": "Mi hermana es morena."
+      }
+    },
+    {
+      "id": "w_avere_caldo",
+      "term": "avere caldo",
+      "en": "to be hot",
+      "ru": "жарко (мне жарко)",
+      "es": "tener calor",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "avere caldo",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "weather_seasons",
+      "example": {
+        "it": "Ho caldo, apro la finestra.",
+        "en": "I'm hot, I'll open the window.",
+        "ru": "Мне жарко, я открою окно.",
+        "es": "Tengo calor, abro la ventana."
+      }
+    },
+    {
+      "id": "w_avere_fretta",
+      "term": "avere fretta",
+      "en": "to be in a hurry",
+      "ru": "спешить",
+      "es": "tener prisa, estar apurado",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "avere fretta",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Scusa, ho fretta.",
+        "en": "Sorry, I'm in a hurry.",
+        "ru": "Извини, я спешу.",
+        "es": "Perdona, tengo prisa."
+      }
+    },
+    {
+      "id": "w_tredici",
+      "term": "tredici",
+      "en": "thirteen",
+      "ru": "тринадцать",
+      "es": "trece",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "tredici",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Mio figlio ha tredici anni.",
+        "en": "My son is thirteen.",
+        "ru": "Моему сыну тринадцать лет.",
+        "es": "Mi hijo tiene trece años."
+      }
+    },
+    {
+      "id": "w_quattordici",
+      "term": "quattordici",
+      "en": "fourteen",
+      "ru": "четырнадцать",
+      "es": "catorce",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "quattordici",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Nella classe ci sono quattordici studenti.",
+        "en": "There are fourteen students in the class.",
+        "ru": "В классе четырнадцать студентов.",
+        "es": "En la clase hay catorce estudiantes."
+      }
+    },
+    {
+      "id": "w_quindici",
+      "term": "quindici",
+      "en": "fifteen",
+      "ru": "пятнадцать",
+      "es": "quince",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "quindici",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Il gelato costa quindici euro?",
+        "en": "The ice cream costs fifteen euros?",
+        "ru": "Мороженое стоит пятнадцать евро?",
+        "es": "¿El helado cuesta quince euros?"
+      }
+    },
+    {
+      "id": "w_sedici",
+      "term": "sedici",
+      "en": "sixteen",
+      "ru": "шестнадцать",
+      "es": "dieciséis",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "sedici",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Abito al numero sedici.",
+        "en": "I live at number sixteen.",
+        "ru": "Я живу в доме номер шестнадцать.",
+        "es": "Vivo en el número dieciséis."
+      }
+    },
+    {
+      "id": "w_diciassette",
+      "term": "diciassette",
+      "en": "seventeen",
+      "ru": "семнадцать",
+      "es": "diecisiete",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "diciassette",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Mia sorella ha diciassette anni.",
+        "en": "My sister is seventeen.",
+        "ru": "Моей сестре семнадцать лет.",
+        "es": "Mi hermana tiene diecisiete años."
+      }
+    },
+    {
+      "id": "w_diciotto",
+      "term": "diciotto",
+      "en": "eighteen",
+      "ru": "восемнадцать",
+      "es": "dieciocho",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "diciotto",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "A diciotto anni prendo la patente.",
+        "en": "At eighteen I'll get my driving licence.",
+        "ru": "В восемнадцать лет я получу права.",
+        "es": "A los dieciocho años saco el carnet."
+      }
+    },
+    {
+      "id": "w_diciannove",
+      "term": "diciannove",
+      "en": "nineteen",
+      "ru": "девятнадцать",
+      "es": "diecinueve",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "diciannove",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Il treno parte alle diciannove.",
+        "en": "The train leaves at seven p.m.",
+        "ru": "Поезд отправляется в девятнадцать часов.",
+        "es": "El tren sale a las diecinueve."
+      }
+    },
+    {
+      "id": "w_ventuno",
+      "term": "ventuno",
+      "en": "twenty-one",
+      "ru": "двадцать один",
+      "es": "veintiuno",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "ventuno",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Ho ventuno anni.",
+        "en": "I'm twenty-one.",
+        "ru": "Мне двадцать один год.",
+        "es": "Tengo veintiún años."
+      }
+    },
+    {
+      "id": "w_ventidue",
+      "term": "ventidue",
+      "en": "twenty-two",
+      "ru": "двадцать два",
+      "es": "veintidós",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "ventidue",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Siamo in ventidue alla festa.",
+        "en": "There are twenty-two of us at the party.",
+        "ru": "На вечеринке нас двадцать два человека.",
+        "es": "Somos veintidós en la fiesta."
+      }
+    },
+    {
+      "id": "w_ventitre",
+      "term": "ventitré",
+      "en": "twenty-three",
+      "ru": "двадцать три",
+      "es": "veintitrés",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "ventitré",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Oggi è il ventitré maggio.",
+        "en": "Today is the twenty-third of May.",
+        "ru": "Сегодня двадцать третье мая.",
+        "es": "Hoy es veintitrés de mayo."
+      }
+    },
+    {
+      "id": "w_ventiquattro",
+      "term": "ventiquattro",
+      "en": "twenty-four",
+      "ru": "двадцать четыре",
+      "es": "veinticuatro",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "ventiquattro",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Un giorno ha ventiquattro ore.",
+        "en": "A day has twenty-four hours.",
+        "ru": "В сутках двадцать четыре часа.",
+        "es": "Un día tiene veinticuatro horas."
+      }
+    },
+    {
+      "id": "w_venticinque",
+      "term": "venticinque",
+      "en": "twenty-five",
+      "ru": "двадцать пять",
+      "es": "veinticinco",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "venticinque",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Il biglietto costa venticinque euro.",
+        "en": "The ticket costs twenty-five euros.",
+        "ru": "Билет стоит двадцать пять евро.",
+        "es": "La entrada cuesta veinticinco euros."
+      }
+    },
+    {
+      "id": "w_ventisei",
+      "term": "ventisei",
+      "en": "twenty-six",
+      "ru": "двадцать шесть",
+      "es": "veintiséis",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "ventisei",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Marta ha ventisei anni.",
+        "en": "Marta is twenty-six.",
+        "ru": "Марте двадцать шесть лет.",
+        "es": "Marta tiene veintiséis años."
+      }
+    },
+    {
+      "id": "w_ventisette",
+      "term": "ventisette",
+      "en": "twenty-seven",
+      "ru": "двадцать семь",
+      "es": "veintisiete",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "ventisette",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Abito in via Roma ventisette.",
+        "en": "I live at 27 Via Roma.",
+        "ru": "Я живу на улице Рима, двадцать семь.",
+        "es": "Vivo en la calle Roma veintisiete."
+      }
+    },
+    {
+      "id": "w_ventotto",
+      "term": "ventotto",
+      "en": "twenty-eight",
+      "ru": "двадцать восемь",
+      "es": "veintiocho",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "ventotto",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Febbraio ha ventotto giorni.",
+        "en": "February has twenty-eight days.",
+        "ru": "В феврале двадцать восемь дней.",
+        "es": "Febrero tiene veintiocho días."
+      }
+    },
+    {
+      "id": "w_ventinove",
+      "term": "ventinove",
+      "en": "twenty-nine",
+      "ru": "двадцать девять",
+      "es": "veintinueve",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "ventinove",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Il mio compleanno è il ventinove.",
+        "en": "My birthday is on the twenty-ninth.",
+        "ru": "Мой день рождения двадцать девятого.",
+        "es": "Mi cumpleaños es el veintinueve."
+      }
+    },
+    {
+      "id": "w_trenta",
+      "term": "trenta",
+      "en": "thirty",
+      "ru": "тридцать",
+      "es": "treinta",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "trenta",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Aprile ha trenta giorni.",
+        "en": "April has thirty days.",
+        "ru": "В апреле тридцать дней.",
+        "es": "Abril tiene treinta días."
+      }
+    },
+    {
+      "id": "w_quaranta",
+      "term": "quaranta",
+      "en": "forty",
+      "ru": "сорок",
+      "es": "cuarenta",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "quaranta",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Mio padre ha quarant'anni.",
+        "en": "My father is forty.",
+        "ru": "Моему отцу сорок лет.",
+        "es": "Mi padre tiene cuarenta años."
+      }
+    },
+    {
+      "id": "w_cinquanta",
+      "term": "cinquanta",
+      "en": "fifty",
+      "ru": "пятьдесят",
+      "es": "cincuenta",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "cinquanta",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "La camicia costa cinquanta euro.",
+        "en": "The shirt costs fifty euros.",
+        "ru": "Рубашка стоит пятьдесят евро.",
+        "es": "La camisa cuesta cincuenta euros."
+      }
+    },
+    {
+      "id": "w_sessanta",
+      "term": "sessanta",
+      "en": "sixty",
+      "ru": "шестьдесят",
+      "es": "sesenta",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "sessanta",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Un'ora ha sessanta minuti.",
+        "en": "An hour has sixty minutes.",
+        "ru": "В часе шестьдесят минут.",
+        "es": "Una hora tiene sesenta minutos."
+      }
+    },
+    {
+      "id": "w_settanta",
+      "term": "settanta",
+      "en": "seventy",
+      "ru": "семьдесят",
+      "es": "setenta",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "settanta",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Mia nonna ha settant'anni.",
+        "en": "My grandmother is seventy.",
+        "ru": "Моей бабушке семьдесят лет.",
+        "es": "Mi abuela tiene setenta años."
+      }
+    },
+    {
+      "id": "w_ottanta",
+      "term": "ottanta",
+      "en": "eighty",
+      "ru": "восемьдесят",
+      "es": "ochenta",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "ottanta",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Mio nonno ha ottant'anni.",
+        "en": "My grandfather is eighty.",
+        "ru": "Моему дедушке восемьдесят лет.",
+        "es": "Mi abuelo tiene ochenta años."
+      }
+    },
+    {
+      "id": "w_novanta",
+      "term": "novanta",
+      "en": "ninety",
+      "ru": "девяносто",
+      "es": "noventa",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "novanta",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Il libro ha novanta pagine.",
+        "en": "The book has ninety pages.",
+        "ru": "В книге девяносто страниц.",
+        "es": "El libro tiene noventa páginas."
+      }
+    },
+    {
+      "id": "w_cento",
+      "term": "cento",
+      "en": "one hundred",
+      "ru": "сто",
+      "es": "cien, ciento",
+      "type": {
+        "en": "number",
+        "ru": "числительное",
+        "es": "numeral"
+      },
+      "lemma": "cento",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "La bici costa cento euro.",
+        "en": "The bike costs one hundred euros.",
+        "ru": "Велосипед стоит сто евро.",
+        "es": "La bici cuesta cien euros."
+      }
+    },
+    {
+      "id": "w_coetaneo",
+      "term": "coetaneo",
+      "en": "of the same age",
+      "ru": "ровесник, одного возраста",
+      "es": "de la misma edad, coetáneo",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "coetaneo",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "people",
+      "example": {
+        "it": "Io e Luca siamo coetanei.",
+        "en": "Luca and I are the same age.",
+        "ru": "Мы с Лукой ровесники.",
+        "es": "Luca y yo somos de la misma edad."
+      }
+    },
+    {
+      "id": "w_avere_la_stessa_eta",
+      "term": "avere la stessa età",
+      "en": "to be the same age",
+      "ru": "быть одного возраста",
+      "es": "tener la misma edad",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "avere la stessa età",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "people",
+      "example": {
+        "it": "Io e mia cugina abbiamo la stessa età.",
+        "en": "My cousin and I are the same age.",
+        "ru": "Мы с двоюродной сестрой одного возраста.",
+        "es": "Mi prima y yo tenemos la misma edad."
+      }
+    },
+    {
+      "id": "w_giovane_adje",
+      "term": "giovane",
+      "en": "young",
+      "ru": "молодой",
+      "es": "joven",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "giovane",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "body_appearance",
+      "example": {
+        "it": "Il professore è molto giovane.",
+        "en": "The teacher is very young.",
+        "ru": "Преподаватель очень молодой.",
+        "es": "El profesor es muy joven."
+      },
+      "note": "Same form for m and f (pl. giovani)."
+    },
+    {
+      "id": "w_anziano",
+      "term": "anziano",
+      "en": "elderly, old",
+      "ru": "пожилой",
+      "es": "anciano, mayor",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "anziano",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "body_appearance",
+      "example": {
+        "it": "Il signore anziano legge il giornale.",
+        "en": "The elderly man is reading the newspaper.",
+        "ru": "Пожилой мужчина читает газету.",
+        "es": "El señor mayor lee el periódico."
+      }
+    },
+    {
+      "id": "w_fine_settimana",
+      "term": "il fine settimana",
+      "en": "weekend",
+      "ru": "выходные",
+      "es": "fin de semana",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "fine settimana",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "fine settimana",
+      "category": "time_calendar",
+      "example": {
+        "it": "Il fine settimana vado al mare.",
+        "en": "At the weekend I go to the seaside.",
+        "ru": "На выходных я еду на море.",
+        "es": "El fin de semana voy a la playa."
+      },
+      "note": "Invariable."
+    },
+    {
+      "id": "w_figlia",
+      "term": "la figlia",
+      "en": "daughter",
+      "ru": "дочь",
+      "es": "hija",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "figlia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "figlie",
+      "category": "family",
+      "example": {
+        "it": "Mia figlia va a scuola.",
+        "en": "My daughter goes to school.",
+        "ru": "Моя дочь ходит в школу.",
+        "es": "Mi hija va a la escuela."
+      }
+    }
+  ],
+  "classroom_instructions": [
+    {
+      "it": "Rispondete.",
+      "en": "Answer.",
+      "ru": "Ответьте.",
+      "es": "Respondan."
+    },
+    {
+      "it": "Chiudete il libro e ascoltate il dialogo.",
+      "en": "Close the book and listen to the dialogue.",
+      "ru": "Закройте книгу и послушайте диалог.",
+      "es": "Cierren el libro y escuchen el diálogo."
+    },
+    {
+      "it": "Abbinate.",
+      "en": "Match.",
+      "ru": "Соотнесите.",
+      "es": "Relacionen."
+    },
+    {
+      "it": "Leggete e verificate.",
+      "en": "Read and check.",
+      "ru": "Прочитайте и проверьте.",
+      "es": "Lean y comprueben."
+    },
+    {
+      "it": "Completate.",
+      "en": "Complete.",
+      "ru": "Дополните.",
+      "es": "Completen."
+    },
+    {
+      "it": "Completate con avere.",
+      "en": "Complete with avere.",
+      "ru": "Дополните глаголом avere.",
+      "es": "Completen con avere."
+    },
+    {
+      "it": "Completate con essere.",
+      "en": "Complete with essere.",
+      "ru": "Дополните глаголом essere.",
+      "es": "Completen con essere."
+    },
+    {
+      "it": "Rimettete in ordine.",
+      "en": "Put in order.",
+      "ru": "Расставьте по порядку.",
+      "es": "Ordenen."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "D-A1L2-4-01",
+      "title": "Quanti anni hai?",
+      "register": "informal",
+      "context": {
+        "en": "During the break, two classmates, Alice and Massimo, compare their ages and talk about their families and their teacher.",
+        "ru": "На перемене однокурсники Алиса и Массимо сравнивают свой возраст и говорят о семьях и о преподавательнице.",
+        "es": "En la pausa, dos compañeros, Alice y Massimo, comparan sus edades y hablan de sus familias y de la profesora."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Alice",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Massimo",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Massimo, quanti anni hai?",
+          "en": "Massimo, how old are you?",
+          "ru": "Массимо, сколько тебе лет?",
+          "es": "Massimo, ¿cuántos años tienes?"
+        },
+        {
+          "speaker": "B",
+          "it": "Ho venticinque anni. E tu?",
+          "en": "I'm twenty-five. And you?",
+          "ru": "Мне двадцать пять. А тебе?",
+          "es": "Tengo veinticinco años. ¿Y tú?"
+        },
+        {
+          "speaker": "A",
+          "it": "Ne ho ventisei. Siamo quasi coetanei!",
+          "en": "I'm twenty-six. We're almost the same age!",
+          "ru": "Мне двадцать шесть. Мы почти ровесники!",
+          "es": "Tengo veintiséis. ¡Casi tenemos la misma edad!"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, abbiamo quasi la stessa età! Hai fratelli?",
+          "en": "Yes, we're almost the same age! Do you have any brothers or sisters?",
+          "ru": "Да, мы почти одного возраста! У тебя есть братья или сёстры?",
+          "es": "¡Sí, tenemos casi la misma edad! ¿Tienes hermanos?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, due fratelli. Luca ha diciotto anni e Marco ha trent'anni.",
+          "en": "Yes, two brothers. Luca is eighteen and Marco is thirty.",
+          "ru": "Да, два брата. Луке восемнадцать, а Марко тридцать.",
+          "es": "Sí, dos hermanos. Luca tiene dieciocho años y Marco tiene treinta."
+        },
+        {
+          "speaker": "B",
+          "it": "Io non ho fratelli, ma ho una sorella. Ha ventun anni.",
+          "en": "I don't have any brothers, but I have a sister. She's twenty-one.",
+          "ru": "У меня нет братьев, но есть сестра. Ей двадцать один год.",
+          "es": "Yo no tengo hermanos, pero tengo una hermana. Tiene veintiún años."
+        },
+        {
+          "speaker": "A",
+          "it": "E Carla, la professoressa, quanti anni ha?",
+          "en": "And Carla, the teacher, how old is she?",
+          "ru": "А Карле, преподавательнице, сколько лет?",
+          "es": "¿Y Carla, la profesora, cuántos años tiene?"
+        },
+        {
+          "speaker": "B",
+          "it": "Boh! Mah... ventotto, ventinove.",
+          "en": "Dunno! Hmm... twenty-eight, twenty-nine.",
+          "ru": "Без понятия! Хм... двадцать восемь, двадцать девять.",
+          "es": "¡Ni idea! Pues... veintiocho, veintinueve."
+        },
+        {
+          "speaker": "A",
+          "it": "E ha il ragazzo?",
+          "en": "And does she have a boyfriend?",
+          "ru": "А у неё есть парень?",
+          "es": "¿Y tiene novio?"
+        },
+        {
+          "speaker": "B",
+          "it": "Boh, perché?",
+          "en": "Dunno, why?",
+          "ru": "Без понятия, а что?",
+          "es": "Ni idea, ¿por qué?"
+        },
+        {
+          "speaker": "A",
+          "it": "Così... Scherzo! Hai fretta? Ho voglia di un caffè.",
+          "en": "Just because... Kidding! Are you in a hurry? I feel like a coffee.",
+          "ru": "Просто так... Шучу! Ты спешишь? Мне хочется кофе.",
+          "es": "Por nada... ¡Es broma! ¿Tienes prisa? Tengo ganas de un café."
+        },
+        {
+          "speaker": "B",
+          "it": "No, non ho fretta. Un caffè insieme, allora!",
+          "en": "No, I'm not in a hurry. A coffee together, then!",
+          "ru": "Нет, я не спешу. Тогда выпьем кофе вместе!",
+          "es": "No, no tengo prisa. ¡Entonces, un café juntos!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask a friend how old they are",
+            "ru": "Спросите друга, сколько ему лет",
+            "es": "Pregúntale a un amigo cuántos años tiene"
+          },
+          "expected_it": "Quanti anni hai?",
+          "accepted_it": [
+            "Quanti anni hai?",
+            "E tu, quanti anni hai?",
+            "Tu quanti anni hai?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you are twenty-six, without repeating 'anni'",
+            "ru": "Скажите, что вам двадцать шесть, не повторяя anni",
+            "es": "Di que tienes veintiséis años sin repetir «anni»"
+          },
+          "expected_it": "Ne ho ventisei.",
+          "accepted_it": [
+            "Ne ho ventisei.",
+            "Ne ho ventisei!"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you are (almost) the same age",
+            "ru": "Скажите, что вы (почти) ровесники",
+            "es": "Di que tienen (casi) la misma edad"
+          },
+          "expected_it": "Siamo quasi coetanei!",
+          "accepted_it": [
+            "Siamo quasi coetanei!",
+            "Siamo coetanei!",
+            "Abbiamo quasi la stessa età!",
+            "Abbiamo la stessa età!"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you feel like a coffee",
+            "ru": "Скажите, что хотите кофе",
+            "es": "Di que tienes ganas de un café"
+          },
+          "expected_it": "Ho voglia di un caffè.",
+          "accepted_it": [
+            "Ho voglia di un caffè.",
+            "Ho voglia di un caffè!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L2-4-03",
+      "title": "Quanti anni ha?",
+      "register": "formal",
+      "context": {
+        "en": "A woman signs up at a gym in Turin. The instructor fills in her membership card and they chat.",
+        "ru": "Женщина записывается в спортзал в Турине. Инструктор заполняет её карточку, и они беседуют.",
+        "es": "Una mujer se inscribe en un gimnasio de Turín. El monitor rellena su ficha y charlan."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Fabio",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Signora Rossi",
+          "gender": "female"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Buongiorno, signora! Benvenuta in palestra. Come si chiama?",
+          "en": "Good morning, madam! Welcome to the gym. What's your name?",
+          "ru": "Доброе утро, синьора! Добро пожаловать в спортзал. Как вас зовут?",
+          "es": "¡Buenos días, señora! Bienvenida al gimnasio. ¿Cómo se llama?"
+        },
+        {
+          "speaker": "B",
+          "it": "Buongiorno. Mi chiamo Laura Rossi.",
+          "en": "Good morning. My name is Laura Rossi.",
+          "ru": "Доброе утро. Меня зовут Лаура Росси.",
+          "es": "Buenos días. Me llamo Laura Rossi."
+        },
+        {
+          "speaker": "A",
+          "it": "Quanti anni ha, signora Rossi?",
+          "en": "How old are you, Mrs Rossi?",
+          "ru": "Сколько вам лет, синьора Росси?",
+          "es": "¿Cuántos años tiene, señora Rossi?"
+        },
+        {
+          "speaker": "B",
+          "it": "Ho quarantadue anni.",
+          "en": "I'm forty-two.",
+          "ru": "Мне сорок два года.",
+          "es": "Tengo cuarenta y dos años."
+        },
+        {
+          "speaker": "A",
+          "it": "E qual è il Suo numero di cellulare?",
+          "en": "And what's your mobile number?",
+          "ru": "А какой у вас номер мобильного?",
+          "es": "¿Y cuál es su número de celular?"
+        },
+        {
+          "speaker": "B",
+          "it": "Tre quattro otto, sessanta, ventitré, novantuno.",
+          "en": "348 60 23 91.",
+          "ru": "348 60 23 91.",
+          "es": "348 60 23 91."
+        },
+        {
+          "speaker": "A",
+          "it": "Tre quattro otto, sessanta, ventitré, novantuno. Perfetto!",
+          "en": "348 60 23 91. Perfect!",
+          "ru": "348 60 23 91. Отлично!",
+          "es": "348 60 23 91. ¡Perfecto!"
+        },
+        {
+          "speaker": "B",
+          "it": "Scusi, la palestra è aperta anche il fine settimana?",
+          "en": "Excuse me, is the gym open at the weekend too?",
+          "ru": "Простите, спортзал работает и в выходные?",
+          "es": "Perdone, ¿el gimnasio abre también el fin de semana?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, signora, è aperta tutti i giorni.",
+          "en": "Yes, madam, it's open every day.",
+          "ru": "Да, синьора, он открыт каждый день.",
+          "es": "Sí, señora, abre todos los días."
+        },
+        {
+          "speaker": "B",
+          "it": "Benissimo. E Lei è l'istruttore?",
+          "en": "Very good. And you're the instructor?",
+          "ru": "Отлично. А вы инструктор?",
+          "es": "Muy bien. ¿Y usted es el monitor?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, mi chiamo Fabio. Ho quarantacinque anni, ma sono in forma!",
+          "en": "Yes, my name is Fabio. I'm forty-five, but I'm in shape!",
+          "ru": "Да, меня зовут Фабио. Мне сорок пять, но я в форме!",
+          "es": "Sí, me llamo Fabio. Tengo cuarenta y cinco años, ¡pero estoy en forma!"
+        },
+        {
+          "speaker": "B",
+          "it": "Allora abbiamo quasi la stessa età!",
+          "en": "Then we're almost the same age!",
+          "ru": "Значит, мы почти ровесники!",
+          "es": "¡Entonces tenemos casi la misma edad!"
+        },
+        {
+          "speaker": "A",
+          "it": "Esatto! Buon allenamento, signora!",
+          "en": "Exactly! Enjoy your workout, madam!",
+          "ru": "Точно! Хорошей тренировки, синьора!",
+          "es": "¡Exacto! ¡Buen entrenamiento, señora!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask a lady her age politely",
+            "ru": "Вежливо спросите синьору о её возрасте",
+            "es": "Pregúntale a una señora su edad con cortesía"
+          },
+          "expected_it": "Quanti anni ha, signora?",
+          "accepted_it": [
+            "Quanti anni ha, signora?",
+            "Signora, quanti anni ha?",
+            "Quanti anni ha?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you are forty-two",
+            "ru": "Скажите, что вам сорок два года",
+            "es": "Di que tienes cuarenta y dos años"
+          },
+          "expected_it": "Ho quarantadue anni.",
+          "accepted_it": [
+            "Ho quarantadue anni.",
+            "Ne ho quarantadue.",
+            "Io ho quarantadue anni."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say: then we're almost the same age",
+            "ru": "Скажите: значит, мы почти одного возраста",
+            "es": "Di: entonces tenemos casi la misma edad"
+          },
+          "expected_it": "Allora abbiamo quasi la stessa età!",
+          "accepted_it": [
+            "Allora abbiamo quasi la stessa età!",
+            "Abbiamo quasi la stessa età!",
+            "Allora siamo quasi coetanei!",
+            "Siamo quasi coetanei!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L2-4-05",
+      "title": "Ho fame e ho caldo!",
+      "register": "informal",
+      "context": {
+        "en": "Giulia visits her friend Andrea at his flat on a hot Friday evening.",
+        "ru": "Жарким пятничным вечером Джулия приходит в гости к другу Андреа.",
+        "es": "Un viernes por la tarde de mucho calor, Giulia visita a su amigo Andrea en su piso."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Andrea",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Giulia",
+          "gender": "female"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Ciao, Giulia! Sono contento di vederti!",
+          "en": "Hi, Giulia! I'm so happy to see you!",
+          "ru": "Привет, Джулия! Рад тебя видеть!",
+          "es": "¡Hola, Giulia! ¡Me alegro de verte!"
+        },
+        {
+          "speaker": "B",
+          "it": "Anch'io! Come stai?",
+          "en": "Me too! How are you?",
+          "ru": "Я тоже! Как дела?",
+          "es": "¡Yo también! ¿Cómo estás?"
+        },
+        {
+          "speaker": "A",
+          "it": "Insomma... ho mal di testa.",
+          "en": "So-so... I have a headache.",
+          "ru": "Так себе... голова болит.",
+          "es": "Regular... me duele la cabeza."
+        },
+        {
+          "speaker": "B",
+          "it": "Mi dispiace! Hai caldo? L'appartamento è molto caldo!",
+          "en": "I'm sorry! Are you hot? The flat is very hot!",
+          "ru": "Мне жаль! Тебе жарко? В квартире очень жарко!",
+          "es": "¡Lo siento! ¿Tienes calor? ¡El piso está muy caliente!"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, ho caldo e sono stanco.",
+          "en": "Yes, I'm hot and I'm tired.",
+          "ru": "Да, мне жарко, и я устал.",
+          "es": "Sí, tengo calor y estoy cansado."
+        },
+        {
+          "speaker": "B",
+          "it": "Hai fame? Ho due pizze!",
+          "en": "Are you hungry? I've got two pizzas!",
+          "ru": "Ты голоден? У меня две пиццы!",
+          "es": "¿Tienes hambre? ¡Tengo dos pizzas!"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, ho una fame da lupi! E tu?",
+          "en": "Yes, I'm starving! And you?",
+          "ru": "Да, я голоден как волк! А ты?",
+          "es": "¡Sí, tengo un hambre de lobo! ¿Y tú?"
+        },
+        {
+          "speaker": "B",
+          "it": "Io no, ma ho voglia di un caffè.",
+          "en": "Not me, but I feel like a coffee.",
+          "ru": "Я нет, но хочу кофе.",
+          "es": "Yo no, pero tengo ganas de un café."
+        },
+        {
+          "speaker": "A",
+          "it": "Hai tempo per un film stasera?",
+          "en": "Do you have time for a film tonight?",
+          "ru": "У тебя есть время на фильм сегодня вечером?",
+          "es": "¿Tienes tiempo para una película esta noche?"
+        },
+        {
+          "speaker": "B",
+          "it": "No, mi dispiace, domani ho lezione alle nove.",
+          "en": "No, sorry, tomorrow I have a lesson at nine.",
+          "ru": "Нет, к сожалению, завтра у меня урок в девять.",
+          "es": "No, lo siento, mañana tengo clase a las nueve."
+        },
+        {
+          "speaker": "A",
+          "it": "Peccato! Allora il fine settimana?",
+          "en": "Too bad! The weekend, then?",
+          "ru": "Жаль! Тогда в выходные?",
+          "es": "¡Qué pena! ¿Entonces el fin de semana?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, perfetto! È quasi fine settimana!",
+          "en": "Yes, perfect! It's almost the weekend!",
+          "ru": "Да, отлично! Уже почти выходные!",
+          "es": "¡Sí, perfecto! ¡Ya casi es fin de semana!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Tell a friend you are happy to see them (as a man)",
+            "ru": "Скажите другу, что рады его видеть (о себе в мужском роде)",
+            "es": "Dile a un amigo que te alegras de verlo (hablando como hombre)"
+          },
+          "expected_it": "Sono contento di vederti!",
+          "accepted_it": [
+            "Sono contento di vederti!",
+            "Ciao! Sono contento di vederti!"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you have a headache",
+            "ru": "Скажите, что у вас болит голова",
+            "es": "Di que te duele la cabeza"
+          },
+          "expected_it": "Ho mal di testa.",
+          "accepted_it": [
+            "Ho mal di testa.",
+            "Ho mal di testa!",
+            "Io ho mal di testa."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask a friend if they are hungry",
+            "ru": "Спросите друга, голоден ли он",
+            "es": "Pregúntale a un amigo si tiene hambre"
+          },
+          "expected_it": "Hai fame?",
+          "accepted_it": [
+            "Tu hai fame?",
+            "Hai fame?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask a friend if they have time tonight",
+            "ru": "Спросите друга, есть ли у него время сегодня вечером",
+            "es": "Pregúntale a un amigo si tiene tiempo esta noche"
+          },
+          "expected_it": "Hai tempo stasera?",
+          "accepted_it": [
+            "Hai tempo stasera?",
+            "Hai tempo per un film stasera?",
+            "Stasera hai tempo?"
+          ]
+        }
+      ]
+    }
+  ],
+  "verb_tables": [
+    {
+      "infinitive": "avere",
+      "translation": {
+        "en": "to have",
+        "ru": "иметь",
+        "es": "tener, haber"
+      },
+      "forms": {
+        "io": "ho",
+        "tu": "hai",
+        "lui/lei/Lei": "ha",
+        "noi": "abbiamo",
+        "voi": "avete",
+        "loro": "hanno"
+      },
+      "reflexive": false,
+      "irregular": true,
+      "note": "Also the auxiliary verb of the passato prossimo for most transitive verbs."
+    },
+    {
+      "infinitive": "essere",
+      "translation": {
+        "en": "to be",
+        "ru": "быть",
+        "es": "ser, estar"
+      },
+      "forms": {
+        "io": "sono",
+        "tu": "sei",
+        "lui/lei/Lei": "è",
+        "noi": "siamo",
+        "voi": "siete",
+        "loro": "sono"
+      },
+      "reflexive": false,
+      "irregular": true
+    },
+    {
+      "infinitive": "stare",
+      "translation": {
+        "en": "to stay, to be",
+        "ru": "находиться, быть",
+        "es": "estar, quedarse"
+      },
+      "forms": {
+        "io": "sto",
+        "tu": "stai",
+        "lui/lei/Lei": "sta",
+        "noi": "stiamo",
+        "voi": "state",
+        "loro": "stanno"
+      },
+      "reflexive": false,
+      "irregular": true,
+      "note": "Come stai? = How are you?; stare + gerund = to be doing."
+    },
+    {
+      "infinitive": "chiamarsi",
+      "translation": {
+        "en": "to be called, to be named",
+        "ru": "называться, зваться",
+        "es": "llamarse"
+      },
+      "forms": {
+        "io": "mi chiamo",
+        "tu": "ti chiami",
+        "lui/lei/Lei": "si chiama",
+        "noi": "ci chiamiamo",
+        "voi": "vi chiamate",
+        "loro": "si chiamano"
+      },
+      "reflexive": true,
+      "irregular": false
+    }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L2-4-P01",
+      "it": "Quanti anni hai?",
+      "en": "How old are you?",
+      "ru": "Сколько тебе лет?",
+      "es": "¿Cuántos años tienes?",
+      "function": {
+        "en": "asking a friend's age",
+        "ru": "спросить возраст у друга",
+        "es": "preguntar la edad a un amigo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-4-P02",
+      "it": "Quanti anni ha?",
+      "en": "How old are you? / How old is he/she?",
+      "ru": "Сколько вам лет? / Сколько ему/ей лет?",
+      "es": "¿Cuántos años tiene?",
+      "function": {
+        "en": "asking age politely, or about another person",
+        "ru": "вежливо спросить возраст или спросить о другом человеке",
+        "es": "preguntar la edad con cortesía o la de otra persona"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L2-4-P03",
+      "it": "Ho ... anni.",
+      "en": "I'm ... years old.",
+      "ru": "Мне ... лет.",
+      "es": "Tengo ... años.",
+      "function": {
+        "en": "saying your age",
+        "ru": "назвать свой возраст",
+        "es": "decir tu edad"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-4-P04",
+      "it": "Ne ho ...",
+      "en": "I'm ... (of them).",
+      "ru": "Мне ...",
+      "es": "Tengo ...",
+      "function": {
+        "en": "saying your age without repeating 'anni'",
+        "ru": "назвать возраст, не повторяя anni",
+        "es": "decir tu edad sin repetir «anni»"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-4-P05",
+      "it": "Ho vent'anni.",
+      "en": "I'm twenty.",
+      "ru": "Мне двадцать лет.",
+      "es": "Tengo veinte años.",
+      "function": {
+        "en": "saying you are twenty (with the short form)",
+        "ru": "сказать, что вам двадцать (краткая форма)",
+        "es": "decir que tienes veinte años (forma corta)"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-4-P06",
+      "it": "Siamo coetanei. / Siamo coetanee.",
+      "en": "We're the same age.",
+      "ru": "Мы ровесники. / Мы ровесницы.",
+      "es": "Somos de la misma edad.",
+      "function": {
+        "en": "saying you are the same age",
+        "ru": "сказать, что вы ровесники",
+        "es": "decir que tienen la misma edad"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-4-P07",
+      "it": "Abbiamo la stessa età.",
+      "en": "We're the same age.",
+      "ru": "Нам одинаково лет.",
+      "es": "Tenemos la misma edad.",
+      "function": {
+        "en": "saying you are the same age",
+        "ru": "сказать, что вы одного возраста",
+        "es": "decir que tienen la misma edad"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-4-P08",
+      "it": "Sono contento di vederti! / Sono contenta di vederti!",
+      "en": "I'm happy to see you!",
+      "ru": "Рад тебя видеть! / Рада тебя видеть!",
+      "es": "¡Me alegro de verte!",
+      "function": {
+        "en": "greeting a friend warmly",
+        "ru": "тепло поприветствовать друга",
+        "es": "saludar con cariño a un amigo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-4-P09",
+      "it": "Anch'io!",
+      "en": "Me too!",
+      "ru": "Я тоже!",
+      "es": "¡Yo también!",
+      "function": {
+        "en": "saying 'me too'",
+        "ru": "сказать «я тоже»",
+        "es": "decir «yo también»"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-4-P10",
+      "it": "Bella Carla, no?",
+      "en": "Carla's pretty, isn't she?",
+      "ru": "Красивая Карла, правда?",
+      "es": "Carla es guapa, ¿no?",
+      "function": {
+        "en": "asking for agreement with 'no?'",
+        "ru": "попросить согласия с помощью «no?»",
+        "es": "pedir que el otro esté de acuerdo con «no?»"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-4-P11",
+      "it": "Ha il ragazzo?",
+      "en": "Does she have a boyfriend?",
+      "ru": "У неё есть парень?",
+      "es": "¿Tiene novio?",
+      "function": {
+        "en": "asking if a woman has a boyfriend",
+        "ru": "спросить, есть ли у девушки парень",
+        "es": "preguntar si una chica tiene novio"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-4-P12",
+      "it": "Boh, perché?",
+      "en": "Dunno, why?",
+      "ru": "Без понятия, а что?",
+      "es": "Ni idea, ¿por qué?",
+      "function": {
+        "en": "saying you don't know and asking why",
+        "ru": "сказать, что не знаете, и спросить почему",
+        "es": "decir que no sabes y preguntar por qué"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-4-P13",
+      "it": "Scherzo!",
+      "en": "Just kidding!",
+      "ru": "Шучу!",
+      "es": "¡Es broma!",
+      "function": {
+        "en": "saying you are only joking",
+        "ru": "сказать, что вы шутите",
+        "es": "decir que estás de broma"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-4-P14",
+      "it": "Ma vai!",
+      "en": "Come on! / No way!",
+      "ru": "Да ладно!",
+      "es": "¡Anda ya!",
+      "function": {
+        "en": "reacting with disbelief",
+        "ru": "отреагировать с недоверием",
+        "es": "reaccionar con incredulidad"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-4-P15",
+      "it": "Ho fame. / Ho caldo. / Ho fretta.",
+      "en": "I'm hungry. / I'm hot. / I'm in a hurry.",
+      "ru": "Я голоден. / Мне жарко. / Я спешу.",
+      "es": "Tengo hambre. / Tengo calor. / Tengo prisa.",
+      "function": {
+        "en": "saying how you feel with avere",
+        "ru": "сказать о самочувствии с avere",
+        "es": "decir cómo te sientes con avere"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-4-P16",
+      "it": "Ho voglia di un caffè.",
+      "en": "I feel like a coffee.",
+      "ru": "Хочу кофе.",
+      "es": "Tengo ganas de un café.",
+      "function": {
+        "en": "saying what you feel like",
+        "ru": "сказать, чего хочется",
+        "es": "decir de qué tienes ganas"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-4-P17",
+      "it": "Hai tempo?",
+      "en": "Do you have time?",
+      "ru": "У тебя есть время?",
+      "es": "¿Tienes tiempo?",
+      "function": {
+        "en": "asking if someone is free",
+        "ru": "спросить, свободен ли человек",
+        "es": "preguntar si alguien tiene tiempo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-4-P18",
+      "it": "Sì, se possibile.",
+      "en": "Yes, if possible.",
+      "ru": "Да, если можно.",
+      "es": "Sí, si es posible.",
+      "function": {
+        "en": "accepting politely",
+        "ru": "вежливо согласиться",
+        "es": "aceptar con cortesía"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-4-P19",
+      "it": "È quasi fine settimana!",
+      "en": "It's almost the weekend!",
+      "ru": "Скоро выходные!",
+      "es": "¡Ya casi es fin de semana!",
+      "function": {
+        "en": "talking about the weekend",
+        "ru": "поговорить о выходных",
+        "es": "hablar del fin de semana"
+      },
+      "register": "neutral"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L2-4-01",
+      "type": "fill_blank",
+      "skill": "grammar",
+      "instruction": {
+        "it": "Completa con il verbo avere.",
+        "en": "Complete with the verb avere.",
+        "ru": "Дополните глаголом avere.",
+        "es": "Completa con el verbo avere."
+      },
+      "items": [
+        {
+          "prompt_it": "Io ___ (avere) fame.",
+          "answer_it": "ho",
+          "accepted_it": [
+            "ho"
+          ]
+        },
+        {
+          "prompt_it": "Tu ___ (avere) la patente?",
+          "answer_it": "hai",
+          "accepted_it": [
+            "hai"
+          ]
+        },
+        {
+          "prompt_it": "Carla ___ (avere) ventisette anni.",
+          "answer_it": "ha",
+          "accepted_it": [
+            "ha"
+          ]
+        },
+        {
+          "prompt_it": "Noi non ___ (avere) tempo.",
+          "answer_it": "abbiamo",
+          "accepted_it": [
+            "abbiamo"
+          ]
+        },
+        {
+          "prompt_it": "Ragazzi, ___ (avere) caldo?",
+          "answer_it": "avete",
+          "accepted_it": [
+            "avete"
+          ]
+        },
+        {
+          "prompt_it": "Gianni e Bruno ___ (avere) lezione alle nove.",
+          "answer_it": "hanno",
+          "accepted_it": [
+            "hanno"
+          ]
+        },
+        {
+          "prompt_it": "Signora, Lei ___ (avere) fretta?",
+          "answer_it": "ha",
+          "accepted_it": [
+            "ha"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L2-4-02",
+      "type": "multiple_choice",
+      "skill": "grammar",
+      "instruction": {
+        "it": "Essere o avere? Scegli la forma giusta.",
+        "en": "Essere or avere? Choose the right form.",
+        "ru": "Essere или avere? Выберите правильный вариант.",
+        "es": "¿Essere o avere? Elige la forma correcta."
+      },
+      "items": [
+        {
+          "prompt_it": "Lisa ___ inglese.",
+          "options": [
+            "è",
+            "ha"
+          ],
+          "answer_it": "è"
+        },
+        {
+          "prompt_it": "Filippo ___ diciannove anni.",
+          "options": [
+            "è",
+            "ha"
+          ],
+          "answer_it": "ha"
+        },
+        {
+          "prompt_it": "Io ___ fame.",
+          "options": [
+            "sono",
+            "ho"
+          ],
+          "answer_it": "ho"
+        },
+        {
+          "prompt_it": "Oggi noi non ___ a casa.",
+          "options": [
+            "siamo",
+            "abbiamo"
+          ],
+          "answer_it": "siamo"
+        },
+        {
+          "prompt_it": "Marta ___ stanca.",
+          "options": [
+            "è",
+            "ha"
+          ],
+          "answer_it": "è"
+        },
+        {
+          "prompt_it": "Voi ___ fretta?",
+          "options": [
+            "siete",
+            "avete"
+          ],
+          "answer_it": "avete"
+        },
+        {
+          "prompt_it": "Il posto ___ libero?",
+          "options": [
+            "è",
+            "ha"
+          ],
+          "answer_it": "è"
+        },
+        {
+          "prompt_it": "Paolo ___ mal di testa.",
+          "options": [
+            "è",
+            "ha"
+          ],
+          "answer_it": "ha"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L2-4-03",
+      "type": "fill_blank",
+      "skill": "vocabulary",
+      "instruction": {
+        "it": "Scrivi il numero in lettere.",
+        "en": "Write the number in words.",
+        "ru": "Напишите число словами.",
+        "es": "Escribe el número con letras."
+      },
+      "items": [
+        {
+          "prompt_it": "Carla ha ___ anni. (27)",
+          "answer_it": "ventisette",
+          "accepted_it": [
+            "ventisette"
+          ]
+        },
+        {
+          "prompt_it": "Gianni ha ___ anni. (21)",
+          "answer_it": "ventun",
+          "accepted_it": [
+            "ventun",
+            "ventuno"
+          ]
+        },
+        {
+          "prompt_it": "Il nonno ha ___ anni. (88)",
+          "answer_it": "ottantotto",
+          "accepted_it": [
+            "ottantotto"
+          ]
+        },
+        {
+          "prompt_it": "La signora Rossi ha ___ anni. (42)",
+          "answer_it": "quarantadue",
+          "accepted_it": [
+            "quarantadue"
+          ]
+        },
+        {
+          "prompt_it": "La professoressa ha ___ studenti. (23)",
+          "answer_it": "ventitré",
+          "accepted_it": [
+            "ventitré"
+          ]
+        },
+        {
+          "prompt_it": "Marco ha ___ anni. (38)",
+          "answer_it": "trentotto",
+          "accepted_it": [
+            "trentotto"
+          ]
+        },
+        {
+          "prompt_it": "La lezione è di ___ minuti. (90)",
+          "answer_it": "novanta",
+          "accepted_it": [
+            "novanta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L2-4-04",
+      "type": "match",
+      "skill": "vocabulary",
+      "instruction": {
+        "it": "Abbina il numero alla parola.",
+        "en": "Match the number with the word.",
+        "ru": "Соотнесите цифру и слово.",
+        "es": "Relaciona el número con la palabra."
+      },
+      "items": [
+        {
+          "left": "11",
+          "right": "undici"
+        },
+        {
+          "left": "12",
+          "right": "dodici"
+        },
+        {
+          "left": "14",
+          "right": "quattordici"
+        },
+        {
+          "left": "16",
+          "right": "sedici"
+        },
+        {
+          "left": "17",
+          "right": "diciassette"
+        },
+        {
+          "left": "19",
+          "right": "diciannove"
+        },
+        {
+          "left": "60",
+          "right": "sessanta"
+        },
+        {
+          "left": "70",
+          "right": "settanta"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L2-4-05",
+      "type": "translate_to_it",
+      "skill": "grammar",
+      "instruction": {
+        "it": "Traduci in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведите на итальянский.",
+        "es": "Traduce al italiano."
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "I'm hungry.",
+            "ru": "Я голоден.",
+            "es": "Tengo hambre."
+          },
+          "answer_it": "Ho fame.",
+          "accepted_it": [
+            "Ho fame.",
+            "Io ho fame."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "How old are you? (formal)",
+            "ru": "Сколько вам лет?",
+            "es": "¿Cuántos años tiene usted?"
+          },
+          "answer_it": "Quanti anni ha?",
+          "accepted_it": [
+            "Quanti anni ha?",
+            "Lei quanti anni ha?",
+            "Quanti anni ha Lei?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I'm twenty.",
+            "ru": "Мне двадцать лет.",
+            "es": "Tengo veinte años."
+          },
+          "answer_it": "Ho vent'anni.",
+          "accepted_it": [
+            "Ho vent'anni.",
+            "Ho venti anni.",
+            "Io ho vent'anni."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "We're the same age.",
+            "ru": "Мы одного возраста.",
+            "es": "Tenemos la misma edad."
+          },
+          "answer_it": "Abbiamo la stessa età.",
+          "accepted_it": [
+            "Abbiamo la stessa età.",
+            "Siamo coetanei.",
+            "Siamo coetanee."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Are you in a hurry? (informal)",
+            "ru": "Ты спешишь?",
+            "es": "¿Tienes prisa?"
+          },
+          "answer_it": "Hai fretta?",
+          "accepted_it": [
+            "Hai fretta?",
+            "Tu hai fretta?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Paolo has a headache.",
+            "ru": "У Паоло болит голова.",
+            "es": "A Paolo le duele la cabeza."
+          },
+          "answer_it": "Paolo ha mal di testa.",
+          "accepted_it": [
+            "Paolo ha mal di testa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L2-4-06",
+      "type": "answer_question",
+      "skill": "communication",
+      "instruction": {
+        "it": "Rispondi alle domande su di te.",
+        "en": "Answer the questions about yourself.",
+        "ru": "Ответьте на вопросы о себе.",
+        "es": "Responde a las preguntas sobre ti."
+      },
+      "items": [
+        {
+          "prompt_it": "Quanti anni hai?",
+          "answer_it": "Ho trentaquattro anni.",
+          "accepted_it": [
+            "Ho trentaquattro anni.",
+            "Ne ho trentaquattro.",
+            "Ho vent'anni.",
+            "Ho ventun anni."
+          ]
+        },
+        {
+          "prompt_it": "Hai fratelli?",
+          "answer_it": "Sì, ho un fratello e una sorella.",
+          "accepted_it": [
+            "Sì, ho un fratello e una sorella.",
+            "No, non ho fratelli.",
+            "Sì, ho due fratelli."
+          ]
+        },
+        {
+          "prompt_it": "Hai la patente?",
+          "answer_it": "Sì, ho la patente.",
+          "accepted_it": [
+            "Sì, ho la patente.",
+            "No, non ho la patente.",
+            "Sì."
+          ]
+        },
+        {
+          "prompt_it": "Hai fame adesso?",
+          "answer_it": "No, non ho fame.",
+          "accepted_it": [
+            "No, non ho fame.",
+            "Sì, ho fame!",
+            "Sì, ho una fame da lupi!"
+          ]
+        },
+        {
+          "prompt_it": "Hai voglia di un caffè?",
+          "answer_it": "Sì, ho voglia di un caffè!",
+          "accepted_it": [
+            "Sì, ho voglia di un caffè!",
+            "No, grazie.",
+            "Sì, se possibile."
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L2-4-01",
+      "title": {
+        "it": "Quanti anni hai?",
+        "en": "How old are you?",
+        "ru": "Сколько тебе лет?",
+        "es": "¿Cuántos años tienes?"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "At a language exchange evening in a pub in Bologna, you chat with a young Italian about age and family.",
+        "ru": "На вечере языкового обмена в пабе в Болонье вы болтаете с молодой итальянкой о возрасте и семье.",
+        "es": "En un intercambio de idiomas en un pub de Bolonia, charlas con una joven italiana sobre la edad y la familia."
+      },
+      "ai_role": {
+        "name": "Giorgia",
+        "gender": "female",
+        "description": {
+          "en": "A chatty Italian student who asks your age, compares it with hers and asks about brothers and sisters.",
+          "ru": "Разговорчивая итальянская студентка, которая спрашивает ваш возраст, сравнивает со своим и спрашивает о братьях и сёстрах.",
+          "es": "Una estudiante italiana habladora que te pregunta la edad, la compara con la suya y te pregunta por tus hermanos."
+        }
+      },
+      "learner_role": {
+        "en": "A foreign student who talks about their age and family.",
+        "ru": "Иностранный студент, который рассказывает о своём возрасте и семье.",
+        "es": "Un estudiante extranjero que habla de su edad y de su familia."
+      },
+      "goals": [
+        {
+          "en": "Say your age with 'Ho ... anni' or 'Ne ho ...'",
+          "ru": "Назвать свой возраст с помощью «Ho ... anni» или «Ne ho ...»",
+          "es": "Decir tu edad con «Ho ... anni» o «Ne ho ...»"
+        },
+        {
+          "en": "Ask her age and react (siamo coetanei / abbiamo la stessa età)",
+          "ru": "Спросить её возраст и отреагировать (siamo coetanei / abbiamo la stessa età)",
+          "es": "Preguntarle su edad y reaccionar (siamo coetanei / abbiamo la stessa età)"
+        },
+        {
+          "en": "Say if you have brothers or sisters and how old they are",
+          "ru": "Сказать, есть ли у вас братья или сёстры и сколько им лет",
+          "es": "Decir si tienes hermanos y cuántos años tienen"
+        },
+        {
+          "en": "Use at least three numbers above 20",
+          "ru": "Использовать хотя бы три числа больше 20",
+          "es": "Usar al menos tres números mayores de 20"
+        }
+      ],
+      "target_vocabulary": [
+        "anno",
+        "età",
+        "coetaneo",
+        "fratelli",
+        "giovane",
+        "venti",
+        "trenta",
+        "quaranta"
+      ],
+      "target_structures": [
+        "Quanti anni hai?",
+        "Ho ... anni.",
+        "Ne ho ...",
+        "Siamo coetanei.",
+        "Abbiamo la stessa età.",
+        "Hai fratelli?"
+      ],
+      "opening_it": "Ciao! Io sono Giorgia, ho ventitré anni. E tu, quanti anni hai?",
+      "hints_it": [
+        "Ho ... anni.",
+        "Ne ho ...",
+        "E tu?",
+        "Siamo coetanei!",
+        "Ho un fratello, ha ... anni."
+      ]
+    },
+    {
+      "id": "S-A1L2-4-02",
+      "title": {
+        "it": "In palestra",
+        "en": "Signing up at the gym",
+        "ru": "Запись в спортзал",
+        "es": "Inscribirse en el gimnasio"
+      },
+      "register": "formal",
+      "setting": {
+        "en": "You are signing up at a gym in Italy. The receptionist fills in a form with your details.",
+        "ru": "Вы записываетесь в спортзал в Италии. Администратор заполняет анкету с вашими данными.",
+        "es": "Te estás inscribiendo en un gimnasio en Italia. El recepcionista rellena un formulario con tus datos."
+      },
+      "ai_role": {
+        "name": "Signor Conti",
+        "gender": "male",
+        "description": {
+          "en": "A polite receptionist who uses Lei and asks for name, spelling, nationality, age and phone number, repeating numbers back.",
+          "ru": "Вежливый администратор, который обращается на Lei и спрашивает имя, написание, национальность, возраст и номер телефона, повторяя цифры.",
+          "es": "Un recepcionista educado que trata de usted y pregunta el nombre, cómo se escribe, la nacionalidad, la edad y el número de teléfono, repitiendo las cifras."
+        }
+      },
+      "learner_role": {
+        "en": "A new member giving personal details.",
+        "ru": "Новый клиент, который сообщает свои данные.",
+        "es": "Un nuevo socio que da sus datos personales."
+      },
+      "goals": [
+        {
+          "en": "Give your name and nationality",
+          "ru": "Назвать имя и национальность",
+          "es": "Dar tu nombre y tu nacionalidad"
+        },
+        {
+          "en": "Say your age",
+          "ru": "Назвать свой возраст",
+          "es": "Decir tu edad"
+        },
+        {
+          "en": "Give your mobile number using numbers up to 100",
+          "ru": "Продиктовать номер мобильного, используя числа до 100",
+          "es": "Dar tu número de celular con números hasta el 100"
+        },
+        {
+          "en": "Ask if the gym is open at the weekend",
+          "ru": "Спросить, работает ли спортзал в выходные",
+          "es": "Preguntar si el gimnasio abre el fin de semana"
+        }
+      ],
+      "target_vocabulary": [
+        "nome",
+        "cognome",
+        "età",
+        "anno",
+        "numero",
+        "cellulare",
+        "fine settimana"
+      ],
+      "target_structures": [
+        "Quanti anni ha?",
+        "Ho ... anni.",
+        "Il mio numero è ...",
+        "Scusi, ...?"
+      ],
+      "opening_it": "Buongiorno! Benvenuti in palestra. Come si chiama, per favore?",
+      "hints_it": [
+        "Mi chiamo ...",
+        "Sono ..., di ...",
+        "Ho ... anni.",
+        "Il mio numero di cellulare è ...",
+        "Scusi, la palestra è aperta il fine settimana?"
+      ]
+    },
+    {
+      "id": "S-A1L2-4-03",
+      "title": {
+        "it": "Hai fame?",
+        "en": "A visit to a friend",
+        "ru": "В гостях у друга",
+        "es": "Visita a un amigo"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A hot summer evening. You visit an Italian friend at home after a long day.",
+        "ru": "Жаркий летний вечер. После долгого дня вы заходите в гости к другу-итальянцу.",
+        "es": "Una tarde calurosa de verano. Visitas a un amigo italiano en su casa después de un día largo."
+      },
+      "ai_role": {
+        "name": "Andrea",
+        "gender": "male",
+        "description": {
+          "en": "A friendly host who asks how you feel: hungry, hot, tired, in a hurry, and offers food and coffee.",
+          "ru": "Гостеприимный хозяин, который спрашивает о вашем самочувствии — голодны ли вы, жарко ли вам, устали ли, спешите ли — и предлагает еду и кофе.",
+          "es": "Un anfitrión simpático que te pregunta cómo te sientes —si tienes hambre, calor, si estás cansado o tienes prisa— y te ofrece comida y café."
+        }
+      },
+      "learner_role": {
+        "en": "A guest who explains how they feel with avere and essere.",
+        "ru": "Гость, который рассказывает о самочувствии с помощью avere и essere.",
+        "es": "Un invitado que explica cómo se siente con avere y essere."
+      },
+      "goals": [
+        {
+          "en": "Greet warmly with 'Sono contento/a di vederti!'",
+          "ru": "Тепло поздороваться фразой «Sono contento/a di vederti!»",
+          "es": "Saludar con cariño con «Sono contento/a di vederti!»"
+        },
+        {
+          "en": "Say how you feel with avere (fame, caldo, fretta, mal di testa)",
+          "ru": "Описать самочувствие с avere (fame, caldo, fretta, mal di testa)",
+          "es": "Decir cómo te sientes con avere (fame, caldo, fretta, mal di testa)"
+        },
+        {
+          "en": "Use essere for 'stanco'",
+          "ru": "Использовать essere со словом «stanco»",
+          "es": "Usar essere con «stanco»"
+        },
+        {
+          "en": "Accept or refuse a coffee politely",
+          "ru": "Вежливо принять или отказаться от кофе",
+          "es": "Aceptar o rechazar un café con cortesía"
+        }
+      ],
+      "target_vocabulary": [
+        "avere fame",
+        "avere caldo",
+        "avere fretta",
+        "avere voglia di",
+        "avere mal di testa",
+        "stanco",
+        "caffè"
+      ],
+      "target_structures": [
+        "Ho fame / caldo / fretta.",
+        "Ho voglia di ...",
+        "Sono stanco/a.",
+        "Hai tempo?"
+      ],
+      "opening_it": "Ciao! Sono contento di vederti! Come stai? Hai caldo?",
+      "hints_it": [
+        "Anch'io! Sto bene, grazie.",
+        "Sì, ho caldo!",
+        "Ho fame.",
+        "Sono stanco. / Sono stanca.",
+        "Sì, ho voglia di un caffè!"
+      ]
+    }
+  ],
+  "review_vocabulary": [
+    "w_uno",
+    "w_due",
+    "w_tre",
+    "w_quattro",
+    "w_cinque",
+    "w_sei",
+    "w_sette",
+    "w_otto",
+    "w_nove",
+    "w_dieci",
+    "w_undici",
+    "w_dodici",
+    "w_lezione",
+    "w_facile",
+    "w_difficile",
+    "w_ragazzo",
+    "w_ragazza",
+    "w_spaghetti",
+    "w_libero",
+    "w_patente",
+    "w_zero",
+    "w_numero",
+    "w_appartamento",
+    "w_posto",
+    "w_bello",
+    "w_contento",
+    "w_carino",
+    "w_alto",
+    "w_buono",
+    "w_rosso",
+    "w_caffe",
+    "w_venti",
+    "w_stanco",
+    "w_casa"
   ]
 }

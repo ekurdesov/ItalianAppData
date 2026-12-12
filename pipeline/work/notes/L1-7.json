@@ -1,0 +1,148 @@
+{
+  "deck": "L1-7",
+  "unit": 1,
+  "unit_title_it": "Piacere!",
+  "session": 7,
+  "page_count": 38,
+  "objectives_it": [
+    "Comprensione orale: In giro per l'Italia",
+    "Grammatica: le preposizioni",
+    "Attività comunicativa: Qual è il tuo numero?",
+    "Fonetica: lettera Q"
+  ],
+  "vocabulary": [
+    {"it": "alba", "article": "l'", "pos": "noun", "gender": "f", "plural": "le albe", "gloss_en": "dawn, sunrise", "topic": "nature", "pages": [3]},
+    {"it": "tramonto", "article": "il", "pos": "noun", "gender": "m", "plural": "i tramonti", "gloss_en": "sunset", "topic": "nature", "pages": [3]},
+    {"it": "caffè", "article": "il", "pos": "noun", "gender": "m", "plural": "i caffè", "gloss_en": "coffee", "topic": "food and drink", "pages": [3]},
+    {"it": "tè", "article": "il", "pos": "noun", "gender": "m", "plural": "i tè", "gloss_en": "tea", "topic": "food and drink", "pages": [3]},
+    {"it": "pizza", "article": "la", "pos": "noun", "gender": "f", "plural": "le pizze", "gloss_en": "pizza", "topic": "food and drink", "pages": [3]},
+    {"it": "pasta", "article": "la", "pos": "noun", "gender": "f", "plural": "le paste", "gloss_en": "pasta", "topic": "food and drink", "pages": [3]},
+    {"it": "mare", "article": "il", "pos": "noun", "gender": "m", "plural": "i mari", "gloss_en": "sea, seaside", "topic": "geography", "pages": [3, 26]},
+    {"it": "monti", "article": "i", "pos": "noun", "gender": "m", "plural": "i monti", "gloss_en": "mountains (singular: il monte)", "topic": "geography", "pages": [3]},
+    {"it": "caldo", "article": "il", "pos": "noun", "gender": "m", "plural": null, "gloss_en": "heat, hot weather (also adjective 'hot')", "topic": "weather", "pages": [3]},
+    {"it": "freddo", "article": "il", "pos": "noun", "gender": "m", "plural": null, "gloss_en": "cold, cold weather (also adjective 'cold')", "topic": "weather", "pages": [3]},
+    {"it": "telefono", "article": "il", "pos": "noun", "gender": "m", "plural": "i telefoni", "gloss_en": "telephone", "topic": "communication", "pages": [12, 14]},
+    {"it": "cellulare", "article": "il", "pos": "noun", "gender": "m", "plural": "i cellulari", "gloss_en": "mobile phone", "topic": "communication", "pages": [13, 14]},
+    {"it": "numero di telefono", "article": "il", "pos": "noun phrase", "gender": "m", "plural": "i numeri di telefono", "gloss_en": "phone number", "topic": "communication", "pages": [14, 15, 18]},
+    {"it": "numero", "article": "il", "pos": "noun", "gender": "m", "plural": "i numeri", "gloss_en": "number", "topic": "communication", "pages": [14, 16]},
+    {"it": "facile", "article": null, "pos": "adjective", "gender": null, "plural": "facili", "gloss_en": "easy", "topic": "descriptions", "pages": [17]},
+    {"it": "difficile", "article": null, "pos": "adjective", "gender": null, "plural": "difficili", "gloss_en": "difficult", "topic": "descriptions", "pages": [17]},
+    {"it": "macchina", "article": "la", "pos": "noun", "gender": "f", "plural": "le macchine", "gloss_en": "car", "topic": "belongings", "pages": [19]},
+    {"it": "libro", "article": "il", "pos": "noun", "gender": "m", "plural": "i libri", "gloss_en": "book", "topic": "belongings", "pages": [19, 22]},
+    {"it": "borsa", "article": "la", "pos": "noun", "gender": "f", "plural": "le borse", "gloss_en": "bag, handbag", "topic": "belongings", "pages": [19, 20, 21]},
+    {"it": "scarpe", "article": "le", "pos": "noun", "gender": "f", "plural": "le scarpe", "gloss_en": "shoes (singular: la scarpa)", "topic": "belongings", "pages": [19, 20, 21, 22]},
+    {"it": "valigia", "article": "la", "pos": "noun", "gender": "f", "plural": "le valigie", "gloss_en": "suitcase", "topic": "belongings", "pages": [19, 20, 21, 22]},
+    {"it": "chitarra", "article": "la", "pos": "noun", "gender": "f", "plural": "le chitarre", "gloss_en": "guitar", "topic": "belongings", "pages": [20]},
+    {"it": "gatto", "article": "il", "pos": "noun", "gender": "m", "plural": "i gatti", "gloss_en": "cat", "topic": "animals", "pages": [18]},
+    {"it": "corso d'italiano", "article": "il", "pos": "noun phrase", "gender": "m", "plural": "i corsi d'italiano", "gloss_en": "Italian course", "topic": "school", "pages": [18]},
+    {"it": "ragazzi", "article": "i", "pos": "noun", "gender": "m", "plural": "i ragazzi", "gloss_en": "boys, young people (singular: il ragazzo)", "topic": "people", "pages": [22]},
+    {"it": "Italia", "article": "l'", "pos": "proper noun", "gender": "f", "plural": null, "gloss_en": "Italy", "topic": "geography", "pages": [23]},
+    {"it": "cartina", "article": "la", "pos": "noun", "gender": "f", "plural": "le cartine", "gloss_en": "map", "topic": "geography", "pages": [23]},
+    {"it": "regione", "article": "la", "pos": "noun", "gender": "f", "plural": "le regioni", "gloss_en": "region", "topic": "geography", "pages": [23, 26]},
+    {"it": "isola", "article": "l'", "pos": "noun", "gender": "f", "plural": "le isole", "gloss_en": "island", "topic": "geography", "pages": [23, 25, 26]},
+    {"it": "Nord", "article": "il", "pos": "noun", "gender": "m", "plural": null, "gloss_en": "north", "topic": "geography", "pages": [23, 25]},
+    {"it": "Sud", "article": "il", "pos": "noun", "gender": "m", "plural": null, "gloss_en": "south", "topic": "geography", "pages": [23, 25]},
+    {"it": "venti", "article": null, "pos": "numeral", "gender": null, "plural": null, "gloss_en": "twenty", "topic": "numbers", "pages": [23]},
+    {"it": "capitale", "article": "la", "pos": "noun", "gender": "f", "plural": "le capitali", "gloss_en": "capital city", "topic": "geography", "pages": [25, 26]},
+    {"it": "città", "article": "la", "pos": "noun", "gender": "f", "plural": "le città", "gloss_en": "city", "topic": "geography", "pages": [25, 26, 27]},
+    {"it": "teatro", "article": "il", "pos": "noun", "gender": "m", "plural": "i teatri", "gloss_en": "theatre", "topic": "places", "pages": [25]},
+    {"it": "gondola", "article": "la", "pos": "noun", "gender": "f", "plural": "le gondole", "gloss_en": "gondola", "topic": "places", "pages": [25]},
+    {"it": "spiaggia", "article": "la", "pos": "noun", "gender": "f", "plural": "le spiagge", "gloss_en": "beach", "topic": "geography", "pages": [25]},
+    {"it": "famoso", "article": null, "pos": "adjective", "gender": "m", "plural": "famosi", "gloss_en": "famous", "topic": "descriptions", "pages": [25, 26]},
+    {"it": "grande", "article": null, "pos": "adjective", "gender": null, "plural": "grandi", "gloss_en": "big, large", "topic": "descriptions", "pages": [23, 26]},
+    {"it": "bello", "article": null, "pos": "adjective", "gender": "m", "plural": "belli", "gloss_en": "beautiful", "topic": "descriptions", "pages": [25]},
+    {"it": "paese", "article": "il", "pos": "noun", "gender": "m", "plural": "i paesi", "gloss_en": "country", "topic": "geography", "pages": [27]},
+    {"it": "vero", "article": null, "pos": "adjective", "gender": "m", "plural": "veri", "gloss_en": "true", "topic": "classroom", "pages": [25]},
+    {"it": "falso", "article": null, "pos": "adjective", "gender": "m", "plural": "falsi", "gloss_en": "false", "topic": "classroom", "pages": [25]},
+    {"it": "Reggia", "article": "la", "pos": "proper noun", "gender": "f", "plural": null, "gloss_en": "the Royal Palace (of Caserta)", "topic": "landmarks", "pages": [28]},
+    {"it": "Valle dei Templi", "article": "la", "pos": "proper noun", "gender": "f", "plural": null, "gloss_en": "Valley of the Temples (Agrigento)", "topic": "landmarks", "pages": [28]},
+    {"it": "Torre pendente", "article": "la", "pos": "proper noun", "gender": "f", "plural": null, "gloss_en": "Leaning Tower (of Pisa)", "topic": "landmarks", "pages": [28]},
+    {"it": "Colosseo", "article": "il", "pos": "proper noun", "gender": "m", "plural": null, "gloss_en": "Colosseum (Rome)", "topic": "landmarks", "pages": [28]},
+    {"it": "Mole Antonelliana", "article": "la", "pos": "proper noun", "gender": "f", "plural": null, "gloss_en": "Mole Antonelliana (Turin)", "topic": "landmarks", "pages": [28]},
+    {"it": "Arena", "article": "l'", "pos": "proper noun", "gender": "f", "plural": null, "gloss_en": "the Arena (of Verona)", "topic": "landmarks", "pages": [25, 28]},
+    {"it": "Duomo", "article": "il", "pos": "proper noun", "gender": "m", "plural": null, "gloss_en": "cathedral (Milan Cathedral)", "topic": "landmarks", "pages": [28]},
+    {"it": "goccia", "article": "la", "pos": "noun", "gender": "f", "plural": "le gocce", "gloss_en": "drop", "topic": "nature", "pages": [30]},
+    {"it": "acqua", "article": "l'", "pos": "noun", "gender": "f", "plural": "le acque", "gloss_en": "water", "topic": "food and drink", "pages": [30, 31]}
+  ],
+  "phrases": [
+    {"it": "Buonasera, cari amici! Benvenuti a lezione!", "function_en": "greeting a class in the evening and welcoming them", "register": "neutral", "pages": [2]},
+    {"it": "... o ...?", "function_en": "asking someone to choose between two things (e.g. caffè o tè?)", "register": "informal", "pages": [3]},
+    {"it": "..., e per te?", "function_en": "giving your preference and returning the question", "register": "informal", "pages": [3]},
+    {"it": "Anche per me.", "function_en": "agreeing: same for me", "register": "informal", "pages": [3]},
+    {"it": "Per me, invece, ...", "function_en": "expressing a different preference: for me, on the other hand, ...", "register": "informal", "pages": [3]},
+    {"it": "Qual è il tuo numero di telefono?", "function_en": "asking someone's phone number (informal)", "register": "informal", "pages": [14]},
+    {"it": "Qual è il Suo numero di telefono?", "function_en": "asking someone's phone number (formal)", "register": "formal", "pages": [14]},
+    {"it": "Il mio numero di telefono è ...", "function_en": "giving your phone number", "register": "neutral", "pages": [14]},
+    {"it": "Qual è il tuo numero di cellulare?", "function_en": "asking someone's mobile number (informal)", "register": "informal", "pages": [14]},
+    {"it": "Qual è il Suo numero di cellulare?", "function_en": "asking someone's mobile number (formal)", "register": "formal", "pages": [14]},
+    {"it": "Il mio numero di cellulare è ...", "function_en": "giving your mobile number", "register": "neutral", "pages": [14]},
+    {"it": "Qual è il numero di telefono di ...?", "function_en": "asking a third person's phone number", "register": "neutral", "pages": [15]},
+    {"it": "Grazie! – Prego!", "function_en": "thanking and replying 'you're welcome'", "register": "neutral", "pages": [15]},
+    {"it": "È facile o difficile?", "function_en": "asking whether something is easy or difficult", "register": "neutral", "pages": [17]},
+    {"it": "Di chi è?", "function_en": "asking whose something is", "register": "neutral", "pages": [19, 20, 21]},
+    {"it": "Questa è l'Italia.", "function_en": "presenting/identifying something: this is ...", "register": "neutral", "pages": [23]},
+    {"it": "È vero. / È falso perché ...", "function_en": "saying a statement is true, or false and correcting it", "register": "neutral", "pages": [25]},
+    {"it": "Qual è la capitale d'Italia?", "function_en": "asking about a country's capital", "register": "neutral", "pages": [26]},
+    {"it": "Come si chiama ...? / Come si chiamano ...?", "function_en": "asking the name of a thing or things", "register": "neutral", "pages": [26]},
+    {"it": "Quante sono le regioni?", "function_en": "asking how many there are", "register": "neutral", "pages": [23, 26]},
+    {"it": "Complimenti! Bravissimi!", "function_en": "praising a group", "register": "neutral", "pages": [35]},
+    {"it": "Grazie di cuore! Ciao! Alla prossima!", "function_en": "thanking warmly and saying goodbye until next time", "register": "informal", "pages": [37]}
+  ],
+  "grammar": [
+    {"topic_it": "presente di essere e chiamarsi", "explanation_en": "Review of the present tense of 'essere' (to be) and the reflexive verb 'chiamarsi' (to be called) for all six persons, shown with pointing pictures for each subject pronoun. Lei (formal 'you') uses the same form as lui/lei.", "forms_or_table": "io sono / mi chiamo; tu sei / ti chiami; lui, lei, Lei è / si chiama; noi siamo / ci chiamiamo; voi siete / vi chiamate; loro sono / si chiamano", "examples_it": ["io sono", "tu ti chiami", "noi ci chiamiamo", "loro si chiamano"], "pages": [11]},
+    {"topic_it": "preposizione di", "explanation_en": "The preposition 'di' expresses possession or belonging (whose something is) and specification (what kind of thing). Before a vowel it can become d'. 'Di chi è?' asks who owns something.", "forms_or_table": "possesso, appartenenza: il gatto di Fiona, il cellulare di Stefano; specificazione: il corso d'italiano, il numero di telefono", "examples_it": ["il gatto di Fiona", "il cellulare di Stefano", "il corso d'italiano", "il numero di telefono", "la macchina di Mario"], "pages": [18, 19, 20, 21]},
+    {"topic_it": "aggettivo dimostrativo questo", "explanation_en": "The demonstrative 'questo' (this/these) agrees in gender and number with the noun: questo (m sing), questa (f sing), questi (m pl), queste (f pl). Used to point at and identify objects ('Questa è la borsa di ...?').", "forms_or_table": "questo (m sing) questo libro; questa (f sing) questa valigia; questi (m pl) questi ragazzi; queste (f pl) queste scarpe", "examples_it": ["questo libro", "questa valigia", "questi ragazzi", "queste scarpe"], "pages": [19, 20, 21, 22]},
+    {"topic_it": "preposizioni a, in con città e paesi", "explanation_en": "Use 'in' with countries (and regions) and 'a' with cities: in Italia, a Venezia.", "forms_or_table": "IN + paesi: in Italia; A + città: a Venezia", "examples_it": ["in Italia", "a Venezia", "a Milano", "in Sicilia"], "pages": [25, 27]}
+  ],
+  "verbs_drilled": [
+    {"infinitive": "essere", "tense": "presente", "evidence": "conjugation pictures 'essere - chiamarsi' p.11; used in Di chi è? drill p.19-21"},
+    {"infinitive": "chiamarsi", "tense": "presente", "evidence": "conjugation pictures 'essere - chiamarsi' p.11; 'Come si chiama/si chiamano' p.26"}
+  ],
+  "classroom_instructions_it": [
+    "Lavorate in coppia.",
+    "Rispondete.",
+    "Leggete e rispondete.",
+    "Guardate e verificate.",
+    "Abbinate.",
+    "Leggete le parole."
+  ],
+  "exercise_patterns": [
+    {"type": "open_speaking", "instruction_it": "A: ... o ...? B: ..., e per te?", "skill": "stating preferences between two options (alba/tramonto, caffè/tè, pizza/pasta, mare/monti, caldo/freddo) and agreeing or disagreeing", "pages": [3]},
+    {"type": "q_and_a", "instruction_it": "Lavorate in coppia.", "skill": "information gap: asking and giving a third person's phone number, practising numbers", "pages": [15]},
+    {"type": "q_and_a", "instruction_it": "Rispondete.", "skill": "answering 'Questo/Questa è ... di ...?' with 'No, è ... di ...' using di for possession and demonstratives, based on labelled pictures of owners' objects", "pages": [19, 20, 21]},
+    {"type": "q_and_a", "instruction_it": "Leggete e rispondete.", "skill": "answering general-knowledge questions about Italy (regions, islands) and checking on a map", "pages": [23, 26]},
+    {"type": "true_false", "instruction_it": "Rispondete.", "skill": "deciding if statements about Italian cities and geography are true or false and correcting them with 'è falso perché ...'", "pages": [25]},
+    {"type": "match", "instruction_it": "Abbinate.", "skill": "matching Italian cities to their famous landmarks", "pages": [28]},
+    {"type": "other", "instruction_it": "Leggete le parole.", "skill": "reading aloud words with qu/gu + vowel to practise [kw] and [gw]", "pages": [31]}
+  ],
+  "communicative_activities": [
+    {"title_it": "Qual è il tuo numero?", "task_en": "In pairs, students ask each other for phone numbers: first an information-gap exchange where each has a number the other needs, then a free exchange asking each other's own (or invented) phone/mobile numbers, with thanks and 'prego'.", "roles_en": ["Student A", "Student B"], "target_language_it": ["Qual è il tuo numero di telefono?", "Il mio numero di telefono è ...", "Qual è il numero di telefono di ...?", "Grazie!", "Prego!"], "pages": [14, 15, 16]},
+    {"title_it": "Preferenze", "task_en": "Warm-up: students ask each other which of two things they prefer and react with agreement or a different preference.", "roles_en": ["Student A", "Student B"], "target_language_it": ["... o ...?", "..., e per te?", "Anche per me.", "Per me, invece, ..."], "pages": [3]}
+  ],
+  "listening_reading": [
+    {"title_it": "In giro per l'Italia", "kind": "reading", "summary_en": "An illustrated map of Italy with quiz questions about regions, islands, cities and landmarks; learners answer, verify on the map and do a true/false check.", "characters": [], "pages": [23, 25, 26]},
+    {"title_it": "Italia&italiani – Tradizioni e tendenze del Belpaese", "kind": "video", "summary_en": "Short Via del Corso culture video presenting Italy, its cities and traditions.", "characters": [], "pages": [24]}
+  ],
+  "pronunciation": [
+    {"topic_it": "lettera Q: qu, gu + vocale", "explanation_en": "'qu' + vowel is pronounced [kw] and 'gu' + vowel is pronounced [gw]. The sound [kw] in 'acqua' is spelled 'cq' (QU vs CQ).", "examples_it": ["questo", "quello", "qui", "quindici", "quercia", "quintale", "quinto", "quasi", "quindi", "qualche", "quaderno", "qualunque", "qualcosa", "quadro", "Quirinale", "Pasquale", "quota", "quartiere", "squadra", "lingua", "guardia", "seguente", "guardare", "guanti", "guidare", "guida", "acqua", "acquedotto"]}
+  ],
+  "culture_en": [
+    "Italy has 20 regions; its two largest islands are Sicily and Sardinia.",
+    "Rome is the capital of Italy (not Florence).",
+    "The Teatro alla Scala opera house is in Milan; gondolas are the symbol of Venice.",
+    "The Arena di Verona is associated with Romeo and Juliet; Turin is the city of FIAT.",
+    "Etna is in Sicily, while Vesuvius is near Naples.",
+    "Famous landmarks: Royal Palace of Caserta, Valley of the Temples in Agrigento, Leaning Tower of Pisa, Colosseum in Rome, Mole Antonelliana in Turin, Arena in Verona, Duomo in Milan."
+  ],
+  "corrections_it": [
+    "questo libro",
+    "questa valigia",
+    "questi ragazzi",
+    "queste scarpe"
+  ],
+  "uncertain": [
+    "p.4, 10, 29, 32: 'l'italiano perfetto' correction slides are empty apart from p.22.",
+    "p.25: handwritten notes ('L'Etna', 'a Napoli') appear to be the teacher's corrections to the false statement about Vesuvius; Vesuvius is near Naples and Etna is in Sicily.",
+    "p.30: QU vs CQ slide is a pronunciation poster; 'goccia' taken as vocabulary only from its caption."
+  ]
+}

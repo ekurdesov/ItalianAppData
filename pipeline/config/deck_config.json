@@ -1,0 +1,30 @@
+{
+  "_about": "Known source-file quirks used by make_deck_list.py and find_gaps.py. Paths are relative to the repo root. Edit this file when you find a new quirk; never rename the PDFs to work around one.",
+  "exclude": {
+    "IT/A1 Online L1-2.pdf": "Byte-identical copy of the L2-3 deck (same md5 as 'IT/A1 Online L2-3 copy.pdf'). The real L1-2 deck is missing."
+  },
+  "retired_lessons": {
+    "A1-L1-2": "Retired in index v8: its old content came from the mislabeled L1-2 PDF, which is really the L2-3 deck, so it duplicated A1-L2-3. Drop the real L1-2 deck into process/ to bring the lesson back."
+  },
+  "place_before": {
+    "L4-4b": "L4-4"
+  },
+  "units": {
+    "1": "Piacere!",
+    "2": "La classe di Carla",
+    "3": "I vicini di casa",
+    "4": "Un incontro",
+    "5": "Un invito",
+    "6": "Il colloquio",
+    "7": "All'agenzia di viaggi",
+    "8": "Al matrimonio",
+    "9": "Al ristorante",
+    "10": "A fare spese",
+    "11": "In giro per la città"
+  },
+  "notes": [
+    "There are no decks for L2-5 and L2-6. Those lessons were authored from older files and keep their existing content.",
+    "Some unit 6 decks wrongly say 'Lezione 5' on the slides. Trust the deck key (file name) for the unit number.",
+    "L4-4b ('A1 Online L4-4 (1).pdf') is taught before L4-4; L10-4b ('A1 Online L10-4 p2.pdf') comes right after L10-4."
+  ]
+}

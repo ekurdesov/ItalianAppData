@@ -1,0 +1,862 @@
+[
+ {
+  "id": "w_avere_sonno",
+  "term": "avere sonno",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to be sleepy",
+  "ru": "хотеть спать",
+  "es": "tener sueño",
+  "example": {
+   "it": "Stasera ho sonno e vado a letto.",
+   "en": "Tonight I'm sleepy and I'm going to bed.",
+   "ru": "Сегодня вечером я хочу спать и иду в кровать.",
+   "es": "Esta noche tengo sueño y me voy a la cama."
+  },
+  "category": "emotions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_fame",
+  "term": "fame",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": null,
+  "en": "hunger",
+  "ru": "голод",
+  "es": "hambre",
+  "example": {
+   "it": "Ho fame, mangiamo una pizza?",
+   "en": "I'm hungry, shall we eat a pizza?",
+   "ru": "Я голоден, съедим пиццу?",
+   "es": "Tengo hambre, ¿comemos una pizza?"
+  },
+  "category": "food",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_sete",
+  "term": "sete",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": null,
+  "en": "thirst",
+  "ru": "жажда",
+  "es": "sed",
+  "example": {
+   "it": "Fa caldo e ho molta sete.",
+   "en": "It's hot and I'm very thirsty.",
+   "ru": "Жарко, и мне очень хочется пить.",
+   "es": "Hace calor y tengo mucha sed."
+  },
+  "category": "drinks_bar",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_paura",
+  "term": "paura",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "paure",
+  "en": "fear",
+  "ru": "страх",
+  "es": "miedo",
+  "example": {
+   "it": "Mio figlio ha paura del buio.",
+   "en": "My son is afraid of the dark.",
+   "ru": "Мой сын боится темноты.",
+   "es": "Mi hijo tiene miedo de la oscuridad."
+  },
+  "category": "emotions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_fretta",
+  "term": "fretta",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": null,
+  "en": "hurry, rush",
+  "ru": "спешка",
+  "es": "prisa",
+  "example": {
+   "it": "Scusa, ho fretta: il treno parte!",
+   "en": "Sorry, I'm in a hurry: the train is leaving!",
+   "ru": "Извини, я спешу: поезд отходит!",
+   "es": "Perdona, tengo prisa: ¡el tren sale!"
+  },
+  "category": "emotions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_che_coshai",
+  "term": "Che cos'hai?",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "What's wrong? (informal)",
+  "ru": "Что с тобой?",
+  "es": "¿Qué te pasa?",
+  "example": {
+   "it": "Sei triste? Che cos'hai?",
+   "en": "Are you sad? What's wrong?",
+   "ru": "Тебе грустно? Что с тобой?",
+   "es": "¿Estás triste? ¿Qué te pasa?"
+  },
+  "category": "emotions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_che_cosa_ha",
+  "term": "Che cosa ha?",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "What's wrong? (formal), what's wrong with him/her?",
+  "ru": "Что с вами?, что с ним/с ней?",
+  "es": "¿Qué le pasa?",
+  "example": {
+   "it": "Signora, che cosa ha? Sta male?",
+   "en": "Madam, what's wrong? Are you unwell?",
+   "ru": "Синьора, что с вами? Вам плохо?",
+   "es": "Señora, ¿qué le pasa? ¿Se encuentra mal?"
+  },
+  "category": "emotions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_vorrei",
+  "term": "vorrei",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "I would like",
+  "ru": "я бы хотел(а)",
+  "es": "quisiera, me gustaría",
+  "example": {
+   "it": "Vorrei un bicchiere d'acqua, per favore.",
+   "en": "I would like a glass of water, please.",
+   "ru": "Я бы хотел стакан воды, пожалуйста.",
+   "es": "Quisiera un vaso de agua, por favor."
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_stanco_stanca",
+  "term": "stanco",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "tired",
+  "ru": "уставший",
+  "es": "cansado",
+  "example": {
+   "it": "Dopo il lavoro sono molto stanco.",
+   "en": "After work I'm very tired.",
+   "ru": "После работы я очень устал.",
+   "es": "Después del trabajo estoy muy cansado."
+  },
+  "category": "emotions",
+  "flashcard": true,
+  "note": "feminine: stanca"
+ },
+ {
+  "id": "w_arrabbiato_arrabbiata",
+  "term": "arrabbiato",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "angry",
+  "ru": "сердитый, злой",
+  "es": "enfadado, enojado",
+  "example": {
+   "it": "Perché sei arrabbiato con me?",
+   "en": "Why are you angry with me?",
+   "ru": "Почему ты на меня сердишься?",
+   "es": "¿Por qué estás enfadado conmigo?"
+  },
+  "category": "emotions",
+  "flashcard": true,
+  "note": "feminine: arrabbiata"
+ },
+ {
+  "id": "w_annoiato_annoiata",
+  "term": "annoiato",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "bored",
+  "ru": "скучающий",
+  "es": "aburrido",
+  "example": {
+   "it": "Il bambino è annoiato, non vuole studiare.",
+   "en": "The child is bored, he doesn't want to study.",
+   "ru": "Ребёнку скучно, он не хочет учиться.",
+   "es": "El niño está aburrido, no quiere estudiar."
+  },
+  "category": "emotions",
+  "flashcard": true,
+  "note": "feminine: annoiata"
+ },
+ {
+  "id": "w_contento_contenta",
+  "term": "contento",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "happy, pleased",
+  "ru": "довольный, радостный",
+  "es": "contento",
+  "example": {
+   "it": "Sono contento di vederti!",
+   "en": "I'm happy to see you!",
+   "ru": "Я рад тебя видеть!",
+   "es": "¡Estoy contento de verte!"
+  },
+  "category": "emotions",
+  "flashcard": true,
+  "note": "feminine: contenta"
+ },
+ {
+  "id": "w_il_mio_la_mia",
+  "term": "il mio / la mia",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "my",
+  "ru": "мой",
+  "es": "mi, mío",
+  "example": {
+   "it": "La mia casa è piccola.",
+   "en": "My house is small.",
+   "ru": "Мой дом маленький.",
+   "es": "Mi casa es pequeña."
+  },
+  "category": "grammar_words",
+  "flashcard": true,
+  "note": "possessive; plural: i miei / le mie"
+ },
+ {
+  "id": "w_il_tuo_la_tua",
+  "term": "il tuo / la tua",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "your (informal)",
+  "ru": "твой",
+  "es": "tu, tuyo",
+  "example": {
+   "it": "Questo è il tuo libro?",
+   "en": "Is this your book?",
+   "ru": "Это твоя книга?",
+   "es": "¿Este es tu libro?"
+  },
+  "category": "grammar_words",
+  "flashcard": true,
+  "note": "possessive; plural: i tuoi / le tue"
+ },
+ {
+  "id": "w_il_suo_la_sua",
+  "term": "il suo / la sua",
+  "pos": "adjective",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "his, her, your (formal)",
+  "ru": "его, её, ваш",
+  "es": "su, suyo",
+  "example": {
+   "it": "Marco è con la sua ragazza.",
+   "en": "Marco is with his girlfriend.",
+   "ru": "Марко со своей девушкой.",
+   "es": "Marco está con su novia."
+  },
+  "category": "grammar_words",
+  "flashcard": true,
+  "note": "possessive; plural: i suoi / le sue; written il Suo / la Sua for formal 'your'"
+ },
+ {
+  "id": "w_che_numero_di_cellulare_hai",
+  "term": "Che numero di cellulare hai?",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "What's your mobile number? (informal)",
+  "ru": "Какой у тебя номер мобильного?",
+  "es": "¿Cuál es tu número de móvil?",
+  "example": {
+   "it": "Ciao Luca, che numero di cellulare hai?",
+   "en": "Hi Luca, what's your mobile number?",
+   "ru": "Привет, Лука, какой у тебя номер мобильного?",
+   "es": "Hola, Luca, ¿cuál es tu número de móvil?"
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_che_numero_di_cellulare_ha",
+  "term": "Che numero di cellulare ha?",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "What's your mobile number? (formal)",
+  "ru": "Какой у вас номер мобильного?",
+  "es": "¿Cuál es su número de móvil?",
+  "example": {
+   "it": "Signor Rossi, che numero di cellulare ha?",
+   "en": "Mr Rossi, what's your mobile number?",
+   "ru": "Синьор Росси, какой у вас номер мобильного?",
+   "es": "Señor Rossi, ¿cuál es su número de móvil?"
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_il_mio_numero_e",
+  "term": "Il mio numero è...",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "My number is...",
+  "ru": "Мой номер...",
+  "es": "Mi número es...",
+  "example": {
+   "it": "Il mio numero è 347 812 5690.",
+   "en": "My number is 347 812 5690.",
+   "ru": "Мой номер 347 812 5690.",
+   "es": "Mi número es 347 812 5690."
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_cosa_desideri_quando",
+  "term": "Cosa desideri quando...?",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "What do you want when...?",
+  "ru": "Чего ты хочешь, когда...?",
+  "es": "¿Qué deseas cuando...?",
+  "example": {
+   "it": "Cosa desideri quando hai sete?",
+   "en": "What do you want when you're thirsty?",
+   "ru": "Чего ты хочешь, когда тебе хочется пить?",
+   "es": "¿Qué deseas cuando tienes sed?"
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_voglia",
+  "term": "voglia",
+  "pos": "noun",
+  "article": "la",
+  "gender": "f",
+  "plural": "voglie",
+  "en": "desire, wish, urge",
+  "ru": "желание",
+  "es": "ganas, deseo",
+  "example": {
+   "it": "Ho tanta voglia di un gelato.",
+   "en": "I really feel like an ice cream.",
+   "ru": "Мне очень хочется мороженого.",
+   "es": "Tengo muchas ganas de un helado."
+  },
+  "category": "emotions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_non_ho_voglia_di",
+  "term": "non ho voglia di...",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "I don't feel like...",
+  "ru": "мне не хочется...",
+  "es": "no tengo ganas de...",
+  "example": {
+   "it": "Non ho voglia di uscire stasera.",
+   "en": "I don't feel like going out tonight.",
+   "ru": "Мне не хочется выходить сегодня вечером.",
+   "es": "No tengo ganas de salir esta noche."
+  },
+  "category": "emotions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_secondo_me",
+  "term": "secondo me",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "in my opinion",
+  "ru": "по-моему, на мой взгляд",
+  "es": "en mi opinión, para mí",
+  "example": {
+   "it": "Secondo me, questo film è bello.",
+   "en": "In my opinion, this film is good.",
+   "ru": "По-моему, этот фильм хороший.",
+   "es": "En mi opinión, esta película es buena."
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_ho_voglia_di",
+  "term": "ho voglia di...",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "I feel like...",
+  "ru": "мне хочется...",
+  "es": "tengo ganas de...",
+  "example": {
+   "it": "Ho voglia di una pizza.",
+   "en": "I feel like a pizza.",
+   "ru": "Мне хочется пиццы.",
+   "es": "Tengo ganas de una pizza."
+  },
+  "category": "emotions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_non_ho_voglia_di_expr",
+  "term": "non ho voglia di...",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "I don't feel like...",
+  "ru": "мне не хочется...",
+  "es": "no tengo ganas de...",
+  "example": {
+   "it": "Oggi non ho voglia di cucinare.",
+   "en": "Today I don't feel like cooking.",
+   "ru": "Сегодня мне не хочется готовить.",
+   "es": "Hoy no tengo ganas de cocinar."
+  },
+  "category": "emotions",
+  "flashcard": false,
+  "note": "duplicate of w_non_ho_voglia_di"
+ },
+ {
+  "id": "w_avere_paura_di",
+  "term": "avere paura di",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to be afraid of",
+  "ru": "бояться",
+  "es": "tener miedo de",
+  "example": {
+   "it": "Ho paura dei cani grandi.",
+   "en": "I'm afraid of big dogs.",
+   "ru": "Я боюсь больших собак.",
+   "es": "Tengo miedo de los perros grandes."
+  },
+  "category": "emotions",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_mal_di_stomaco",
+  "term": "mal di stomaco",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "mal di stomaco",
+  "en": "stomachache",
+  "ru": "боль в животе",
+  "es": "dolor de estómago",
+  "example": {
+   "it": "Il mal di stomaco passa con un tè caldo.",
+   "en": "The stomachache goes away with hot tea.",
+   "ru": "Боль в животе проходит от горячего чая.",
+   "es": "El dolor de estómago se pasa con un té caliente."
+  },
+  "category": "body_appearance",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_mal_di_gola",
+  "term": "mal di gola",
+  "pos": "noun",
+  "article": "il",
+  "gender": "m",
+  "plural": "mal di gola",
+  "en": "sore throat",
+  "ru": "боль в горле",
+  "es": "dolor de garganta",
+  "example": {
+   "it": "Con il mal di gola bevo tè con miele.",
+   "en": "With a sore throat I drink tea with honey.",
+   "ru": "При боли в горле я пью чай с мёдом.",
+   "es": "Con dolor de garganta tomo té con miel."
+  },
+  "category": "body_appearance",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_qual_e_il_tuo_nome",
+  "term": "Qual è il tuo nome?",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "What's your name? (informal)",
+  "ru": "Как тебя зовут?",
+  "es": "¿Cuál es tu nombre?",
+  "example": {
+   "it": "Ciao! Qual è il tuo nome?",
+   "en": "Hi! What's your name?",
+   "ru": "Привет! Как тебя зовут?",
+   "es": "¡Hola! ¿Cuál es tu nombre?"
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_qual_e_il_tuo_cognome",
+  "term": "Qual è il tuo cognome?",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "What's your surname? (informal)",
+  "ru": "Какая у тебя фамилия?",
+  "es": "¿Cuál es tu apellido?",
+  "example": {
+   "it": "Qual è il tuo cognome, Paolo?",
+   "en": "What's your surname, Paolo?",
+   "ru": "Какая у тебя фамилия, Паоло?",
+   "es": "¿Cuál es tu apellido, Paolo?"
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_qual_e_il_tuo_numero_di_cellulare",
+  "term": "Qual è il tuo numero di cellulare?",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "What's your mobile number? (informal)",
+  "ru": "Какой у тебя номер мобильного?",
+  "es": "¿Cuál es tu número de móvil?",
+  "example": {
+   "it": "Qual è il tuo numero di cellulare? Ti scrivo domani.",
+   "en": "What's your mobile number? I'll text you tomorrow.",
+   "ru": "Какой у тебя номер мобильного? Я напишу тебе завтра.",
+   "es": "¿Cuál es tu número de móvil? Te escribo mañana."
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_qual_e_il_suo_nome",
+  "term": "Qual è il Suo nome?",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "What's your name? (formal)",
+  "ru": "Как вас зовут?",
+  "es": "¿Cuál es su nombre?",
+  "example": {
+   "it": "Buongiorno, qual è il Suo nome?",
+   "en": "Good morning, what's your name?",
+   "ru": "Добрый день, как вас зовут?",
+   "es": "Buenos días, ¿cuál es su nombre?"
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_qual_e_il_suo_cognome",
+  "term": "Qual è il Suo cognome?",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "What's your surname? (formal)",
+  "ru": "Какая у вас фамилия?",
+  "es": "¿Cuál es su apellido?",
+  "example": {
+   "it": "Scusi, qual è il Suo cognome?",
+   "en": "Excuse me, what's your surname?",
+   "ru": "Извините, какая у вас фамилия?",
+   "es": "Disculpe, ¿cuál es su apellido?"
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_qual_e_il_suo_numero_di_cellulare",
+  "term": "Qual è il Suo numero di cellulare?",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "What's your mobile number? (formal)",
+  "ru": "Какой у вас номер мобильного?",
+  "es": "¿Cuál es su número de móvil?",
+  "example": {
+   "it": "Dottore, qual è il Suo numero di cellulare?",
+   "en": "Doctor, what's your mobile number?",
+   "ru": "Доктор, какой у вас номер мобильного?",
+   "es": "Doctor, ¿cuál es su número de móvil?"
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_capisco",
+  "term": "capisco",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "I understand",
+  "ru": "я понимаю",
+  "es": "entiendo",
+  "example": {
+   "it": "Sì, capisco, grazie.",
+   "en": "Yes, I understand, thanks.",
+   "ru": "Да, понимаю, спасибо.",
+   "es": "Sí, entiendo, gracias."
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_non_capisco",
+  "term": "Non capisco.",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "I don't understand.",
+  "ru": "Я не понимаю.",
+  "es": "No entiendo.",
+  "example": {
+   "it": "Scusi, non capisco. Può ripetere?",
+   "en": "Sorry, I don't understand. Can you repeat?",
+   "ru": "Извините, я не понимаю. Можете повторить?",
+   "es": "Perdone, no entiendo. ¿Puede repetir?"
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_sono_contento_a_di_capire_litaliano",
+  "term": "Sono contento di capire l'italiano.",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "I'm happy to understand Italian.",
+  "ru": "Я рад, что понимаю итальянский.",
+  "es": "Estoy contento de entender italiano.",
+  "example": {
+   "it": "Dopo un mese sono contento di capire l'italiano.",
+   "en": "After a month I'm happy to understand Italian.",
+   "ru": "Через месяц я рад, что понимаю итальянский.",
+   "es": "Después de un mes estoy contento de entender italiano."
+  },
+  "category": "emotions",
+  "flashcard": true,
+  "note": "feminine: Sono contenta di capire l'italiano."
+ },
+ {
+  "id": "w_della",
+  "term": "della",
+  "pos": "preposition",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "of the (feminine)",
+  "ru": "предлог di + артикль la",
+  "es": "de la",
+  "example": {
+   "it": "È la macchina della mamma.",
+   "en": "It's Mum's car.",
+   "ru": "Это мамина машина.",
+   "es": "Es el coche de mamá."
+  },
+  "category": "grammar_words",
+  "flashcard": false,
+  "note": "articulated preposition (di + la), not useful as a flashcard on its own"
+ },
+ {
+  "id": "w_del",
+  "term": "del",
+  "pos": "preposition",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "of the (masculine)",
+  "ru": "предлог di + артикль il",
+  "es": "del",
+  "example": {
+   "it": "Ecco il libro del professore.",
+   "en": "Here is the teacher's book.",
+   "ru": "Вот книга преподавателя.",
+   "es": "Aquí está el libro del profesor."
+  },
+  "category": "grammar_words",
+  "flashcard": false,
+  "note": "articulated preposition (di + il), not useful as a flashcard on its own"
+ },
+ {
+  "id": "w_avere_mal_di_stomaco",
+  "term": "avere mal di stomaco",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to have a stomachache",
+  "ru": "(у кого-то) болит живот",
+  "es": "tener dolor de estómago",
+  "example": {
+   "it": "Oggi Luca ha mal di stomaco.",
+   "en": "Today Luca has a stomachache.",
+   "ru": "Сегодня у Луки болит живот.",
+   "es": "Hoy Luca tiene dolor de estómago."
+  },
+  "category": "body_appearance",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_avere_mal_di_gola",
+  "term": "avere mal di gola",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "to have a sore throat",
+  "ru": "(у кого-то) болит горло",
+  "es": "tener dolor de garganta",
+  "example": {
+   "it": "Ho mal di gola e non posso cantare.",
+   "en": "I have a sore throat and can't sing.",
+   "ru": "У меня болит горло, и я не могу петь.",
+   "es": "Tengo dolor de garganta y no puedo cantar."
+  },
+  "category": "body_appearance",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_la_lettera_z",
+  "term": "la lettera Z",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "the letter Z",
+  "ru": "буква Z",
+  "es": "la letra Z",
+  "example": {
+   "it": "Zaino comincia con la lettera Z.",
+   "en": "Zaino starts with the letter Z.",
+   "ru": "Слово zaino начинается с буквы Z.",
+   "es": "Zaino empieza con la letra Z."
+  },
+  "category": "other",
+  "flashcard": false,
+  "note": "course section heading, not a vocabulary item"
+ },
+ {
+  "id": "w_qual_e_il_tuo_numero",
+  "term": "Qual è il tuo numero?",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "What's your number?",
+  "ru": "Какой у тебя номер?",
+  "es": "¿Cuál es tu número?",
+  "example": {
+   "it": "Qual è il tuo numero? Ti chiamo stasera.",
+   "en": "What's your number? I'll call you tonight.",
+   "ru": "Какой у тебя номер? Я позвоню тебе вечером.",
+   "es": "¿Cuál es tu número? Te llamo esta noche."
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ },
+ {
+  "id": "w_qual_e_il_suo_indirizzo",
+  "term": "Qual è il Suo indirizzo?",
+  "pos": "expression",
+  "article": null,
+  "gender": null,
+  "plural": null,
+  "en": "What's your address? (formal)",
+  "ru": "Какой у вас адрес?",
+  "es": "¿Cuál es su dirección?",
+  "example": {
+   "it": "Signora, qual è il Suo indirizzo?",
+   "en": "Madam, what's your address?",
+   "ru": "Синьора, какой у вас адрес?",
+   "es": "Señora, ¿cuál es su dirección?"
+  },
+  "category": "communication",
+  "flashcard": true,
+  "note": ""
+ }
+]

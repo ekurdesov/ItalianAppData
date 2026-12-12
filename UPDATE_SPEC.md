@@ -1,3 +1,5 @@
+> **Historical.** This describes the original schema v7 process. The current pipeline is in `docs/` and `pipeline/`, and the schema is in `DATA_CONTRACT.md` (v8).
+
 # UPDATE_SPEC — Lesson Rerun Additions
 
 When reprocessing or regenerating lesson JSON files, apply these additional steps after the base lesson content is built.

@@ -1,0 +1,1976 @@
+{
+  "lesson_info": {
+    "id": "A1-L2-7",
+    "title": "La classe di Carla",
+    "level": "A1",
+    "unit": 2,
+    "session": 7,
+    "unit_title": {
+      "it": "La classe di Carla",
+      "en": "Carla's class",
+      "ru": "Класс Карлы",
+      "es": "La clase de Carla"
+    },
+    "objectives": {
+      "it": [
+        "Ripasso: È o ha?",
+        "Grammatica: articoli determinativi",
+        "Comprensione orale: L'italiano nel mondo",
+        "Comprensione scritta: L'italiano nel mondo"
+      ],
+      "en": [
+        "Review: È or ha?",
+        "Grammar: definite articles",
+        "Listening: \"L'italiano nel mondo\"",
+        "Reading: \"L'italiano nel mondo\""
+      ],
+      "ru": [
+        "Повторение: È или ha?",
+        "Грамматика: определённые артикли",
+        "Аудирование: «L'italiano nel mondo»",
+        "Чтение: «L'italiano nel mondo»"
+      ],
+      "es": [
+        "Repaso: ¿È o ha?",
+        "Gramática: artículos determinados",
+        "Comprensión auditiva: «L'italiano nel mondo»",
+        "Comprensión lectora: «L'italiano nel mondo»"
+      ]
+    }
+  },
+  "language_rules": [
+    {
+      "id": "A1-L2-7-R01",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "È o ha? Feelings with essere, sensations with avere",
+        "ru": "È или ha? Чувства с essere, ощущения с avere",
+        "es": "¿È o ha? Sentimientos con essere, sensaciones con avere"
+      },
+      "description": {
+        "en": "Use essere with adjectives of mood: triste, contento, arrabbiato, tranquillo, stanco. The adjective agrees with the person (Gianni è contento, Carla è contenta). Use avere with nouns of physical states: fame, sete, freddo, caldo, fretta, tempo. To say you feel fine, use stare: Sto bene.",
+        "ru": "С прилагательными настроения (triste, contento, arrabbiato, tranquillo, stanco) используется essere, и прилагательное согласуется с человеком: Gianni è contento, Carla è contenta. С существительными физических состояний (fame, sete, freddo, caldo, fretta, tempo) — avere. Чтобы сказать, что всё хорошо, используйте stare: Sto bene.",
+        "es": "Con adjetivos de estado de ánimo (triste, contento, arrabbiato, tranquillo, stanco) se usa essere, y el adjetivo concuerda con la persona: Gianni è contento, Carla è contenta. Con sustantivos de estados físicos (fame, sete, freddo, caldo, fretta, tempo) se usa avere. Para decir que estás bien, usa stare: Sto bene."
+      },
+      "table": {
+        "headers": [
+          "essere + aggettivo",
+          "avere + nome"
+        ],
+        "rows": [
+          [
+            "È triste.",
+            "Ha fame."
+          ],
+          [
+            "È contento / contenta.",
+            "Ha sete."
+          ],
+          [
+            "È arrabbiato / arrabbiata.",
+            "Ha freddo."
+          ],
+          [
+            "È tranquillo / tranquilla.",
+            "Ha caldo."
+          ],
+          [
+            "È stanco / stanca.",
+            "Ha fretta."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "È arrabbiato.",
+          "en": "He's angry.",
+          "ru": "Он сердится.",
+          "es": "Está enfadado."
+        },
+        {
+          "it": "È triste.",
+          "en": "She's sad.",
+          "ru": "Ей грустно.",
+          "es": "Está triste."
+        },
+        {
+          "it": "Ha freddo.",
+          "en": "He's cold.",
+          "ru": "Ему холодно.",
+          "es": "Tiene frío."
+        },
+        {
+          "it": "Sei triste o sei contento?",
+          "en": "Are you sad or happy?",
+          "ru": "Тебе грустно или ты доволен?",
+          "es": "¿Estás triste o contento?",
+          "context": "informal"
+        },
+        {
+          "it": "Hai freddo, hai caldo o stai bene?",
+          "en": "Are you cold, hot or fine?",
+          "ru": "Тебе холодно, жарко или нормально?",
+          "es": "¿Tienes frío, calor o estás bien?",
+          "context": "informal"
+        }
+      ]
+    },
+    {
+      "id": "A1-L2-7-R02",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Non... né... né...: neither... nor...",
+        "ru": "Non... né... né...: ни... ни...",
+        "es": "Non... né... né...: ni... ni..."
+      },
+      "description": {
+        "en": "To say no to both options of an either/or question, put non before the verb and né before each option: Non ho né fame né sete. Note the accent on né.",
+        "ru": "Чтобы ответить «нет» на оба варианта вопроса «или... или», поставьте non перед глаголом и né перед каждым вариантом: Non ho né fame né sete. Как и в русском «ни... ни...», отрицание двойное. Обратите внимание на ударение в né.",
+        "es": "Para decir que no a las dos opciones de una pregunta, pon non delante del verbo y né delante de cada opción: Non ho né fame né sete. Igual que en español «no tengo ni hambre ni sed». Fíjate en la tilde de né."
+      },
+      "examples": [
+        {
+          "it": "Hai fame o hai sete? – Non ho né fame né sete.",
+          "en": "Are you hungry or thirsty? – I'm neither hungry nor thirsty.",
+          "ru": "Хочешь есть или пить? – Ни есть, ни пить не хочу.",
+          "es": "¿Tienes hambre o sed? – No tengo ni hambre ni sed.",
+          "context": "informal"
+        },
+        {
+          "it": "Non ho né freddo né caldo: sto bene.",
+          "en": "I'm neither cold nor hot: I'm fine.",
+          "ru": "Мне ни холодно, ни жарко: всё нормально.",
+          "es": "No tengo ni frío ni calor: estoy bien."
+        },
+        {
+          "it": "Non sono né triste né contento.",
+          "en": "I'm neither sad nor happy.",
+          "ru": "Мне ни грустно, ни весело.",
+          "es": "No estoy ni triste ni contento."
+        },
+        {
+          "it": "Marco non ha né la penna né la matita.",
+          "en": "Marco has neither a pen nor a pencil.",
+          "ru": "У Марко нет ни ручки, ни карандаша.",
+          "es": "Marco no tiene ni bolígrafo ni lápiz."
+        }
+      ]
+    },
+    {
+      "id": "A1-L2-7-R03",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Definite articles: singular",
+        "ru": "Определённые артикли: единственное число",
+        "es": "Artículos determinados: singular"
+      },
+      "description": {
+        "en": "The definite article (\"the\") depends on the gender of the noun and on its first sound. Masculine: il before most consonants, lo before s + consonant, z, y, ps, gn, and l' before a vowel. Feminine: la before a consonant, l' before a vowel.",
+        "ru": "Определённый артикль зависит от рода существительного и от его первого звука. Мужской род: il перед большинством согласных, lo перед s + согласная, z, y, ps, gn и l' перед гласной. Женский род: la перед согласной, l' перед гласной. В русском артиклей нет, поэтому учите слова сразу с артиклем.",
+        "es": "El artículo determinado depende del género del sustantivo y de su primer sonido. Masculino: il delante de la mayoría de consonantes, lo delante de s + consonante, z, y, ps, gn, y l' delante de vocal. Femenino: la delante de consonante y l' delante de vocal."
+      },
+      "table": {
+        "headers": [
+          "",
+          "davanti a...",
+          "articolo",
+          "esempio"
+        ],
+        "rows": [
+          [
+            "maschile",
+            "consonante",
+            "il",
+            "il quaderno"
+          ],
+          [
+            "maschile",
+            "s + consonante, z, y, ps, gn",
+            "lo",
+            "lo studente, lo zaino"
+          ],
+          [
+            "maschile",
+            "vocale",
+            "l'",
+            "l'attore"
+          ],
+          [
+            "femminile",
+            "consonante",
+            "la",
+            "la matita"
+          ],
+          [
+            "femminile",
+            "vocale",
+            "l'",
+            "l'aula"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "il quaderno, il libro, il signore",
+          "en": "the notebook, the book, the gentleman",
+          "ru": "тетрадь, книга, господин",
+          "es": "el cuaderno, el libro, el señor"
+        },
+        {
+          "it": "lo studente, lo zaino, lo yogurt",
+          "en": "the student, the backpack, the yogurt",
+          "ru": "студент, рюкзак, йогурт",
+          "es": "el estudiante, la mochila, el yogur"
+        },
+        {
+          "it": "l'attore, l'orologio, l'ufficio",
+          "en": "the actor, the watch, the office",
+          "ru": "актёр, часы, офис",
+          "es": "el actor, el reloj, la oficina"
+        },
+        {
+          "it": "la matita, la gomma, la chiave",
+          "en": "the pencil, the eraser, the key",
+          "ru": "карандаш, ластик, ключ",
+          "es": "el lápiz, la goma, la llave"
+        },
+        {
+          "it": "l'aula, l'amica, l'automobile",
+          "en": "the classroom, the (female) friend, the car",
+          "ru": "аудитория, подруга, автомобиль",
+          "es": "el aula, la amiga, el automóvil"
+        }
+      ]
+    },
+    {
+      "id": "A1-L2-7-R04",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Definite articles and nouns: plural",
+        "ru": "Определённые артикли и существительные: множественное число",
+        "es": "Artículos determinados y sustantivos: plural"
+      },
+      "description": {
+        "en": "In the plural, il becomes i, lo and l' (masculine) become gli, and la and l' (feminine) become le. The noun changes too: -o becomes -i, -a becomes -e, -e becomes -i. Watch the spelling: amica becomes amiche (to keep the hard k sound), but amico becomes amici; zio becomes zii, ufficio becomes uffici.",
+        "ru": "Во множественном числе il становится i, lo и l' мужского рода — gli, la и l' женского рода — le. Меняется и существительное: -o → -i, -a → -e, -e → -i. Внимание к написанию: amica → amiche (чтобы сохранить твёрдый звук «к»), но amico → amici; zio → zii, ufficio → uffici.",
+        "es": "En plural, il pasa a i, lo y l' (masculino) pasan a gli, y la y l' (femenino) pasan a le. El sustantivo también cambia: -o → -i, -a → -e, -e → -i. Ojo con la ortografía: amica → amiche (para mantener el sonido duro «k»), pero amico → amici; zio → zii, ufficio → uffici."
+      },
+      "table": {
+        "headers": [
+          "singolare",
+          "plurale"
+        ],
+        "rows": [
+          [
+            "il libro",
+            "i libri"
+          ],
+          [
+            "lo studente",
+            "gli studenti"
+          ],
+          [
+            "l'amico",
+            "gli amici"
+          ],
+          [
+            "la chiave",
+            "le chiavi"
+          ],
+          [
+            "l'aula",
+            "le aule"
+          ],
+          [
+            "lo zio",
+            "gli zii"
+          ],
+          [
+            "la bottiglia",
+            "le bottiglie"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "il quaderno → i quaderni",
+          "en": "the notebook → the notebooks",
+          "ru": "тетрадь → тетради",
+          "es": "el cuaderno → los cuadernos"
+        },
+        {
+          "it": "lo zaino → gli zaini",
+          "en": "the backpack → the backpacks",
+          "ru": "рюкзак → рюкзаки",
+          "es": "la mochila → las mochilas"
+        },
+        {
+          "it": "l'attore → gli attori",
+          "en": "the actor → the actors",
+          "ru": "актёр → актёры",
+          "es": "el actor → los actores"
+        },
+        {
+          "it": "la ragazza → le ragazze",
+          "en": "the girl → the girls",
+          "ru": "девушка → девушки",
+          "es": "la chica → las chicas"
+        },
+        {
+          "it": "l'amica → le amiche",
+          "en": "the (female) friend → the friends",
+          "ru": "подруга → подруги",
+          "es": "la amiga → las amigas"
+        },
+        {
+          "it": "l'esame → gli esami",
+          "en": "the exam → the exams",
+          "ru": "экзамен → экзамены",
+          "es": "el examen → los exámenes"
+        }
+      ]
+    },
+    {
+      "id": "A1-L2-7-R05",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "When to use lo (and gli)",
+        "ru": "Когда нужен lo (и gli)",
+        "es": "Cuándo se usa lo (y gli)"
+      },
+      "description": {
+        "en": "Lo is a special masculine article for words that begin with s + consonant (studente), z (zaino), y, x, ps and gn. Its plural is always gli. In theory pn also takes lo, but in everyday Italian people say il pneumatico.",
+        "ru": "Lo — особый артикль мужского рода для слов, которые начинаются на s + согласная (studente), z, y, x, ps и gn. Во множественном числе всегда gli. По правилу lo нужен и перед pn, но в живой речи говорят il pneumatico.",
+        "es": "Lo es un artículo masculino especial para palabras que empiezan por s + consonante (studente), z, y, x, ps y gn. Su plural es siempre gli. En teoría pn también lleva lo, pero en el italiano de todos los días se dice il pneumatico."
+      },
+      "table": {
+        "headers": [
+          "lo + ...",
+          "esempio"
+        ],
+        "rows": [
+          [
+            "s + consonante",
+            "lo studente, lo spazio"
+          ],
+          [
+            "z",
+            "lo zaino, lo zio"
+          ],
+          [
+            "y",
+            "lo yogurt"
+          ],
+          [
+            "x",
+            "lo xilofono"
+          ],
+          [
+            "ps",
+            "lo psicologo"
+          ],
+          [
+            "gn",
+            "lo gnomo"
+          ],
+          [
+            "pn (ma oggi: il)",
+            "il pneumatico"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "lo studente → gli studenti",
+          "en": "the student → the students",
+          "ru": "студент → студенты",
+          "es": "el estudiante → los estudiantes"
+        },
+        {
+          "it": "lo zio → gli zii",
+          "en": "the uncle → the uncles",
+          "ru": "дядя → дяди",
+          "es": "el tío → los tíos"
+        },
+        {
+          "it": "lo psicologo → gli psicologi",
+          "en": "the psychologist → the psychologists",
+          "ru": "психолог → психологи",
+          "es": "el psicólogo → los psicólogos"
+        },
+        {
+          "it": "lo gnomo → gli gnomi",
+          "en": "the gnome → the gnomes",
+          "ru": "гном → гномы",
+          "es": "el gnomo → los gnomos"
+        },
+        {
+          "it": "lo yogurt → gli yogurt",
+          "en": "the yogurt → the yogurts",
+          "ru": "йогурт → йогурты",
+          "es": "el yogur → los yogures"
+        },
+        {
+          "it": "il pneumatico → i pneumatici",
+          "en": "the tyre → the tyres",
+          "ru": "шина → шины",
+          "es": "el neumático → los neumáticos"
+        }
+      ]
+    },
+    {
+      "id": "A1-L2-7-R06",
+      "category": {
+        "en": "Pronunciation",
+        "ru": "Произношение",
+        "es": "Pronunciación"
+      },
+      "rule": {
+        "en": "Word stress (accento tonico)",
+        "ru": "Ударение (accento tonico)",
+        "es": "El acento tónico"
+      },
+      "description": {
+        "en": "Most Italian words are stressed on the second-to-last syllable (ragazzo, lezione), but many are not, and the stress is not written. Learn stress with the word. Sometimes it changes the meaning: lèggere (to read) and leggèro (light). In this course the accent marks on these words only show the stress; in normal writing they are not used.",
+        "ru": "Большинство итальянских слов имеют ударение на предпоследнем слоге (ragazzo, lezione), но многие — нет, а на письме ударение не обозначается. Учите слово вместе с ударением. Иногда оно меняет смысл: lèggere (читать) и leggèro (лёгкий). Здесь знаки над гласными только показывают ударение; в обычном письме их не ставят.",
+        "es": "La mayoría de las palabras italianas llevan el acento en la penúltima sílaba (ragazzo, lezione), pero muchas no, y el acento no se escribe. Aprende el acento con la palabra. A veces cambia el significado: lèggere (leer) y leggèro (ligero). Aquí las tildes solo indican el acento; en la escritura normal no se ponen."
+      },
+      "examples": [
+        {
+          "it": "lèggere – leggèro",
+          "en": "to read – light",
+          "ru": "читать – лёгкий",
+          "es": "leer – ligero"
+        },
+        {
+          "it": "automòbile",
+          "en": "car",
+          "ru": "автомобиль",
+          "es": "automóvil"
+        },
+        {
+          "it": "cìnema",
+          "en": "cinema",
+          "ru": "кинотеатр",
+          "es": "cine"
+        },
+        {
+          "it": "nominàre",
+          "en": "to name, to mention",
+          "ru": "называть, упоминать",
+          "es": "nombrar, mencionar"
+        },
+        {
+          "it": "Làura",
+          "en": "Laura",
+          "ru": "Лаура",
+          "es": "Laura"
+        }
+      ]
+    },
+    {
+      "id": "A1-L2-7-R07",
+      "category": {
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
+      },
+      "rule": {
+        "en": "Italian in the world",
+        "ru": "Итальянский язык в мире",
+        "es": "El italiano en el mundo"
+      },
+      "description": {
+        "en": "Italian is spoken in Italy, Switzerland and San Marino, and by large communities of emigrants and their families in North and South America, Australia and other countries. Many people learn it for opera and pop music, literature, cinema, fashion, design, art, tourism and food. Famous names include Luciano Pavarotti, Laura Pausini, Umberto Eco, Elena Ferrante, Botticelli and Michelangelo.",
+        "ru": "На итальянском говорят в Италии, Швейцарии и Сан-Марино, а также большие общины эмигрантов и их потомков в Северной и Южной Америке, Австралии и других странах. Многие учат его ради оперы и эстрады, литературы, кино, моды, дизайна, искусства, туризма и кухни. Знаменитые имена: Лучано Паваротти, Лаура Паузини, Умберто Эко, Элена Ферранте, Боттичелли и Микеланджело.",
+        "es": "El italiano se habla en Italia, Suiza y San Marino, y en grandes comunidades de emigrantes y sus familias en Norteamérica, Sudamérica, Australia y otros países. Mucha gente lo aprende por la ópera y la música ligera, la literatura, el cine, la moda, el diseño, el arte, el turismo y la gastronomía. Nombres famosos: Luciano Pavarotti, Laura Pausini, Umberto Eco, Elena Ferrante, Botticelli y Miguel Ángel."
+      },
+      "examples": [
+        {
+          "it": "L'italiano è parlato in tutto il mondo.",
+          "en": "Italian is spoken all over the world.",
+          "ru": "На итальянском говорят по всему миру.",
+          "es": "El italiano se habla en todo el mundo."
+        },
+        {
+          "it": "Dove è parlato l'italiano? – In Italia, in Svizzera e a San Marino.",
+          "en": "Where is Italian spoken? – In Italy, Switzerland and San Marino.",
+          "ru": "Где говорят по-итальянски? – В Италии, Швейцарии и Сан-Марино.",
+          "es": "¿Dónde se habla italiano? – En Italia, en Suiza y en San Marino."
+        },
+        {
+          "it": "Luciano Pavarotti è un famoso cantante lirico.",
+          "en": "Luciano Pavarotti is a famous opera singer.",
+          "ru": "Лучано Паваротти — знаменитый оперный певец.",
+          "es": "Luciano Pavarotti es un famoso cantante de ópera."
+        },
+        {
+          "it": "Laura Pausini è una cantante di musica leggera.",
+          "en": "Laura Pausini is a pop singer.",
+          "ru": "Лаура Паузини — эстрадная певица.",
+          "es": "Laura Pausini es una cantante de música ligera."
+        },
+        {
+          "it": "Perché l'italiano? – Per la moda, per l'arte e per la cucina!",
+          "en": "Why Italian? – For fashion, art and food!",
+          "ru": "Почему итальянский? – Ради моды, искусства и кухни!",
+          "es": "¿Por qué el italiano? – ¡Por la moda, el arte y la cocina!"
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L2-7-P01",
+      "it": "Buonasera, cari amici!",
+      "en": "Good evening, dear friends!",
+      "ru": "Добрый вечер, дорогие друзья!",
+      "es": "¡Buenas tardes, queridos amigos!",
+      "function": {
+        "en": "greeting a group in the evening",
+        "ru": "поприветствовать группу вечером",
+        "es": "saludar a un grupo por la tarde"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-7-P02",
+      "it": "Benvenuti a lezione!",
+      "en": "Welcome to class!",
+      "ru": "Добро пожаловать на урок!",
+      "es": "¡Bienvenidos a clase!",
+      "function": {
+        "en": "welcoming people to class",
+        "ru": "поприветствовать на уроке",
+        "es": "dar la bienvenida a clase"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-7-P03",
+      "it": "Sei triste o sei contento?",
+      "en": "Are you sad or happy?",
+      "ru": "Тебе грустно или ты доволен?",
+      "es": "¿Estás triste o contento?",
+      "function": {
+        "en": "asking how someone feels",
+        "ru": "спросить о настроении",
+        "es": "preguntar cómo se siente alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-7-P04",
+      "it": "Hai fame o hai sete?",
+      "en": "Are you hungry or thirsty?",
+      "ru": "Ты хочешь есть или пить?",
+      "es": "¿Tienes hambre o sed?",
+      "function": {
+        "en": "asking about physical needs",
+        "ru": "спросить о физических потребностях",
+        "es": "preguntar por necesidades físicas"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-7-P05",
+      "it": "Hai freddo, hai caldo o stai bene?",
+      "en": "Are you cold, hot or fine?",
+      "ru": "Тебе холодно, жарко или нормально?",
+      "es": "¿Tienes frío, calor o estás bien?",
+      "function": {
+        "en": "asking about physical comfort",
+        "ru": "спросить о самочувствии",
+        "es": "preguntar si alguien está cómodo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-7-P06",
+      "it": "Hai fretta o hai tempo?",
+      "en": "Are you in a hurry or do you have time?",
+      "ru": "Ты спешишь или у тебя есть время?",
+      "es": "¿Tienes prisa o tienes tiempo?",
+      "function": {
+        "en": "asking if someone is in a hurry",
+        "ru": "спросить, спешит ли собеседник",
+        "es": "preguntar si alguien tiene prisa"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-7-P07",
+      "it": "Non ho né fame né sete.",
+      "en": "I'm neither hungry nor thirsty.",
+      "ru": "Я не хочу ни есть, ни пить.",
+      "es": "No tengo ni hambre ni sed.",
+      "function": {
+        "en": "saying no to both options",
+        "ru": "отказаться от обоих вариантов",
+        "es": "decir que no a las dos opciones"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-7-P08",
+      "it": "Hai la penna? – Sì, ho la penna. / No, non ho la penna.",
+      "en": "Have you got the pen? – Yes, I have. / No, I haven't.",
+      "ru": "У тебя есть ручка? – Да, есть. / Нет, нету.",
+      "es": "¿Tienes el bolígrafo? – Sí, tengo el bolígrafo. / No, no tengo el bolígrafo.",
+      "function": {
+        "en": "asking and answering whether someone has something",
+        "ru": "спросить и ответить, есть ли что-то",
+        "es": "preguntar y responder si alguien tiene algo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L2-7-P09",
+      "it": "Ecco la matita.",
+      "en": "Here's the pencil.",
+      "ru": "Вот карандаш.",
+      "es": "Aquí tienes el lápiz.",
+      "function": {
+        "en": "handing something over",
+        "ru": "передать что-то",
+        "es": "dar algo a alguien"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-7-P10",
+      "it": "L'italiano è parlato in tutto il mondo.",
+      "en": "Italian is spoken all over the world.",
+      "ru": "На итальянском говорят по всему миру.",
+      "es": "El italiano se habla en todo el mundo.",
+      "function": {
+        "en": "saying where a language is spoken",
+        "ru": "сказать, где говорят на языке",
+        "es": "decir dónde se habla una lengua"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-7-P11",
+      "it": "Dove è parlato l'italiano?",
+      "en": "Where is Italian spoken?",
+      "ru": "Где говорят по-итальянски?",
+      "es": "¿Dónde se habla italiano?",
+      "function": {
+        "en": "asking where a language is spoken",
+        "ru": "спросить, где говорят на языке",
+        "es": "preguntar dónde se habla una lengua"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-7-P12",
+      "it": "Perché? – Per la musica!",
+      "en": "Why? – For the music!",
+      "ru": "Почему? – Ради музыки!",
+      "es": "¿Por qué? – ¡Por la música!",
+      "function": {
+        "en": "asking and giving a reason",
+        "ru": "спросить и назвать причину",
+        "es": "preguntar y dar un motivo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-7-P13",
+      "it": "Di che nazionalità sono?",
+      "en": "What nationality are they?",
+      "ru": "Какой они национальности?",
+      "es": "¿De qué nacionalidad son?",
+      "function": {
+        "en": "asking about nationality",
+        "ru": "спросить о национальности",
+        "es": "preguntar la nacionalidad"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-7-P14",
+      "it": "Complimenti! Bravissimi!",
+      "en": "Well done! Great job, everyone!",
+      "ru": "Поздравляю! Молодцы!",
+      "es": "¡Enhorabuena! ¡Muy bien todos!",
+      "function": {
+        "en": "praising a group",
+        "ru": "похвалить группу",
+        "es": "felicitar a un grupo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L2-7-P15",
+      "it": "Grazie di cuore! Alla prossima!",
+      "en": "Thank you so much! Until next time!",
+      "ru": "Сердечное спасибо! До следующего раза!",
+      "es": "¡Gracias de corazón! ¡Hasta la próxima!",
+      "function": {
+        "en": "thanking and saying goodbye",
+        "ru": "поблагодарить и попрощаться",
+        "es": "dar las gracias y despedirse"
+      },
+      "register": "informal"
+    }
+  ],
+  "classroom_instructions": [
+    {
+      "it": "Rispondete.",
+      "en": "Answer.",
+      "ru": "Ответьте.",
+      "es": "Responded."
+    },
+    {
+      "it": "Completate.",
+      "en": "Complete.",
+      "ru": "Дополните.",
+      "es": "Completad."
+    },
+    {
+      "it": "Leggete.",
+      "en": "Read.",
+      "ru": "Прочитайте.",
+      "es": "Leed."
+    },
+    {
+      "it": "Mettete in ordine.",
+      "en": "Put in order.",
+      "ru": "Расставьте по порядку.",
+      "es": "Ordenad."
+    },
+    {
+      "it": "Indicate.",
+      "en": "Tick.",
+      "ru": "Отметьте.",
+      "es": "Marcad."
+    },
+    {
+      "it": "Guardate e abbinate.",
+      "en": "Look and match.",
+      "ru": "Посмотрите и соотнесите.",
+      "es": "Mirad y relacionad."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "D-A1L2-7-01",
+      "title": "L'italiano nel mondo",
+      "register": "informal",
+      "context": {
+        "en": "After watching a video about Italian in the world, two classmates talk about where Italian is spoken and why they are learning it.",
+        "ru": "После видео об итальянском языке в мире двое одногруппников обсуждают, где говорят по-итальянски и зачем они его учат.",
+        "es": "Después de ver un vídeo sobre el italiano en el mundo, dos compañeros hablan de dónde se habla italiano y por qué lo aprenden."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Alice",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Massimo",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Massimo, dove è parlato l'italiano?",
+          "en": "Massimo, where is Italian spoken?",
+          "ru": "Массимо, где говорят по-итальянски?",
+          "es": "Massimo, ¿dónde se habla italiano?"
+        },
+        {
+          "speaker": "B",
+          "it": "In Italia, naturalmente! Ma anche in Svizzera e a San Marino.",
+          "en": "In Italy, of course! But also in Switzerland and San Marino.",
+          "ru": "В Италии, конечно! Но ещё в Швейцарии и Сан-Марино.",
+          "es": "¡En Italia, claro! Pero también en Suiza y en San Marino."
+        },
+        {
+          "speaker": "A",
+          "it": "Giusto. E in America?",
+          "en": "Right. And in America?",
+          "ru": "Верно. А в Америке?",
+          "es": "Correcto. ¿Y en América?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, l'italiano è parlato anche in America del Sud, per esempio in Argentina.",
+          "en": "Yes, Italian is also spoken in South America, for example in Argentina.",
+          "ru": "Да, по-итальянски говорят и в Южной Америке, например в Аргентине.",
+          "es": "Sí, el italiano también se habla en Sudamérica, por ejemplo en Argentina."
+        },
+        {
+          "speaker": "A",
+          "it": "E in Australia?",
+          "en": "And in Australia?",
+          "ru": "А в Австралии?",
+          "es": "¿Y en Australia?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, anche in Australia! Molti australiani sono di origine italiana.",
+          "en": "Yes, in Australia too! Many Australians are of Italian origin.",
+          "ru": "Да, и в Австралии! Многие австралийцы итальянского происхождения.",
+          "es": "¡Sí, también en Australia! Muchos australianos son de origen italiano."
+        },
+        {
+          "speaker": "A",
+          "it": "Secondo te, perché l'italiano è famoso?",
+          "en": "Why do you think Italian is famous?",
+          "ru": "Как ты думаешь, почему итальянский так известен?",
+          "es": "¿Por qué crees que el italiano es famoso?"
+        },
+        {
+          "speaker": "B",
+          "it": "Per la musica, per la moda e per la gastronomia!",
+          "en": "For music, fashion and food!",
+          "ru": "Из-за музыки, моды и кухни!",
+          "es": "¡Por la música, la moda y la gastronomía!"
+        },
+        {
+          "speaker": "A",
+          "it": "E per l'arte e il cinema!",
+          "en": "And for art and cinema!",
+          "ru": "И из-за искусства и кино!",
+          "es": "¡Y por el arte y el cine!"
+        },
+        {
+          "speaker": "B",
+          "it": "Secondo me, anche per la letteratura. Umberto Eco è famoso in tutto il mondo.",
+          "en": "In my opinion, for literature too. Umberto Eco is famous all over the world.",
+          "ru": "По-моему, ещё из-за литературы. Умберто Эко знают во всём мире.",
+          "es": "Para mí, también por la literatura. Umberto Eco es famoso en todo el mundo."
+        },
+        {
+          "speaker": "A",
+          "it": "E tu? Perché l'italiano?",
+          "en": "And you? Why Italian?",
+          "ru": "А ты? Почему итальянский?",
+          "es": "¿Y tú? ¿Por qué el italiano?"
+        },
+        {
+          "speaker": "B",
+          "it": "Per la musica lirica! Pavarotti è il mio cantante preferito.",
+          "en": "For opera! Pavarotti is my favourite singer.",
+          "ru": "Ради оперы! Паваротти — мой любимый певец.",
+          "es": "¡Por la ópera! Pavarotti es mi cantante favorito."
+        },
+        {
+          "speaker": "A",
+          "it": "Io per la cucina: la pizza, gli spaghetti, il gelato...",
+          "en": "For me it's the food: pizza, spaghetti, ice cream...",
+          "ru": "А я ради кухни: пицца, спагетти, мороженое...",
+          "es": "Yo, por la cocina: la pizza, los espaguetis, el helado..."
+        },
+        {
+          "speaker": "B",
+          "it": "Ah, allora hai fame!",
+          "en": "Ah, so you're hungry!",
+          "ru": "А, так ты голодна!",
+          "es": "¡Ah, entonces tienes hambre!"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, ho sempre fame!",
+          "en": "Yes, I'm always hungry!",
+          "ru": "Да, я всегда голодна!",
+          "es": "¡Sí, siempre tengo hambre!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask where Italian is spoken",
+            "ru": "Спросите, где говорят по-итальянски",
+            "es": "Pregunta dónde se habla italiano"
+          },
+          "expected_it": "Dove è parlato l'italiano?",
+          "accepted_it": [
+            "Dove è parlato l'italiano?",
+            "Dov'è parlato l'italiano?",
+            "Dove si parla l'italiano?",
+            "Dove si parla italiano?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that Italian is spoken all over the world",
+            "ru": "Скажите, что на итальянском говорят по всему миру",
+            "es": "Di que el italiano se habla en todo el mundo"
+          },
+          "expected_it": "L'italiano è parlato in tutto il mondo.",
+          "accepted_it": [
+            "L'italiano è parlato in tutto il mondo.",
+            "L'italiano si parla in tutto il mondo."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you are learning Italian for the music",
+            "ru": "Скажите, что учите итальянский ради музыки",
+            "es": "Di que aprendes italiano por la música"
+          },
+          "expected_it": "Per la musica!",
+          "accepted_it": [
+            "Per la musica!",
+            "Per la musica.",
+            "Io per la musica!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L2-7-02",
+      "title": "In questo momento...",
+      "register": "informal",
+      "context": {
+        "en": "Two friends meet after work on a Friday and ask each other how they feel right now.",
+        "ru": "Двое друзей встречаются в пятницу после работы и спрашивают друг друга, как они себя чувствуют прямо сейчас.",
+        "es": "Dos amigos se ven un viernes después del trabajo y se preguntan cómo se sienten en este momento."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Gianni",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Carla",
+          "gender": "female"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Carla, sei triste o sei contenta?",
+          "en": "Carla, are you sad or happy?",
+          "ru": "Карла, тебе грустно или ты довольна?",
+          "es": "Carla, ¿estás triste o contenta?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sono contenta! È venerdì!",
+          "en": "I'm happy! It's Friday!",
+          "ru": "Я довольна! Сегодня пятница!",
+          "es": "¡Estoy contenta! ¡Es viernes!"
+        },
+        {
+          "speaker": "A",
+          "it": "E hai fame o hai sete?",
+          "en": "And are you hungry or thirsty?",
+          "ru": "А ты хочешь есть или пить?",
+          "es": "¿Y tienes hambre o sed?"
+        },
+        {
+          "speaker": "B",
+          "it": "Non ho né fame né sete. E tu?",
+          "en": "I'm neither hungry nor thirsty. And you?",
+          "ru": "Ни есть, ни пить не хочу. А ты?",
+          "es": "No tengo ni hambre ni sed. ¿Y tú?"
+        },
+        {
+          "speaker": "A",
+          "it": "Io ho fame! E ho anche freddo.",
+          "en": "I'm hungry! And I'm cold too.",
+          "ru": "А я хочу есть! И мне ещё холодно.",
+          "es": "¡Yo tengo hambre! Y también tengo frío."
+        },
+        {
+          "speaker": "B",
+          "it": "Freddo? Io ho caldo! Sei tranquillo?",
+          "en": "Cold? I'm hot! Are you relaxed?",
+          "ru": "Холодно? А мне жарко! Ты спокоен?",
+          "es": "¿Frío? ¡Yo tengo calor! ¿Estás tranquilo?"
+        },
+        {
+          "speaker": "A",
+          "it": "No, non sono tranquillo. Ho fretta: il treno è tra venti minuti.",
+          "en": "No, I'm not relaxed. I'm in a hurry: the train is in twenty minutes.",
+          "ru": "Нет, не спокоен. Я спешу: поезд через двадцать минут.",
+          "es": "No, no estoy tranquilo. Tengo prisa: el tren sale dentro de veinte minutos."
+        },
+        {
+          "speaker": "B",
+          "it": "Allora non hai tempo per un caffè?",
+          "en": "So you don't have time for a coffee?",
+          "ru": "Значит, на кофе у тебя нет времени?",
+          "es": "¿Entonces no tienes tiempo para un café?"
+        },
+        {
+          "speaker": "A",
+          "it": "No, scusa, oggi non ho tempo. Ma domani sì!",
+          "en": "No, sorry, I don't have time today. But tomorrow, yes!",
+          "ru": "Нет, извини, сегодня времени нет. Но завтра — да!",
+          "es": "No, perdona, hoy no tengo tiempo. ¡Pero mañana sí!"
+        },
+        {
+          "speaker": "B",
+          "it": "Va bene. Ma non sei arrabbiato, vero?",
+          "en": "OK. But you're not angry, are you?",
+          "ru": "Ладно. Но ты ведь не сердишься?",
+          "es": "Vale. Pero no estás enfadado, ¿verdad?"
+        },
+        {
+          "speaker": "A",
+          "it": "Ma no! Sto bene, sono solo stanco.",
+          "en": "Not at all! I'm fine, I'm just tired.",
+          "ru": "Да нет! Всё хорошо, я просто устал.",
+          "es": "¡Que no! Estoy bien, solo estoy cansado."
+        },
+        {
+          "speaker": "B",
+          "it": "Allora a domani, Gianni!",
+          "en": "See you tomorrow then, Gianni!",
+          "ru": "Тогда до завтра, Джанни!",
+          "es": "¡Entonces hasta mañana, Gianni!"
+        },
+        {
+          "speaker": "A",
+          "it": "Ciao, Carla! Alla prossima!",
+          "en": "Bye, Carla! See you!",
+          "ru": "Пока, Карла! До встречи!",
+          "es": "¡Adiós, Carla! ¡Hasta la próxima!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask a friend if she is sad or happy",
+            "ru": "Спросите подругу, грустно ей или она довольна",
+            "es": "Pregunta a una amiga si está triste o contenta"
+          },
+          "expected_it": "Sei triste o sei contenta?",
+          "accepted_it": [
+            "Sei triste o sei contenta?",
+            "Sei triste o contenta?",
+            "Sei contenta o sei triste?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you are neither hungry nor thirsty",
+            "ru": "Скажите, что не хотите ни есть, ни пить",
+            "es": "Di que no tienes ni hambre ni sed"
+          },
+          "expected_it": "Non ho né fame né sete.",
+          "accepted_it": [
+            "Non ho né fame né sete.",
+            "Io non ho né fame né sete.",
+            "Non ho né sete né fame."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you are in a hurry and have no time",
+            "ru": "Скажите, что спешите и у вас нет времени",
+            "es": "Di que tienes prisa y no tienes tiempo"
+          },
+          "expected_it": "Ho fretta e non ho tempo.",
+          "accepted_it": [
+            "Ho fretta e non ho tempo.",
+            "Ho fretta, non ho tempo.",
+            "Non ho tempo, ho fretta."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L2-7-03",
+      "title": "Sì o no?",
+      "register": "informal",
+      "context": {
+        "en": "Two classmates before a lesson: Bruno has forgotten almost everything, and Anna checks what he has.",
+        "ru": "Двое одногруппников перед уроком: Бруно почти всё забыл, и Анна проверяет, что у него есть.",
+        "es": "Dos compañeros antes de clase: Bruno se ha olvidado casi todo y Anna comprueba qué tiene."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Bruno",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Anna",
+          "gender": "female"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Anna, hai la penna?",
+          "en": "Anna, have you got the pen?",
+          "ru": "Анна, у тебя есть ручка?",
+          "es": "Anna, ¿tienes el bolígrafo?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, ho la penna. Perché?",
+          "en": "Yes, I have. Why?",
+          "ru": "Да, есть. А что?",
+          "es": "Sí, tengo el bolígrafo. ¿Por qué?"
+        },
+        {
+          "speaker": "A",
+          "it": "Io non ho né la penna né la matita!",
+          "en": "I have neither the pen nor the pencil!",
+          "ru": "А у меня нет ни ручки, ни карандаша!",
+          "es": "¡Yo no tengo ni el bolígrafo ni el lápiz!"
+        },
+        {
+          "speaker": "B",
+          "it": "Ecco la matita. E la gomma? Hai la gomma?",
+          "en": "Here's the pencil. And the eraser? Have you got the eraser?",
+          "ru": "Вот карандаш. А ластик? Ластик у тебя есть?",
+          "es": "Aquí tienes el lápiz. ¿Y la goma? ¿Tienes la goma?"
+        },
+        {
+          "speaker": "A",
+          "it": "No, non ho la gomma.",
+          "en": "No, I haven't got the eraser.",
+          "ru": "Нет, ластика нет.",
+          "es": "No, no tengo la goma."
+        },
+        {
+          "speaker": "B",
+          "it": "Hai il quaderno almeno?",
+          "en": "Have you at least got the notebook?",
+          "ru": "Тетрадь-то хоть есть?",
+          "es": "¿Tienes por lo menos el cuaderno?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, ho il quaderno e il libro. Ma non ho lo zaino: i libri sono in macchina.",
+          "en": "Yes, I've got the notebook and the book. But I haven't got the backpack: the books are in the car.",
+          "ru": "Да, тетрадь и учебник есть. Но рюкзака нет: книги в машине.",
+          "es": "Sí, tengo el cuaderno y el libro. Pero no tengo la mochila: los libros están en el coche."
+        },
+        {
+          "speaker": "B",
+          "it": "E le chiavi? Hai le chiavi?",
+          "en": "And the keys? Have you got the keys?",
+          "ru": "А ключи? Ключи у тебя?",
+          "es": "¿Y las llaves? ¿Tienes las llaves?"
+        },
+        {
+          "speaker": "A",
+          "it": "Le chiavi... no! Le chiavi sono a casa!",
+          "en": "The keys... no! The keys are at home!",
+          "ru": "Ключи... нет! Ключи дома!",
+          "es": "Las llaves... ¡no! ¡Las llaves están en casa!"
+        },
+        {
+          "speaker": "B",
+          "it": "Ah, Bruno! E il cellulare?",
+          "en": "Oh, Bruno! And the phone?",
+          "ru": "Ох, Бруно! А телефон?",
+          "es": "¡Ay, Bruno! ¿Y el móvil?"
+        },
+        {
+          "speaker": "A",
+          "it": "Il cellulare sì, ho il cellulare.",
+          "en": "The phone, yes, I've got the phone.",
+          "ru": "Телефон есть, телефон у меня.",
+          "es": "El móvil sí, tengo el móvil."
+        },
+        {
+          "speaker": "B",
+          "it": "Hai sempre il cellulare, ma non hai mai la penna!",
+          "en": "You always have your phone, but you never have a pen!",
+          "ru": "Телефон у тебя всегда с собой, а ручки — никогда!",
+          "es": "¡Siempre tienes el móvil, pero nunca tienes bolígrafo!"
+        },
+        {
+          "speaker": "A",
+          "it": "È vero! Grazie per la matita, Anna.",
+          "en": "That's true! Thanks for the pencil, Anna.",
+          "ru": "Это правда! Спасибо за карандаш, Анна.",
+          "es": "¡Es verdad! Gracias por el lápiz, Anna."
+        },
+        {
+          "speaker": "B",
+          "it": "Prego!",
+          "en": "You're welcome!",
+          "ru": "Пожалуйста!",
+          "es": "¡De nada!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask a classmate if she has the eraser",
+            "ru": "Спросите одногруппницу, есть ли у неё ластик",
+            "es": "Pregunta a una compañera si tiene la goma"
+          },
+          "expected_it": "Hai la gomma?",
+          "accepted_it": [
+            "Hai la gomma?",
+            "Tu hai la gomma?",
+            "Anna, hai la gomma?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you haven't got the backpack",
+            "ru": "Скажите, что у вас нет рюкзака",
+            "es": "Di que no tienes la mochila"
+          },
+          "expected_it": "Non ho lo zaino.",
+          "accepted_it": [
+            "Non ho lo zaino.",
+            "No, non ho lo zaino.",
+            "Io non ho lo zaino."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say the keys are at home",
+            "ru": "Скажите, что ключи дома",
+            "es": "Di que las llaves están en casa"
+          },
+          "expected_it": "Le chiavi sono a casa.",
+          "accepted_it": [
+            "Le chiavi sono a casa.",
+            "Le chiavi sono a casa!"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L2-7-01",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con l'articolo determinativo singolare.",
+        "en": "Complete with the singular definite article.",
+        "ru": "Дополните определённым артиклем единственного числа.",
+        "es": "Completad con el artículo determinado singular."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "___ zaino",
+          "answer_it": "lo",
+          "accepted_it": [
+            "lo"
+          ]
+        },
+        {
+          "prompt_it": "___ matita",
+          "answer_it": "la",
+          "accepted_it": [
+            "la"
+          ]
+        },
+        {
+          "prompt_it": "___ studente",
+          "answer_it": "lo",
+          "accepted_it": [
+            "lo"
+          ]
+        },
+        {
+          "prompt_it": "___ quaderno",
+          "answer_it": "il",
+          "accepted_it": [
+            "il"
+          ]
+        },
+        {
+          "prompt_it": "___ psicologo",
+          "answer_it": "lo",
+          "accepted_it": [
+            "lo"
+          ]
+        },
+        {
+          "prompt_it": "___ chiave",
+          "answer_it": "la",
+          "accepted_it": [
+            "la"
+          ]
+        },
+        {
+          "prompt_it": "___ treno",
+          "answer_it": "il",
+          "accepted_it": [
+            "il"
+          ]
+        },
+        {
+          "prompt_it": "___ yogurt",
+          "answer_it": "lo",
+          "accepted_it": [
+            "lo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L2-7-02",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con l'articolo determinativo plurale.",
+        "en": "Complete with the plural definite article.",
+        "ru": "Дополните определённым артиклем множественного числа.",
+        "es": "Completad con el artículo determinado plural."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "___ studenti",
+          "answer_it": "gli",
+          "accepted_it": [
+            "gli"
+          ]
+        },
+        {
+          "prompt_it": "___ amiche",
+          "answer_it": "le",
+          "accepted_it": [
+            "le"
+          ]
+        },
+        {
+          "prompt_it": "___ libri",
+          "answer_it": "i",
+          "accepted_it": [
+            "i"
+          ]
+        },
+        {
+          "prompt_it": "___ attori",
+          "answer_it": "gli",
+          "accepted_it": [
+            "gli"
+          ]
+        },
+        {
+          "prompt_it": "___ uffici",
+          "answer_it": "gli",
+          "accepted_it": [
+            "gli"
+          ]
+        },
+        {
+          "prompt_it": "___ lezioni",
+          "answer_it": "le",
+          "accepted_it": [
+            "le"
+          ]
+        },
+        {
+          "prompt_it": "___ zii",
+          "answer_it": "gli",
+          "accepted_it": [
+            "gli"
+          ]
+        },
+        {
+          "prompt_it": "___ panini",
+          "answer_it": "i",
+          "accepted_it": [
+            "i"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L2-7-03",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Scegliete il plurale corretto.",
+        "en": "Choose the correct plural.",
+        "ru": "Выберите правильную форму множественного числа.",
+        "es": "Elegid el plural correcto."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "l'amico → ___",
+          "options": [
+            "gli amici",
+            "i amici",
+            "gli amichi"
+          ],
+          "answer_it": "gli amici"
+        },
+        {
+          "prompt_it": "la bottiglia → ___",
+          "options": [
+            "le bottiglie",
+            "le bottigli",
+            "la bottiglie"
+          ],
+          "answer_it": "le bottiglie"
+        },
+        {
+          "prompt_it": "lo zio → ___",
+          "options": [
+            "gli zii",
+            "i zii",
+            "gli zio"
+          ],
+          "answer_it": "gli zii"
+        },
+        {
+          "prompt_it": "l'ospedale → ___",
+          "options": [
+            "gli ospedali",
+            "le ospedale",
+            "i ospedali"
+          ],
+          "answer_it": "gli ospedali"
+        },
+        {
+          "prompt_it": "l'amica → ___",
+          "options": [
+            "le amiche",
+            "le amice",
+            "gli amiche"
+          ],
+          "answer_it": "le amiche"
+        },
+        {
+          "prompt_it": "la professoressa → ___",
+          "options": [
+            "le professoresse",
+            "le professoressi",
+            "i professoresse"
+          ],
+          "answer_it": "le professoresse"
+        },
+        {
+          "prompt_it": "l'esame → ___",
+          "options": [
+            "gli esami",
+            "le esame",
+            "i esami"
+          ],
+          "answer_it": "gli esami"
+        },
+        {
+          "prompt_it": "l'ufficio → ___",
+          "options": [
+            "gli uffici",
+            "gli ufficii",
+            "le uffici"
+          ],
+          "answer_it": "gli uffici"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L2-7-04",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "È o ha? Scegliete.",
+        "en": "È or ha? Choose.",
+        "ru": "È или ha? Выберите.",
+        "es": "¿È o ha? Elegid."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Paolo ___ triste.",
+          "options": [
+            "è",
+            "ha"
+          ],
+          "answer_it": "è"
+        },
+        {
+          "prompt_it": "Paolo ___ freddo.",
+          "options": [
+            "è",
+            "ha"
+          ],
+          "answer_it": "ha"
+        },
+        {
+          "prompt_it": "La bambina ___ arrabbiata.",
+          "options": [
+            "è",
+            "ha"
+          ],
+          "answer_it": "è"
+        },
+        {
+          "prompt_it": "La bambina ___ sete.",
+          "options": [
+            "è",
+            "ha"
+          ],
+          "answer_it": "ha"
+        },
+        {
+          "prompt_it": "Il signore ___ tranquillo.",
+          "options": [
+            "è",
+            "ha"
+          ],
+          "answer_it": "è"
+        },
+        {
+          "prompt_it": "Il signore ___ fretta.",
+          "options": [
+            "è",
+            "ha"
+          ],
+          "answer_it": "ha"
+        },
+        {
+          "prompt_it": "Gianni ___ voglia di un caffè.",
+          "options": [
+            "è",
+            "ha"
+          ],
+          "answer_it": "ha"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L2-7-05",
+      "type": "answer_question",
+      "instruction": {
+        "it": "E tu? In questo momento... Rispondete.",
+        "en": "And you? Right now... Answer.",
+        "ru": "А ты? Прямо сейчас... Ответьте.",
+        "es": "¿Y tú? En este momento... Responded."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "Sei triste o sei contento?",
+          "answer_it": "Sono contento.",
+          "accepted_it": [
+            "Sono contento.",
+            "Sono contenta.",
+            "Non sono né triste né contento."
+          ]
+        },
+        {
+          "prompt_it": "Hai fame o hai sete?",
+          "answer_it": "Non ho né fame né sete.",
+          "accepted_it": [
+            "Ho fame.",
+            "Ho sete.",
+            "Non ho né fame né sete."
+          ]
+        },
+        {
+          "prompt_it": "Hai freddo, hai caldo o stai bene?",
+          "answer_it": "Sto bene.",
+          "accepted_it": [
+            "Sto bene.",
+            "Ho freddo.",
+            "Ho caldo."
+          ]
+        },
+        {
+          "prompt_it": "Hai fretta o hai tempo?",
+          "answer_it": "Ho tempo.",
+          "accepted_it": [
+            "Ho tempo.",
+            "Ho fretta.",
+            "Non ho tempo."
+          ]
+        },
+        {
+          "prompt_it": "Hai la penna?",
+          "answer_it": "Sì, ho la penna.",
+          "accepted_it": [
+            "Sì, ho la penna.",
+            "No, non ho la penna."
+          ]
+        },
+        {
+          "prompt_it": "Hai lo zaino?",
+          "answer_it": "No, non ho lo zaino.",
+          "accepted_it": [
+            "Sì, ho lo zaino.",
+            "No, non ho lo zaino."
+          ]
+        },
+        {
+          "prompt_it": "Perché l'italiano è famoso in tutto il mondo?",
+          "answer_it": "Per la musica, la moda e la cucina.",
+          "accepted_it": [
+            "Per la musica.",
+            "Per l'arte e il cinema.",
+            "Per la moda e la cucina."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L2-7-06",
+      "type": "match",
+      "instruction": {
+        "it": "L'italiano nel mondo: abbinate.",
+        "en": "Italian in the world: match.",
+        "ru": "Итальянский в мире: соотнесите.",
+        "es": "El italiano en el mundo: relacionad."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "left": "la letteratura",
+          "right": "Umberto Eco"
+        },
+        {
+          "left": "la musica lirica",
+          "right": "Luciano Pavarotti"
+        },
+        {
+          "left": "la musica leggera",
+          "right": "Laura Pausini"
+        },
+        {
+          "left": "l'arte",
+          "right": "Michelangelo"
+        },
+        {
+          "left": "il cinema",
+          "right": "Federico Fellini"
+        },
+        {
+          "left": "la gastronomia",
+          "right": "la pizza e gli spaghetti"
+        },
+        {
+          "left": "il design",
+          "right": "la Vespa"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L2-7-07",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traducete in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведите на итальянский.",
+        "es": "Traducid al italiano."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt": {
+            "en": "Italian is spoken all over the world.",
+            "ru": "На итальянском говорят по всему миру.",
+            "es": "El italiano se habla en todo el mundo."
+          },
+          "answer_it": "L'italiano è parlato in tutto il mondo.",
+          "accepted_it": [
+            "L'italiano è parlato in tutto il mondo.",
+            "L'italiano si parla in tutto il mondo."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I'm neither hungry nor thirsty.",
+            "ru": "Я не хочу ни есть, ни пить.",
+            "es": "No tengo ni hambre ni sed."
+          },
+          "answer_it": "Non ho né fame né sete.",
+          "accepted_it": [
+            "Non ho né fame né sete.",
+            "Io non ho né fame né sete."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Have you got the keys? (informal)",
+            "ru": "У тебя есть ключи?",
+            "es": "¿Tienes las llaves?"
+          },
+          "answer_it": "Hai le chiavi?",
+          "accepted_it": [
+            "Hai le chiavi?",
+            "Tu hai le chiavi?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "The students are happy.",
+            "ru": "Студенты довольны.",
+            "es": "Los estudiantes están contentos."
+          },
+          "answer_it": "Gli studenti sono contenti.",
+          "accepted_it": [
+            "Gli studenti sono contenti."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I haven't got the backpack.",
+            "ru": "У меня нет рюкзака.",
+            "es": "No tengo la mochila."
+          },
+          "answer_it": "Non ho lo zaino.",
+          "accepted_it": [
+            "Non ho lo zaino.",
+            "Io non ho lo zaino."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "She's sad.",
+            "ru": "Ей грустно.",
+            "es": "Ella está triste."
+          },
+          "answer_it": "È triste.",
+          "accepted_it": [
+            "È triste.",
+            "Lei è triste."
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L2-7-01",
+      "title": {
+        "it": "Sì o no?",
+        "en": "Yes or no?",
+        "ru": "Да или нет?",
+        "es": "¿Sí o no?"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A classroom five minutes before the lesson. Your classmate has forgotten his things and asks what you have.",
+        "ru": "Аудитория за пять минут до урока. Ваш одногруппник забыл свои вещи и спрашивает, что есть у вас.",
+        "es": "Un aula cinco minutos antes de clase. Tu compañero se ha olvidado sus cosas y te pregunta qué tienes."
+      },
+      "ai_role": {
+        "name": "Gianni",
+        "gender": "male",
+        "description": {
+          "en": "A forgetful classmate who asks about pens, pencils, books and keys, always using the definite article.",
+          "ru": "Рассеянный одногруппник, который спрашивает про ручки, карандаши, книги и ключи, всегда с определённым артиклем.",
+          "es": "Un compañero despistado que pregunta por bolígrafos, lápices, libros y llaves, siempre con el artículo determinado."
+        }
+      },
+      "learner_role": {
+        "en": "A classmate who checks what is in their bag.",
+        "ru": "Одногруппник, который проверяет, что у него в сумке.",
+        "es": "Un compañero que mira qué tiene en la mochila."
+      },
+      "goals": [
+        {
+          "en": "Answer yes or no with ho / non ho + article + noun",
+          "ru": "Отвечать «да» или «нет» с ho / non ho + артикль + существительное",
+          "es": "Responder sí o no con ho / non ho + artículo + sustantivo"
+        },
+        {
+          "en": "Use at least one plural (le penne, i libri, gli zaini...)",
+          "ru": "Использовать хотя бы одно множественное число (le penne, i libri, gli zaini...)",
+          "es": "Usar al menos un plural (le penne, i libri, gli zaini...)"
+        },
+        {
+          "en": "Ask him one question back with Hai...?",
+          "ru": "Задать ему встречный вопрос с Hai...?",
+          "es": "Hacerle una pregunta con Hai...?"
+        }
+      ],
+      "target_vocabulary": [
+        "la penna",
+        "la matita",
+        "la gomma",
+        "il quaderno",
+        "il libro",
+        "lo zaino",
+        "le chiavi",
+        "il cellulare"
+      ],
+      "target_structures": [
+        "Hai...?",
+        "Sì, ho...",
+        "No, non ho...",
+        "Ecco...",
+        "Non ho né... né..."
+      ],
+      "opening_it": "Ciao! Scusa, hai la matita?",
+      "hints_it": [
+        "Sì, ho la matita. Ecco!",
+        "No, non ho la matita.",
+        "Ho la penna e il quaderno.",
+        "E tu? Hai il libro?"
+      ]
+    },
+    {
+      "id": "S-A1L2-7-02",
+      "title": {
+        "it": "E tu? In questo momento...",
+        "en": "And you? Right now...",
+        "ru": "А ты? Прямо сейчас...",
+        "es": "¿Y tú? En este momento..."
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A bench in a park on Friday afternoon. A friend asks how you feel right now, giving you two options each time.",
+        "ru": "Скамейка в парке в пятницу днём. Подруга спрашивает, как вы себя чувствуете, каждый раз предлагая два варианта.",
+        "es": "Un banco en un parque un viernes por la tarde. Una amiga te pregunta cómo te sientes, dándote siempre dos opciones."
+      },
+      "ai_role": {
+        "name": "Alice",
+        "gender": "female",
+        "description": {
+          "en": "A cheerful friend who asks either/or questions (sad or happy? hungry or thirsty?) and answers yours.",
+          "ru": "Весёлая подруга, которая задаёт вопросы «или–или» (грустно или весело? есть или пить?) и отвечает на ваши.",
+          "es": "Una amiga alegre que hace preguntas con dos opciones (¿triste o contento? ¿hambre o sed?) y responde a las tuyas."
+        }
+      },
+      "learner_role": {
+        "en": "Her friend.",
+        "ru": "Её друг.",
+        "es": "Su amigo."
+      },
+      "goals": [
+        {
+          "en": "Answer with essere + adjective and with avere + noun",
+          "ru": "Ответить с essere + прилагательное и avere + существительное",
+          "es": "Responder con essere + adjetivo y con avere + sustantivo"
+        },
+        {
+          "en": "Use non... né... né... at least once",
+          "ru": "Хотя бы раз использовать non... né... né...",
+          "es": "Usar non... né... né... al menos una vez"
+        },
+        {
+          "en": "Ask her two either/or questions",
+          "ru": "Задать ей два вопроса «или–или»",
+          "es": "Hacerle dos preguntas con dos opciones"
+        }
+      ],
+      "target_vocabulary": [
+        "triste",
+        "contento",
+        "arrabbiato",
+        "tranquillo",
+        "fame",
+        "sete",
+        "freddo",
+        "caldo",
+        "fretta",
+        "tempo"
+      ],
+      "target_structures": [
+        "Sei... o sei...?",
+        "Hai... o hai...?",
+        "Non ho né... né...",
+        "Sto bene."
+      ],
+      "opening_it": "Allora, in questo momento sei triste o sei contento?",
+      "hints_it": [
+        "Sono contento/contenta.",
+        "Ho sete.",
+        "Non ho né fame né sete.",
+        "Sto bene, grazie.",
+        "E tu? Hai freddo o hai caldo?"
+      ]
+    },
+    {
+      "id": "S-A1L2-7-03",
+      "title": {
+        "it": "Perché l'italiano?",
+        "en": "Why Italian?",
+        "ru": "Почему итальянский?",
+        "es": "¿Por qué el italiano?"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "The first minutes of an Italian class. The teacher asks each student why they chose Italian and where it is spoken.",
+        "ru": "Первые минуты урока итальянского. Преподавательница спрашивает каждого студента, почему он выбрал итальянский и где на нём говорят.",
+        "es": "Los primeros minutos de una clase de italiano. La profesora pregunta a cada estudiante por qué ha elegido el italiano y dónde se habla."
+      },
+      "ai_role": {
+        "name": "Francesca",
+        "gender": "female",
+        "description": {
+          "en": "A friendly Italian teacher who uses tu with students, asks simple questions and mentions famous Italians.",
+          "ru": "Дружелюбная преподавательница итальянского, которая говорит студентам «ты», задаёт простые вопросы и упоминает знаменитых итальянцев.",
+          "es": "Una profesora de italiano simpática que tutea a los estudiantes, hace preguntas sencillas y menciona a italianos famosos."
+        }
+      },
+      "learner_role": {
+        "en": "A student in the class.",
+        "ru": "Студент группы.",
+        "es": "Un estudiante de la clase."
+      },
+      "goals": [
+        {
+          "en": "Give at least two reasons with per + article + noun",
+          "ru": "Назвать хотя бы две причины с per + артикль + существительное",
+          "es": "Dar al menos dos motivos con per + artículo + sustantivo"
+        },
+        {
+          "en": "Say where Italian is spoken",
+          "ru": "Сказать, где говорят по-итальянски",
+          "es": "Decir dónde se habla italiano"
+        },
+        {
+          "en": "Name a famous Italian person you know",
+          "ru": "Назвать известного вам итальянца",
+          "es": "Nombrar a un italiano famoso que conozcas"
+        }
+      ],
+      "target_vocabulary": [
+        "la musica",
+        "la moda",
+        "l'arte",
+        "il cinema",
+        "la letteratura",
+        "la gastronomia",
+        "il mondo"
+      ],
+      "target_structures": [
+        "Perché? – Per...",
+        "L'italiano è parlato in...",
+        "Secondo me...",
+        "... è famoso/famosa."
+      ],
+      "opening_it": "Buonasera e benvenuti a lezione! Allora, perché l'italiano? Per la musica? Per la cucina?",
+      "hints_it": [
+        "Per la musica!",
+        "Per l'arte e per il cinema.",
+        "L'italiano è parlato in Italia e in Svizzera.",
+        "Pavarotti è famoso."
+      ]
+    }
+  ],
+  "verbs": [
+    "essere",
+    "avere"
+  ]
+}

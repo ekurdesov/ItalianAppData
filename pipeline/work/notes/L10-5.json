@@ -1,0 +1,1787 @@
+{
+  "deck": "L10-5",
+  "unit": 10,
+  "unit_title_it": "A fare spese",
+  "session": 5,
+  "page_count": 39,
+  "objectives_it": [
+    "Ripasso: Vorrei provare",
+    "Comprensione orale: È di moda",
+    "Grammatica: verbi riflessivi",
+    "Attività comunicativa: Intervista invadente"
+  ],
+  "vocabulary": [
+    {
+      "it": "mangiare in compagnia",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to eat with other people",
+      "topic": "warm-up",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "gusto",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i gusti",
+      "gloss_en": "taste (ai tuoi gusti = to your taste)",
+      "topic": "warm-up",
+      "pages": [
+        3,
+        18
+      ]
+    },
+    {
+      "it": "camicia",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le camicie",
+      "gloss_en": "shirt",
+      "topic": "clothes",
+      "pages": [
+        6,
+        9
+      ]
+    },
+    {
+      "it": "giubbotto",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i giubbotti",
+      "gloss_en": "casual jacket",
+      "topic": "clothes",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "giacca",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le giacche",
+      "gloss_en": "jacket",
+      "topic": "clothes",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "cappotto",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i cappotti",
+      "gloss_en": "coat",
+      "topic": "clothes",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "felpa",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le felpe",
+      "gloss_en": "sweatshirt",
+      "topic": "clothes",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "maglione",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i maglioni",
+      "gloss_en": "sweater",
+      "topic": "clothes",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "maglietta",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le magliette",
+      "gloss_en": "T-shirt",
+      "topic": "clothes",
+      "pages": [
+        9,
+        10
+      ]
+    },
+    {
+      "it": "gonna",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le gonne",
+      "gloss_en": "skirt",
+      "topic": "clothes",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "vestito",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i vestiti",
+      "gloss_en": "dress; (pl.) clothes",
+      "topic": "clothes",
+      "pages": [
+        6,
+        7,
+        11,
+        12
+      ]
+    },
+    {
+      "it": "pullover",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i pullover",
+      "gloss_en": "pullover (invariable)",
+      "topic": "clothes",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "cardigan",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i cardigan",
+      "gloss_en": "cardigan (invariable)",
+      "topic": "clothes",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "pigiama",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i pigiami",
+      "gloss_en": "pyjamas",
+      "topic": "clothes",
+      "pages": [
+        10,
+        27
+      ]
+    },
+    {
+      "it": "guanto",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i guanti",
+      "gloss_en": "glove",
+      "topic": "accessories",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "cintura",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le cinture",
+      "gloss_en": "belt",
+      "topic": "accessories",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "borsa",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le borse",
+      "gloss_en": "bag",
+      "topic": "accessories",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "calzino",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i calzini",
+      "gloss_en": "sock",
+      "topic": "clothes",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "occhiali da sole",
+      "article": "gli",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli occhiali da sole",
+      "gloss_en": "sunglasses",
+      "topic": "accessories",
+      "pages": [
+        18,
+        20
+      ]
+    },
+    {
+      "it": "scarpa",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le scarpe",
+      "gloss_en": "shoe (scarpe nere, scarpe normali)",
+      "topic": "shoes",
+      "pages": [
+        6,
+        13,
+        16,
+        19
+      ]
+    },
+    {
+      "it": "stivale",
+      "article": "lo",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli stivali",
+      "gloss_en": "boot",
+      "topic": "shoes",
+      "pages": [
+        16,
+        20
+      ]
+    },
+    {
+      "it": "tacchi alti",
+      "article": "i",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i tacchi alti",
+      "gloss_en": "high heels",
+      "topic": "shoes",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "negozio di scarpe",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i negozi di scarpe",
+      "gloss_en": "shoe shop",
+      "topic": "shopping",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "it": "negozio di abbigliamento",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i negozi di abbigliamento",
+      "gloss_en": "clothes shop",
+      "topic": "shopping",
+      "pages": [
+        11,
+        20
+      ]
+    },
+    {
+      "it": "commessa",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le commesse",
+      "gloss_en": "shop assistant (female)",
+      "topic": "shopping",
+      "pages": [
+        11,
+        14,
+        20
+      ]
+    },
+    {
+      "it": "cliente",
+      "article": "il/la",
+      "pos": "noun",
+      "gender": "m/f",
+      "plural": "i/le clienti",
+      "gloss_en": "customer",
+      "topic": "shopping",
+      "pages": [
+        11
+      ]
+    },
+    {
+      "it": "cassa",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le casse",
+      "gloss_en": "till, checkout",
+      "topic": "shopping",
+      "pages": [
+        19,
+        20
+      ]
+    },
+    {
+      "it": "camerino",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i camerini",
+      "gloss_en": "fitting room",
+      "topic": "shopping",
+      "pages": [
+        7,
+        11,
+        12
+      ]
+    },
+    {
+      "it": "taglia",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le taglie",
+      "gloss_en": "clothing size (la 42, la M...)",
+      "topic": "shopping",
+      "pages": [
+        6,
+        7,
+        9,
+        12,
+        21
+      ]
+    },
+    {
+      "it": "numero",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i numeri",
+      "gloss_en": "shoe size",
+      "topic": "shopping",
+      "pages": [
+        13,
+        16,
+        21
+      ]
+    },
+    {
+      "it": "sconto",
+      "article": "lo",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli sconti",
+      "gloss_en": "discount",
+      "topic": "shopping",
+      "pages": [
+        16,
+        21
+      ]
+    },
+    {
+      "it": "modello",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i modelli",
+      "gloss_en": "model, style",
+      "topic": "shopping",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "it": "colore",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i colori",
+      "gloss_en": "colour",
+      "topic": "shopping",
+      "pages": [
+        7,
+        9,
+        21
+      ]
+    },
+    {
+      "it": "disponibile",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "available",
+      "topic": "shopping",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "it": "carino",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "cute, nice",
+      "topic": "shopping",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "it": "di moda",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "fashionable (è molto di moda)",
+      "topic": "fashion",
+      "pages": [
+        15,
+        21
+      ]
+    },
+    {
+      "it": "stile classico",
+      "article": "lo",
+      "pos": "noun",
+      "gender": "m",
+      "plural": null,
+      "gloss_en": "classic style",
+      "topic": "style",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "it": "elegante",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "elegant",
+      "topic": "style",
+      "pages": [
+        10,
+        21,
+        32
+      ]
+    },
+    {
+      "it": "sportivo",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "sporty",
+      "topic": "style",
+      "pages": [
+        10,
+        32
+      ]
+    },
+    {
+      "it": "elasticizzato",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "stretch, elasticated",
+      "topic": "garment details",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "tasca",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le tasche",
+      "gloss_en": "pocket (con le tasche / senza tasche)",
+      "topic": "garment details",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "con le maniche corte / lunghe",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "short- / long-sleeved",
+      "topic": "garment details",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "col collo a V",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "V-necked",
+      "topic": "garment details",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "a giro collo",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "crew-necked",
+      "topic": "garment details",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "a righe",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "striped",
+      "topic": "patterns",
+      "pages": [
+        9,
+        10
+      ]
+    },
+    {
+      "it": "a quadri",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "checked",
+      "topic": "patterns",
+      "pages": [
+        9,
+        10
+      ]
+    },
+    {
+      "it": "a fiori",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "floral",
+      "topic": "patterns",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "in tinta unita",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "plain (also: a tinta unita)",
+      "topic": "patterns",
+      "pages": [
+        9,
+        10
+      ]
+    },
+    {
+      "it": "fantasia",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le fantasie",
+      "gloss_en": "pattern",
+      "topic": "patterns",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "di pelle",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "leather",
+      "topic": "fabrics",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "di lana",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "woollen",
+      "topic": "fabrics",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "di cotone",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "cotton",
+      "topic": "fabrics",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "seta",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": null,
+      "gloss_en": "silk",
+      "topic": "fabrics",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "marrone",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "brown",
+      "topic": "colours",
+      "pages": [
+        9,
+        16
+      ]
+    },
+    {
+      "it": "nero",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "black",
+      "topic": "colours",
+      "pages": [
+        6,
+        9,
+        21
+      ]
+    },
+    {
+      "it": "colloquio",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i colloqui",
+      "gloss_en": "(job) interview",
+      "topic": "comic",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "museo",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i musei",
+      "gloss_en": "museum",
+      "topic": "comic",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "fare brutta figura",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to make a bad impression",
+      "topic": "comic",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "it": "specchio",
+      "article": "lo",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "gli specchi",
+      "gloss_en": "mirror",
+      "topic": "daily routine",
+      "pages": [
+        24,
+        32
+      ]
+    },
+    {
+      "it": "barba",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le barbe",
+      "gloss_en": "beard (farsi la barba = to shave)",
+      "topic": "daily routine",
+      "pages": [
+        31,
+        32
+      ]
+    },
+    {
+      "it": "doccia",
+      "article": "la",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le docce",
+      "gloss_en": "shower (farsi la doccia)",
+      "topic": "daily routine",
+      "pages": [
+        27,
+        31
+      ]
+    },
+    {
+      "it": "capelli",
+      "article": "i",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i capelli",
+      "gloss_en": "hair (tagliarsi i capelli)",
+      "topic": "daily routine",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "in fretta",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "in a hurry (opposite: lentamente)",
+      "topic": "daily routine",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "lentamente",
+      "article": null,
+      "pos": "adverb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "slowly",
+      "topic": "daily routine",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "in ritardo",
+      "article": null,
+      "pos": "expression",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "late",
+      "topic": "daily routine",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "it": "tifoso",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i tifosi",
+      "gloss_en": "(sports) fan",
+      "topic": "reflexive examples",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "lavarsi",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to wash (oneself)",
+      "topic": "reflexive verbs",
+      "pages": [
+        25
+      ]
+    },
+    {
+      "it": "perdersi",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to get lost",
+      "topic": "reflexive verbs",
+      "pages": [
+        25
+      ]
+    },
+    {
+      "it": "vestirsi",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to get dressed",
+      "topic": "reflexive verbs",
+      "pages": [
+        25,
+        27,
+        31,
+        32
+      ]
+    },
+    {
+      "it": "svegliarsi",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to wake up (vs svegliare = to wake someone)",
+      "topic": "reflexive verbs",
+      "pages": [
+        24,
+        28,
+        30
+      ]
+    },
+    {
+      "it": "guardarsi",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to look at oneself (guardarsi allo specchio)",
+      "topic": "reflexive verbs",
+      "pages": [
+        24,
+        32
+      ]
+    },
+    {
+      "it": "alzarsi",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to get up",
+      "topic": "reflexive verbs",
+      "pages": [
+        27,
+        28,
+        31,
+        32
+      ]
+    },
+    {
+      "it": "pettinarsi",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to comb one's hair",
+      "topic": "reflexive verbs",
+      "pages": [
+        27,
+        31
+      ]
+    },
+    {
+      "it": "farsi la doccia",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to have a shower",
+      "topic": "reflexive verbs",
+      "pages": [
+        27,
+        31
+      ]
+    },
+    {
+      "it": "farsi la barba",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to shave",
+      "topic": "reflexive verbs",
+      "pages": [
+        31,
+        32
+      ]
+    },
+    {
+      "it": "prepararsi",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to get ready",
+      "topic": "reflexive verbs",
+      "pages": [
+        27,
+        30
+      ]
+    },
+    {
+      "it": "truccarsi",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to put on make-up",
+      "topic": "reflexive verbs",
+      "pages": [
+        27,
+        32
+      ]
+    },
+    {
+      "it": "mettersi",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to put on (mettersi le scarpe)",
+      "topic": "reflexive verbs",
+      "pages": [
+        18,
+        20,
+        27,
+        30
+      ]
+    },
+    {
+      "it": "ricordarsi",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to remember",
+      "topic": "reflexive verbs",
+      "pages": [
+        19,
+        27
+      ]
+    },
+    {
+      "it": "dimenticarsi",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to forget",
+      "topic": "reflexive verbs",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "fermarsi",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to stop; to stay",
+      "topic": "reflexive verbs",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "preoccuparsi",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to worry",
+      "topic": "reflexive verbs",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "it": "addormentarsi",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to fall asleep",
+      "topic": "reflexive verbs",
+      "pages": [
+        28,
+        32
+      ]
+    },
+    {
+      "it": "trovarsi",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to be (located), to find oneself",
+      "topic": "reflexive verbs",
+      "pages": [
+        15,
+        23
+      ]
+    },
+    {
+      "it": "nascondersi",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to hide",
+      "topic": "reflexive verbs",
+      "pages": [
+        18,
+        23
+      ]
+    },
+    {
+      "it": "arrabbiarsi",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to get angry",
+      "topic": "reflexive verbs",
+      "pages": [
+        26,
+        32
+      ]
+    },
+    {
+      "it": "tagliarsi i capelli",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to have / give oneself a haircut",
+      "topic": "reflexive verbs",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "specchiarsi",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to look at one's reflection (specchiarsi nelle vetrine)",
+      "topic": "reflexive verbs",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "it": "divertirsi",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to have fun",
+      "topic": "reflexive verbs",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "innamorarsi",
+      "article": null,
+      "pos": "verb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "to fall in love",
+      "topic": "reflexive verbs",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "it": "risveglio",
+      "article": "il",
+      "pos": "noun",
+      "gender": "m",
+      "plural": "i risvegli",
+      "gloss_en": "waking up, awakening",
+      "topic": "daily routine",
+      "pages": [
+        30,
+        31
+      ]
+    },
+    {
+      "it": "sottosopra",
+      "article": null,
+      "pos": "adverb",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "upside down, topsy-turvy",
+      "topic": "daily routine",
+      "pages": [
+        30,
+        31
+      ]
+    },
+    {
+      "it": "invadente",
+      "article": null,
+      "pos": "adjective",
+      "gender": null,
+      "plural": null,
+      "gloss_en": "nosy, intrusive",
+      "topic": "activity",
+      "pages": [
+        5,
+        32
+      ]
+    },
+    {
+      "it": "intervista",
+      "article": "l'",
+      "pos": "noun",
+      "gender": "f",
+      "plural": "le interviste",
+      "gloss_en": "interview",
+      "topic": "activity",
+      "pages": [
+        5,
+        32
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "it": "Ti piace mangiare in compagnia? Perché?",
+      "function_en": "asking about social eating preferences",
+      "register": "informal",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "it": "Buongiorno. Vorrei una camicia.",
+      "function_en": "telling the shop assistant what you want",
+      "register": "formal",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "Come la preferisce?",
+      "function_en": "shop assistant asking about preferences (formal)",
+      "register": "formal",
+      "pages": [
+        9,
+        10
+      ]
+    },
+    {
+      "it": "Il pullover come lo preferisce? Col collo a V o a giro collo?",
+      "function_en": "asking about a garment detail",
+      "register": "formal",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "it": "Questa mi piace. La posso provare?",
+      "function_en": "asking to try something on",
+      "register": "neutral",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "Non mi sta bene.",
+      "function_en": "saying something does not suit you",
+      "register": "neutral",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "Allora questa va bene.",
+      "function_en": "accepting an item",
+      "register": "neutral",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "it": "Che taglia hai / porti?",
+      "function_en": "asking someone's size (informal)",
+      "register": "informal",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "it": "Dove posso provare i vestiti? / Dov'è il camerino?",
+      "function_en": "asking where to try clothes on",
+      "register": "neutral",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "it": "Avete solo questo colore? / Ci sono altri colori disponibili?",
+      "function_en": "asking about other colours",
+      "register": "neutral",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "it": "Quanto costano? / Quanto vengono?",
+      "function_en": "asking the price of several items",
+      "register": "neutral",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "it": "Quant'è? / Quanto pago in tutto?",
+      "function_en": "asking the total",
+      "register": "neutral",
+      "pages": [
+        7,
+        21
+      ]
+    },
+    {
+      "it": "Ecco a Lei! - Prego!",
+      "function_en": "handing over / responding",
+      "register": "formal",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "it": "Posso / possiamo dare un'occhiata?",
+      "function_en": "asking to look around",
+      "register": "neutral",
+      "pages": [
+        12
+      ]
+    },
+    {
+      "it": "Che numero porta? - Il 39.",
+      "function_en": "asking and giving shoe size",
+      "register": "formal",
+      "pages": [
+        13,
+        21
+      ]
+    },
+    {
+      "it": "Come vanno? - Mi sembrano un po' strette.",
+      "function_en": "talking about how shoes fit",
+      "register": "neutral",
+      "pages": [
+        13
+      ]
+    },
+    {
+      "it": "Posso provare il numero più grande / più piccolo?",
+      "function_en": "asking for another shoe size",
+      "register": "neutral",
+      "pages": [
+        13
+      ]
+    },
+    {
+      "it": "Di che colore sono?",
+      "function_en": "asking the colour of items",
+      "register": "neutral",
+      "pages": [
+        16,
+        21
+      ]
+    },
+    {
+      "it": "C'è uno sconto?",
+      "function_en": "asking about a discount",
+      "register": "neutral",
+      "pages": [
+        16,
+        21
+      ]
+    },
+    {
+      "it": "È molto di moda.",
+      "function_en": "saying something is fashionable",
+      "register": "neutral",
+      "pages": [
+        16,
+        21
+      ]
+    },
+    {
+      "it": "Ti piace? / Com'è?",
+      "function_en": "asking for an opinion",
+      "register": "informal",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "it": "A che ora ti alzi la mattina? - Io mi alzo alle 7.00.",
+      "function_en": "asking and saying what time you get up",
+      "register": "informal",
+      "pages": [
+        32
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "topic_it": "verbi riflessivi: presente",
+      "explanation_en": "Reflexive verbs (infinitive ending in -arsi, -ersi, -irsi) are conjugated with the reflexive pronouns mi, ti, si, ci, vi, si placed before the verb; the verb endings are the normal present-tense endings of -are, -ere, -ire verbs.",
+      "forms_or_table": "LAVARSI: mi lavo, ti lavi, si lava, ci laviamo, vi lavate, si lavano\nPERDERSI: mi perdo, ti perdi, si perde, ci perdiamo, vi perdete, si perdono\nVESTIRSI: mi vesto, ti vesti, si veste, ci vestiamo, vi vestite, si vestono",
+      "examples_it": [
+        "Marcella si pettina sempre in modo strano.",
+        "Quando posso, mi alzo tardissimo.",
+        "Perché vi vestite in questo modo?",
+        "Ogni sera i miei genitori si addormentano davanti alla TV."
+      ],
+      "pages": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "topic_it": "verbo transitivo vs riflessivo",
+      "explanation_en": "Many verbs have a normal and a reflexive form with different meanings: svegliare (to wake someone) vs svegliarsi (to wake up); guardare (to watch something) vs guardarsi (to look at oneself).",
+      "forms_or_table": "Maria sveglia i suoi bambini. / Maria si sveglia alle 8. ; Maria guarda la TV. / Maria si guarda allo specchio.",
+      "examples_it": [
+        "Maria si sveglia alle 8 tutte le mattine.",
+        "Maria si guarda sempre allo specchio prima di uscire."
+      ],
+      "pages": [
+        24
+      ]
+    },
+    {
+      "topic_it": "riflessivi con i verbi modali",
+      "explanation_en": "With dovere/potere/volere + reflexive infinitive the pronoun can go before the modal or be attached to the infinitive: Perché ti devi nascondere? = Perché devi nasconderti?",
+      "forms_or_table": "ti devi nascondere = devi nasconderti",
+      "examples_it": [
+        "Perché ti devi nascondere?",
+        "Perché devi nasconderti?"
+      ],
+      "pages": [
+        23
+      ]
+    },
+    {
+      "topic_it": "riflessivi con parti del corpo e vestiti",
+      "explanation_en": "With reflexive verbs, body parts and clothes take the definite article, not a possessive: farsi la doccia, farsi la barba, tagliarsi i capelli, mettersi le scarpe, mettersi il pigiama.",
+      "forms_or_table": "farsi la doccia; farsi la barba; tagliarsi i capelli; mettersi le scarpe; mettersi il pigiama",
+      "examples_it": [
+        "Mi metto il pigiama e vado a letto.",
+        "Marco, ti fai la doccia ogni giorno?"
+      ],
+      "pages": [
+        27,
+        30,
+        31,
+        32
+      ]
+    },
+    {
+      "topic_it": "pronomi diretti con gli abiti (ripasso)",
+      "explanation_en": "Review of direct object pronouns when shopping: the shop assistant refers to the garment with lo/la (Come la preferisce? Il pullover come lo preferisce?) and the customer asks La posso provare?",
+      "forms_or_table": "la camicia → Come la preferisce? / La posso provare?; il pullover → come lo preferisce?",
+      "examples_it": [
+        "Il pullover come lo preferisce?",
+        "Questa mi piace. La posso provare?"
+      ],
+      "pages": [
+        9,
+        10
+      ]
+    }
+  ],
+  "verbs_drilled": [
+    {
+      "infinitive": "lavarsi",
+      "tense": "presente",
+      "evidence": "conjugation table p.25"
+    },
+    {
+      "infinitive": "perdersi",
+      "tense": "presente",
+      "evidence": "conjugation table p.25"
+    },
+    {
+      "infinitive": "vestirsi",
+      "tense": "presente",
+      "evidence": "conjugation table p.25; (voi-vestirsi) ____ p.27; p.31-32"
+    },
+    {
+      "infinitive": "pettinarsi",
+      "tense": "presente",
+      "evidence": "(pettinarsi) ____ p.27; picture p.31"
+    },
+    {
+      "infinitive": "alzarsi",
+      "tense": "presente",
+      "evidence": "(alzarsi) ____ p.27-28; picture p.31; interview p.32"
+    },
+    {
+      "infinitive": "farsi",
+      "tense": "presente",
+      "evidence": "(farsi) ____ la doccia p.27; farsi la barba p.31-32"
+    },
+    {
+      "infinitive": "prepararsi",
+      "tense": "presente",
+      "evidence": "(tu-prepararsi) ____ p.27; picture p.30"
+    },
+    {
+      "infinitive": "truccarsi",
+      "tense": "presente",
+      "evidence": "(truccarsi) ____ p.27; interview p.32"
+    },
+    {
+      "infinitive": "mettersi",
+      "tense": "presente",
+      "evidence": "(mettersi) ____ il pigiama p.27; mettersi le scarpe p.30"
+    },
+    {
+      "infinitive": "ricordarsi",
+      "tense": "presente",
+      "evidence": "(ricordarsi) ____ p.27"
+    },
+    {
+      "infinitive": "dimenticarsi",
+      "tense": "presente",
+      "evidence": "(dimenticarsi) ____ p.28"
+    },
+    {
+      "infinitive": "fermarsi",
+      "tense": "presente",
+      "evidence": "(fermarsi) ____ p.28"
+    },
+    {
+      "infinitive": "preoccuparsi",
+      "tense": "presente",
+      "evidence": "(preoccuparsi) ____ p.28"
+    },
+    {
+      "infinitive": "addormentarsi",
+      "tense": "presente",
+      "evidence": "(addormentarsi) ____ p.28; interview p.32"
+    },
+    {
+      "infinitive": "svegliarsi",
+      "tense": "presente",
+      "evidence": "svegliare/svegliarsi p.24; (svegliarsi) ____ p.28; picture p.30"
+    },
+    {
+      "infinitive": "guardarsi",
+      "tense": "presente",
+      "evidence": "guardare/guardarsi p.24; interview p.32"
+    },
+    {
+      "infinitive": "trovarsi",
+      "tense": "presente",
+      "evidence": "Osserva p.23"
+    },
+    {
+      "infinitive": "nascondersi",
+      "tense": "presente",
+      "evidence": "Osserva p.23"
+    },
+    {
+      "infinitive": "arrabbiarsi",
+      "tense": "presente",
+      "evidence": "interview prompts p.32"
+    },
+    {
+      "infinitive": "tagliarsi",
+      "tense": "presente",
+      "evidence": "tagliarsi i capelli, interview p.32"
+    }
+  ],
+  "classroom_instructions_it": [
+    "Fai dei dialoghi.",
+    "Rispondi alle domande.",
+    "Guarda le immagini e descrivi cosa succede.",
+    "Ascolta e verifica.",
+    "Leggi e completa.",
+    "Vero o falso?",
+    "Completa.",
+    "Osserva.",
+    "Fai le domande e rispondi.",
+    "Motiva."
+  ],
+  "exercise_patterns": [
+    {
+      "type": "q_and_a",
+      "instruction_it": "Ti piace mangiare in compagnia?",
+      "skill": "warm-up: comparing three photos of people eating together and giving preferences with reasons",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "type": "true_false",
+      "instruction_it": "VdC A1 p.207 es.1 (correzione)",
+      "skill": "homework check: ticking which details refer to which customer (Lucia or Marta)",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "type": "match",
+      "instruction_it": "VdC A1 p.207 es.2 (correzione)",
+      "skill": "homework check: completing and matching shop questions with equivalent questions",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "type": "open_speaking",
+      "instruction_it": "Fai dei dialoghi.",
+      "skill": "shop dialogues choosing garment, size, colour and pattern from word banks",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "type": "open_speaking",
+      "instruction_it": "Fai dei dialoghi.",
+      "skill": "shop dialogues on garment details (sleeves, material, pockets, pattern, style)",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "type": "q_and_a",
+      "instruction_it": "Rispondi alle domande.",
+      "skill": "predicting a comic story from pictures, then listening to check",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Leggi e completa.",
+      "skill": "inserting the missing shop phrase into comic speech bubbles",
+      "pages": [
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "type": "true_false",
+      "instruction_it": "Vero o falso?",
+      "skill": "comprehension of the comic story",
+      "pages": [
+        20
+      ]
+    },
+    {
+      "type": "categorize",
+      "instruction_it": "Completa.",
+      "skill": "sorting shop phrases by function (colour, price, sizes, opinions)",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "type": "other",
+      "instruction_it": "Verbi riflessivi (ruota online)",
+      "skill": "spinner game practising reflexive verbs",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "type": "fill_blank",
+      "instruction_it": "Completa.",
+      "skill": "conjugating reflexive verbs in the present tense",
+      "pages": [
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "type": "reorder",
+      "instruction_it": "Un risveglio sottosopra. Completa.",
+      "skill": "putting a morning-routine picture story in order and describing it with reflexive verbs",
+      "pages": [
+        30,
+        31
+      ]
+    },
+    {
+      "type": "open_speaking",
+      "instruction_it": "Fai le domande e rispondi.",
+      "skill": "interviewing a partner about daily-routine habits with reflexive verbs",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "type": "open_speaking",
+      "instruction_it": "Momenti di riflessione",
+      "skill": "end-of-lesson reflection",
+      "pages": [
+        34
+      ]
+    }
+  ],
+  "communicative_activities": [
+    {
+      "title_it": "Intervista invadente",
+      "task_en": "Learners interview each other with nosy questions about daily routine: what time they get up, whether they dress quickly or slowly, if they shave or put on make-up every day, when they dress elegantly or sportily, how often they get a haircut, whether they fall asleep in front of the TV, get angry easily, or look at themselves in mirrors and shop windows.",
+      "roles_en": [
+        "interviewer",
+        "interviewee"
+      ],
+      "target_language_it": [
+        "A che ora ti alzi la mattina?",
+        "Io mi alzo alle 7.00.",
+        "Ti vesti in fretta o lentamente?",
+        "Ti trucchi tutti i giorni?",
+        "Ogni quanto ti tagli i capelli?",
+        "Ti arrabbi facilmente?"
+      ],
+      "pages": [
+        32
+      ]
+    },
+    {
+      "title_it": "Vorrei provare",
+      "task_en": "Pair role play in a clothes shop: the customer asks for a garment, the assistant asks about colour, size, pattern and details (sleeves, collar, material), the customer tries it on and decides.",
+      "roles_en": [
+        "shop assistant",
+        "customer"
+      ],
+      "target_language_it": [
+        "Vorrei una camicia.",
+        "Come la preferisce?",
+        "Col collo a V o a giro collo?",
+        "La posso provare?",
+        "Non mi sta bene.",
+        "Allora questa va bene."
+      ],
+      "pages": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    }
+  ],
+  "listening_reading": [
+    {
+      "title_it": "È di moda",
+      "kind": "audio",
+      "summary_en": "Comic-strip episode with audio: Bruno and Gianni go to a shoe shop because Bruno needs normal brown shoes for an interview at the museum. The assistant offers boots, then the right shoes for 99 euros; Bruno sends a photo to Anna, and Gianni puts on sunglasses to hide after seeing someone he knows with another woman, then sends Bruno to pay alone.",
+      "characters": [
+        {
+          "name": "Bruno",
+          "gender": "male"
+        },
+        {
+          "name": "Gianni",
+          "gender": "male"
+        },
+        {
+          "name": "commessa",
+          "gender": "female"
+        }
+      ],
+      "pages": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    }
+  ],
+  "pronunciation": [],
+  "culture_en": [
+    "Fare brutta figura (making a bad impression) matters in Italy: wearing the wrong shoes to a job interview is a typical worry."
+  ],
+  "corrections_it": [
+    "la commessa"
+  ],
+  "uncertain": [
+    "pp.6-7: homework-correction slides showing textbook exercises (VdC A1 p.207 es.1-2); only the exercise types and standard shop questions are recorded.",
+    "p.26: online spinner shows several reflexive verbs; only clearly readable ones (truccarsi, arrabbiarsi, divertirsi, innamorarsi, farsi la doccia) used, divertirsi and innamorarsi only from this picture.",
+    "pp.16-19: the comic dialogue is summarised, not transcribed; 'Ferrara' (a character) is mentioned only as 'someone he knows'.",
+    "p.36: calendar slide with '160 USD' ignored; pp.4, 8, 22, 33 correction slides are blank."
+  ]
+}

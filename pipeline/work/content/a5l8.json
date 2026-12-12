@@ -1,0 +1,1702 @@
+{
+  "lesson_info": {
+    "id": "A1-L5-8",
+    "title": "Un invito",
+    "level": "A1",
+    "unit": 5,
+    "session": 8,
+    "unit_title": {
+      "it": "Un invito",
+      "en": "An invitation",
+      "ru": "Приглашение",
+      "es": "Una invitación"
+    },
+    "objectives": {
+      "it": [
+        "Ripasso: La giornata di Piero",
+        "Comprensione orale: Mi dispiace, ma non posso",
+        "Grammatica: verbi irregolari (potere, dovere, volere)",
+        "Attività comunicativa: Usciamo?"
+      ],
+      "en": [
+        "Review: \"La giornata di Piero\" (Piero's day)",
+        "Listening: \"Mi dispiace, ma non posso\" (Sorry, but I can't)",
+        "Grammar: irregular verbs (potere, dovere, volere)",
+        "Speaking activity: \"Usciamo?\" (Shall we go out?)"
+      ],
+      "ru": [
+        "Повторение: «La giornata di Piero» (День Пьеро)",
+        "Аудирование: «Mi dispiace, ma non posso» (Извини, но я не могу)",
+        "Грамматика: неправильные глаголы (potere, dovere, volere)",
+        "Коммуникативное задание: «Usciamo?» (Сходим куда-нибудь?)"
+      ],
+      "es": [
+        "Repaso: «La giornata di Piero» (El día de Piero)",
+        "Comprensión auditiva: «Mi dispiace, ma non posso» (Lo siento, pero no puedo)",
+        "Gramática: verbos irregulares (potere, dovere, volere)",
+        "Actividad comunicativa: «Usciamo?» (¿Salimos?)"
+      ]
+    }
+  },
+  "language_rules": [
+    {
+      "id": "A1-L5-8-R01",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Modal verbs: potere, dovere, volere",
+        "ru": "Модальные глаголы: potere, dovere, volere",
+        "es": "Verbos modales: potere, dovere, volere"
+      },
+      "description": {
+        "en": "Potere (can, to be able to), dovere (must, to have to) and volere (to want) are irregular in the present. They are usually followed by an infinitive: Posso venire, Devo lavorare, Voglio uscire. To make them negative, put non before the modal: Non posso venire.",
+        "ru": "Potere (мочь), dovere (быть должным) и volere (хотеть) в настоящем времени неправильные. Обычно после них идёт инфинитив: Posso venire, Devo lavorare, Voglio uscire. Отрицание non ставится перед модальным глаголом: Non posso venire.",
+        "es": "Potere (poder), dovere (deber, tener que) y volere (querer) son irregulares en presente. Normalmente van seguidos de un infinitivo: Posso venire, Devo lavorare, Voglio uscire. Para negar, pon non delante del modal: Non posso venire."
+      },
+      "table": {
+        "headers": [
+          "",
+          "potere",
+          "dovere",
+          "volere"
+        ],
+        "rows": [
+          [
+            "io",
+            "posso",
+            "devo",
+            "voglio"
+          ],
+          [
+            "tu",
+            "puoi",
+            "devi",
+            "vuoi"
+          ],
+          [
+            "lui / lei / Lei",
+            "può",
+            "deve",
+            "vuole"
+          ],
+          [
+            "noi",
+            "possiamo",
+            "dobbiamo",
+            "vogliamo"
+          ],
+          [
+            "voi",
+            "potete",
+            "dovete",
+            "volete"
+          ],
+          [
+            "loro",
+            "possono",
+            "devono",
+            "vogliono"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Fiona vuole guardare la TV, ma non può perché deve lavorare.",
+          "en": "Fiona wants to watch TV, but she can't because she has to work.",
+          "ru": "Фиона хочет посмотреть телевизор, но не может, потому что должна работать.",
+          "es": "Fiona quiere ver la tele, pero no puede porque tiene que trabajar."
+        },
+        {
+          "it": "Martina deve studiare per l'esame.",
+          "en": "Martina has to study for the exam.",
+          "ru": "Мартине нужно готовиться к экзамену.",
+          "es": "Martina tiene que estudiar para el examen."
+        },
+        {
+          "it": "Marta, vuoi venire a cena da me?",
+          "en": "Marta, do you want to come to dinner at my place?",
+          "ru": "Марта, хочешь прийти ко мне на ужин?",
+          "es": "Marta, ¿quieres venir a cenar a mi casa?",
+          "context": "informal"
+        },
+        {
+          "it": "Possiamo uscire stasera?",
+          "en": "Can we go out tonight?",
+          "ru": "Мы можем сходить куда-нибудь сегодня вечером?",
+          "es": "¿Podemos salir esta noche?"
+        },
+        {
+          "it": "I miei amici vogliono andare al mare.",
+          "en": "My friends want to go to the seaside.",
+          "ru": "Мои друзья хотят поехать на море.",
+          "es": "Mis amigos quieren ir a la playa."
+        }
+      ]
+    },
+    {
+      "id": "A1-L5-8-R02",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Dovere or potere?",
+        "ru": "Dovere или potere?",
+        "es": "¿Dovere o potere?"
+      },
+      "description": {
+        "en": "Dovere expresses an obligation or a need: Domani ho un esame, oggi devo studiare. Potere expresses a possibility or a permission: Posso entrare? A question with potere is also a polite request: Potete fare silenzio, per favore?",
+        "ru": "Dovere выражает обязанность или необходимость: Domani ho un esame, oggi devo studiare. Potere — возможность или разрешение: Posso entrare? Вопрос с potere — это ещё и вежливая просьба: Potete fare silenzio, per favore?",
+        "es": "Dovere expresa una obligación o una necesidad: Domani ho un esame, oggi devo studiare. Potere expresa una posibilidad o un permiso: Posso entrare? Una pregunta con potere es también una petición cortés: Potete fare silenzio, per favore?"
+      },
+      "examples": [
+        {
+          "it": "Domani ho un esame, oggi devo studiare.",
+          "en": "Tomorrow I have an exam; today I have to study.",
+          "ru": "Завтра у меня экзамен, сегодня мне надо заниматься.",
+          "es": "Mañana tengo un examen; hoy tengo que estudiar."
+        },
+        {
+          "it": "Bambini, potete fare silenzio, per favore?",
+          "en": "Children, can you be quiet, please?",
+          "ru": "Дети, можете вести себя потише, пожалуйста?",
+          "es": "Niños, ¿podéis estar en silencio, por favor?"
+        },
+        {
+          "it": "Il museo è chiuso: non possiamo entrare.",
+          "en": "The museum is closed: we can't go in.",
+          "ru": "Музей закрыт: мы не можем войти.",
+          "es": "El museo está cerrado: no podemos entrar."
+        },
+        {
+          "it": "Devi consegnare la tesina venerdì.",
+          "en": "You have to hand in your paper on Friday.",
+          "ru": "Тебе нужно сдать работу в пятницу.",
+          "es": "Tienes que entregar el trabajo el viernes."
+        },
+        {
+          "it": "Se vuoi, puoi dormire da me.",
+          "en": "If you want, you can sleep at my place.",
+          "ru": "Если хочешь, можешь переночевать у меня.",
+          "es": "Si quieres, puedes dormir en mi casa."
+        }
+      ]
+    },
+    {
+      "id": "A1-L5-8-R03",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Voglio, ma non posso perché...",
+        "ru": "Voglio, ma non posso perché... (хочу, но не могу, потому что...)",
+        "es": "Voglio, ma non posso perché... (quiero, pero no puedo porque...)"
+      },
+      "description": {
+        "en": "A very useful pattern: volere + infinitive, ma non potere + perché + reason. Both modals agree with the same subject: Roberto vuole... ma non può...; Noi vogliamo... ma non possiamo... The reason often uses dovere or essere.",
+        "ru": "Очень полезная конструкция: volere + инфинитив, ma non potere + perché + причина. Оба модальных глагола согласуются с одним подлежащим: Roberto vuole... ma non può...; Noi vogliamo... ma non possiamo... В причине часто используется dovere или essere.",
+        "es": "Una estructura muy útil: volere + infinitivo, ma non potere + perché + motivo. Los dos modales concuerdan con el mismo sujeto: Roberto vuole... ma non può...; Noi vogliamo... ma non possiamo... El motivo a menudo usa dovere o essere."
+      },
+      "examples": [
+        {
+          "it": "Roberto vuole andare al cinema, ma non può perché è chiuso.",
+          "en": "Roberto wants to go to the cinema, but he can't because it's closed.",
+          "ru": "Роберто хочет пойти в кино, но не может, потому что кинотеатр закрыт.",
+          "es": "Roberto quiere ir al cine, pero no puede porque está cerrado."
+        },
+        {
+          "it": "Tu vuoi nuotare al mare, ma non puoi perché l'acqua è troppo fredda.",
+          "en": "You want to swim in the sea, but you can't because the water is too cold.",
+          "ru": "Ты хочешь поплавать в море, но не можешь, потому что вода слишком холодная.",
+          "es": "Quieres nadar en el mar, pero no puedes porque el agua está demasiado fría."
+        },
+        {
+          "it": "Voglio uscire, ma non posso perché devo pulire l'appartamento.",
+          "en": "I want to go out, but I can't because I have to clean the flat.",
+          "ru": "Я хочу выйти, но не могу, потому что мне надо убрать квартиру.",
+          "es": "Quiero salir, pero no puedo porque tengo que limpiar el piso."
+        },
+        {
+          "it": "I ragazzi vogliono dormire, ma non possono perché i vicini fanno rumore.",
+          "en": "The boys want to sleep, but they can't because the neighbours are noisy.",
+          "ru": "Ребята хотят спать, но не могут, потому что соседи шумят.",
+          "es": "Los chicos quieren dormir, pero no pueden porque los vecinos hacen ruido."
+        }
+      ]
+    },
+    {
+      "id": "A1-L5-8-R04",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Inviting and declining with a reason",
+        "ru": "Пригласить и отказаться с объяснением",
+        "es": "Invitar y rechazar dando un motivo"
+      },
+      "description": {
+        "en": "To invite: Vuoi venire...?, Ti va di andare...?, Che ne dici di andare...?, Perché non andiamo...? or simply Usciamo? To accept: Certo!, Ottima idea!, Volentieri! To decline, apologise and give a reason with dovere: Mi dispiace, non posso, perché devo... / Purtroppo non posso, perché devo...",
+        "ru": "Пригласить: Vuoi venire...?, Ti va di andare...?, Che ne dici di andare...?, Perché non andiamo...? или просто Usciamo? Согласиться: Certo!, Ottima idea!, Volentieri! Отказаться — извиниться и объяснить причину с dovere: Mi dispiace, non posso, perché devo... / Purtroppo non posso, perché devo...",
+        "es": "Para invitar: Vuoi venire...?, Ti va di andare...?, Che ne dici di andare...?, Perché non andiamo...? o simplemente Usciamo? Para aceptar: Certo!, Ottima idea!, Volentieri! Para rechazar, discúlpate y da un motivo con dovere: Mi dispiace, non posso, perché devo... / Purtroppo non posso, perché devo..."
+      },
+      "table": {
+        "headers": [
+          "invitare",
+          "accettare",
+          "rifiutare"
+        ],
+        "rows": [
+          [
+            "Vuoi venire...?",
+            "Certo!",
+            "Mi dispiace, non posso, perché devo..."
+          ],
+          [
+            "Ti va di andare...?",
+            "Ottima idea!",
+            "Purtroppo non posso, perché devo..."
+          ],
+          [
+            "Che ne dici di andare...?",
+            "Volentieri!",
+            "Voglio, ma non posso perché..."
+          ],
+          [
+            "Perché non andiamo...? / Usciamo?",
+            "D'accordo!",
+            "Mi dispiace, ma non posso."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Vuoi venire alla mostra sabato?",
+          "en": "Do you want to come to the exhibition on Saturday?",
+          "ru": "Хочешь пойти на выставку в субботу?",
+          "es": "¿Quieres venir a la exposición el sábado?",
+          "context": "informal"
+        },
+        {
+          "it": "Che ne dici di fare un giro in bici domenica?",
+          "en": "How about going for a bike ride on Sunday?",
+          "ru": "Как насчёт велопрогулки в воскресенье?",
+          "es": "¿Qué te parece dar una vuelta en bici el domingo?",
+          "context": "informal"
+        },
+        {
+          "it": "Mi dispiace, non posso, perché devo andare a prendere mia figlia.",
+          "en": "I'm sorry, I can't, because I have to pick up my daughter.",
+          "ru": "Извини, не могу, мне нужно забрать дочку.",
+          "es": "Lo siento, no puedo, porque tengo que ir a buscar a mi hija.",
+          "context": "neutral"
+        },
+        {
+          "it": "Purtroppo non posso, perché devo consegnare una tesina.",
+          "en": "Unfortunately I can't, because I have to hand in a paper.",
+          "ru": "К сожалению, не могу: мне нужно сдать работу.",
+          "es": "Lamentablemente no puedo, porque tengo que entregar un trabajo.",
+          "context": "neutral"
+        },
+        {
+          "it": "Usciamo stasera? – Ottima idea!",
+          "en": "Shall we go out tonight? – Great idea!",
+          "ru": "Сходим куда-нибудь вечером? – Отличная идея!",
+          "es": "¿Salimos esta noche? – ¡Muy buena idea!",
+          "context": "informal"
+        }
+      ]
+    },
+    {
+      "id": "A1-L5-8-R05",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "A day from morning to night",
+        "ru": "День с утра до вечера",
+        "es": "Un día de la mañana a la noche"
+      },
+      "description": {
+        "en": "Typical routine expressions: fare colazione, uscire di casa, prendere la metro, arrivare in ufficio, cominciare a lavorare, fare una pausa, pranzare in mensa, finire di lavorare, tornare a casa, cenare, andare a letto. Note the prepositions: cominciare a lavorare but finire di lavorare.",
+        "ru": "Типичные выражения распорядка дня: fare colazione (завтракать), uscire di casa (выходить из дома), prendere la metro (ехать на метро), arrivare in ufficio, cominciare a lavorare, fare una pausa (делать перерыв), pranzare in mensa (обедать в столовой), finire di lavorare, tornare a casa, cenare, andare a letto. Обратите внимание на предлоги: cominciare a lavorare, но finire di lavorare.",
+        "es": "Expresiones típicas de la rutina: fare colazione (desayunar), uscire di casa (salir de casa), prendere la metro (coger el metro), arrivare in ufficio, cominciare a lavorare, fare una pausa (hacer una pausa), pranzare in mensa (comer en el comedor), finire di lavorare, tornare a casa, cenare, andare a letto. Fíjate en las preposiciones: cominciare a lavorare, pero finire di lavorare."
+      },
+      "examples": [
+        {
+          "it": "Alle sette faccio colazione e ascolto la musica.",
+          "en": "At seven I have breakfast and listen to music.",
+          "ru": "В семь я завтракаю и слушаю музыку.",
+          "es": "A las siete desayuno y escucho música."
+        },
+        {
+          "it": "Esco di casa alle otto e prendo la metro.",
+          "en": "I leave home at eight and take the underground.",
+          "ru": "Я выхожу из дома в восемь и еду на метро.",
+          "es": "Salgo de casa a las ocho y cojo el metro."
+        },
+        {
+          "it": "Comincio a lavorare alle nove.",
+          "en": "I start work at nine.",
+          "ru": "Я начинаю работать в девять.",
+          "es": "Empiezo a trabajar a las nueve."
+        },
+        {
+          "it": "All'una faccio una pausa e pranzo in mensa con i colleghi.",
+          "en": "At one I take a break and have lunch in the canteen with my colleagues.",
+          "ru": "В час я делаю перерыв и обедаю в столовой с коллегами.",
+          "es": "A la una hago una pausa y como en el comedor con mis compañeros."
+        },
+        {
+          "it": "Finisco di lavorare alle sei e torno a casa.",
+          "en": "I finish work at six and go back home.",
+          "ru": "Я заканчиваю работать в шесть и возвращаюсь домой.",
+          "es": "Termino de trabajar a las seis y vuelvo a casa."
+        },
+        {
+          "it": "Alle undici vado a letto.",
+          "en": "At eleven I go to bed.",
+          "ru": "В одиннадцать я ложусь спать.",
+          "es": "A las once me voy a la cama."
+        }
+      ]
+    },
+    {
+      "id": "A1-L5-8-R06",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Telling your day: times, days and connectors",
+        "ru": "Рассказ о дне: время, дни и связки",
+        "es": "Contar tu día: horas, días y conectores"
+      },
+      "description": {
+        "en": "Give the time with alle (alle sette, alle otto e mezza) but all'una for one o'clock. Link actions with poi (then) and dopo (afterwards). For habits, use the article with the day: Il lunedì vado in palestra (every Monday); without it, it is one specific day: Mercoledì vado dal dentista.",
+        "ru": "Время называют с alle (alle sette, alle otto e mezza), но час — all'una. Действия связывают словами poi (потом) и dopo (после этого). Для привычек день недели употребляется с артиклем: Il lunedì vado in palestra (каждый понедельник); без артикля — один конкретный день: Mercoledì vado dal dentista.",
+        "es": "La hora se dice con alle (alle sette, alle otto e mezza), pero all'una para la una. Las acciones se unen con poi (luego) y dopo (después). Para las costumbres, el día va con artículo: Il lunedì vado in palestra (todos los lunes); sin artículo es un día concreto: Mercoledì vado dal dentista."
+      },
+      "examples": [
+        {
+          "it": "Alle sette Piero fa colazione, poi esce di casa.",
+          "en": "At seven Piero has breakfast, then he leaves home.",
+          "ru": "В семь Пьеро завтракает, потом выходит из дома.",
+          "es": "A las siete Piero desayuna y luego sale de casa."
+        },
+        {
+          "it": "All'una e mezza fa una pausa.",
+          "en": "At half past one he takes a break.",
+          "ru": "В половине второго он делает перерыв.",
+          "es": "A la una y media hace una pausa."
+        },
+        {
+          "it": "Dopo cena guardo la TV.",
+          "en": "After dinner I watch TV.",
+          "ru": "После ужина я смотрю телевизор.",
+          "es": "Después de cenar veo la tele."
+        },
+        {
+          "it": "Il lunedì e il venerdì vado in palestra.",
+          "en": "On Mondays and Fridays I go to the gym.",
+          "ru": "По понедельникам и пятницам я хожу в спортзал.",
+          "es": "Los lunes y los viernes voy al gimnasio."
+        },
+        {
+          "it": "Mercoledì vado dal dentista.",
+          "en": "On Wednesday I'm going to the dentist.",
+          "ru": "В среду я иду к зубному.",
+          "es": "El miércoles voy al dentista."
+        }
+      ]
+    },
+    {
+      "id": "A1-L5-8-R07",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Possessives with family members: mio marito",
+        "ru": "Притяжательные с названиями родственников: mio marito",
+        "es": "Posesivos con familiares: mio marito"
+      },
+      "description": {
+        "en": "Possessive adjectives normally take the article (il mio libro), but with a singular family noun the article is dropped: mio marito, mia sorella, mio padre. In the plural the article comes back: i miei genitori, le mie sorelle.",
+        "ru": "Притяжательные прилагательные обычно употребляются с артиклем (il mio libro), но с названием родственника в единственном числе артикль опускается: mio marito, mia sorella, mio padre. Во множественном числе артикль возвращается: i miei genitori, le mie sorelle.",
+        "es": "Los posesivos normalmente llevan artículo (il mio libro), pero con un sustantivo de familia en singular el artículo desaparece: mio marito, mia sorella, mio padre. En plural el artículo vuelve: i miei genitori, le mie sorelle."
+      },
+      "table": {
+        "headers": [
+          "parente al singolare: senza articolo",
+          "plurale o altri nomi: con articolo"
+        ],
+        "rows": [
+          [
+            "mio marito",
+            "i miei figli"
+          ],
+          [
+            "mia moglie",
+            "le mie sorelle"
+          ],
+          [
+            "mio fratello",
+            "i miei fratelli"
+          ],
+          [
+            "mia madre",
+            "i miei genitori"
+          ],
+          [
+            "tuo padre",
+            "la tua famiglia"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Mio marito lavora in banca.",
+          "en": "My husband works in a bank.",
+          "ru": "Мой муж работает в банке.",
+          "es": "Mi marido trabaja en un banco."
+        },
+        {
+          "it": "Mia sorella vive a Torino.",
+          "en": "My sister lives in Turin.",
+          "ru": "Моя сестра живёт в Турине.",
+          "es": "Mi hermana vive en Turín."
+        },
+        {
+          "it": "La domenica pranzo con i miei genitori.",
+          "en": "On Sundays I have lunch with my parents.",
+          "ru": "По воскресеньям я обедаю с родителями.",
+          "es": "Los domingos como con mis padres."
+        },
+        {
+          "it": "Il mio dolce preferito è il tiramisù.",
+          "en": "My favourite dessert is tiramisu.",
+          "ru": "Мой любимый десерт — тирамису.",
+          "es": "Mi postre favorito es el tiramisú."
+        }
+      ]
+    },
+    {
+      "id": "A1-L5-8-R08",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "Moods and reasons",
+        "ru": "Настроение и причины",
+        "es": "Estados de ánimo y motivos"
+      },
+      "description": {
+        "en": "Essere di buon umore means to be in a good mood and essere di cattivo umore to be in a bad mood. Useful reasons for saying no: Non mi sento bene (I don't feel well), Ho mal di testa (I have a headache). In questo momento, ora and adesso all mean 'now'.",
+        "ru": "Essere di buon umore — быть в хорошем настроении, essere di cattivo umore — в плохом. Полезные причины для отказа: Non mi sento bene (мне нехорошо), Ho mal di testa (у меня болит голова). In questo momento, ora и adesso значат «сейчас».",
+        "es": "Essere di buon umore significa estar de buen humor y essere di cattivo umore, de mal humor. Motivos útiles para decir que no: Non mi sento bene (no me encuentro bien), Ho mal di testa (me duele la cabeza). In questo momento, ora y adesso significan «ahora»."
+      },
+      "examples": [
+        {
+          "it": "Quando sono di cattivo umore mangio qualcosa di dolce, e tu?",
+          "en": "When I'm in a bad mood I eat something sweet, and you?",
+          "ru": "Когда у меня плохое настроение, я ем что-нибудь сладкое, а ты?",
+          "es": "Cuando estoy de mal humor como algo dulce, ¿y tú?"
+        },
+        {
+          "it": "Oggi sono di buon umore!",
+          "en": "Today I'm in a good mood!",
+          "ru": "Сегодня у меня хорошее настроение!",
+          "es": "¡Hoy estoy de buen humor!"
+        },
+        {
+          "it": "Mi dispiace, non posso venire: non mi sento bene.",
+          "en": "I'm sorry, I can't come: I don't feel well.",
+          "ru": "Извини, я не могу прийти: мне нехорошо.",
+          "es": "Lo siento, no puedo ir: no me encuentro bien."
+        },
+        {
+          "it": "Ho mal di testa, voglio restare a casa.",
+          "en": "I have a headache, I want to stay at home.",
+          "ru": "У меня болит голова, я хочу остаться дома.",
+          "es": "Me duele la cabeza, quiero quedarme en casa."
+        },
+        {
+          "it": "In questo momento non posso parlare.",
+          "en": "I can't talk at the moment.",
+          "ru": "Сейчас я не могу говорить.",
+          "es": "En este momento no puedo hablar."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L5-8-P01",
+      "it": "Quando sono di cattivo umore mangio qualcosa di dolce, e tu?",
+      "en": "When I'm in a bad mood I eat something sweet, and you?",
+      "ru": "Когда у меня плохое настроение, я ем что-нибудь сладкое, а ты?",
+      "es": "Cuando estoy de mal humor como algo dulce, ¿y tú?",
+      "function": {
+        "en": "talking about habits and moods",
+        "ru": "рассказать о привычках и настроении",
+        "es": "hablar de costumbres y estados de ánimo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-8-P02",
+      "it": "Il mio dolce preferito è il tiramisù, e il tuo?",
+      "en": "My favourite dessert is tiramisu, and yours?",
+      "ru": "Мой любимый десерт — тирамису, а твой?",
+      "es": "Mi postre favorito es el tiramisú, ¿y el tuyo?",
+      "function": {
+        "en": "stating and asking about a favourite",
+        "ru": "назвать любимое и спросить собеседника",
+        "es": "decir y preguntar cuál es tu favorito"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-8-P03",
+      "it": "A che ora fai colazione?",
+      "en": "What time do you have breakfast?",
+      "ru": "Во сколько ты завтракаешь?",
+      "es": "¿A qué hora desayunas?",
+      "function": {
+        "en": "asking when someone does something",
+        "ru": "спросить, во сколько человек что-то делает",
+        "es": "preguntar a qué hora hace algo alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-8-P04",
+      "it": "Che cosa fai alle sette?",
+      "en": "What do you do at seven?",
+      "ru": "Что ты делаешь в семь?",
+      "es": "¿Qué haces a las siete?",
+      "function": {
+        "en": "asking what someone does at a given time",
+        "ru": "спросить, что человек делает в определённое время",
+        "es": "preguntar qué hace alguien a una hora"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-8-P05",
+      "it": "A che ora finisci di lavorare?",
+      "en": "What time do you finish work?",
+      "ru": "Во сколько ты заканчиваешь работать?",
+      "es": "¿A qué hora terminas de trabajar?",
+      "function": {
+        "en": "asking when someone finishes",
+        "ru": "спросить, когда человек заканчивает",
+        "es": "preguntar cuándo termina alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-8-P06",
+      "it": "Che piani hai per la settimana?",
+      "en": "What plans do you have for the week?",
+      "ru": "Какие у тебя планы на неделю?",
+      "es": "¿Qué planes tienes para la semana?",
+      "function": {
+        "en": "asking about plans",
+        "ru": "спросить о планах",
+        "es": "preguntar por los planes"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-8-P07",
+      "it": "Usciamo?",
+      "en": "Shall we go out?",
+      "ru": "Сходим куда-нибудь?",
+      "es": "¿Salimos?",
+      "function": {
+        "en": "proposing to go out",
+        "ru": "предложить куда-нибудь сходить",
+        "es": "proponer salir"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-8-P08",
+      "it": "Vuoi venire alla mostra con me?",
+      "en": "Do you want to come to the exhibition with me?",
+      "ru": "Хочешь пойти со мной на выставку?",
+      "es": "¿Quieres venir conmigo a la exposición?",
+      "function": {
+        "en": "inviting someone",
+        "ru": "пригласить",
+        "es": "invitar a alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-8-P09",
+      "it": "Ti va di andare al cinema?",
+      "en": "Do you fancy going to the cinema?",
+      "ru": "Не хочешь сходить в кино?",
+      "es": "¿Te apetece ir al cine?",
+      "function": {
+        "en": "inviting someone",
+        "ru": "пригласить",
+        "es": "invitar a alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-8-P10",
+      "it": "Che ne dici di andare in piscina?",
+      "en": "How about going to the swimming pool?",
+      "ru": "Как насчёт бассейна?",
+      "es": "¿Qué te parece ir a la piscina?",
+      "function": {
+        "en": "making a suggestion",
+        "ru": "сделать предложение",
+        "es": "hacer una propuesta"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L5-8-P11",
+      "it": "Certo!",
+      "en": "Of course!",
+      "ru": "Конечно!",
+      "es": "¡Claro!",
+      "function": {
+        "en": "agreeing",
+        "ru": "согласиться",
+        "es": "aceptar"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L5-8-P12",
+      "it": "Ottima idea!",
+      "en": "Great idea!",
+      "ru": "Отличная идея!",
+      "es": "¡Muy buena idea!",
+      "function": {
+        "en": "accepting enthusiastically",
+        "ru": "с радостью согласиться",
+        "es": "aceptar con entusiasmo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L5-8-P13",
+      "it": "Mi dispiace, ma non posso.",
+      "en": "I'm sorry, but I can't.",
+      "ru": "Извини, но я не могу.",
+      "es": "Lo siento, pero no puedo.",
+      "function": {
+        "en": "declining an invitation",
+        "ru": "отказаться от приглашения",
+        "es": "rechazar una invitación"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L5-8-P14",
+      "it": "Mi dispiace, non posso, perché devo lavorare.",
+      "en": "I'm sorry, I can't, because I have to work.",
+      "ru": "Извини, не могу: мне надо работать.",
+      "es": "Lo siento, no puedo, porque tengo que trabajar.",
+      "function": {
+        "en": "declining and giving the reason",
+        "ru": "отказаться и объяснить причину",
+        "es": "rechazar y dar el motivo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L5-8-P15",
+      "it": "Purtroppo non posso, perché devo studiare per l'esame.",
+      "en": "Unfortunately I can't, because I have to study for the exam.",
+      "ru": "К сожалению, не могу: мне надо готовиться к экзамену.",
+      "es": "Lamentablemente no puedo, porque tengo que estudiar para el examen.",
+      "function": {
+        "en": "declining and giving the reason",
+        "ru": "отказаться и объяснить причину",
+        "es": "rechazar y dar el motivo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L5-8-P16",
+      "it": "Voglio, ma non posso perché ho mal di testa.",
+      "en": "I want to, but I can't because I have a headache.",
+      "ru": "Хочу, но не могу, потому что у меня болит голова.",
+      "es": "Quiero, pero no puedo porque me duele la cabeza.",
+      "function": {
+        "en": "saying you want to but can't, with a reason",
+        "ru": "сказать, что хотите, но не можете, и почему",
+        "es": "decir que quieres pero no puedes, y por qué"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L5-8-P17",
+      "it": "Non mi sento bene.",
+      "en": "I don't feel well.",
+      "ru": "Мне нехорошо.",
+      "es": "No me encuentro bien.",
+      "function": {
+        "en": "saying you feel unwell",
+        "ru": "сказать, что плохо себя чувствуете",
+        "es": "decir que no te encuentras bien"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L5-8-P18",
+      "it": "Ho mal di testa.",
+      "en": "I have a headache.",
+      "ru": "У меня болит голова.",
+      "es": "Me duele la cabeza.",
+      "function": {
+        "en": "saying you have a headache",
+        "ru": "сказать, что болит голова",
+        "es": "decir que te duele la cabeza"
+      },
+      "register": "neutral"
+    }
+  ],
+  "classroom_instructions": [
+    {
+      "it": "Racconta la giornata di Piero.",
+      "en": "Tell the story of Piero's day.",
+      "ru": "Расскажи о дне Пьеро.",
+      "es": "Cuenta el día de Piero."
+    },
+    {
+      "it": "Completa.",
+      "en": "Complete.",
+      "ru": "Дополни.",
+      "es": "Completa."
+    },
+    {
+      "it": "Ascolta e completa.",
+      "en": "Listen and complete.",
+      "ru": "Послушай и дополни.",
+      "es": "Escucha y completa."
+    },
+    {
+      "it": "Riascolta e rispondi.",
+      "en": "Listen again and answer.",
+      "ru": "Послушай ещё раз и ответь.",
+      "es": "Vuelve a escuchar y responde."
+    },
+    {
+      "it": "Costruisci le frasi.",
+      "en": "Build the sentences.",
+      "ru": "Составь предложения.",
+      "es": "Construye las frases."
+    },
+    {
+      "it": "Abbina.",
+      "en": "Match.",
+      "ru": "Соотнеси.",
+      "es": "Relaciona."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "D-A1L5-8-01",
+      "title": "Usciamo sabato?",
+      "register": "informal",
+      "context": {
+        "en": "Elisa calls her friend Roberto to invite him to a photography exhibition, but Roberto has a busy weekend.",
+        "ru": "Элиза звонит другу Роберто, чтобы пригласить его на фотовыставку, но у Роберто загруженные выходные.",
+        "es": "Elisa llama a su amigo Roberto para invitarlo a una exposición de fotografía, pero Roberto tiene un fin de semana muy ocupado."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Elisa",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Roberto",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Ciao Roberto! Puoi parlare in questo momento?",
+          "en": "Hi Roberto! Can you talk right now?",
+          "ru": "Привет, Роберто! Можешь сейчас говорить?",
+          "es": "¡Hola, Roberto! ¿Puedes hablar ahora?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, certo. Dimmi!",
+          "en": "Yes, of course. Go ahead!",
+          "ru": "Да, конечно. Слушаю!",
+          "es": "Sí, claro. ¡Dime!"
+        },
+        {
+          "speaker": "A",
+          "it": "Sabato c'è una mostra di fotografia in centro. Vuoi venire con me?",
+          "en": "On Saturday there's a photography exhibition in the centre. Do you want to come with me?",
+          "ru": "В субботу в центре фотовыставка. Хочешь пойти со мной?",
+          "es": "El sábado hay una exposición de fotografía en el centro. ¿Quieres venir conmigo?"
+        },
+        {
+          "speaker": "B",
+          "it": "Voglio, ma non posso. Sabato devo aiutare mio fratello con il trasloco.",
+          "en": "I want to, but I can't. On Saturday I have to help my brother move house.",
+          "ru": "Хочу, но не могу. В субботу мне надо помочь брату с переездом.",
+          "es": "Quiero, pero no puedo. El sábado tengo que ayudar a mi hermano con la mudanza."
+        },
+        {
+          "speaker": "A",
+          "it": "Peccato! E domenica? La mostra è aperta anche domenica.",
+          "en": "Too bad! And Sunday? The exhibition is open on Sunday too.",
+          "ru": "Жаль! А в воскресенье? Выставка открыта и в воскресенье.",
+          "es": "¡Qué pena! ¿Y el domingo? La exposición también abre el domingo."
+        },
+        {
+          "speaker": "B",
+          "it": "Domenica mattina devo studiare: lunedì do l'esame di inglese.",
+          "en": "On Sunday morning I have to study: on Monday I'm sitting my English exam.",
+          "ru": "В воскресенье утром мне надо заниматься: в понедельник у меня экзамен по английскому.",
+          "es": "El domingo por la mañana tengo que estudiar: el lunes me examino de inglés."
+        },
+        {
+          "speaker": "A",
+          "it": "E domenica pomeriggio? Puoi fare una pausa!",
+          "en": "And Sunday afternoon? You can take a break!",
+          "ru": "А в воскресенье днём? Можешь сделать перерыв!",
+          "es": "¿Y el domingo por la tarde? ¡Puedes hacer una pausa!"
+        },
+        {
+          "speaker": "B",
+          "it": "Mah... sì, perché no? A che ora apre?",
+          "en": "Well... yes, why not? What time does it open?",
+          "ru": "Ну... да, почему бы и нет? Во сколько она открывается?",
+          "es": "Bueno... sí, ¿por qué no? ¿A qué hora abre?"
+        },
+        {
+          "speaker": "A",
+          "it": "Alle tre. E dopo che ne dici di fare un giro in bici al parco?",
+          "en": "At three. And afterwards how about a bike ride in the park?",
+          "ru": "В три. А потом как насчёт велопрогулки в парке?",
+          "es": "A las tres. ¿Y después qué te parece dar una vuelta en bici por el parque?"
+        },
+        {
+          "speaker": "B",
+          "it": "Ottima idea! Ma alle sette devo tornare a casa.",
+          "en": "Great idea! But at seven I have to go back home.",
+          "ru": "Отличная идея! Но в семь мне нужно вернуться домой.",
+          "es": "¡Muy buena idea! Pero a las siete tengo que volver a casa."
+        },
+        {
+          "speaker": "A",
+          "it": "Va bene. Allora ci vediamo domenica alle tre davanti alla mostra.",
+          "en": "All right. So see you on Sunday at three in front of the exhibition.",
+          "ru": "Хорошо. Тогда встречаемся в воскресенье в три у выставки.",
+          "es": "Vale. Entonces nos vemos el domingo a las tres delante de la exposición."
+        },
+        {
+          "speaker": "B",
+          "it": "D'accordo! A domenica!",
+          "en": "OK! See you on Sunday!",
+          "ru": "Договорились! До воскресенья!",
+          "es": "¡De acuerdo! ¡Hasta el domingo!"
+        },
+        {
+          "speaker": "A",
+          "it": "A domenica! E in bocca al lupo per l'esame!",
+          "en": "See you on Sunday! And good luck with the exam!",
+          "ru": "До воскресенья! И ни пуха ни пера на экзамене!",
+          "es": "¡Hasta el domingo! ¡Y mucha suerte con el examen!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask your friend if they want to come to the exhibition with you.",
+            "ru": "Спросите друга, хочет ли он пойти с вами на выставку.",
+            "es": "Pregunta a tu amigo si quiere venir contigo a la exposición."
+          },
+          "expected_it": "Vuoi venire alla mostra con me?",
+          "accepted_it": [
+            "Vuoi venire alla mostra con me?",
+            "Vuoi venire con me alla mostra?",
+            "Ti va di venire alla mostra con me?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you want to, but you can't because you have to study.",
+            "ru": "Скажите, что хотите, но не можете, потому что вам надо заниматься.",
+            "es": "Di que quieres, pero no puedes porque tienes que estudiar."
+          },
+          "expected_it": "Voglio, ma non posso perché devo studiare.",
+          "accepted_it": [
+            "Voglio, ma non posso perché devo studiare.",
+            "Voglio venire, ma non posso perché devo studiare.",
+            "Vorrei, ma non posso perché devo studiare."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Suggest a bike ride with Che ne dici di...?",
+            "ru": "Предложите велопрогулку с помощью Che ne dici di...?",
+            "es": "Propón una vuelta en bici con Che ne dici di...?"
+          },
+          "expected_it": "Che ne dici di fare un giro in bici?",
+          "accepted_it": [
+            "Che ne dici di fare un giro in bici?",
+            "Che ne dici di fare un giro in bicicletta?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L5-8-02",
+      "title": "La tua giornata",
+      "register": "informal",
+      "context": {
+        "en": "At the gym, Chiara and Davide chat about their daily routines while they rest between exercises.",
+        "ru": "В спортзале Кьяра и Давиде болтают о распорядке дня, отдыхая между упражнениями.",
+        "es": "En el gimnasio, Chiara y Davide charlan sobre su rutina diaria mientras descansan entre ejercicios."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Chiara",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Davide",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Davide, vieni in palestra ogni giorno?",
+          "en": "Davide, do you come to the gym every day?",
+          "ru": "Давиде, ты ходишь в спортзал каждый день?",
+          "es": "Davide, ¿vienes al gimnasio todos los días?"
+        },
+        {
+          "speaker": "B",
+          "it": "No, solo il lunedì e il giovedì. Gli altri giorni non posso.",
+          "en": "No, only on Mondays and Thursdays. The other days I can't.",
+          "ru": "Нет, только по понедельникам и четвергам. В другие дни не могу.",
+          "es": "No, solo los lunes y los jueves. Los otros días no puedo."
+        },
+        {
+          "speaker": "A",
+          "it": "Perché? A che ora finisci di lavorare?",
+          "en": "Why? What time do you finish work?",
+          "ru": "Почему? Во сколько ты заканчиваешь работать?",
+          "es": "¿Por qué? ¿A qué hora terminas de trabajar?"
+        },
+        {
+          "speaker": "B",
+          "it": "Alle sei. Ma il martedì e il mercoledì devo andare a prendere mio figlio a scuola di musica.",
+          "en": "At six. But on Tuesdays and Wednesdays I have to pick up my son from music school.",
+          "ru": "В шесть. Но по вторникам и средам мне надо забирать сына из музыкальной школы.",
+          "es": "A las seis. Pero los martes y los miércoles tengo que ir a buscar a mi hijo a la escuela de música."
+        },
+        {
+          "speaker": "A",
+          "it": "Capisco. E la mattina? A che ora fai colazione?",
+          "en": "I see. And in the morning? What time do you have breakfast?",
+          "ru": "Понятно. А утром? Во сколько ты завтракаешь?",
+          "es": "Entiendo. ¿Y por la mañana? ¿A qué hora desayunas?"
+        },
+        {
+          "speaker": "B",
+          "it": "Alle sette. Poi accompagno i bambini a scuola e prendo la metro.",
+          "en": "At seven. Then I take the children to school and get the underground.",
+          "ru": "В семь. Потом отвожу детей в школу и еду на метро.",
+          "es": "A las siete. Luego llevo a los niños al colegio y cojo el metro."
+        },
+        {
+          "speaker": "A",
+          "it": "Io invece faccio colazione al bar vicino all'ufficio. Comincio a lavorare alle nove.",
+          "en": "I, on the other hand, have breakfast at the café near the office. I start work at nine.",
+          "ru": "А я завтракаю в баре рядом с офисом. Начинаю работать в девять.",
+          "es": "Yo, en cambio, desayuno en el bar cerca de la oficina. Empiezo a trabajar a las nueve."
+        },
+        {
+          "speaker": "B",
+          "it": "E a pranzo?",
+          "en": "And at lunchtime?",
+          "ru": "А в обед?",
+          "es": "¿Y a la hora de comer?"
+        },
+        {
+          "speaker": "A",
+          "it": "All'una faccio una pausa e pranzo in mensa con le mie colleghe. Poi alle due ricomincio a lavorare.",
+          "en": "At one I take a break and have lunch in the canteen with my colleagues. Then at two I go back to work.",
+          "ru": "В час я делаю перерыв и обедаю в столовой с коллегами. Потом в два снова работаю.",
+          "es": "A la una hago una pausa y como en el comedor con mis compañeras. Luego a las dos vuelvo a trabajar."
+        },
+        {
+          "speaker": "B",
+          "it": "E la sera cosa fai?",
+          "en": "And what do you do in the evening?",
+          "ru": "А вечером что делаешь?",
+          "es": "¿Y por la noche qué haces?"
+        },
+        {
+          "speaker": "A",
+          "it": "Ceno con mio marito, guardiamo un film e alle undici andiamo a letto. Senti, giovedì vuoi venire a correre al parco con noi?",
+          "en": "I have dinner with my husband, we watch a film and at eleven we go to bed. Listen, on Thursday do you want to come running in the park with us?",
+          "ru": "Ужинаю с мужем, мы смотрим фильм, а в одиннадцать ложимся спать. Слушай, в четверг хочешь побегать с нами в парке?",
+          "es": "Ceno con mi marido, vemos una película y a las once nos vamos a la cama. Oye, ¿el jueves quieres venir a correr al parque con nosotros?"
+        },
+        {
+          "speaker": "B",
+          "it": "Certo! Giovedì posso. A che ora?",
+          "en": "Of course! On Thursday I can. What time?",
+          "ru": "Конечно! В четверг я могу. Во сколько?",
+          "es": "¡Claro! El jueves puedo. ¿A qué hora?"
+        },
+        {
+          "speaker": "A",
+          "it": "Alle sette e mezza, davanti alla palestra.",
+          "en": "At half past seven, in front of the gym.",
+          "ru": "В половине восьмого, у спортзала.",
+          "es": "A las siete y media, delante del gimnasio."
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask what time your friend has breakfast.",
+            "ru": "Спросите, во сколько ваш друг завтракает.",
+            "es": "Pregunta a qué hora desayuna tu amigo."
+          },
+          "expected_it": "A che ora fai colazione?",
+          "accepted_it": [
+            "A che ora fai colazione?",
+            "Tu a che ora fai colazione?",
+            "A che ora fai colazione la mattina?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you start work at nine.",
+            "ru": "Скажите, что начинаете работать в девять.",
+            "es": "Di que empiezas a trabajar a las nueve."
+          },
+          "expected_it": "Comincio a lavorare alle nove.",
+          "accepted_it": [
+            "Comincio a lavorare alle nove.",
+            "Alle nove comincio a lavorare.",
+            "Inizio a lavorare alle nove."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that on Tuesdays you have to pick up your son.",
+            "ru": "Скажите, что по вторникам вам надо забирать сына.",
+            "es": "Di que los martes tienes que ir a buscar a tu hijo."
+          },
+          "expected_it": "Il martedì devo andare a prendere mio figlio.",
+          "accepted_it": [
+            "Il martedì devo andare a prendere mio figlio.",
+            "Il martedì devo prendere mio figlio."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Invite your friend to come running on Thursday (volere).",
+            "ru": "Пригласите друга побегать в четверг (volere).",
+            "es": "Invita a tu amigo a correr el jueves (volere)."
+          },
+          "expected_it": "Giovedì vuoi venire a correre con me?",
+          "accepted_it": [
+            "Giovedì vuoi venire a correre con me?",
+            "Vuoi venire a correre con me giovedì?",
+            "Vuoi venire a correre giovedì?"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L5-8-01",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completa con potere, dovere o volere al presente.",
+        "en": "Complete with potere, dovere or volere in the present tense.",
+        "ru": "Дополни глаголом potere, dovere или volere в настоящем времени.",
+        "es": "Completa con potere, dovere o volere en presente."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Io ___ (dovere) studiare per l'esame.",
+          "answer_it": "devo",
+          "accepted_it": [
+            "devo"
+          ]
+        },
+        {
+          "prompt_it": "Tu ___ (volere) venire a cena da me?",
+          "answer_it": "vuoi",
+          "accepted_it": [
+            "vuoi"
+          ]
+        },
+        {
+          "prompt_it": "Marco non ___ (potere) uscire stasera.",
+          "answer_it": "può",
+          "accepted_it": [
+            "può"
+          ]
+        },
+        {
+          "prompt_it": "Noi ___ (dovere) pulire l'appartamento.",
+          "answer_it": "dobbiamo",
+          "accepted_it": [
+            "dobbiamo"
+          ]
+        },
+        {
+          "prompt_it": "Ragazzi, ___ (potere) fare silenzio, per favore?",
+          "answer_it": "potete",
+          "accepted_it": [
+            "potete"
+          ]
+        },
+        {
+          "prompt_it": "I bambini ___ (volere) andare al parco.",
+          "answer_it": "vogliono",
+          "accepted_it": [
+            "vogliono"
+          ]
+        },
+        {
+          "prompt_it": "Signora, ___ (volere) un caffè?",
+          "answer_it": "vuole",
+          "accepted_it": [
+            "vuole"
+          ]
+        },
+        {
+          "prompt_it": "Voi ___ (dovere) consegnare la tesina lunedì.",
+          "answer_it": "dovete",
+          "accepted_it": [
+            "dovete"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L5-8-02",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Dovere o potere? Scegli.",
+        "en": "Dovere or potere? Choose.",
+        "ru": "Dovere или potere? Выбери.",
+        "es": "¿Dovere o potere? Elige."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Domani ho un esame, oggi ___ studiare.",
+          "options": [
+            "devo",
+            "posso"
+          ],
+          "answer_it": "devo"
+        },
+        {
+          "prompt_it": "Il museo è chiuso, non ___ entrare.",
+          "options": [
+            "dobbiamo",
+            "possiamo"
+          ],
+          "answer_it": "possiamo"
+        },
+        {
+          "prompt_it": "Sono le otto! ___ andare a scuola, bambini!",
+          "options": [
+            "Dovete",
+            "Potete"
+          ],
+          "answer_it": "Dovete"
+        },
+        {
+          "prompt_it": "Scusi, ___ aprire la finestra? Fa caldo.",
+          "options": [
+            "devo",
+            "posso"
+          ],
+          "answer_it": "posso"
+        },
+        {
+          "prompt_it": "Non mi sento bene, ___ andare dal medico.",
+          "options": [
+            "devo",
+            "posso"
+          ],
+          "answer_it": "devo"
+        },
+        {
+          "prompt_it": "Stasera sono libera: ___ venire alla festa!",
+          "options": [
+            "devo",
+            "posso"
+          ],
+          "answer_it": "posso"
+        },
+        {
+          "prompt_it": "Luca lavora fino a tardi, non ___ venire al cinema.",
+          "options": [
+            "deve",
+            "può"
+          ],
+          "answer_it": "può"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L5-8-03",
+      "type": "match",
+      "instruction": {
+        "it": "Costruisci le frasi: abbina le due parti.",
+        "en": "Build the sentences: match the two parts.",
+        "ru": "Составь предложения: соедини две части.",
+        "es": "Construye las frases: relaciona las dos partes."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "left": "Sara vuole andare in piscina,",
+          "right": "ma non può perché ha mal di testa."
+        },
+        {
+          "left": "Io voglio uscire stasera,",
+          "right": "ma non posso perché devo studiare."
+        },
+        {
+          "left": "Noi vogliamo andare al mare,",
+          "right": "ma non possiamo perché è troppo lontano."
+        },
+        {
+          "left": "Tu vuoi comprare quella borsa,",
+          "right": "ma non puoi perché è troppo costosa."
+        },
+        {
+          "left": "Voi volete dormire fino a tardi,",
+          "right": "ma non potete perché i vicini fanno rumore."
+        },
+        {
+          "left": "I miei genitori vogliono venire in Italia,",
+          "right": "ma non possono perché devono lavorare."
+        }
+      ]
+    },
+    {
+      "id": "E-A1L5-8-04",
+      "type": "reorder",
+      "instruction": {
+        "it": "Metti le parole in ordine e racconta la giornata.",
+        "en": "Put the words in order and tell the story of the day.",
+        "ru": "Расставь слова по порядку и расскажи о дне.",
+        "es": "Ordena las palabras y cuenta el día."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "words": [
+            "sette",
+            "alle",
+            "colazione",
+            "faccio"
+          ],
+          "answer_it": "Alle sette faccio colazione."
+        },
+        {
+          "words": [
+            "casa",
+            "esco",
+            "di",
+            "alle otto"
+          ],
+          "answer_it": "Esco di casa alle otto."
+        },
+        {
+          "words": [
+            "a",
+            "comincio",
+            "lavorare",
+            "alle nove"
+          ],
+          "answer_it": "Comincio a lavorare alle nove."
+        },
+        {
+          "words": [
+            "una",
+            "faccio",
+            "pausa",
+            "all'una"
+          ],
+          "answer_it": "All'una faccio una pausa."
+        },
+        {
+          "words": [
+            "di",
+            "lavorare",
+            "finisco",
+            "alle sei"
+          ],
+          "answer_it": "Finisco di lavorare alle sei."
+        },
+        {
+          "words": [
+            "a",
+            "vado",
+            "letto",
+            "alle undici"
+          ],
+          "answer_it": "Alle undici vado a letto."
+        }
+      ]
+    },
+    {
+      "id": "E-A1L5-8-05",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traduci in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведи на итальянский.",
+        "es": "Traduce al italiano."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt": {
+            "en": "I'm sorry, I can't, because I have to work.",
+            "ru": "Извини, не могу: мне надо работать.",
+            "es": "Lo siento, no puedo, porque tengo que trabajar."
+          },
+          "answer_it": "Mi dispiace, non posso, perché devo lavorare.",
+          "accepted_it": [
+            "Mi dispiace, non posso, perché devo lavorare.",
+            "Mi dispiace, non posso perché devo lavorare.",
+            "Mi dispiace, ma non posso, devo lavorare."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Do you want to come to the cinema with me?",
+            "ru": "Хочешь пойти со мной в кино?",
+            "es": "¿Quieres venir conmigo al cine?"
+          },
+          "answer_it": "Vuoi venire al cinema con me?",
+          "accepted_it": [
+            "Vuoi venire al cinema con me?",
+            "Vuoi venire con me al cinema?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Children, can you be quiet, please?",
+            "ru": "Дети, можете вести себя потише, пожалуйста?",
+            "es": "Niños, ¿podéis estar en silencio, por favor?"
+          },
+          "answer_it": "Bambini, potete fare silenzio, per favore?",
+          "accepted_it": [
+            "Bambini, potete fare silenzio, per favore?",
+            "Bambini, per favore, potete fare silenzio?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I have a headache.",
+            "ru": "У меня болит голова.",
+            "es": "Me duele la cabeza."
+          },
+          "answer_it": "Ho mal di testa.",
+          "accepted_it": [
+            "Ho mal di testa."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "My husband finishes work at seven.",
+            "ru": "Мой муж заканчивает работать в семь.",
+            "es": "Mi marido termina de trabajar a las siete."
+          },
+          "answer_it": "Mio marito finisce di lavorare alle sette.",
+          "accepted_it": [
+            "Mio marito finisce di lavorare alle sette.",
+            "Mio marito finisce il lavoro alle sette."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "We want to go out, but we can't.",
+            "ru": "Мы хотим выйти, но не можем.",
+            "es": "Queremos salir, pero no podemos."
+          },
+          "answer_it": "Vogliamo uscire, ma non possiamo.",
+          "accepted_it": [
+            "Vogliamo uscire, ma non possiamo.",
+            "Noi vogliamo uscire, ma non possiamo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L5-8-06",
+      "type": "answer_question",
+      "instruction": {
+        "it": "Rispondi alle domande sulla tua giornata.",
+        "en": "Answer the questions about your day.",
+        "ru": "Ответь на вопросы о своём дне.",
+        "es": "Responde a las preguntas sobre tu día."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "A che ora fai colazione?",
+          "answer_it": "Faccio colazione alle sette.",
+          "accepted_it": [
+            "Alle sette e mezza.",
+            "Faccio colazione alle otto."
+          ]
+        },
+        {
+          "prompt_it": "Dove pranzi di solito?",
+          "answer_it": "Di solito pranzo in mensa con i colleghi.",
+          "accepted_it": [
+            "Pranzo a casa.",
+            "Di solito pranzo al bar."
+          ]
+        },
+        {
+          "prompt_it": "A che ora finisci di lavorare?",
+          "answer_it": "Finisco di lavorare alle sei.",
+          "accepted_it": [
+            "Alle cinque.",
+            "Finisco di studiare alle quattro."
+          ]
+        },
+        {
+          "prompt_it": "Che cosa fai la sera?",
+          "answer_it": "La sera ceno e guardo un film.",
+          "accepted_it": [
+            "Ceno con la mia famiglia e leggo un libro.",
+            "La sera vado in palestra."
+          ]
+        },
+        {
+          "prompt_it": "Quando sei di cattivo umore, che cosa fai?",
+          "answer_it": "Quando sono di cattivo umore mangio qualcosa di dolce.",
+          "accepted_it": [
+            "Ascolto la musica.",
+            "Faccio una passeggiata."
+          ]
+        },
+        {
+          "prompt_it": "Che cosa vuoi fare questo fine settimana? Puoi?",
+          "answer_it": "Voglio andare al mare, ma non posso perché devo lavorare.",
+          "accepted_it": [
+            "Voglio andare al cinema e posso, perché sono libero.",
+            "Voglio dormire fino a tardi!"
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L5-8-01",
+      "title": {
+        "it": "Usciamo?",
+        "en": "Shall we go out?",
+        "ru": "Сходим куда-нибудь?",
+        "es": "¿Salimos?"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "Monday evening. An Italian friend calls you with lots of ideas for the week: an exhibition, the cinema, a bike ride, a pizza. You have a busy week.",
+        "ru": "Вечер понедельника. Вам звонит друг-итальянец с кучей идей на неделю: выставка, кино, велопрогулка, пицца. У вас загруженная неделя.",
+        "es": "Lunes por la noche. Un amigo italiano te llama con muchas ideas para la semana: una exposición, el cine, una vuelta en bici, una pizza. Tú tienes una semana muy ocupada."
+      },
+      "ai_role": {
+        "name": "Andrea",
+        "gender": "male",
+        "description": {
+          "en": "An enthusiastic friend who keeps inviting you to different things on different days until you say yes.",
+          "ru": "Увлечённый друг, который приглашает вас на разные мероприятия в разные дни, пока вы не согласитесь.",
+          "es": "Un amigo entusiasta que te invita a cosas distintas en días distintos hasta que dices que sí."
+        }
+      },
+      "learner_role": {
+        "en": "You must decline at least two invitations with a reason, then accept one.",
+        "ru": "Вы должны отказаться хотя бы от двух приглашений с объяснением, а потом принять одно.",
+        "es": "Debes rechazar al menos dos invitaciones dando un motivo y luego aceptar una."
+      },
+      "goals": [
+        {
+          "en": "Decline politely with Mi dispiace / Purtroppo non posso, perché devo...",
+          "ru": "Вежливо отказаться: Mi dispiace / Purtroppo non posso, perché devo...",
+          "es": "Rechazar con educación: Mi dispiace / Purtroppo non posso, perché devo..."
+        },
+        {
+          "en": "Use Voglio, ma non posso perché... at least once",
+          "ru": "Хотя бы раз сказать Voglio, ma non posso perché...",
+          "es": "Usar Voglio, ma non posso perché... al menos una vez"
+        },
+        {
+          "en": "Accept one invitation enthusiastically",
+          "ru": "С радостью принять одно приглашение",
+          "es": "Aceptar una invitación con entusiasmo"
+        },
+        {
+          "en": "Agree on the day, the time and the place",
+          "ru": "Договориться о дне, времени и месте",
+          "es": "Acordar el día, la hora y el lugar"
+        }
+      ],
+      "target_vocabulary": [
+        "potere",
+        "dovere",
+        "volere",
+        "purtroppo",
+        "mostra",
+        "giro in bici",
+        "esame",
+        "trasloco",
+        "mal di testa",
+        "per fortuna"
+      ],
+      "target_structures": [
+        "Mi dispiace, non posso, perché devo...",
+        "Purtroppo non posso...",
+        "Voglio, ma non posso perché...",
+        "Ottima idea!",
+        "Certo!"
+      ],
+      "opening_it": "Ciao! Senti, mercoledì sera c'è una mostra nuova in centro. Vuoi venire con me?",
+      "hints_it": [
+        "Mi dispiace, non posso, perché devo lavorare.",
+        "Voglio, ma non posso perché ho un esame.",
+        "Venerdì? Ottima idea!",
+        "A che ora ci vediamo?"
+      ]
+    },
+    {
+      "id": "S-A1L5-8-02",
+      "title": {
+        "it": "La tua giornata",
+        "en": "Your day",
+        "ru": "Твой день",
+        "es": "Tu día"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A language exchange in a café. Your Italian partner wants to know what a normal working day looks like for you.",
+        "ru": "Языковой обмен в кафе. Ваша партнёрша-итальянка хочет узнать, как выглядит ваш обычный рабочий день.",
+        "es": "Un intercambio de idiomas en una cafetería. Tu compañera italiana quiere saber cómo es un día normal de trabajo para ti."
+      },
+      "ai_role": {
+        "name": "Cristina",
+        "gender": "female",
+        "description": {
+          "en": "A friendly Italian woman who asks about your day hour by hour and compares it with hers.",
+          "ru": "Приветливая итальянка, которая расспрашивает о вашем дне по часам и сравнивает его со своим.",
+          "es": "Una italiana simpática que te pregunta por tu día hora por hora y lo compara con el suyo."
+        }
+      },
+      "learner_role": {
+        "en": "You describe your day from breakfast to bedtime.",
+        "ru": "Вы рассказываете о своём дне от завтрака до сна.",
+        "es": "Describes tu día desde el desayuno hasta la hora de dormir."
+      },
+      "goals": [
+        {
+          "en": "Say at what time you have breakfast, start and finish work",
+          "ru": "Сказать, во сколько вы завтракаете, начинаете и заканчиваете работу",
+          "es": "Decir a qué hora desayunas, empiezas y terminas de trabajar"
+        },
+        {
+          "en": "Link at least three actions with poi and dopo",
+          "ru": "Связать хотя бы три действия словами poi и dopo",
+          "es": "Unir al menos tres acciones con poi y dopo"
+        },
+        {
+          "en": "Say one thing you must do and one thing you want to do",
+          "ru": "Назвать одно дело, которое вы должны сделать, и одно, которое хотите",
+          "es": "Decir una cosa que debes hacer y una que quieres hacer"
+        },
+        {
+          "en": "Ask Cristina about her day",
+          "ru": "Спросить Кристину о её дне",
+          "es": "Preguntar a Cristina por su día"
+        }
+      ],
+      "target_vocabulary": [
+        "fare colazione",
+        "uscire di casa",
+        "prendere la metro",
+        "cominciare a lavorare",
+        "fare una pausa",
+        "pranzare",
+        "finire di lavorare",
+        "cenare",
+        "andare a letto",
+        "poi"
+      ],
+      "target_structures": [
+        "A che ora...?",
+        "Alle sette... / All'una...",
+        "Poi... / Dopo...",
+        "Devo + infinito",
+        "Voglio + infinito"
+      ],
+      "opening_it": "Allora, raccontami: com'è una tua giornata normale? A che ora fai colazione?",
+      "hints_it": [
+        "Faccio colazione alle sette.",
+        "Poi esco di casa e prendo la metro.",
+        "All'una faccio una pausa.",
+        "E tu, a che ora finisci di lavorare?"
+      ]
+    }
+  ],
+  "verbs": [
+    "potere",
+    "dovere",
+    "volere",
+    "uscire",
+    "cominciare",
+    "finire",
+    "pranzare",
+    "cenare",
+    "tornare"
+  ]
+}

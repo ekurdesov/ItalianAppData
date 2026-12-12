@@ -3,1006 +3,2454 @@
     "id": "A1-L1-6",
     "title": "Piacere!",
     "level": "A1",
+    "unit": 1,
+    "session": 6,
+    "unit_title": {
+      "it": "Piacere!",
+      "en": "Nice to meet you!",
+      "ru": "Приятно познакомиться!",
+      "es": "¡Mucho gusto!"
+    },
     "objectives": {
       "it": [
-        "Comprensione orale",
-        "Numeri da 0 a 10",
-        "Il sostantivo",
-        "L'aggettivo",
-        "Presentarsi",
-        "Salutare",
-        "Fonetica: lettere D/T"
+        "Comprensione orale: i numeri da 0 a 10",
+        "Grammatica: il sostantivo e l'aggettivo in -o",
+        "Attività comunicativa: Sei la mia collega?",
+        "Pronuncia: le lettere D e T"
       ],
       "en": [
-        "Listening comprehension",
-        "Numbers from 0 to 10",
-        "The noun",
-        "The adjective",
-        "Introducing yourself",
-        "Greeting",
-        "Phonetics: letters D/T"
+        "Listening: numbers from 0 to 10",
+        "Grammar: nouns and adjectives in -o",
+        "Speaking activity: \"Sei la mia collega?\"",
+        "Pronunciation: the letters D and T"
       ],
       "ru": [
-        "Аудирование",
-        "Числа от 0 до 10",
-        "Существительное",
-        "Прилагательное",
-        "Представиться",
-        "Приветствия",
-        "Фонетика: буквы D/T"
+        "Аудирование: числа от 0 до 10",
+        "Грамматика: существительное и прилагательные на -o",
+        "Коммуникативное задание: «Sei la mia collega?»",
+        "Произношение: буквы D и T"
       ],
       "es": [
-        "comprensión auditiva",
-        "Números del 0 al 10",
-        "el sustantivo",
-        "el adjetivo",
-        "Presentarse",
-        "Saludo",
-        "Fonética: letras D/T"
+        "Comprensión auditiva: los números del 0 al 10",
+        "Gramática: el sustantivo y los adjetivos en -o",
+        "Actividad comunicativa: «Sei la mia collega?»",
+        "Pronunciación: las letras D y T"
       ]
+    },
+    "order": 5,
+    "source": {
+      "deck": "L1-6",
+      "note": null
     }
   },
   "language_rules": [
     {
+      "id": "A1-L1-6-R01",
       "category": {
-        "en": "Grammar",
-        "ru": "Грамматика",
-        "es": "Gramática"
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
       },
       "rule": {
-        "en": "Noun gender by common endings",
-        "ru": "Род существительного по типичным окончаниям",
-        "es": "Género sustantivo por terminaciones comunes"
+        "en": "Numbers 0-10 and simple sums",
+        "ru": "Числа 0–10 и простые примеры",
+        "es": "Los números del 0 al 10 y sumas sencillas"
       },
       "description": {
-        "en": "Some Italian noun endings strongly suggest grammatical gender.",
-        "ru": "Некоторые окончания итальянских существительных уверенно указывают на грамматический род.",
-        "es": "Algunas terminaciones de sustantivos italianos sugieren fuertemente el género gramatical."
-      }
-    },
-    {
-      "category": {
-        "en": "Grammar",
-        "ru": "Грамматика",
-        "es": "Gramática"
+        "en": "To do sums in Italian, use più (plus), meno (minus) and uguale (equals). To ask the result, say \"Quanto fa...?\" and answer \"Fa...\". Even numbers are pari and odd numbers are dispari; both words never change.",
+        "ru": "Для арифметики по-итальянски используйте più (плюс), meno (минус) и uguale (равно). Чтобы спросить результат, скажите «Quanto fa...?», а ответ начинается с «Fa...». Чётные числа — pari, нечётные — dispari; эти слова не изменяются.",
+        "es": "Para hacer cuentas en italiano se usa più (más), meno (menos) y uguale (igual a). Para preguntar el resultado se dice «Quanto fa...?» y se responde «Fa...». Los números pares son pari y los impares dispari; estas dos palabras no cambian."
       },
-      "rule": {
-        "en": "Noun pluralization",
-        "ru": "Образование множественного числа существительных",
-        "es": "Pluralización del sustantivo"
-      },
-      "description": {
-        "en": "Italian nouns usually change their final vowel in the plural.",
-        "ru": "Итальянские существительные, как правило, меняют последнюю гласную во множественном числе.",
-        "es": "Los sustantivos italianos suelen cambiar su vocal final en plural."
-      }
-    },
-    {
-      "category": {
-        "en": "Grammar",
-        "ru": "Грамматика",
-        "es": "Gramática"
-      },
-      "rule": {
-        "en": "Adjectives in -o agree in gender and number",
-        "ru": "Прилагательные на -o согласуются по роду и числу",
-        "es": "Los adjetivos terminados en -o concuerdan en género y número"
-      },
-      "description": {
-        "en": "Adjectives ending in -o change to match the noun: masculine singular -o, feminine singular -a, masculine plural -i, feminine plural -e.",
-        "ru": "Прилагательные, оканчивающиеся на -o, изменяются в соответствии с существительным: мужской род единственного числа -o, женский род единственного числа -a, мужской род множественного числа -i, женский род множественного числа -e.",
-        "es": "Los adjetivos que terminan en -o cambian para coincidir con el sustantivo: masculino singular -o, femenino singular -a, masculino plural -i, femenino plural -e."
+      "table": {
+        "headers": [
+          "0-5",
+          "6-10"
+        ],
+        "rows": [
+          [
+            "zero",
+            "sei"
+          ],
+          [
+            "uno",
+            "sette"
+          ],
+          [
+            "due",
+            "otto"
+          ],
+          [
+            "tre",
+            "nove"
+          ],
+          [
+            "quattro",
+            "dieci"
+          ],
+          [
+            "cinque",
+            ""
+          ]
+        ]
       },
       "examples": [
         {
-          "it": "un bambino piccolo",
-          "en": "a small boy",
-          "ru": "маленький мальчик",
-          "es": "un niño pequeño"
+          "it": "Quanto fa quattro più sei? – Fa dieci.",
+          "en": "What's four plus six? – Ten.",
+          "ru": "Сколько будет четыре плюс шесть? – Десять.",
+          "es": "¿Cuánto es cuatro más seis? – Diez."
         },
         {
-          "it": "una ragazza educata",
-          "en": "a polite girl",
-          "ru": "воспитанная девочка",
-          "es": "una chica educada"
+          "it": "Nove meno tre uguale sei.",
+          "en": "Nine minus three equals six.",
+          "ru": "Девять минус три равно шести.",
+          "es": "Nueve menos tres igual a seis."
         },
         {
-          "it": "due ragazzi educati",
-          "en": "two polite boys",
-          "ru": "двое воспитанных мальчиков",
-          "es": "dos chicos educados"
+          "it": "Due, quattro, sei e otto sono numeri pari.",
+          "en": "Two, four, six and eight are even numbers.",
+          "ru": "Два, четыре, шесть и восемь — чётные числа.",
+          "es": "Dos, cuatro, seis y ocho son números pares."
         },
         {
-          "it": "due ragazze carine",
-          "en": "two pretty girls",
-          "ru": "две симпатичные девочки",
-          "es": "dos chicas guapas"
+          "it": "Tre e sette sono dispari.",
+          "en": "Three and seven are odd.",
+          "ru": "Три и семь — нечётные.",
+          "es": "Tres y siete son impares."
         }
       ]
     },
     {
+      "id": "A1-L1-6-R02",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "Present tense of essere",
-        "ru": "Настоящее время глагола essere",
-        "es": "Tiempo presente de essere"
+        "en": "Nouns: gender and plural (review)",
+        "ru": "Существительные: род и множественное число (повторение)",
+        "es": "Sustantivos: género y plural (repaso)"
       },
       "description": {
-        "en": "Used for identity and descriptions.",
-        "ru": "Используется для выражения идентичности и описания.",
-        "es": "Se utiliza para identidad y descripciones."
+        "en": "Masculine nouns in -o and -e make the plural in -i (il vino, i vini; il pesce, i pesci). Feminine nouns in -a make it in -e (la fetta, le fette), and feminine nouns in -e make it in -i (la canzone, le canzoni). Nouns in -ca and -co often add an h to keep the hard sound: la banca, le banche; il banco, i banchi. Words that end in a stressed vowel don't change: il tiramisù, i tiramisù.",
+        "ru": "Существительные мужского рода на -o и -e образуют множественное число на -i (il vino, i vini; il pesce, i pesci). Женского рода на -a — на -e (la fetta, le fette), а женского рода на -e — на -i (la canzone, le canzoni). Слова на -ca и -co часто добавляют h, чтобы сохранить твёрдый звук: la banca, le banche; il banco, i banchi. Слова с ударением на последней гласной не изменяются: il tiramisù, i tiramisù.",
+        "es": "Los masculinos en -o y en -e forman el plural en -i (il vino, i vini; il pesce, i pesci). Los femeninos en -a lo forman en -e (la fetta, le fette), y los femeninos en -e, en -i (la canzone, le canzoni). Los sustantivos en -ca y -co suelen añadir una h para mantener el sonido duro: la banca, le banche; il banco, i banchi. Las palabras que terminan en vocal acentuada no cambian: il tiramisù, i tiramisù."
       },
-      "conjugations": {
-        "io": "sono",
-        "tu": "sei",
-        "lui/lei/Lei": "è",
-        "noi": "siamo",
-        "voi": "siete",
-        "loro": "sono"
-      }
+      "table": {
+        "headers": [
+          "singolare",
+          "plurale"
+        ],
+        "rows": [
+          [
+            "il vino (m, -o)",
+            "i vini"
+          ],
+          [
+            "il mare (m, -e)",
+            "i mari"
+          ],
+          [
+            "la pasta (f, -a)",
+            "le paste"
+          ],
+          [
+            "la canzone (f, -e)",
+            "le canzoni"
+          ],
+          [
+            "la banca",
+            "le banche"
+          ],
+          [
+            "il banco",
+            "i banchi"
+          ],
+          [
+            "il tiramisù",
+            "i tiramisù"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "il pesce, i pesci",
+          "en": "the fish (singular, plural)",
+          "ru": "рыба, рыбы",
+          "es": "el pescado, los pescados"
+        },
+        {
+          "it": "la fetta, le fette",
+          "en": "the slice, the slices",
+          "ru": "ломтик, ломтики",
+          "es": "la rebanada, las rebanadas"
+        },
+        {
+          "it": "la banca, le banche",
+          "en": "the bank, the banks",
+          "ru": "банк, банки",
+          "es": "el banco, los bancos"
+        },
+        {
+          "it": "il banco, i banchi",
+          "en": "the school desk, the desks",
+          "ru": "парта, парты",
+          "es": "el pupitre, los pupitres"
+        },
+        {
+          "it": "l'uomo, gli uomini",
+          "en": "the man, the men (irregular)",
+          "ru": "мужчина, мужчины (неправильная форма)",
+          "es": "el hombre, los hombres (irregular)"
+        }
+      ]
     },
     {
+      "id": "A1-L1-6-R03",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "Present tense of chiamarsi",
-        "ru": "Настоящее время глагола chiamarsi",
-        "es": "Tiempo presente de chiamarsi"
+        "en": "Adjectives in -o: four forms",
+        "ru": "Прилагательные на -o: четыре формы",
+        "es": "Adjetivos en -o: cuatro formas"
       },
       "description": {
-        "en": "Used to ask and say names.",
-        "ru": "Используется для вопроса об имени и представления.",
-        "es": "Solía ​​preguntar y decir nombres."
+        "en": "Adjectives that end in -o have four forms and agree with the noun in gender and number: -o (masculine singular), -i (masculine plural), -a (feminine singular), -e (feminine plural). They usually come after the noun: un ragazzo italiano, una ragazza italiana.",
+        "ru": "Прилагательные на -o имеют четыре формы и согласуются с существительным в роде и числе: -o (м. р., ед. ч.), -i (м. р., мн. ч.), -a (ж. р., ед. ч.), -e (ж. р., мн. ч.). Обычно они стоят после существительного: un ragazzo italiano, una ragazza italiana.",
+        "es": "Los adjetivos en -o tienen cuatro formas y concuerdan con el sustantivo en género y número: -o (masculino singular), -i (masculino plural), -a (femenino singular), -e (femenino plural). Normalmente van después del sustantivo: un ragazzo italiano, una ragazza italiana."
       },
-      "conjugations": {
-        "io": "mi chiamo",
-        "tu": "ti chiami",
-        "lui/lei/Lei": "si chiama",
-        "noi": "ci chiamiamo",
-        "voi": "vi chiamate",
-        "loro": "si chiamano"
-      }
-    },
-    {
-      "category": {
-        "en": "Pragmatics",
-        "ru": "Прагматика",
-        "es": "Pragmática"
-      },
-      "rule": {
-        "en": "Introducing yourself and asking names",
-        "ru": "Знакомство и вопрос об имени",
-        "es": "Presentarse y preguntar nombres"
-      },
-      "description": {
-        "en": "Italian uses different forms for informal (tu) and formal (Lei) introductions.",
-        "ru": "В итальянском языке используются разные формы для неформального (tu) и официального (Lei) знакомства.",
-        "es": "El italiano utiliza diferentes formas para presentaciones informales (tu) y formales (Lei)."
+      "table": {
+        "headers": [
+          "",
+          "singolare",
+          "plurale"
+        ],
+        "rows": [
+          [
+            "maschile",
+            "piccolo",
+            "piccoli"
+          ],
+          [
+            "femminile",
+            "piccola",
+            "piccole"
+          ]
+        ]
       },
       "examples": [
         {
-          "context": "informal",
-          "it": "Come ti chiami?",
-          "en": "What is your name?",
-          "ru": "Как тебя зовут?",
-          "es": "¿Cómo te llamas?"
+          "it": "un ragazzo italiano",
+          "en": "an Italian boy",
+          "ru": "итальянский парень",
+          "es": "un chico italiano"
         },
         {
-          "context": "formal",
-          "it": "Come si chiama?",
-          "en": "What is your name?",
-          "ru": "Как вас зовут?",
-          "es": "¿Cómo te llamas?"
+          "it": "due ragazzi italiani",
+          "en": "two Italian boys",
+          "ru": "два итальянских парня",
+          "es": "dos chicos italianos"
         },
         {
-          "context": "statement",
-          "it": "Mi chiamo Paolo.",
-          "en": "My name is Paolo.",
-          "ru": "Меня зовут Паоло.",
-          "es": "Mi nombre es Pablo."
+          "it": "una ragazza italiana",
+          "en": "an Italian girl",
+          "ru": "итальянская девушка",
+          "es": "una chica italiana"
         },
         {
-          "context": "statement",
-          "it": "Il mio cognome è...",
-          "en": "My surname is...",
-          "ru": "Моя фамилия — ...",
-          "es": "Mi apellido es..."
+          "it": "due ragazze italiane",
+          "en": "two Italian girls",
+          "ru": "две итальянские девушки",
+          "es": "dos chicas italianas"
+        },
+        {
+          "it": "un vino rosso, una birra fredda",
+          "en": "a red wine, a cold beer",
+          "ru": "красное вино, холодное пиво",
+          "es": "un vino tinto, una cerveza fría"
+        },
+        {
+          "it": "un cappuccino caldo, un dolce buono",
+          "en": "a hot cappuccino, a good dessert",
+          "ru": "горячий капучино, вкусный десерт",
+          "es": "un capuchino caliente, un postre bueno"
         }
       ]
     },
     {
+      "id": "A1-L1-6-R04",
       "category": {
-        "en": "Pragmatics",
-        "ru": "Прагматика",
-        "es": "Pragmática"
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
       },
       "rule": {
-        "en": "Greeting and leave-taking: formal vs informal",
-        "ru": "Приветствие и прощание: официальное и неформальное",
-        "es": "Saludo y despedida: formal versus informal"
+        "en": "Noun and adjective in the plural",
+        "ru": "Существительное и прилагательное во множественном числе",
+        "es": "Sustantivo y adjetivo en plural"
       },
       "description": {
-        "en": "Greeting formulas depend on time of day and level of formality.",
-        "ru": "Формы приветствия зависят от времени суток и степени формальности.",
-        "es": "Las fórmulas de saludo dependen de la hora del día y del nivel de formalidad."
+        "en": "When the noun goes into the plural, the adjective changes too. Careful with nouns in -e: the noun changes to -i, but the adjective in -o still shows if it is masculine or feminine: due bravi insegnanti (men), due brave insegnanti (women). Adjectives in -co often add an h: fresco, freschi.",
+        "ru": "Когда существительное ставится во множественное число, прилагательное тоже меняется. Будьте внимательны со словами на -e: существительное получает окончание -i, но прилагательное на -o по-прежнему показывает род: due bravi insegnanti (мужчины), due brave insegnanti (женщины). Прилагательные на -co часто добавляют h: fresco, freschi.",
+        "es": "Cuando el sustantivo pasa al plural, el adjetivo también cambia. Cuidado con los sustantivos en -e: el sustantivo termina en -i, pero el adjetivo en -o sigue indicando si es masculino o femenino: due bravi insegnanti (hombres), due brave insegnanti (mujeres). Los adjetivos en -co suelen añadir h: fresco, freschi."
       },
       "examples": [
         {
-          "context": "arrival",
-          "it": "Ciao!",
-          "en": "Hi/bye!",
-          "ru": "Привет! / Пока!",
-          "es": "¡Hola/adiós!"
+          "it": "un ragazzo educato → due ragazzi educati",
+          "en": "a polite boy → two polite boys",
+          "ru": "вежливый парень → два вежливых парня",
+          "es": "un chico educado → dos chicos educados"
         },
         {
-          "context": "arrival",
-          "it": "Buongiorno!",
-          "en": "Good morning / good day",
-          "ru": "Доброе утро / добрый день",
-          "es": "Buenos días/buen día"
+          "it": "una scuola bella → due scuole belle",
+          "en": "a beautiful school → two beautiful schools",
+          "ru": "красивая школа → две красивые школы",
+          "es": "una escuela bonita → dos escuelas bonitas"
         },
         {
-          "context": "arrival",
-          "it": "Buonasera!",
-          "en": "Good evening",
-          "ru": "Добрый вечер",
-          "es": "Buenas noches"
+          "it": "un bravo insegnante → due bravi insegnanti",
+          "en": "a good (male) teacher → two good teachers",
+          "ru": "хороший преподаватель → два хороших преподавателя",
+          "es": "un buen profesor → dos buenos profesores"
         },
         {
-          "context": "departure",
-          "it": "Arrivederci!",
-          "en": "Goodbye",
-          "ru": "До свидания",
-          "es": "Adiós"
+          "it": "una brava insegnante → due brave insegnanti",
+          "en": "a good (female) teacher → two good teachers",
+          "ru": "хорошая преподавательница → две хорошие преподавательницы",
+          "es": "una buena profesora → dos buenas profesoras"
         },
         {
-          "context": "departure",
-          "it": "Arrivederla!",
-          "en": "Goodbye (formal)",
-          "ru": "До свидания (формально)",
-          "es": "Adiós (formal)"
-        },
-        {
-          "context": "departure",
-          "it": "A presto!",
-          "en": "See you soon",
-          "ru": "До скорого",
-          "es": "Nos vemos pronto"
+          "it": "un pesce fresco → due pesci freschi",
+          "en": "a fresh fish → two fresh fish",
+          "ru": "свежая рыба → две свежие рыбы",
+          "es": "un pescado fresco → dos pescados frescos"
         }
       ]
     },
     {
+      "id": "A1-L1-6-R05",
       "category": {
-        "en": "Phonetics",
-        "ru": "Фонетика",
-        "es": "Fonética"
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
       },
       "rule": {
-        "en": "Letters D and T",
-        "ru": "Буквы D и T",
-        "es": "Letras D y T"
+        "en": "Essere + adjective",
+        "ru": "Essere + прилагательное",
+        "es": "Essere + adjetivo"
       },
       "description": {
-        "en": "Students practice distinguishing and pronouncing words with /d/ and /t/.",
-        "ru": "Студенты практикуют различение и произношение слов со звуками /d/ и /t/.",
-        "es": "Los estudiantes practican distinguir y pronunciar palabras con /d/ y /t/."
+        "en": "After essere, the adjective agrees with the subject: one man → simpatico, one woman → simpatica, several men or a mixed group → simpatici, several women → simpatiche. With tu and Lei, choose the ending that matches the real person.",
+        "ru": "После essere прилагательное согласуется с подлежащим: один мужчина → simpatico, одна женщина → simpatica, несколько мужчин или смешанная группа → simpatici, несколько женщин → simpatiche. С tu и Lei выбирайте окончание по реальному человеку.",
+        "es": "Después de essere, el adjetivo concuerda con el sujeto: un hombre → simpatico, una mujer → simpatica, varios hombres o un grupo mixto → simpatici, varias mujeres → simpatiche. Con tu y Lei, elige la terminación según la persona real."
+      },
+      "table": {
+        "headers": [
+          "soggetto",
+          "essere + aggettivo"
+        ],
+        "rows": [
+          [
+            "lui (Marco)",
+            "è alto"
+          ],
+          [
+            "lei (Anna)",
+            "è alta"
+          ],
+          [
+            "loro (Marco e Luca)",
+            "sono alti"
+          ],
+          [
+            "loro (Anna e Giulia)",
+            "sono alte"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Carla è simpatica.",
+          "en": "Carla is nice.",
+          "ru": "Карла симпатичная.",
+          "es": "Carla es simpática."
+        },
+        {
+          "it": "Tu sei simpatico, Marco!",
+          "en": "You're nice, Marco!",
+          "ru": "Ты симпатичный, Марко!",
+          "es": "¡Eres simpático, Marco!"
+        },
+        {
+          "it": "Noi siamo contenti.",
+          "en": "We are happy.",
+          "ru": "Мы довольны.",
+          "es": "Estamos contentos."
+        },
+        {
+          "it": "Lei è bella! / Loro sono belle!",
+          "en": "She's beautiful! / They're beautiful!",
+          "ru": "Она красивая! / Они красивые!",
+          "es": "¡Ella es guapa! / ¡Ellas son guapas!"
+        },
+        {
+          "it": "Il film è noioso.",
+          "en": "The film is boring.",
+          "ru": "Фильм скучный.",
+          "es": "La película es aburrida."
+        }
+      ]
+    },
+    {
+      "id": "A1-L1-6-R06",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Checking and small talk: vero? and no?",
+        "ru": "Уточнение и светская беседа: vero? и no?",
+        "es": "Comprobar y charlar: ¿vero? y ¿no?"
+      },
+      "description": {
+        "en": "Add vero? (right?) at the end of a sentence to check something you think is true: Sei Marco, vero?. No? at the end works the same way in small talk: Bella giornata, no?. To ask a group, use the voi form: Ragazzi, siete pronti?",
+        "ru": "Добавьте vero? («правда?») в конце фразы, чтобы уточнить то, в чём вы почти уверены: Sei Marco, vero?. В светской беседе так же работает no? в конце: Bella giornata, no?. Обращаясь к группе, используйте форму voi: Ragazzi, siete pronti?",
+        "es": "Añade vero? («¿verdad?») al final de la frase para comprobar algo que crees cierto: Sei Marco, vero?. En una charla, no? al final funciona igual: Bella giornata, no?. Para hablar a un grupo, usa la forma voi: Ragazzi, siete pronti?"
+      },
+      "examples": [
+        {
+          "it": "Ciao! Sei Marco, vero?",
+          "en": "Hi! You're Marco, right?",
+          "ru": "Привет! Ты Марко, да?",
+          "es": "¡Hola! Eres Marco, ¿verdad?"
+        },
+        {
+          "it": "Lei è la professoressa Neri, vero?",
+          "en": "You are Professor Neri, aren't you?",
+          "ru": "Вы профессор Нери, верно?",
+          "es": "Usted es la profesora Neri, ¿verdad?",
+          "context": "formal"
+        },
+        {
+          "it": "Bella giornata, no? – Sì, bella.",
+          "en": "Nice day, isn't it? – Yes, lovely.",
+          "ru": "Хороший денёк, правда? – Да, хороший.",
+          "es": "Buen día, ¿no? – Sí, muy bueno."
+        },
+        {
+          "it": "Ciao, tutto bene? – Sì, grazie. E tu?",
+          "en": "Hi, all good? – Yes, thanks. And you?",
+          "ru": "Привет, всё хорошо? – Да, спасибо. А у тебя?",
+          "es": "Hola, ¿todo bien? – Sí, gracias. ¿Y tú?"
+        },
+        {
+          "it": "Ragazzi, siete pronti? – Sì, siamo pronti!",
+          "en": "Guys, are you ready? – Yes, we're ready!",
+          "ru": "Ребята, вы готовы? – Да, готовы!",
+          "es": "Chicos, ¿estáis listos? – ¡Sí, estamos listos!"
+        }
+      ]
+    },
+    {
+      "id": "A1-L1-6-R07",
+      "category": {
+        "en": "Pronunciation",
+        "ru": "Произношение",
+        "es": "Pronunciación"
+      },
+      "rule": {
+        "en": "D and T: two different sounds",
+        "ru": "D и T: два разных звука",
+        "es": "D y T: dos sonidos distintos"
+      },
+      "description": {
+        "en": "Both d and t are made with the tongue touching the back of the upper teeth. D is voiced, t is not, and t has no puff of air. Listen to pairs like dì / ti and dito / tipo, and hold double tt a little longer: tutti, attento, architetto.",
+        "ru": "И d, и t произносятся кончиком языка у внутренней стороны верхних зубов. D звонкая, t глухая и без придыхания. Сравните пары dì / ti и dito / tipo, а двойное tt тяните чуть дольше: tutti, attento, architetto.",
+        "es": "La d y la t se pronuncian con la lengua apoyada detrás de los dientes de arriba. La d es sonora y la t sorda, sin aspiración. Escucha pares como dì / ti y dito / tipo, y alarga un poco la tt doble: tutti, attento, architetto."
       },
       "examples": [
         {
           "it": "dì / ti",
-          "en": "say! / you",
-          "ru": "скажи! / ты",
-          "es": "¡decir! / tú"
+          "en": "day (old form) / you",
+          "ru": "день (устар.) / тебя",
+          "es": "día (forma antigua) / te"
         },
         {
-          "it": "divano / tardi",
-          "en": "sofa / late",
-          "ru": "диван / поздно",
-          "es": "sofá / tarde"
+          "it": "dito / tipo",
+          "en": "finger / type",
+          "ru": "палец / тип",
+          "es": "dedo / tipo"
         },
         {
-          "it": "dito / tema",
-          "en": "finger / theme",
-          "ru": "палец / тема",
-          "es": "dedo / tema"
+          "it": "divano, dentro, tardi",
+          "en": "sofa, inside, late",
+          "ru": "диван, внутри, поздно",
+          "es": "sofá, dentro, tarde"
+        },
+        {
+          "it": "medico, studente, dentista, architetto",
+          "en": "doctor, student, dentist, architect",
+          "ru": "врач, студент, стоматолог, архитектор",
+          "es": "médico, estudiante, dentista, arquitecto"
+        }
+      ]
+    },
+    {
+      "id": "A1-L1-6-R08",
+      "category": {
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
+      },
+      "rule": {
+        "en": "Italian words known all over the world",
+        "ru": "Итальянские слова, которые знает весь мир",
+        "es": "Palabras italianas conocidas en todo el mundo"
+      },
+      "description": {
+        "en": "Some of the most used Italian words in the world are about food and drink: pizza, cappuccino, spaghetti, espresso, mozzarella and tiramisù. The classic pizza margherita has the colours of the Italian flag: red tomato, white mozzarella and green basil.",
+        "ru": "Многие самые известные в мире итальянские слова связаны с едой и напитками: pizza, cappuccino, spaghetti, espresso, mozzarella и tiramisù. Классическая пицца «Маргарита» повторяет цвета итальянского флага: красный томат, белая моцарелла и зелёный базилик.",
+        "es": "Algunas de las palabras italianas más usadas en el mundo son de comida y bebida: pizza, cappuccino, spaghetti, espresso, mozzarella y tiramisù. La clásica pizza margarita tiene los colores de la bandera italiana: tomate rojo, mozzarella blanca y albahaca verde."
+      },
+      "examples": [
+        {
+          "it": "una pizza margherita, per favore",
+          "en": "a margherita pizza, please",
+          "ru": "пиццу «Маргарита», пожалуйста",
+          "es": "una pizza margarita, por favor"
+        },
+        {
+          "it": "due espressi e due cappuccini",
+          "en": "two espressos and two cappuccinos",
+          "ru": "два эспрессо и два капучино",
+          "es": "dos cafés solos y dos capuchinos"
+        },
+        {
+          "it": "Gli spaghetti italiani sono buonissimi.",
+          "en": "Italian spaghetti is delicious.",
+          "ru": "Итальянские спагетти очень вкусные.",
+          "es": "Los espaguetis italianos están buenísimos."
         }
       ]
     }
   ],
   "flashcards": [
     {
+      "id": "w_zero",
       "term": "zero",
       "en": "zero",
       "ru": "ноль",
+      "es": "cero",
       "type": {
         "en": "number",
         "ru": "числительное",
-        "es": "número"
+        "es": "numeral"
       },
-      "es": "cero"
+      "lemma": "zero",
+      "pos": "numeral",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Il mio numero comincia con zero.",
+        "en": "My number starts with zero.",
+        "ru": "Мой номер начинается с нуля.",
+        "es": "Mi número empieza por cero."
+      }
     },
     {
-      "term": "uno",
-      "en": "one",
-      "ru": "один",
+      "id": "w_piu",
+      "term": "più",
+      "en": "more; plus",
+      "ru": "больше; плюс",
+      "es": "más",
       "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
+        "en": "adverb",
+        "ru": "наречие",
+        "es": "adverbio"
       },
-      "es": "uno"
+      "lemma": "più",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Due più tre fa cinque.",
+        "en": "Two plus three makes five.",
+        "ru": "Два плюс три — пять.",
+        "es": "Dos más tres son cinco."
+      }
     },
     {
-      "term": "due",
-      "en": "two",
-      "ru": "два",
+      "id": "w_meno",
+      "term": "meno",
+      "en": "less; minus; to (telling time)",
+      "ru": "меньше; минус; без (о времени)",
+      "es": "menos",
       "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
+        "en": "adverb",
+        "ru": "наречие",
+        "es": "adverbio"
       },
-      "es": "dos"
+      "lemma": "meno",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Dieci meno quattro fa sei.",
+        "en": "Ten minus four makes six.",
+        "ru": "Десять минус четыре — шесть.",
+        "es": "Diez menos cuatro son seis."
+      }
     },
     {
-      "term": "tre",
-      "en": "three",
-      "ru": "три",
+      "id": "w_uguale",
+      "term": "uguale",
+      "en": "equal, the same; equals",
+      "ru": "одинаковый, равный; равно",
+      "es": "igual",
       "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
       },
-      "es": "tres"
+      "lemma": "uguale",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Le nostre borse sono uguali.",
+        "en": "Our bags are the same.",
+        "ru": "Наши сумки одинаковые.",
+        "es": "Nuestros bolsos son iguales."
+      }
     },
     {
-      "term": "quattro",
-      "en": "four",
-      "ru": "четыре",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "cuatro"
-    },
-    {
-      "term": "cinque",
-      "en": "five",
-      "ru": "пять",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "cinco"
-    },
-    {
-      "term": "sei",
-      "en": "six",
-      "ru": "шесть",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "seis"
-    },
-    {
-      "term": "sette",
-      "en": "seven",
-      "ru": "семь",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "Siete"
-    },
-    {
-      "term": "otto",
-      "en": "eight",
-      "ru": "восемь",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "ocho"
-    },
-    {
-      "term": "nove",
-      "en": "nine",
-      "ru": "девять",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "nueve"
-    },
-    {
-      "term": "dieci",
-      "en": "ten",
-      "ru": "десять",
-      "type": {
-        "en": "number",
-        "ru": "числительное",
-        "es": "número"
-      },
-      "es": "diez"
-    },
-    {
-      "term": "nome",
-      "en": "first name",
-      "ru": "имя",
-      "type": {
-        "en": "vocabulary",
-        "ru": "лексика",
-        "es": "vocabulario"
-      },
-      "es": "nombre de pila"
-    },
-    {
-      "term": "cognome",
-      "en": "surname, last name",
-      "ru": "фамилия",
-      "type": {
-        "en": "vocabulary",
-        "ru": "лексика",
-        "es": "vocabulario"
-      },
-      "es": "apellido, apellido"
-    },
-    {
-      "term": "piacere",
-      "en": "pleased to meet you",
-      "ru": "приятно познакомиться",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "Encantado de conocerte"
-    },
-    {
-      "term": "piacere mio",
-      "en": "the pleasure is mine",
-      "ru": "мне тоже приятно",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "el placer es mio"
-    },
-    {
-      "term": "altrettanto",
-      "en": "likewise",
-      "ru": "взаимно",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "asimismo"
-    },
-    {
-      "term": "buongiorno",
-      "en": "good morning / good day",
-      "ru": "доброе утро / добрый день",
-      "type": {
-        "en": "greeting",
-        "ru": "приветствие",
-        "es": "saludo"
-      },
-      "es": "buenos días / buen día"
-    },
-    {
-      "term": "buonasera",
-      "en": "good evening",
-      "ru": "добрый вечер",
-      "type": {
-        "en": "greeting",
-        "ru": "приветствие",
-        "es": "saludo"
-      },
-      "es": "buenas noches"
-    },
-    {
-      "term": "salve",
-      "en": "hello",
-      "ru": "здравствуйте",
-      "type": {
-        "en": "greeting",
-        "ru": "приветствие",
-        "es": "saludo"
-      },
-      "es": "Hola"
-    },
-    {
-      "term": "arrivederci",
-      "en": "goodbye",
-      "ru": "до свидания",
-      "type": {
-        "en": "greeting",
-        "ru": "приветствие",
-        "es": "saludo"
-      },
-      "es": "adiós"
-    },
-    {
-      "term": "arrivederla",
-      "en": "goodbye (formal)",
-      "ru": "до свидания (формально)",
-      "type": {
-        "en": "greeting",
-        "ru": "приветствие",
-        "es": "saludo"
-      },
-      "es": "adiós (formal)"
-    },
-    {
-      "term": "buona notte",
-      "en": "good night",
-      "ru": "спокойной ночи",
-      "type": {
-        "en": "greeting",
-        "ru": "приветствие",
-        "es": "saludo"
-      },
-      "es": "buenas noches"
-    },
-    {
-      "term": "a presto",
-      "en": "see you soon",
-      "ru": "до скорого",
-      "type": {
-        "en": "greeting",
-        "ru": "приветствие",
-        "es": "saludo"
-      },
-      "es": "nos vemos pronto"
-    },
-    {
-      "term": "a dopo",
-      "en": "see you later",
-      "ru": "до встречи",
-      "type": {
-        "en": "greeting",
-        "ru": "приветствие",
-        "es": "saludo"
-      },
-      "es": "hasta luego"
-    },
-    {
-      "term": "ci vediamo",
-      "en": "see you",
-      "ru": "увидимся",
-      "type": {
-        "en": "greeting",
-        "ru": "приветствие",
-        "es": "saludo"
-      },
-      "es": "nos vemos"
-    },
-    {
-      "term": "cameriere",
-      "en": "waiter",
-      "ru": "официант",
+      "id": "w_somma",
+      "term": "la somma",
+      "en": "sum",
+      "ru": "сумма",
+      "es": "suma",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "mesero"
+      "lemma": "somma",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "somme",
+      "category": "numbers",
+      "example": {
+        "it": "Qual è la somma di sei più due?",
+        "en": "What is the sum of six plus two?",
+        "ru": "Какова сумма шести и двух?",
+        "es": "¿Cuál es la suma de seis más dos?"
+      }
     },
     {
-      "term": "ventilatore",
-      "en": "fan",
-      "ru": "вентилятор",
+      "id": "w_numero",
+      "term": "il numero",
+      "en": "number; (shoe) size",
+      "ru": "число, номер; размер (обуви)",
+      "es": "número; talla (de zapatos)",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "admirador"
+      "lemma": "numero",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "numeri",
+      "category": "numbers",
+      "example": {
+        "it": "Che numero porti di scarpe?",
+        "en": "What shoe size do you wear?",
+        "ru": "Какой у тебя размер обуви?",
+        "es": "¿Qué número de zapatos usas?"
+      }
     },
     {
-      "term": "colazione",
-      "en": "breakfast",
-      "ru": "завтрак",
+      "id": "w_pari",
+      "term": "pari",
+      "en": "even (number)",
+      "ru": "чётный",
+      "es": "par",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "pari",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Due, quattro e sei sono numeri pari.",
+        "en": "Two, four and six are even numbers.",
+        "ru": "Два, четыре и шесть — чётные числа.",
+        "es": "Dos, cuatro y seis son números pares."
+      },
+      "note": "invariable"
+    },
+    {
+      "id": "w_dispari",
+      "term": "dispari",
+      "en": "odd (number)",
+      "ru": "нечётный",
+      "es": "impar",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "dispari",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "numbers",
+      "example": {
+        "it": "Tre e cinque sono numeri dispari.",
+        "en": "Three and five are odd numbers.",
+        "ru": "Три и пять — нечётные числа.",
+        "es": "Tres y cinco son números impares."
+      },
+      "note": "invariable"
+    },
+    {
+      "id": "w_espresso",
+      "term": "l'espresso",
+      "en": "espresso",
+      "ru": "эспрессо",
+      "es": "café expreso",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "desayuno"
+      "lemma": "espresso",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "espressi",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Un espresso e il conto, per favore.",
+        "en": "An espresso and the bill, please.",
+        "ru": "Эспрессо и счёт, пожалуйста.",
+        "es": "Un expreso y la cuenta, por favor."
+      }
     },
     {
-      "term": "direttrice",
-      "en": "female director",
-      "ru": "директор",
+      "id": "w_canzone",
+      "term": "la canzone",
+      "en": "song",
+      "ru": "песня",
+      "es": "canción",
       "type": {
         "en": "noun",
         "ru": "существительное",
         "es": "sustantivo"
       },
-      "es": "directora"
+      "lemma": "canzone",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "canzoni",
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Questa canzone è bellissima.",
+        "en": "This song is beautiful.",
+        "ru": "Эта песня прекрасна.",
+        "es": "Esta canción es preciosa."
+      }
     },
     {
+      "id": "w_strada",
+      "term": "la strada",
+      "en": "street, road",
+      "ru": "улица, дорога",
+      "es": "calle, carretera",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "strada",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "strade",
+      "category": "city_transport",
+      "example": {
+        "it": "La mia strada è molto tranquilla.",
+        "en": "My street is very quiet.",
+        "ru": "Моя улица очень тихая.",
+        "es": "Mi calle es muy tranquila."
+      }
+    },
+    {
+      "id": "w_scultore",
+      "term": "lo scultore",
+      "en": "sculptor",
+      "ru": "скульптор",
+      "es": "escultor",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "scultore",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": "scultori",
+      "category": "work_professions",
+      "example": {
+        "it": "Michelangelo è un grande scultore.",
+        "en": "Michelangelo is a great sculptor.",
+        "ru": "Микеланджело — великий скульптор.",
+        "es": "Miguel Ángel es un gran escultor."
+      },
+      "note": "feminine: la scultrice"
+    },
+    {
+      "id": "w_albero",
+      "term": "l'albero",
+      "en": "tree",
+      "ru": "дерево",
+      "es": "árbol",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "albero",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "alberi",
+      "category": "other",
+      "example": {
+        "it": "Nel parco c'è un albero grande.",
+        "en": "There's a big tree in the park.",
+        "ru": "В парке большое дерево.",
+        "es": "En el parque hay un árbol grande."
+      }
+    },
+    {
+      "id": "w_padre",
+      "term": "il padre",
+      "en": "father",
+      "ru": "отец",
+      "es": "padre",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "padre",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "padri",
+      "category": "family",
+      "example": {
+        "it": "Mio padre lavora in banca.",
+        "en": "My father works in a bank.",
+        "ru": "Мой отец работает в банке.",
+        "es": "Mi padre trabaja en un banco."
+      }
+    },
+    {
+      "id": "w_televisione",
+      "term": "la televisione",
+      "en": "television",
+      "ru": "телевидение, телевизор",
+      "es": "televisión",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "televisione",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "televisioni",
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Stasera c'è un bel film in televisione.",
+        "en": "There's a good film on television tonight.",
+        "ru": "Сегодня вечером по телевизору хороший фильм.",
+        "es": "Esta noche hay una buena película en la televisión."
+      }
+    },
+    {
+      "id": "w_attrice",
+      "term": "l'attrice",
+      "en": "actress",
+      "ru": "актриса",
+      "es": "actriz",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "attrice",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "attrici",
+      "category": "work_professions",
+      "example": {
+        "it": "Sophia Loren è un'attrice famosa.",
+        "en": "Sophia Loren is a famous actress.",
+        "ru": "Софи Лорен — знаменитая актриса.",
+        "es": "Sophia Loren es una actriz famosa."
+      },
+      "note": "masculine: l'attore"
+    },
+    {
+      "id": "w_appartamento",
+      "term": "l'appartamento",
+      "en": "flat, apartment",
+      "ru": "квартира",
+      "es": "piso, apartamento",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "appartamento",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "appartamenti",
+      "category": "home",
+      "example": {
+        "it": "Il mio appartamento è piccolo.",
+        "en": "My flat is small.",
+        "ru": "Моя квартира маленькая.",
+        "es": "Mi piso es pequeño."
+      }
+    },
+    {
+      "id": "w_fetta",
+      "term": "la fetta",
+      "en": "slice",
+      "ru": "ломтик, кусок",
+      "es": "rebanada, trozo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "fetta",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "fette",
+      "category": "food",
+      "example": {
+        "it": "Vorrei una fetta di torta.",
+        "en": "I'd like a slice of cake.",
+        "ru": "Я бы хотел кусок торта.",
+        "es": "Quisiera un trozo de tarta."
+      }
+    },
+    {
+      "id": "w_medico",
+      "term": "il medico",
+      "en": "doctor",
+      "ru": "врач",
+      "es": "médico",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "medico",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "medici",
+      "category": "work_professions",
+      "example": {
+        "it": "Oggi vado dal medico.",
+        "en": "Today I'm going to the doctor.",
+        "ru": "Сегодня я иду к врачу.",
+        "es": "Hoy voy al médico."
+      },
+      "note": "used for both men and women"
+    },
+    {
+      "id": "w_dentista",
+      "term": "il/la dentista",
+      "en": "dentist",
+      "ru": "стоматолог, зубной врач",
+      "es": "dentista",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "dentista",
+      "pos": "noun",
+      "article": "il/la",
+      "gender": "mf",
+      "plural": "dentisti / dentiste",
+      "category": "work_professions",
+      "example": {
+        "it": "Domani vado dal dentista.",
+        "en": "Tomorrow I'm going to the dentist.",
+        "ru": "Завтра я иду к стоматологу.",
+        "es": "Mañana voy al dentista."
+      }
+    },
+    {
+      "id": "w_architetto",
+      "term": "l'architetto",
+      "en": "architect",
+      "ru": "архитектор",
+      "es": "arquitecto",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "architetto",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "architetti",
+      "category": "work_professions",
+      "example": {
+        "it": "Mia sorella fa l'architetto.",
+        "en": "My sister is an architect.",
+        "ru": "Моя сестра — архитектор.",
+        "es": "Mi hermana es arquitecta."
+      }
+    },
+    {
+      "id": "w_bambino",
+      "term": "il bambino",
+      "en": "child, little boy",
+      "ru": "ребёнок, мальчик",
+      "es": "niño",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "bambino",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "bambini",
+      "category": "people",
+      "example": {
+        "it": "Il bambino gioca in giardino.",
+        "en": "The child is playing in the garden.",
+        "ru": "Ребёнок играет в саду.",
+        "es": "El niño juega en el jardín."
+      },
+      "note": "feminine: la bambina"
+    },
+    {
+      "id": "w_donna",
+      "term": "la donna",
+      "en": "woman",
+      "ru": "женщина",
+      "es": "mujer",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "donna",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "donne",
+      "category": "people",
+      "example": {
+        "it": "Quella donna è la mia professoressa.",
+        "en": "That woman is my teacher.",
+        "ru": "Та женщина — моя преподавательница.",
+        "es": "Esa mujer es mi profesora."
+      }
+    },
+    {
+      "id": "w_uomo",
+      "term": "l'uomo",
+      "en": "man",
+      "ru": "мужчина, человек",
+      "es": "hombre",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "uomo",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "uomini",
+      "category": "people",
+      "example": {
+        "it": "Quell'uomo è il padre di Marco.",
+        "en": "That man is Marco's father.",
+        "ru": "Тот мужчина — отец Марко.",
+        "es": "Ese hombre es el padre de Marco."
+      },
+      "note": "irregular plural: gli uomini"
+    },
+    {
+      "id": "w_birra",
+      "term": "la birra",
+      "en": "beer",
+      "ru": "пиво",
+      "es": "cerveza",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "birra",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "birre",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Una birra fresca, per favore.",
+        "en": "A cold beer, please.",
+        "ru": "Холодное пиво, пожалуйста.",
+        "es": "Una cerveza fría, por favor."
+      }
+    },
+    {
+      "id": "w_dolce_noun",
+      "term": "il dolce",
+      "en": "dessert, sweet, cake",
+      "ru": "десерт, сладкое",
+      "es": "postre, dulce",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "dolce",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "dolci",
+      "category": "food",
+      "example": {
+        "it": "Per dolce c'è il tiramisù.",
+        "en": "For dessert there's tiramisu.",
+        "ru": "На десерт тирамису.",
+        "es": "De postre hay tiramisú."
+      }
+    },
+    {
+      "id": "w_posto",
+      "term": "il posto",
+      "en": "place, seat, room",
+      "ru": "место",
+      "es": "sitio, lugar, asiento",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "posto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "posti",
+      "category": "other",
+      "example": {
+        "it": "C'è un posto libero qui?",
+        "en": "Is there a free seat here?",
+        "ru": "Здесь есть свободное место?",
+        "es": "¿Hay un asiento libre aquí?"
+      }
+    },
+    {
+      "id": "w_lavoro",
+      "term": "il lavoro",
+      "en": "work, job",
+      "ru": "работа",
+      "es": "trabajo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "lavoro",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "lavori",
+      "category": "work_professions",
+      "example": {
+        "it": "Vado al lavoro in autobus.",
+        "en": "I go to work by bus.",
+        "ru": "Я езжу на работу на автобусе.",
+        "es": "Voy al trabajo en autobús."
+      }
+    },
+    {
+      "id": "w_persona",
+      "term": "la persona",
+      "en": "person",
+      "ru": "человек, личность",
+      "es": "persona",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "persona",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "persone",
+      "category": "people",
+      "example": {
+        "it": "Laura è una persona molto gentile.",
+        "en": "Laura is a very kind person.",
+        "ru": "Лаура — очень добрый человек.",
+        "es": "Laura es una persona muy amable."
+      }
+    },
+    {
+      "id": "w_quartiere",
+      "term": "il quartiere",
+      "en": "neighbourhood, district",
+      "ru": "район, квартал",
+      "es": "barrio",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "quartiere",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "quartieri",
+      "category": "city_transport",
+      "example": {
+        "it": "Il mio quartiere è tranquillo.",
+        "en": "My neighbourhood is quiet.",
+        "ru": "Мой район спокойный.",
+        "es": "Mi barrio es tranquilo."
+      }
+    },
+    {
+      "id": "w_borsa",
+      "term": "la borsa",
+      "en": "bag, handbag",
+      "ru": "сумка",
+      "es": "bolso, bolsa",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "borsa",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "borse",
+      "category": "shopping_clothes",
+      "example": {
+        "it": "La mia borsa è nera.",
+        "en": "My bag is black.",
+        "ru": "Моя сумка чёрная.",
+        "es": "Mi bolso es negro."
+      }
+    },
+    {
+      "id": "w_palazzo",
+      "term": "il palazzo",
+      "en": "building, apartment block; palace",
+      "ru": "здание, дом; дворец",
+      "es": "edificio; palacio",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "palazzo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "palazzi",
+      "category": "home",
+      "example": {
+        "it": "Abito in un palazzo antico.",
+        "en": "I live in an old building.",
+        "ru": "Я живу в старом доме.",
+        "es": "Vivo en un edificio antiguo."
+      }
+    },
+    {
+      "id": "w_bello",
       "term": "bello",
-      "en": "beautiful, nice",
-      "ru": "красивый; хороший",
+      "en": "beautiful, handsome, nice",
+      "ru": "красивый, прекрасный",
+      "es": "bonito, guapo, hermoso",
       "type": {
         "en": "adjective",
         "ru": "прилагательное",
         "es": "adjetivo"
       },
-      "es": "hermoso, agradable"
+      "lemma": "bello",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Che bella giornata oggi!",
+        "en": "What a beautiful day today!",
+        "ru": "Какой сегодня прекрасный день!",
+        "es": "¡Qué día tan bonito hoy!"
+      }
     },
     {
-      "term": "simpatico",
-      "en": "nice, likeable",
-      "ru": "симпатичный; приятный",
-      "type": {
-        "en": "adjective",
-        "ru": "прилагательное",
-        "es": "adjetivo"
-      },
-      "es": "agradable, simpático"
-    },
-    {
+      "id": "w_contento",
       "term": "contento",
-      "en": "happy",
-      "ru": "довольный; счастливый",
+      "en": "happy, glad, pleased",
+      "ru": "довольный, радостный",
+      "es": "contento",
       "type": {
         "en": "adjective",
         "ru": "прилагательное",
         "es": "adjetivo"
       },
-      "es": "feliz"
+      "lemma": "contento",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "emotions",
+      "example": {
+        "it": "Sono contento di vederti.",
+        "en": "I'm glad to see you.",
+        "ru": "Я рад тебя видеть.",
+        "es": "Estoy contento de verte."
+      }
     },
     {
+      "id": "w_piccolo",
+      "term": "piccolo",
+      "en": "small, little; young",
+      "ru": "маленький",
+      "es": "pequeño",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "piccolo",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Abito in un paese piccolo.",
+        "en": "I live in a small village.",
+        "ru": "Я живу в маленьком посёлке.",
+        "es": "Vivo en un pueblo pequeño."
+      }
+    },
+    {
+      "id": "w_educato",
+      "term": "educato",
+      "en": "polite, well-mannered",
+      "ru": "вежливый, воспитанный",
+      "es": "educado",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "educato",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "character",
+      "example": {
+        "it": "I tuoi figli sono molto educati.",
+        "en": "Your children are very polite.",
+        "ru": "Твои дети очень воспитанные.",
+        "es": "Tus hijos son muy educados."
+      }
+    },
+    {
+      "id": "w_carino",
+      "term": "carino",
+      "en": "pretty, cute, nice",
+      "ru": "милый, симпатичный",
+      "es": "bonito, mono, lindo",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "carino",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Che carino questo cane!",
+        "en": "How cute this dog is!",
+        "ru": "Какая милая собака!",
+        "es": "¡Qué lindo este perro!"
+      }
+    },
+    {
+      "id": "w_fresco",
+      "term": "fresco",
+      "en": "fresh, cool",
+      "ru": "свежий, прохладный",
+      "es": "fresco",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "fresco",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Il pesce del mercato è fresco.",
+        "en": "The fish from the market is fresh.",
+        "ru": "Рыба с рынка свежая.",
+        "es": "El pescado del mercado está fresco."
+      }
+    },
+    {
+      "id": "w_noioso",
+      "term": "noioso",
+      "en": "boring",
+      "ru": "скучный",
+      "es": "aburrido",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "noioso",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Questo film è noioso.",
+        "en": "This film is boring.",
+        "ru": "Этот фильм скучный.",
+        "es": "Esta película es aburrida."
+      }
+    },
+    {
+      "id": "w_alto",
+      "term": "alto",
+      "en": "tall, high",
+      "ru": "высокий",
+      "es": "alto",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "alto",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "body_appearance",
+      "example": {
+        "it": "Mio fratello è molto alto.",
+        "en": "My brother is very tall.",
+        "ru": "Мой брат очень высокий.",
+        "es": "Mi hermano es muy alto."
+      }
+    },
+    {
+      "id": "w_povero",
+      "term": "povero",
+      "en": "poor",
+      "ru": "бедный",
+      "es": "pobre",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "povero",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "È una zona povera della città.",
+        "en": "It's a poor area of the city.",
+        "ru": "Это бедный район города.",
+        "es": "Es una zona pobre de la ciudad."
+      }
+    },
+    {
+      "id": "w_straniero_adje",
+      "term": "straniero",
+      "en": "foreign",
+      "ru": "иностранный",
+      "es": "extranjero",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "straniero",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Studio una lingua straniera.",
+        "en": "I'm studying a foreign language.",
+        "ru": "Я изучаю иностранный язык.",
+        "es": "Estudio una lengua extranjera."
+      }
+    },
+    {
+      "id": "w_nuovo",
       "term": "nuovo",
       "en": "new",
       "ru": "новый",
+      "es": "nuevo",
       "type": {
         "en": "adjective",
         "ru": "прилагательное",
         "es": "adjetivo"
       },
-      "es": "nuevo"
+      "lemma": "nuovo",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Ho un telefono nuovo.",
+        "en": "I have a new phone.",
+        "ru": "У меня новый телефон.",
+        "es": "Tengo un teléfono nuevo."
+      }
     },
     {
-      "term": "carino",
-      "en": "cute, nice",
-      "ru": "милый; симпатичный",
-      "type": {
-        "en": "adjective",
-        "ru": "прилагательное",
-        "es": "adjetivo"
-      },
-      "es": "lindo, agradable"
-    },
-    {
-      "term": "pari",
-      "en": "even (number)",
-      "ru": "чётный (о числе)",
-      "type": {
-        "en": "vocabulary",
-        "ru": "лексика",
-        "es": "vocabulario"
-      },
-      "es": "número par)"
-    },
-    {
-      "term": "dispari",
-      "en": "odd (number)",
-      "ru": "нечётный (о числе)",
-      "type": {
-        "en": "vocabulary",
-        "ru": "лексика",
-        "es": "vocabulario"
-      },
-      "es": "número impar)"
-    },
-    {
-      "term": "quanto fa...?",
-      "en": "what does ... equal?",
-      "ru": "сколько будет...?",
-      "type": {
-        "en": "phrase",
-        "ru": "фраза",
-        "es": "frase"
-      },
-      "es": "¿A qué equivale...?"
-    },
-    {
-      "term": "più",
-      "en": "plus; more",
-      "ru": "плюс; больше",
-      "type": {
-        "en": "vocabulary",
-        "ru": "лексика",
-        "es": "vocabulario"
-      },
-      "es": "más; más"
-    },
-    {
-      "term": "uguale",
-      "en": "equals; equal",
-      "ru": "равно; равный",
-      "type": {
-        "en": "vocabulary",
-        "ru": "лексика",
-        "es": "vocabulario"
-      },
-      "es": "es igual; igual"
-    },
-    {
-      "term": "alto/a",
-      "en": "tall",
-      "ru": "высокий / высокая",
-      "type": {
-        "en": "adjective",
-        "ru": "прилагательное",
-        "es": "adjetivo"
-      },
-      "es": "alto"
-    },
-    {
-      "term": "educato/a",
-      "en": "polite; well-mannered",
-      "ru": "воспитанный / воспитанная",
-      "type": {
-        "en": "adjective",
-        "ru": "прилагательное",
-        "es": "adjetivo"
-      },
-      "es": "educado; bien educado"
-    },
-    {
-      "term": "straniero/a",
-      "en": "foreign; foreigner",
-      "ru": "иностранный; иностранец / иностранка",
-      "type": {
-        "en": "adjective",
-        "ru": "прилагательное",
-        "es": "adjetivo"
-      },
-      "es": "extranjero; extranjero"
-    },
-    {
-      "term": "libero/a",
-      "en": "free; available",
-      "ru": "свободный / свободная",
-      "type": {
-        "en": "adjective",
-        "ru": "прилагательное",
-        "es": "adjetivo"
-      },
-      "es": "gratis; disponible"
-    },
-    {
-      "term": "noioso/a",
-      "en": "boring",
-      "ru": "скучный / скучная",
-      "type": {
-        "en": "adjective",
-        "ru": "прилагательное",
-        "es": "adjetivo"
-      },
-      "es": "aburrido"
-    },
-    {
-      "term": "povero/a",
-      "en": "poor",
-      "ru": "бедный / бедная",
-      "type": {
-        "en": "adjective",
-        "ru": "прилагательное",
-        "es": "adjetivo"
-      },
-      "es": "pobre"
-    },
-    {
-      "term": "fresco/a",
-      "en": "fresh; cool",
-      "ru": "свежий / свежая; прохладный / прохладная",
-      "type": {
-        "en": "adjective",
-        "ru": "прилагательное",
-        "es": "adjetivo"
-      },
-      "es": "fresco; Frío"
-    },
-    {
-      "term": "creativo/a",
+      "id": "w_creativo",
+      "term": "creativo",
       "en": "creative",
-      "ru": "творческий / творческая",
+      "ru": "творческий, креативный",
+      "es": "creativo",
       "type": {
         "en": "adjective",
         "ru": "прилагательное",
         "es": "adjetivo"
       },
-      "es": "creativo"
+      "lemma": "creativo",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "character",
+      "example": {
+        "it": "Luisa è una persona creativa.",
+        "en": "Luisa is a creative person.",
+        "ru": "Луиза — творческий человек.",
+        "es": "Luisa es una persona creativa."
+      }
     },
     {
-      "term": "moderno/a",
+      "id": "w_moderno",
+      "term": "moderno",
       "en": "modern",
-      "ru": "современный / современная",
+      "ru": "современный",
+      "es": "moderno",
       "type": {
         "en": "adjective",
         "ru": "прилагательное",
         "es": "adjetivo"
       },
-      "es": "moderno"
+      "lemma": "moderno",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Milano è una città moderna.",
+        "en": "Milan is a modern city.",
+        "ru": "Милан — современный город.",
+        "es": "Milán es una ciudad moderna."
+      }
     },
     {
-      "term": "piccolo/a",
-      "en": "small; little",
-      "ru": "маленький / маленькая",
+      "id": "w_fiorentino",
+      "term": "fiorentino",
+      "en": "Florentine, from Florence",
+      "ru": "флорентийский",
+      "es": "florentino",
       "type": {
         "en": "adjective",
         "ru": "прилагательное",
         "es": "adjetivo"
       },
-      "es": "pequeño; pequeño"
+      "lemma": "fiorentino",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "La bistecca fiorentina è famosa.",
+        "en": "The Florentine steak is famous.",
+        "ru": "Флорентийский стейк знаменит.",
+        "es": "El bistec florentino es famoso."
+      }
+    },
+    {
+      "id": "w_romano",
+      "term": "romano",
+      "en": "Roman, from Rome",
+      "ru": "римский",
+      "es": "romano",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "romano",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "nationalities_languages",
+      "example": {
+        "it": "Il mio amico è romano.",
+        "en": "My friend is from Rome.",
+        "ru": "Мой друг — римлянин.",
+        "es": "Mi amigo es romano."
+      }
+    },
+    {
+      "id": "w_stretto",
+      "term": "stretto",
+      "en": "narrow, tight; close",
+      "ru": "узкий, тесный; близкий",
+      "es": "estrecho, ajustado",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "stretto",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Queste scarpe sono strette.",
+        "en": "These shoes are tight.",
+        "ru": "Эти туфли тесные.",
+        "es": "Estos zapatos me quedan estrechos."
+      }
+    },
+    {
+      "id": "w_costoso",
+      "term": "costoso",
+      "en": "expensive",
+      "ru": "дорогой, дорогостоящий",
+      "es": "caro, costoso",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "costoso",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Questo ristorante è costoso.",
+        "en": "This restaurant is expensive.",
+        "ru": "Этот ресторан дорогой.",
+        "es": "Este restaurante es caro."
+      }
+    },
+    {
+      "id": "w_buono",
+      "term": "buono",
+      "en": "good, tasty",
+      "ru": "хороший; вкусный",
+      "es": "bueno, rico",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "buono",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Questa pizza è molto buona.",
+        "en": "This pizza is very good.",
+        "ru": "Эта пицца очень вкусная.",
+        "es": "Esta pizza está muy buena."
+      },
+      "note": "before a noun: buon, buono, buona, buon'"
+    },
+    {
+      "id": "w_caldo_adje",
+      "term": "caldo",
+      "en": "hot, warm",
+      "ru": "горячий, тёплый",
+      "es": "caliente",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "caldo",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Il caffè è troppo caldo.",
+        "en": "The coffee is too hot.",
+        "ru": "Кофе слишком горячий.",
+        "es": "El café está demasiado caliente."
+      }
+    },
+    {
+      "id": "w_freddo_adje",
+      "term": "freddo",
+      "en": "cold",
+      "ru": "холодный",
+      "es": "frío",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "freddo",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Vorrei un tè freddo.",
+        "en": "I'd like an iced tea.",
+        "ru": "Я бы хотел холодный чай.",
+        "es": "Quisiera un té frío."
+      }
+    },
+    {
+      "id": "w_rosso",
+      "term": "rosso",
+      "en": "red",
+      "ru": "красный",
+      "es": "rojo",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "rosso",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "colors",
+      "example": {
+        "it": "Ho una macchina rossa.",
+        "en": "I have a red car.",
+        "ru": "У меня красная машина.",
+        "es": "Tengo un coche rojo."
+      }
+    },
+    {
+      "id": "w_giallo",
+      "term": "giallo",
+      "en": "yellow",
+      "ru": "жёлтый",
+      "es": "amarillo",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "giallo",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "colors",
+      "example": {
+        "it": "Il sole è giallo.",
+        "en": "The sun is yellow.",
+        "ru": "Солнце жёлтое.",
+        "es": "El sol es amarillo."
+      }
+    },
+    {
+      "id": "w_allegro",
+      "term": "allegro",
+      "en": "cheerful, lively",
+      "ru": "весёлый, жизнерадостный",
+      "es": "alegre",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "allegro",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "character",
+      "example": {
+        "it": "Mia sorella è sempre allegra.",
+        "en": "My sister is always cheerful.",
+        "ru": "Моя сестра всегда весёлая.",
+        "es": "Mi hermana siempre está alegre."
+      }
+    },
+    {
+      "id": "w_aggettivo",
+      "term": "l'aggettivo",
+      "en": "adjective",
+      "ru": "прилагательное",
+      "es": "adjetivo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "aggettivo",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "aggettivi",
+      "category": "grammar_words",
+      "example": {
+        "it": "\"Bello\" è un aggettivo.",
+        "en": "\"Bello\" is an adjective.",
+        "ru": "«Bello» — прилагательное.",
+        "es": "\"Bello\" es un adjetivo."
+      }
     }
   ],
   "classroom_instructions": [
     {
       "it": "Abbinate.",
       "en": "Match.",
-      "ru": "Сопоставьте.",
-      "es": "Fósforo."
+      "ru": "Соотнесите.",
+      "es": "Relacionad."
     },
     {
       "it": "Completate.",
       "en": "Complete.",
-      "ru": "Заполните.",
-      "es": "Completo."
+      "ru": "Дополните.",
+      "es": "Completad."
     },
     {
       "it": "Fate frasi.",
       "en": "Make sentences.",
       "ru": "Составьте предложения.",
-      "es": "Haz oraciones."
+      "es": "Haced frases."
     },
     {
       "it": "Trasformate al plurale.",
-      "en": "Change to the plural.",
+      "en": "Put into the plural.",
       "ru": "Поставьте во множественное число.",
-      "es": "Cambiar al plural."
+      "es": "Pasad al plural."
     },
     {
       "it": "Ascoltate e cerchiate.",
       "en": "Listen and circle.",
-      "ru": "Послушайте и обведите в кружок.",
-      "es": "Escuche y circule."
-    },
-    {
-      "it": "Riascoltiamo?",
-      "en": "Shall we listen again?",
-      "ru": "Послушаем ещё раз?",
-      "es": "¿Volvemos a escuchar?"
-    },
-    {
-      "it": "Che numeri sentite?",
-      "en": "Which numbers do you hear?",
-      "ru": "Какие числа вы слышите?",
-      "es": "¿Qué números escuchas?"
-    },
-    {
-      "it": "Che numeri non sentite?",
-      "en": "Which numbers do you not hear?",
-      "ru": "Какие числа вы не слышите?",
-      "es": "¿Qué números no escuchas?"
+      "ru": "Послушайте и обведите.",
+      "es": "Escuchad y rodead."
     },
     {
       "it": "Scrivete la somma.",
       "en": "Write the sum.",
       "ru": "Запишите сумму.",
-      "es": "Escribe la suma."
-    },
-    {
-      "it": "Quanto fa...?",
-      "en": "What does ... equal?",
-      "ru": "Сколько будет...?",
-      "es": "¿Qué es... igual?"
+      "es": "Escribid la suma."
     },
     {
       "it": "Leggete le parole.",
       "en": "Read the words.",
       "ru": "Прочитайте слова.",
-      "es": "Lee las palabras."
+      "es": "Leed las palabras."
     }
   ],
   "dialogues": [
     {
-      "id": "D-A1L1-6-01",
-      "title": "Quanti anni hai?",
+      "id": "D-A1L1-6-02",
+      "title": "Quanto fa?",
       "register": "informal",
       "context": {
-        "en": "Two people meet, greet each other and exchange basic personal information including age.",
-        "ru": "Двое людей встречаются, приветствуют друг друга и обмениваются основной личной информацией, включая возраст.",
-        "es": "Dos personas se conocen, se saludan e intercambian información personal básica, incluida la edad."
+        "en": "At home in the evening, Marta helps her son Leo with his maths homework: sums with numbers from 0 to 10 and even and odd numbers.",
+        "ru": "Вечером дома Марта помогает сыну Лео с домашним заданием по математике: примеры с числами от 0 до 10, чётные и нечётные числа.",
+        "es": "Por la tarde en casa, Marta ayuda a su hijo Leo con los deberes de matemáticas: sumas y restas con números del 0 al 10 y números pares e impares."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Marta",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Leo",
+          "gender": "male"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Buongiorno! Come ti chiami?",
-          "en": "Good morning! What is your name?",
-          "ru": "Доброе утро! Как тебя зовут?",
-          "es": "¡Buen día! ¿Cómo te llamas?"
+          "it": "Leo, i compiti di matematica! Sei pronto?",
+          "en": "Leo, maths homework! Are you ready?",
+          "ru": "Лео, домашка по математике! Ты готов?",
+          "es": "Leo, ¡los deberes de matemáticas! ¿Estás listo?"
         },
         {
           "speaker": "B",
-          "it": "Mi chiamo Elena. E tu?",
-          "en": "My name is Elena. And you?",
-          "ru": "Меня зовут Елена. А тебя?",
-          "es": "Mi nombre es elena. ¿Y tú?"
+          "it": "Sì, sono pronto!",
+          "en": "Yes, I'm ready!",
+          "ru": "Да, готов!",
+          "es": "¡Sí, estoy listo!"
         },
         {
           "speaker": "A",
-          "it": "Sono Pietro. Quanti anni hai?",
-          "en": "I am Pietro. How old are you?",
-          "ru": "Я Пьетро. Сколько тебе лет?",
-          "es": "Soy Pietro. ¿Cuántos años tiene?"
+          "it": "Allora: quanto fa quattro più sei?",
+          "en": "So: what's four plus six?",
+          "ru": "Итак: сколько будет четыре плюс шесть?",
+          "es": "A ver: ¿cuánto es cuatro más seis?"
         },
         {
           "speaker": "B",
-          "it": "Ho ventidue anni. E tu?",
-          "en": "I am twenty-two. And you?",
-          "ru": "Мне двадцать два года. А тебе?",
-          "es": "Tengo veintidós años. ¿Y tú?"
+          "it": "Fa dieci!",
+          "en": "Ten!",
+          "ru": "Десять!",
+          "es": "¡Diez!"
         },
         {
           "speaker": "A",
-          "it": "Ho ventotto anni. Sei italiana?",
-          "en": "I am twenty-eight. Are you Italian?",
-          "ru": "Мне двадцать восемь. Ты итальянка?",
-          "es": "Tengo veintiocho años. ¿Eres italiano?"
+          "it": "Bravo! E nove meno tre?",
+          "en": "Well done! And nine minus three?",
+          "ru": "Молодец! А девять минус три?",
+          "es": "¡Muy bien! ¿Y nueve menos tres?"
         },
         {
           "speaker": "B",
-          "it": "Sì, sono italiana, di Napoli.",
-          "en": "Yes, I am Italian, from Naples.",
-          "ru": "Да, я итальянка, из Неаполя.",
-          "es": "Sí, soy italiano, de Nápoles."
+          "it": "Nove meno tre... fa sei!",
+          "en": "Nine minus three... six!",
+          "ru": "Девять минус три... шесть!",
+          "es": "Nueve menos tres... ¡seis!"
+        },
+        {
+          "speaker": "A",
+          "it": "Giusto! Sei è pari o dispari?",
+          "en": "Right! Is six even or odd?",
+          "ru": "Правильно! Шесть — чётное или нечётное?",
+          "es": "¡Correcto! ¿Seis es par o impar?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sei è pari.",
+          "en": "Six is even.",
+          "ru": "Шесть — чётное.",
+          "es": "Seis es par."
+        },
+        {
+          "speaker": "A",
+          "it": "E sette?",
+          "en": "And seven?",
+          "ru": "А семь?",
+          "es": "¿Y siete?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sette è dispari!",
+          "en": "Seven is odd!",
+          "ru": "Семь — нечётное!",
+          "es": "¡Siete es impar!"
+        },
+        {
+          "speaker": "A",
+          "it": "Bravissimo! L'ultima: otto meno otto?",
+          "en": "Excellent! Last one: eight minus eight?",
+          "ru": "Отлично! Последний: восемь минус восемь?",
+          "es": "¡Muy bien! La última: ¿ocho menos ocho?"
+        },
+        {
+          "speaker": "B",
+          "it": "Zero! È facile, mamma!",
+          "en": "Zero! It's easy, Mum!",
+          "ru": "Ноль! Это легко, мама!",
+          "es": "¡Cero! ¡Es fácil, mamá!"
+        },
+        {
+          "speaker": "A",
+          "it": "Perfetto. Basta così?",
+          "en": "Perfect. Is that enough?",
+          "ru": "Отлично. На сегодня хватит?",
+          "es": "Perfecto. ¿Ya está?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, basta così! Grazie, mamma!",
+          "en": "Yes, that's enough! Thanks, Mum!",
+          "ru": "Да, хватит! Спасибо, мама!",
+          "es": "¡Sí, ya está! ¡Gracias, mamá!"
         }
       ],
       "practice_prompts": [
         {
           "cue": {
-            "en": "Ask someone's age",
-            "ru": "Спросить возраст",
-            "es": "preguntarle la edad a alguien"
+            "en": "Ask how much four plus six is",
+            "ru": "Спросите, сколько будет четыре плюс шесть",
+            "es": "Pregunta cuánto es cuatro más seis"
           },
-          "expected_it": "Quanti anni hai?"
+          "expected_it": "Quanto fa quattro più sei?",
+          "accepted_it": [
+            "Quanto fa quattro più sei?",
+            "Quattro più sei quanto fa?"
+          ]
         },
         {
           "cue": {
-            "en": "Say your age",
-            "ru": "Назвать свой возраст",
-            "es": "Di tu edad"
+            "en": "Say that nine minus three is six",
+            "ru": "Скажите, что девять минус три — шесть",
+            "es": "Di que nueve menos tres son seis"
           },
-          "expected_it": "Ho … anni."
+          "expected_it": "Nove meno tre fa sei.",
+          "accepted_it": [
+            "Nove meno tre fa sei.",
+            "Nove meno tre uguale sei.",
+            "Fa sei."
+          ]
         },
         {
           "cue": {
-            "en": "Greet someone in the morning",
-            "ru": "Поздороваться утром",
-            "es": "saludar a alguien por la mañana"
+            "en": "Say that seven is odd",
+            "ru": "Скажите, что семь — нечётное число",
+            "es": "Di que siete es impar"
           },
-          "expected_it": "Buongiorno!"
+          "expected_it": "Sette è dispari.",
+          "accepted_it": [
+            "Sette è dispari.",
+            "Sette è un numero dispari."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask if that's enough",
+            "ru": "Спросите, достаточно ли",
+            "es": "Pregunta si ya está"
+          },
+          "expected_it": "Basta così?",
+          "accepted_it": [
+            "Basta così?",
+            "Basta così, mamma?",
+            "Basta?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L1-6-03",
+      "title": "Sei Carla, vero?",
+      "register": "informal",
+      "context": {
+        "en": "In a square in Florence, Gianni meets Carla, a friend of a friend, for the first time. He introduces his friends and his dog, and they set off for a pizza.",
+        "ru": "На площади во Флоренции Джанни впервые встречает Карлу, подругу своего друга. Он представляет ей друзей и свою собаку, и все идут есть пиццу.",
+        "es": "En una plaza de Florencia, Gianni ve por primera vez a Carla, una amiga de un amigo. Le presenta a sus amigos y a su perro, y se van a comer pizza."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Gianni",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Carla",
+          "gender": "female"
+        },
+        {
+          "id": "C",
+          "name": "Marco",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Ciao! Sei Carla, vero?",
+          "en": "Hi! You're Carla, right?",
+          "ru": "Привет! Ты Карла, да?",
+          "es": "¡Hola! Eres Carla, ¿verdad?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, sono io! E tu sei Gianni, vero?",
+          "en": "Yes, that's me! And you're Gianni, right?",
+          "ru": "Да, это я! А ты Джанни, да?",
+          "es": "¡Sí, soy yo! Y tú eres Gianni, ¿verdad?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì! Piacere! Bella giornata, no?",
+          "en": "Yes! Nice to meet you! Lovely day, isn't it?",
+          "ru": "Да! Очень приятно! Хороший денёк, правда?",
+          "es": "¡Sí! ¡Mucho gusto! Buen día, ¿no?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, bellissima! E loro chi sono?",
+          "en": "Yes, beautiful! And who are they?",
+          "ru": "Да, чудесный! А это кто?",
+          "es": "¡Sí, precioso! ¿Y ellos quiénes son?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sono Marco e Luca, due amici fiorentini. Sono molto simpatici.",
+          "en": "They're Marco and Luca, two friends from Florence. They're very nice.",
+          "ru": "Это Марко и Лука, двое друзей-флорентийцев. Они очень симпатичные.",
+          "es": "Son Marco y Luca, dos amigos florentinos. Son muy simpáticos."
+        },
+        {
+          "speaker": "C",
+          "it": "Ciao, Carla! Piacere!",
+          "en": "Hi, Carla! Nice to meet you!",
+          "ru": "Привет, Карла! Очень приятно!",
+          "es": "¡Hola, Carla! ¡Mucho gusto!"
+        },
+        {
+          "speaker": "B",
+          "it": "Piacere mio! E la ragazza alta?",
+          "en": "Nice to meet you too! And the tall girl?",
+          "ru": "Мне тоже! А высокая девушка?",
+          "es": "¡El gusto es mío! ¿Y la chica alta?"
+        },
+        {
+          "speaker": "C",
+          "it": "È Elena, una studentessa americana. È molto brava in italiano.",
+          "en": "That's Elena, an American student. She's very good at Italian.",
+          "ru": "Это Елена, студентка из Америки. Она очень хорошо говорит по-итальянски.",
+          "es": "Es Elena, una estudiante estadounidense. Es muy buena en italiano."
+        },
+        {
+          "speaker": "B",
+          "it": "E questo cane piccolo? Come si chiama?",
+          "en": "And this little dog? What's his name?",
+          "ru": "А этот маленький пёсик? Как его зовут?",
+          "es": "¿Y este perro pequeño? ¿Cómo se llama?"
+        },
+        {
+          "speaker": "A",
+          "it": "Questo è il mio cane. Si chiama Pippo. È piccolo, ma allegro!",
+          "en": "This is my dog. His name is Pippo. He's small but cheerful!",
+          "ru": "Это мой пёс. Его зовут Пиппо. Он маленький, но весёлый!",
+          "es": "Este es mi perro. Se llama Pippo. ¡Es pequeño, pero alegre!"
+        },
+        {
+          "speaker": "B",
+          "it": "È molto carino!",
+          "en": "He's really cute!",
+          "ru": "Он очень милый!",
+          "es": "¡Es muy mono!"
+        },
+        {
+          "speaker": "A",
+          "it": "Allora, ragazzi, siete pronti? Pizza margherita per tutti?",
+          "en": "So, guys, are you ready? Margherita pizza for everyone?",
+          "ru": "Ну что, ребята, готовы? Всем пиццу «Маргарита»?",
+          "es": "Bueno, chicos, ¿estáis listos? ¿Pizza margarita para todos?"
+        },
+        {
+          "speaker": "C",
+          "it": "Sì, siamo pronti!",
+          "en": "Yes, we're ready!",
+          "ru": "Да, мы готовы!",
+          "es": "¡Sí, estamos listos!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Check that the person in front of you is Carla",
+            "ru": "Уточните, что перед вами Карла",
+            "es": "Comprueba que la persona que tienes delante es Carla"
+          },
+          "expected_it": "Sei Carla, vero?",
+          "accepted_it": [
+            "Sei Carla, vero?",
+            "Tu sei Carla, vero?",
+            "Ciao! Sei Carla, vero?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that your two friends are very nice",
+            "ru": "Скажите, что двое ваших друзей очень симпатичные",
+            "es": "Di que tus dos amigos son muy simpáticos"
+          },
+          "expected_it": "Sono molto simpatici.",
+          "accepted_it": [
+            "Sono molto simpatici.",
+            "Loro sono molto simpatici.",
+            "I miei amici sono molto simpatici."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Introduce your dog",
+            "ru": "Представьте свою собаку",
+            "es": "Presenta a tu perro"
+          },
+          "expected_it": "Questo è il mio cane.",
+          "accepted_it": [
+            "Questo è il mio cane.",
+            "Questo è il mio cane!",
+            "Lui è il mio cane."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask your friends if they are ready",
+            "ru": "Спросите друзей, готовы ли они",
+            "es": "Pregunta a tus amigos si están listos"
+          },
+          "expected_it": "Ragazzi, siete pronti?",
+          "accepted_it": [
+            "Ragazzi, siete pronti?",
+            "Siete pronti?",
+            "Allora, ragazzi, siete pronti?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L1-6-04",
+      "title": "Al bar",
+      "register": "neutral",
+      "context": {
+        "en": "In the morning Alice orders breakfast for herself and a friend at a bar in Rome. She uses plurals, adjectives and numbers up to ten.",
+        "ru": "Утром Алиса заказывает завтрак для себя и подруги в баре в Риме. Она использует множественное число, прилагательные и числа до десяти.",
+        "es": "Por la mañana, Alice pide el desayuno para ella y una amiga en un bar de Roma. Usa plurales, adjetivos y números hasta diez."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Massimo",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Alice",
+          "gender": "female"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Buongiorno! Prego?",
+          "en": "Good morning! What can I get you?",
+          "ru": "Доброе утро! Что желаете?",
+          "es": "¡Buenos días! ¿Qué le pongo?"
+        },
+        {
+          "speaker": "B",
+          "it": "Buongiorno! Due cappuccini, per favore.",
+          "en": "Good morning! Two cappuccinos, please.",
+          "ru": "Доброе утро! Два капучино, пожалуйста.",
+          "es": "¡Buenos días! Dos capuchinos, por favor."
+        },
+        {
+          "speaker": "A",
+          "it": "Due cappuccini caldi. Altro?",
+          "en": "Two hot cappuccinos. Anything else?",
+          "ru": "Два горячих капучино. Что-нибудь ещё?",
+          "es": "Dos capuchinos calientes. ¿Algo más?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, due cornetti. Sono freschi?",
+          "en": "Yes, two croissants. Are they fresh?",
+          "ru": "Да, два круассана. Они свежие?",
+          "es": "Sí, dos cruasanes. ¿Son frescos?"
+        },
+        {
+          "speaker": "A",
+          "it": "Freschissimi! E poi?",
+          "en": "Very fresh! And then?",
+          "ru": "Совсем свежие! Что ещё?",
+          "es": "¡Fresquísimos! ¿Y luego?"
+        },
+        {
+          "speaker": "B",
+          "it": "E un'acqua fredda, per favore.",
+          "en": "And a cold water, please.",
+          "ru": "И холодную воду, пожалуйста.",
+          "es": "Y un agua fría, por favor."
+        },
+        {
+          "speaker": "A",
+          "it": "Ecco: due cappuccini, due cornetti e un'acqua. Basta così?",
+          "en": "Here you are: two cappuccinos, two croissants and a water. Is that all?",
+          "ru": "Пожалуйста: два капучино, два круассана и вода. Это всё?",
+          "es": "Aquí tiene: dos capuchinos, dos cruasanes y un agua. ¿Eso es todo?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, basta così. Quanto fa?",
+          "en": "Yes, that's all. How much is it?",
+          "ru": "Да, это всё. Сколько с меня?",
+          "es": "Sí, nada más. ¿Cuánto es?"
+        },
+        {
+          "speaker": "A",
+          "it": "Fa nove euro.",
+          "en": "That's nine euros.",
+          "ru": "Девять евро.",
+          "es": "Son nueve euros."
+        },
+        {
+          "speaker": "B",
+          "it": "Ecco dieci euro.",
+          "en": "Here's ten euros.",
+          "ru": "Вот десять евро.",
+          "es": "Aquí tiene diez euros."
+        },
+        {
+          "speaker": "A",
+          "it": "Grazie! Ed ecco un euro di resto.",
+          "en": "Thanks! And here's one euro change.",
+          "ru": "Спасибо! И вот один евро сдачи.",
+          "es": "¡Gracias! Y aquí tiene un euro de cambio."
+        },
+        {
+          "speaker": "B",
+          "it": "Grazie a Lei! Buona giornata!",
+          "en": "Thank you! Have a nice day!",
+          "ru": "Спасибо вам! Хорошего дня!",
+          "es": "¡Gracias a usted! ¡Que tenga un buen día!"
+        },
+        {
+          "speaker": "A",
+          "it": "Altrettanto!",
+          "en": "You too!",
+          "ru": "И вам того же!",
+          "es": "¡Igualmente!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Order two cappuccinos",
+            "ru": "Закажите два капучино",
+            "es": "Pide dos capuchinos"
+          },
+          "expected_it": "Due cappuccini, per favore.",
+          "accepted_it": [
+            "Due cappuccini, per favore.",
+            "Due cappuccini!",
+            "Vorrei due cappuccini, per favore."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask if the croissants are fresh",
+            "ru": "Спросите, свежие ли круассаны",
+            "es": "Pregunta si los cruasanes son frescos"
+          },
+          "expected_it": "Sono freschi?",
+          "accepted_it": [
+            "Sono freschi?",
+            "I cornetti sono freschi?",
+            "Sono freschi i cornetti?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask for a cold water",
+            "ru": "Попросите холодную воду",
+            "es": "Pide un agua fría"
+          },
+          "expected_it": "Un'acqua fredda, per favore.",
+          "accepted_it": [
+            "Un'acqua fredda, per favore.",
+            "Un'acqua fredda!",
+            "E un'acqua fredda, per favore."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask how much it is",
+            "ru": "Спросите, сколько это стоит",
+            "es": "Pregunta cuánto es"
+          },
+          "expected_it": "Quanto fa?",
+          "accepted_it": [
+            "Quanto fa?",
+            "Quanto fa, per favore?"
+          ]
         }
       ]
     }
@@ -1013,7 +2461,7 @@
       "translation": {
         "en": "to be",
         "ru": "быть",
-        "es": "ser"
+        "es": "ser, estar"
       },
       "forms": {
         "io": "sono",
@@ -1022,30 +2470,16 @@
         "noi": "siamo",
         "voi": "siete",
         "loro": "sono"
-      }
-    },
-    {
-      "infinitive": "avere",
-      "translation": {
-        "en": "to have",
-        "ru": "иметь",
-        "es": "tener"
       },
-      "forms": {
-        "io": "ho",
-        "tu": "hai",
-        "lui/lei/Lei": "ha",
-        "noi": "abbiamo",
-        "voi": "avete",
-        "loro": "hanno"
-      }
+      "reflexive": false,
+      "irregular": true
     },
     {
       "infinitive": "chiamarsi",
       "translation": {
-        "en": "to be called",
-        "ru": "называться / зваться",
-        "es": "ser llamado"
+        "en": "to be called, to be named",
+        "ru": "называться, зваться",
+        "es": "llamarse"
       },
       "forms": {
         "io": "mi chiamo",
@@ -1054,7 +2488,800 @@
         "noi": "ci chiamiamo",
         "voi": "vi chiamate",
         "loro": "si chiamano"
-      }
+      },
+      "reflexive": true,
+      "irregular": false
     }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L1-6-P01",
+      "it": "Quanto fa quattro più sei? – Fa dieci.",
+      "en": "What's four plus six? – Ten.",
+      "ru": "Сколько будет четыре плюс шесть? – Десять.",
+      "es": "¿Cuánto es cuatro más seis? – Diez.",
+      "function": {
+        "en": "asking and giving the result of a sum",
+        "ru": "спросить и назвать результат сложения",
+        "es": "preguntar y decir el resultado de una suma"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-6-P02",
+      "it": "Che numeri sentite?",
+      "en": "Which numbers do you hear?",
+      "ru": "Какие числа вы слышите?",
+      "es": "¿Qué números oís?",
+      "function": {
+        "en": "asking a group which numbers they hear",
+        "ru": "спросить группу, какие числа она слышит",
+        "es": "preguntar a un grupo qué números oye"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-6-P03",
+      "it": "Basta così? – Riascoltiamo?",
+      "en": "Is that enough? – Shall we listen again?",
+      "ru": "Достаточно? – Послушаем ещё раз?",
+      "es": "¿Ya está? – ¿Lo escuchamos otra vez?",
+      "function": {
+        "en": "checking whether to stop or listen again",
+        "ru": "спросить, закончить или послушать ещё раз",
+        "es": "preguntar si parar o escuchar otra vez"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-6-P04",
+      "it": "Ciao! Sei Marco, vero?",
+      "en": "Hi! You're Marco, right?",
+      "ru": "Привет! Ты Марко, да?",
+      "es": "¡Hola! Eres Marco, ¿verdad?",
+      "function": {
+        "en": "checking someone's identity",
+        "ru": "уточнить, кто перед вами",
+        "es": "comprobar quién es alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L1-6-P05",
+      "it": "A che pagina siamo?",
+      "en": "What page are we on?",
+      "ru": "На какой мы странице?",
+      "es": "¿En qué página estamos?",
+      "function": {
+        "en": "asking which page the class is on",
+        "ru": "спросить, на какой странице группа",
+        "es": "preguntar en qué página está la clase"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-6-P06",
+      "it": "Quanti studenti siete?",
+      "en": "How many students are you?",
+      "ru": "Сколько вас студентов?",
+      "es": "¿Cuántos estudiantes sois?",
+      "function": {
+        "en": "asking how many people are in a group",
+        "ru": "спросить, сколько человек в группе",
+        "es": "preguntar cuántas personas hay en un grupo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-6-P07",
+      "it": "Questo è il mio cane.",
+      "en": "This is my dog.",
+      "ru": "Это моя собака.",
+      "es": "Este es mi perro.",
+      "function": {
+        "en": "presenting something of yours",
+        "ru": "показать то, что принадлежит вам",
+        "es": "presentar algo tuyo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-6-P08",
+      "it": "Ragazzi, siete pronti? – Sì, siamo pronti.",
+      "en": "Guys, are you ready? – Yes, we're ready.",
+      "ru": "Ребята, вы готовы? – Да, мы готовы.",
+      "es": "Chicos, ¿estáis listos? – Sí, estamos listos.",
+      "function": {
+        "en": "asking a group if they are ready",
+        "ru": "спросить группу, готовы ли они",
+        "es": "preguntar a un grupo si está listo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L1-6-P09",
+      "it": "Ciao, tutto bene? – Sì, grazie. E tu?",
+      "en": "Hi, all good? – Yes, thanks. And you?",
+      "ru": "Привет, всё хорошо? – Да, спасибо. А у тебя?",
+      "es": "Hola, ¿todo bien? – Sí, gracias. ¿Y tú?",
+      "function": {
+        "en": "asking how someone is",
+        "ru": "спросить, как дела",
+        "es": "preguntar cómo está alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L1-6-P10",
+      "it": "Bella giornata, no? – Sì, bella.",
+      "en": "Nice day, isn't it? – Yes, lovely.",
+      "ru": "Хороший денёк, правда? – Да, хороший.",
+      "es": "Buen día, ¿no? – Sí, muy bueno.",
+      "function": {
+        "en": "making small talk about the weather",
+        "ru": "поговорить о погоде",
+        "es": "hablar del tiempo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-6-P11",
+      "it": "Grazie a voi!",
+      "en": "Thank you all!",
+      "ru": "Спасибо вам!",
+      "es": "¡Gracias a vosotros!",
+      "function": {
+        "en": "thanking a group back",
+        "ru": "поблагодарить группу в ответ",
+        "es": "devolver las gracias a un grupo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-6-P12",
+      "it": "Carla è molto simpatica.",
+      "en": "Carla is very nice.",
+      "ru": "Карла очень симпатичная.",
+      "es": "Carla es muy simpática.",
+      "function": {
+        "en": "describing a person",
+        "ru": "описать человека",
+        "es": "describir a una persona"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L1-6-P13",
+      "it": "Tutto ok? – Nessuna novità, la solita vita.",
+      "en": "All okay? – No news, same old life.",
+      "ru": "Всё в порядке? – Ничего нового, всё как обычно.",
+      "es": "¿Todo bien? – Ninguna novedad, la vida de siempre.",
+      "function": {
+        "en": "asking if all is well and answering that nothing is new",
+        "ru": "спросить, всё ли в порядке, и ответить, что ничего нового",
+        "es": "preguntar si todo va bien y responder que no hay novedades"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L1-6-P14",
+      "it": "Otto è pari, sette è dispari.",
+      "en": "Eight is even, seven is odd.",
+      "ru": "Восемь — чётное, семь — нечётное.",
+      "es": "Ocho es par, siete es impar.",
+      "function": {
+        "en": "saying whether a number is even or odd",
+        "ru": "сказать, чётное число или нечётное",
+        "es": "decir si un número es par o impar"
+      },
+      "register": "neutral"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L1-6-01",
+      "type": "match",
+      "instruction": {
+        "it": "Abbinate l'operazione al risultato.",
+        "en": "Match each sum to its result.",
+        "ru": "Соотнесите пример и ответ.",
+        "es": "Relacionad cada operación con su resultado."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "left": "tre più quattro",
+          "right": "sette"
+        },
+        {
+          "left": "dieci meno due",
+          "right": "otto"
+        },
+        {
+          "left": "cinque più cinque",
+          "right": "dieci"
+        },
+        {
+          "left": "nove meno nove",
+          "right": "zero"
+        },
+        {
+          "left": "due più uno",
+          "right": "tre"
+        },
+        {
+          "left": "sei meno cinque",
+          "right": "uno"
+        },
+        {
+          "left": "tre più tre",
+          "right": "sei"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L1-6-02",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con un numero o con pari / dispari.",
+        "en": "Complete with a number or with pari / dispari.",
+        "ru": "Дополните числом или словом pari / dispari.",
+        "es": "Completad con un número o con pari / dispari."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "prompt_it": "Quanto fa quattro più tre? Fa ___.",
+          "answer_it": "sette",
+          "accepted_it": [
+            "sette"
+          ]
+        },
+        {
+          "prompt_it": "Otto meno sei uguale ___.",
+          "answer_it": "due",
+          "accepted_it": [
+            "due"
+          ]
+        },
+        {
+          "prompt_it": "Cinque più quattro fa ___.",
+          "answer_it": "nove",
+          "accepted_it": [
+            "nove"
+          ]
+        },
+        {
+          "prompt_it": "Dieci meno sei fa ___.",
+          "answer_it": "quattro",
+          "accepted_it": [
+            "quattro"
+          ]
+        },
+        {
+          "prompt_it": "Otto è un numero ___.",
+          "answer_it": "pari",
+          "accepted_it": [
+            "pari"
+          ]
+        },
+        {
+          "prompt_it": "Cinque è un numero ___.",
+          "answer_it": "dispari",
+          "accepted_it": [
+            "dispari"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L1-6-03",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate l'aggettivo con -o, -a, -i o -e.",
+        "en": "Complete the adjective with -o, -a, -i or -e.",
+        "ru": "Допишите окончание прилагательного: -o, -a, -i или -e.",
+        "es": "Completad el adjetivo con -o, -a, -i o -e."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "una ragazza simpatic___",
+          "answer_it": "a",
+          "accepted_it": [
+            "a"
+          ]
+        },
+        {
+          "prompt_it": "due ragazzi italian___",
+          "answer_it": "i",
+          "accepted_it": [
+            "i"
+          ]
+        },
+        {
+          "prompt_it": "una macchina costos___",
+          "answer_it": "a",
+          "accepted_it": [
+            "a"
+          ]
+        },
+        {
+          "prompt_it": "due signore roman___",
+          "answer_it": "e",
+          "accepted_it": [
+            "e"
+          ]
+        },
+        {
+          "prompt_it": "un cellulare nuov___",
+          "answer_it": "o",
+          "accepted_it": [
+            "o"
+          ]
+        },
+        {
+          "prompt_it": "le strade strett___ di Venezia",
+          "answer_it": "e",
+          "accepted_it": [
+            "e"
+          ]
+        },
+        {
+          "prompt_it": "un vino ross___",
+          "answer_it": "o",
+          "accepted_it": [
+            "o"
+          ]
+        },
+        {
+          "prompt_it": "due fiori giall___",
+          "answer_it": "i",
+          "accepted_it": [
+            "i"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L1-6-04",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Trasformate al plurale.",
+        "en": "Put into the plural.",
+        "ru": "Поставьте во множественное число.",
+        "es": "Pasad al plural."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "un ragazzo educato → due ___",
+          "answer_it": "ragazzi educati",
+          "accepted_it": [
+            "ragazzi educati"
+          ]
+        },
+        {
+          "prompt_it": "una scuola bella → due ___",
+          "answer_it": "scuole belle",
+          "accepted_it": [
+            "scuole belle"
+          ]
+        },
+        {
+          "prompt_it": "un bravo insegnante → due ___",
+          "answer_it": "bravi insegnanti",
+          "accepted_it": [
+            "bravi insegnanti"
+          ]
+        },
+        {
+          "prompt_it": "una brava insegnante → due ___",
+          "answer_it": "brave insegnanti",
+          "accepted_it": [
+            "brave insegnanti"
+          ]
+        },
+        {
+          "prompt_it": "una banca nuova → due ___",
+          "answer_it": "banche nuove",
+          "accepted_it": [
+            "banche nuove"
+          ]
+        },
+        {
+          "prompt_it": "un banco piccolo → due ___",
+          "answer_it": "banchi piccoli",
+          "accepted_it": [
+            "banchi piccoli"
+          ]
+        },
+        {
+          "prompt_it": "un pesce fresco → due ___",
+          "answer_it": "pesci freschi",
+          "accepted_it": [
+            "pesci freschi"
+          ]
+        },
+        {
+          "prompt_it": "una birra fredda → due ___",
+          "answer_it": "birre fredde",
+          "accepted_it": [
+            "birre fredde"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L1-6-05",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Essere + aggettivo: scegliete la forma giusta.",
+        "en": "Essere + adjective: choose the right form.",
+        "ru": "Essere + прилагательное: выберите правильную форму.",
+        "es": "Essere + adjetivo: elegid la forma correcta."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Carla è ___.",
+          "options": [
+            "simpatico",
+            "simpatica",
+            "simpatici"
+          ],
+          "answer_it": "simpatica"
+        },
+        {
+          "prompt_it": "Marco e Luca, voi siete ___?",
+          "options": [
+            "contenti",
+            "contente",
+            "contento"
+          ],
+          "answer_it": "contenti"
+        },
+        {
+          "prompt_it": "Anna e Giulia sono ___.",
+          "options": [
+            "belli",
+            "belle",
+            "bella"
+          ],
+          "answer_it": "belle"
+        },
+        {
+          "prompt_it": "Tu sei molto ___, Marco!",
+          "options": [
+            "simpatico",
+            "simpatica",
+            "simpatiche"
+          ],
+          "answer_it": "simpatico"
+        },
+        {
+          "prompt_it": "Il caffè è ___.",
+          "options": [
+            "caldo",
+            "calda",
+            "caldi"
+          ],
+          "answer_it": "caldo"
+        },
+        {
+          "prompt_it": "Le strade di Venezia sono ___.",
+          "options": [
+            "stretti",
+            "strette",
+            "stretta"
+          ],
+          "answer_it": "strette"
+        },
+        {
+          "prompt_it": "Il film è ___.",
+          "options": [
+            "noioso",
+            "noiosa",
+            "noiose"
+          ],
+          "answer_it": "noioso"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L1-6-06",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traducete in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведите на итальянский.",
+        "es": "Traducid al italiano."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt": {
+            "en": "What's four plus six? – Ten.",
+            "ru": "Сколько будет четыре плюс шесть? – Десять.",
+            "es": "¿Cuánto es cuatro más seis? – Diez."
+          },
+          "answer_it": "Quanto fa quattro più sei? – Dieci.",
+          "accepted_it": [
+            "Quanto fa quattro più sei? – Dieci.",
+            "Quanto fa quattro più sei? – Fa dieci."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Guys, are you ready? – Yes, we're ready.",
+            "ru": "Ребята, вы готовы? – Да, мы готовы.",
+            "es": "Chicos, ¿estáis listos? – Sí, estamos listos."
+          },
+          "answer_it": "Ragazzi, siete pronti? – Sì, siamo pronti.",
+          "accepted_it": [
+            "Ragazzi, siete pronti? – Sì, siamo pronti."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Nice day, isn't it?",
+            "ru": "Хороший денёк, правда?",
+            "es": "Buen día, ¿no?"
+          },
+          "answer_it": "Bella giornata, no?",
+          "accepted_it": [
+            "Bella giornata, no?",
+            "Bella giornata, vero?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "You're Marco, right?",
+            "ru": "Ты Марко, да?",
+            "es": "Eres Marco, ¿verdad?"
+          },
+          "answer_it": "Sei Marco, vero?",
+          "accepted_it": [
+            "Sei Marco, vero?",
+            "Tu sei Marco, vero?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "This is my dog.",
+            "ru": "Это моя собака.",
+            "es": "Este es mi perro."
+          },
+          "answer_it": "Questo è il mio cane.",
+          "accepted_it": [
+            "Questo è il mio cane."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "two red flowers",
+            "ru": "два красных цветка",
+            "es": "dos flores rojas"
+          },
+          "answer_it": "due fiori rossi",
+          "accepted_it": [
+            "due fiori rossi"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Carla is very nice.",
+            "ru": "Карла очень симпатичная.",
+            "es": "Carla es muy simpática."
+          },
+          "answer_it": "Carla è molto simpatica.",
+          "accepted_it": [
+            "Carla è molto simpatica."
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L1-6-01",
+      "title": {
+        "it": "Ciao! Sei..., vero?",
+        "en": "Hi! You're..., right?",
+        "ru": "Привет! Ты..., да?",
+        "es": "¡Hola! Eres..., ¿verdad?"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A birthday party in a flat in Bologna. The host knows everyone and you know nobody. She points at the guests and you try to guess who they are and describe them.",
+        "ru": "День рождения в квартире в Болонье. Хозяйка знает всех, а вы — никого. Она показывает на гостей, а вы пытаетесь угадать, кто они, и описываете их.",
+        "es": "Una fiesta de cumpleaños en un piso de Bolonia. La anfitriona conoce a todo el mundo y tú a nadie. Ella señala a los invitados y tú intentas adivinar quiénes son y los describes."
+      },
+      "ai_role": {
+        "name": "Elena",
+        "gender": "female",
+        "description": {
+          "en": "A cheerful host who answers \"Sì!\" or \"No, lui è...\" to your guesses and asks you to describe people with simple adjectives.",
+          "ru": "Весёлая хозяйка, которая на ваши догадки отвечает «Sì!» или «No, lui è...» и просит описать людей простыми прилагательными.",
+          "es": "Una anfitriona alegre que responde «Sì!» o «No, lui è...» a tus intentos y te pide que describas a la gente con adjetivos sencillos."
+        }
+      },
+      "learner_role": {
+        "en": "A guest who wants to get to know the other guests.",
+        "ru": "Гость, который хочет познакомиться с другими гостями.",
+        "es": "Un invitado que quiere conocer a los demás invitados."
+      },
+      "goals": [
+        {
+          "en": "Check people's names or roles with \"Sei..., vero?\" or \"È..., vero?\"",
+          "ru": "Уточнить имена или роли людей с помощью «Sei..., vero?» или «È..., vero?»",
+          "es": "Comprobar nombres o papeles con «Sei..., vero?» o «È..., vero?»"
+        },
+        {
+          "en": "Describe at least three people with adjectives that agree",
+          "ru": "Описать не меньше трёх человек, согласуя прилагательные",
+          "es": "Describir al menos a tres personas con adjetivos que concuerden"
+        },
+        {
+          "en": "Describe a group in the plural (Sono simpatici...)",
+          "ru": "Описать группу во множественном числе (Sono simpatici...)",
+          "es": "Describir a un grupo en plural (Sono simpatici...)"
+        },
+        {
+          "en": "Make small talk with \"Bella giornata, no?\" or \"Tutto bene?\"",
+          "ru": "Поддержать беседу фразами «Bella giornata, no?» или «Tutto bene?»",
+          "es": "Charlar con «Bella giornata, no?» o «Tutto bene?»"
+        }
+      ],
+      "target_vocabulary": [
+        "simpatico",
+        "bello",
+        "alto",
+        "piccolo",
+        "allegro",
+        "contento",
+        "carino",
+        "italiano"
+      ],
+      "target_structures": [
+        "Sei..., vero?",
+        "Lui è... / Lei è...",
+        "Loro sono + aggettivo plurale",
+        "Bella giornata, no?"
+      ],
+      "opening_it": "Ciao! Che bello, sei qui! Guarda: il ragazzo alto è Marco. E la ragazza piccola? Secondo te, chi è?",
+      "hints_it": [
+        "È Anna, vero?",
+        "Lei è simpatica.",
+        "Loro sono italiani?",
+        "Il cane è piccolo e carino.",
+        "Bella festa, no?"
+      ]
+    },
+    {
+      "id": "S-A1L1-6-02",
+      "title": {
+        "it": "Al bar: due cappuccini, per favore",
+        "en": "At the bar: two cappuccinos, please",
+        "ru": "В баре: два капучино, пожалуйста",
+        "es": "En el bar: dos capuchinos, por favor"
+      },
+      "register": "neutral",
+      "setting": {
+        "en": "A busy bar in Rome in the morning. You order breakfast for yourself and a friend and pay at the till.",
+        "ru": "Утро, оживлённый бар в Риме. Вы заказываете завтрак для себя и друга и платите на кассе.",
+        "es": "Un bar concurrido de Roma por la mañana. Pides el desayuno para ti y un amigo y pagas en la caja."
+      },
+      "ai_role": {
+        "name": "Massimo",
+        "gender": "male",
+        "description": {
+          "en": "A fast but friendly barista who repeats the order in the plural and says prices with numbers up to ten.",
+          "ru": "Быстрый, но приветливый бариста, который повторяет заказ во множественном числе и называет цены числами до десяти.",
+          "es": "Un camarero rápido pero amable que repite el pedido en plural y dice los precios con números hasta diez."
+        }
+      },
+      "learner_role": {
+        "en": "A customer ordering for two people.",
+        "ru": "Посетитель, который заказывает на двоих.",
+        "es": "Un cliente que pide para dos personas."
+      },
+      "goals": [
+        {
+          "en": "Order two drinks and two pastries using plurals",
+          "ru": "Заказать два напитка и две выпечки, используя множественное число",
+          "es": "Pedir dos bebidas y dos bollos usando el plural"
+        },
+        {
+          "en": "Ask about the food with an adjective (fresco, caldo, freddo)",
+          "ru": "Спросить о еде с прилагательным (fresco, caldo, freddo)",
+          "es": "Preguntar por la comida con un adjetivo (fresco, caldo, freddo)"
+        },
+        {
+          "en": "Ask \"Quanto fa?\" and understand the price",
+          "ru": "Спросить «Quanto fa?» и понять цену",
+          "es": "Preguntar «Quanto fa?» y entender el precio"
+        },
+        {
+          "en": "Thank and say goodbye",
+          "ru": "Поблагодарить и попрощаться",
+          "es": "Dar las gracias y despedirte"
+        }
+      ],
+      "target_vocabulary": [
+        "cappuccino",
+        "espresso",
+        "cornetto",
+        "acqua",
+        "caldo",
+        "freddo",
+        "fresco",
+        "euro"
+      ],
+      "target_structures": [
+        "Due cappuccini, per favore.",
+        "Sono freschi?",
+        "Basta così.",
+        "Quanto fa?",
+        "Grazie a Lei!"
+      ],
+      "opening_it": "Buongiorno! Prego, che cosa prendete?",
+      "hints_it": [
+        "Due cappuccini, per favore.",
+        "I cornetti sono freschi?",
+        "Un'acqua fredda.",
+        "Sì, basta così. Quanto fa?",
+        "Grazie a Lei! Buona giornata!"
+      ]
+    }
+  ],
+  "review_vocabulary": [
+    "w_uno",
+    "w_due",
+    "w_tre",
+    "w_quattro",
+    "w_cinque",
+    "w_sei",
+    "w_sette",
+    "w_otto",
+    "w_nove",
+    "w_dieci",
+    "w_pasta",
+    "w_vino",
+    "w_stazione",
+    "w_piazza",
+    "w_macchina",
+    "w_treno",
+    "w_mare",
+    "w_pizza",
+    "w_cappuccino",
+    "w_bravo",
+    "w_lezione",
+    "w_pagina",
+    "w_studente",
+    "w_insegnante",
+    "w_signore",
+    "w_signora",
+    "w_scuola",
+    "w_tiramisu",
+    "w_mozzarella",
+    "w_spaghetti",
+    "w_simpatico",
+    "w_cane",
+    "w_italiano_adje",
+    "w_libero",
+    "w_classe",
+    "w_giornale",
+    "w_fiore",
+    "w_chiave",
+    "w_pesce",
+    "w_cameriere",
+    "w_ventilatore",
+    "w_colazione",
+    "w_direttrice",
+    "w_cellulare",
+    "w_maschile",
+    "w_femminile",
+    "w_sostantivo"
   ]
 }

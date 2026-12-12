@@ -1,0 +1,1738 @@
+{
+  "lesson_info": {
+    "id": "A1-L8-2",
+    "title": "Al matrimonio",
+    "level": "A1",
+    "unit": 8,
+    "session": 2,
+    "unit_title": {
+      "it": "Al matrimonio",
+      "en": "At the wedding",
+      "ru": "На свадьбе",
+      "es": "En la boda"
+    },
+    "objectives": {
+      "it": [
+        "Ripasso: personalità",
+        "Comprensione orale: Com'è di carattere?",
+        "Grammatica: i possessivi",
+        "Attività comunicativa: Che tipo è?"
+      ],
+      "en": [
+        "Review: personality",
+        "Listening: \"Com'è di carattere?\" (What's his character like?)",
+        "Grammar: possessives",
+        "Speaking activity: \"Che tipo è?\" (What is he/she like?)"
+      ],
+      "ru": [
+        "Повторение: личность и характер",
+        "Аудирование: «Com'è di carattere?» (Какой у него характер?)",
+        "Грамматика: притяжательные прилагательные",
+        "Коммуникативное задание: «Che tipo è?» (Что он/она за человек?)"
+      ],
+      "es": [
+        "Repaso: la personalidad",
+        "Comprensión auditiva: «Com'è di carattere?» (¿Qué carácter tiene?)",
+        "Gramática: los posesivos",
+        "Actividad comunicativa: «Che tipo è?» (¿Cómo es?)"
+      ]
+    }
+  },
+  "language_rules": [
+    {
+      "id": "A1-L8-2-R01",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Possessive adjectives",
+        "ru": "Притяжательные прилагательные",
+        "es": "Los adjetivos posesivos"
+      },
+      "description": {
+        "en": "A possessive agrees in gender and number with the thing owned, not with the owner: Marco e la sua borsa, Anna e il suo cane. It normally comes with the definite article: il mio amico, le tue scarpe. Loro never changes and always keeps the article: il loro gatto, le loro amiche. The formal Suo (\"your\", with Lei) is written with a capital S.",
+        "ru": "Притяжательное прилагательное согласуется в роде и числе с тем, что принадлежит, а не с владельцем: Marco e la sua borsa (Марко и его сумка), Anna e il suo cane (Анна и её собака). Обычно перед ним стоит определённый артикль: il mio amico, le tue scarpe. Loro никогда не меняется и всегда с артиклем: il loro gatto, le loro amiche. Вежливое Suo («ваш» при обращении на Lei) пишется с заглавной буквы.",
+        "es": "El posesivo concuerda en género y número con la cosa poseída, no con el poseedor: Marco e la sua borsa, Anna e il suo cane. A diferencia del español, normalmente va con el artículo determinado: il mio amico (literalmente «el mi amigo»), le tue scarpe. Loro no cambia nunca y siempre lleva artículo: il loro gatto, le loro amiche. El Suo formal («su», de usted) se escribe con S mayúscula."
+      },
+      "table": {
+        "headers": [
+          "",
+          "maschile singolare",
+          "femminile singolare",
+          "maschile plurale",
+          "femminile plurale"
+        ],
+        "rows": [
+          [
+            "io",
+            "il mio",
+            "la mia",
+            "i miei",
+            "le mie"
+          ],
+          [
+            "tu",
+            "il tuo",
+            "la tua",
+            "i tuoi",
+            "le tue"
+          ],
+          [
+            "lui / lei / Lei",
+            "il suo / il Suo",
+            "la sua / la Sua",
+            "i suoi / i Suoi",
+            "le sue / le Sue"
+          ],
+          [
+            "noi",
+            "il nostro",
+            "la nostra",
+            "i nostri",
+            "le nostre"
+          ],
+          [
+            "voi",
+            "il vostro",
+            "la vostra",
+            "i vostri",
+            "le vostre"
+          ],
+          [
+            "loro",
+            "il loro",
+            "la loro",
+            "i loro",
+            "le loro"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "I miei amici sono simpatici.",
+          "en": "My friends are nice.",
+          "ru": "Мои друзья приятные люди.",
+          "es": "Mis amigos son majos."
+        },
+        {
+          "it": "Com'è la tua nuova collega?",
+          "en": "What's your new colleague like?",
+          "ru": "Какая твоя новая коллега?",
+          "es": "¿Cómo es tu nueva compañera de trabajo?"
+        },
+        {
+          "it": "Marco ama la sua bicicletta.",
+          "en": "Marco loves his bike.",
+          "ru": "Марко обожает свой велосипед.",
+          "es": "Marco adora su bicicleta."
+        },
+        {
+          "it": "I nostri vicini di casa sono gentili.",
+          "en": "Our neighbours are kind.",
+          "ru": "Наши соседи добрые.",
+          "es": "Nuestros vecinos son amables."
+        },
+        {
+          "it": "Signora, ecco la Sua giacca.",
+          "en": "Madam, here's your jacket.",
+          "ru": "Синьора, вот ваш пиджак.",
+          "es": "Señora, aquí tiene su chaqueta."
+        },
+        {
+          "it": "No, sono i miei soldi!",
+          "en": "No, it's my money!",
+          "ru": "Нет, это мои деньги!",
+          "es": "¡No, es mi dinero!"
+        }
+      ]
+    },
+    {
+      "id": "A1-L8-2-R02",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "di + name, suo and loro",
+        "ru": "di + имя, suo и loro",
+        "es": "di + nombre, suo y loro"
+      },
+      "description": {
+        "en": "To say whose something is with a name, Italian uses di: il gatto di Marco (Marco's cat). If you replace one owner, man or woman, use suo: il gatto di Marco = il suo gatto, il gatto di Giulia = il suo gatto. If there are several owners, use loro: il gatto di Marco e Giulia = il loro gatto.",
+        "ru": "Чтобы сказать, чьё что-то, с именем, в итальянском используют di: il gatto di Marco (кот Марко). Если заменить одного владельца — мужчину или женщину, — используют suo: il gatto di Marco = il suo gatto (его кот), il gatto di Giulia = il suo gatto (её кот). Если владельцев несколько — loro: il gatto di Marco e Giulia = il loro gatto (их кот). Особого слова, как русское «свой», нет: Marco ama il suo gatto — «Марко любит своего кота».",
+        "es": "Para decir de quién es algo con un nombre, el italiano usa di: il gatto di Marco (el gato de Marco). Si sustituyes a un solo poseedor, hombre o mujer, usas suo: il gatto di Marco = il suo gatto, il gatto di Giulia = il suo gatto. Si hay varios poseedores, usas loro: il gatto di Marco e Giulia = il loro gatto. Ojo: en español «su» sirve para todos los casos; en italiano no."
+      },
+      "table": {
+        "headers": [
+          "con il nome",
+          "con il possessivo"
+        ],
+        "rows": [
+          [
+            "il gatto di Marco",
+            "il suo gatto"
+          ],
+          [
+            "la casa di Giulia",
+            "la sua casa"
+          ],
+          [
+            "le scarpe di Anna",
+            "le sue scarpe"
+          ],
+          [
+            "il gatto di Marco e Giulia",
+            "il loro gatto"
+          ],
+          [
+            "i figli di Paolo e Sara",
+            "i loro figli"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Il gatto di Marco → il suo gatto",
+          "en": "Marco's cat → his cat",
+          "ru": "кот Марко → его кот",
+          "es": "el gato de Marco → su gato"
+        },
+        {
+          "it": "Il gatto di Giulia → il suo gatto",
+          "en": "Giulia's cat → her cat",
+          "ru": "кот Джулии → её кот",
+          "es": "el gato de Giulia → su gato"
+        },
+        {
+          "it": "Il gatto di Marco e Giulia → il loro gatto",
+          "en": "Marco and Giulia's cat → their cat",
+          "ru": "кот Марко и Джулии → их кот",
+          "es": "el gato de Marco y Giulia → su gato (de ellos)"
+        },
+        {
+          "it": "Anna e Paolo abitano con i loro amici.",
+          "en": "Anna and Paolo live with their friends.",
+          "ru": "Анна и Паоло живут со своими друзьями.",
+          "es": "Anna y Paolo viven con sus amigos."
+        },
+        {
+          "it": "La macchina di Luca è rotta: la sua macchina è vecchia.",
+          "en": "Luca's car is broken: his car is old.",
+          "ru": "Машина Луки сломалась: у него старая машина.",
+          "es": "El coche de Luca está roto: su coche es viejo."
+        }
+      ]
+    },
+    {
+      "id": "A1-L8-2-R03",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "sembrare: giving an impression",
+        "ru": "sembrare: делиться впечатлением",
+        "es": "sembrare: dar una impresión"
+      },
+      "description": {
+        "en": "Sembrare means \"to seem\". With one person use sembra, with several sembrano, and the adjective agrees: Mi sembra simpatico → Mi sembrano simpatici. Mi sembra means \"he / she seems to me\". You can also say Sembra una persona + adjective. To ask about character use Com'è di carattere? or Che tipo è?",
+        "ru": "Sembrare значит «казаться». Об одном человеке говорят sembra, о нескольких — sembrano, а прилагательное согласуется: Mi sembra simpatico → Mi sembrano simpatici. Mi sembra — «мне кажется, он / она...». Можно сказать и так: Sembra una persona + прилагательное. О характере спрашивают Com'è di carattere? или Che tipo è?",
+        "es": "Sembrare significa «parecer». Con una persona se dice sembra, con varias sembrano, y el adjetivo concuerda: Mi sembra simpatico → Mi sembrano simpatici. Mi sembra significa «me parece». También se puede decir Sembra una persona + adjetivo. Para preguntar por el carácter: Com'è di carattere? o Che tipo è?"
+      },
+      "table": {
+        "headers": [
+          "",
+          "una persona",
+          "più persone"
+        ],
+        "rows": [
+          [
+            "sembrare",
+            "Mi sembra simpatico.",
+            "Mi sembrano simpatici."
+          ],
+          [
+            "",
+            "Sembra tranquilla.",
+            "Sembrano tranquille."
+          ],
+          [
+            "",
+            "Sembra ottimista.",
+            "Sembrano ottimisti."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Mi sembra simpatico, gentile.",
+          "en": "He seems nice and kind to me.",
+          "ru": "Мне кажется, он приятный и добрый.",
+          "es": "Me parece simpático y amable."
+        },
+        {
+          "it": "Mi sembrano simpatici, gentili.",
+          "en": "They seem nice and kind to me.",
+          "ru": "Мне кажется, они приятные и добрые.",
+          "es": "Me parecen simpáticos y amables."
+        },
+        {
+          "it": "Sembra una persona tranquilla e dolce.",
+          "en": "She seems a calm, sweet person.",
+          "ru": "Она кажется спокойным и милым человеком.",
+          "es": "Parece una persona tranquila y dulce."
+        },
+        {
+          "it": "Oggi sembri stanca.",
+          "en": "You look tired today.",
+          "ru": "Ты сегодня выглядишь уставшей.",
+          "es": "Hoy pareces cansada."
+        },
+        {
+          "it": "– Com'è di carattere? – Mi sembra un po' chiuso.",
+          "en": "– What's his character like? – He seems a bit reserved to me.",
+          "ru": "– Какой у него характер? – По-моему, он немного замкнутый.",
+          "es": "– ¿Qué carácter tiene? – Me parece un poco reservado."
+        }
+      ]
+    },
+    {
+      "id": "A1-L8-2-R04",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "Personality: positive and negative",
+        "ru": "Характер: положительные и отрицательные черты",
+        "es": "La personalidad: rasgos positivos y negativos"
+      },
+      "description": {
+        "en": "Some useful positive adjectives are attivo, educato, divertente (fun), dolce (sweet), intelligente, interessante, vivace (lively) and solare (sunny, cheerful). Negative ones include pigro (lazy), passivo, maleducato, noioso (boring), aggressivo and agitato (restless). Remember: divertente describes a person or thing that is fun; divertito describes how someone feels.",
+        "ru": "Полезные «положительные» прилагательные: attivo (активный), educato (воспитанный), divertente (весёлый, забавный), dolce (милый, нежный), intelligente, interessante, vivace (живой, бойкий) и solare («солнечный», жизнерадостный). «Отрицательные»: pigro (ленивый), passivo (пассивный), maleducato (невоспитанный), noioso (скучный), aggressivo (агрессивный) и agitato (беспокойный, взвинченный). Запомните: divertente — человек или вещь, с которыми весело; divertito — тот, кому весело сейчас.",
+        "es": "Algunos adjetivos positivos útiles son attivo, educato, divertente (divertido), dolce (dulce, cariñoso), intelligente, interessante, vivace (vivo, animado) y solare (alegre, risueño). Entre los negativos: pigro (perezoso, vago), passivo, maleducato, noioso (aburrido), aggressivo y agitato (inquieto, alterado). Recuerda: divertente describe a una persona o cosa divertida; divertito, a alguien que se lo está pasando bien."
+      },
+      "table": {
+        "headers": [
+          "positivo",
+          "negativo"
+        ],
+        "rows": [
+          [
+            "attivo",
+            "pigro / passivo"
+          ],
+          [
+            "educato",
+            "maleducato"
+          ],
+          [
+            "divertente",
+            "noioso"
+          ],
+          [
+            "calmo",
+            "agitato"
+          ],
+          [
+            "dolce",
+            "aggressivo"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Daniele è carino, aperto e molto divertente.",
+          "en": "Daniele is cute, open and very funny.",
+          "ru": "Даниэле симпатичный, открытый и очень весёлый.",
+          "es": "Daniele es mono, abierto y muy divertido."
+        },
+        {
+          "it": "Il mio collega è intelligente ma un po' pigro.",
+          "en": "My colleague is intelligent but a bit lazy.",
+          "ru": "Мой коллега умный, но немного ленивый.",
+          "es": "Mi compañero de trabajo es inteligente pero un poco vago."
+        },
+        {
+          "it": "Sono una persona solare e attiva.",
+          "en": "I'm a sunny, active person.",
+          "ru": "Я жизнерадостный и активный человек.",
+          "es": "Soy una persona alegre y activa."
+        },
+        {
+          "it": "Non gli piacciono le persone troppo vivaci.",
+          "en": "He doesn't like overly lively people.",
+          "ru": "Ему не нравятся слишком бойкие люди.",
+          "es": "No le gustan las personas demasiado movidas."
+        },
+        {
+          "it": "Il film è noioso, ma i bambini sono divertiti.",
+          "en": "The film is boring, but the children are having fun.",
+          "ru": "Фильм скучный, но детям весело.",
+          "es": "La película es aburrida, pero los niños se lo pasan bien."
+        }
+      ]
+    },
+    {
+      "id": "A1-L8-2-R05",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "People in our life",
+        "ru": "Люди в нашей жизни",
+        "es": "Las personas de nuestra vida"
+      },
+      "description": {
+        "en": "Words for social relationships often come with a possessive: il mio vicino di casa (neighbour), la mia collega, il mio capo (boss), il mio compagno di classe, il mio compagno di stanza, la mia coinquilina (flatmate), il mio fidanzato, la mia ragazza (girlfriend). Collega is masculine or feminine: il collega, la collega, but i colleghi, le colleghe.",
+        "ru": "Слова, обозначающие отношения между людьми, часто употребляются с притяжательным прилагательным: il mio vicino di casa (мой сосед), la mia collega (моя коллега), il mio capo (мой начальник), il mio compagno di classe (одноклассник), il mio compagno di stanza (сосед по комнате), la mia coinquilina (соседка по квартире), il mio fidanzato (мой парень, жених), la mia ragazza (моя девушка). Collega бывает мужского и женского рода: il collega, la collega, но i colleghi, le colleghe.",
+        "es": "Las palabras de relaciones sociales suelen ir con un posesivo: il mio vicino di casa (vecino), la mia collega (compañera de trabajo), il mio capo (jefe), il mio compagno di classe (compañero de clase), il mio compagno di stanza (compañero de habitación), la mia coinquilina (compañera de piso), il mio fidanzato (novio), la mia ragazza (novia). Collega es masculino o femenino: il collega, la collega, pero i colleghi, le colleghe."
+      },
+      "examples": [
+        {
+          "it": "Il mio capo è molto serio.",
+          "en": "My boss is very serious.",
+          "ru": "Мой начальник очень серьёзный.",
+          "es": "Mi jefe es muy serio."
+        },
+        {
+          "it": "Le mie colleghe sono simpatiche.",
+          "en": "My (female) colleagues are nice.",
+          "ru": "Мои коллеги очень приятные.",
+          "es": "Mis compañeras de trabajo son majas."
+        },
+        {
+          "it": "La mia coinquilina non lava mai i piatti!",
+          "en": "My flatmate never washes the dishes!",
+          "ru": "Моя соседка по квартире никогда не моет посуду!",
+          "es": "¡Mi compañera de piso nunca friega los platos!"
+        },
+        {
+          "it": "Il suo fidanzato è affettuoso.",
+          "en": "Her boyfriend is affectionate.",
+          "ru": "Её парень очень ласковый.",
+          "es": "Su novio es cariñoso."
+        },
+        {
+          "it": "I miei compagni di classe sono di paesi diversi.",
+          "en": "My classmates are from different countries.",
+          "ru": "Мои одноклассники из разных стран.",
+          "es": "Mis compañeros de clase son de países diferentes."
+        }
+      ]
+    },
+    {
+      "id": "A1-L8-2-R06",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Talking about other people's likes",
+        "ru": "Как рассказать, что нравится другим",
+        "es": "Hablar de los gustos de otras personas"
+      },
+      "description": {
+        "en": "With piacere, \"to him\" is gli and \"to her\" is le: Gli piace leggere (he likes reading), Le piace uscire (she likes going out). Use piace with one thing or a verb, and piacciono with plural things: Non gli piacciono le persone noiose. To ask, say Che cosa gli piace? or Chi le piace?",
+        "ru": "С глаголом piacere «ему» — gli, «ей» — le: Gli piace leggere (ему нравится читать), Le piace uscire (ей нравится гулять, ходить куда-нибудь). Piace употребляется с одним предметом или с глаголом, piacciono — с несколькими предметами: Non gli piacciono le persone noiose. Вопрос: Che cosa gli piace? (Что ему нравится?) или Chi le piace? (Кто ей нравится?)",
+        "es": "Con piacere, «a él» es gli y «a ella» es le: Gli piace leggere (le gusta leer), Le piace uscire (le gusta salir). Piace va con una cosa o un verbo, y piacciono con cosas en plural: Non gli piacciono le persone noiose. Para preguntar: Che cosa gli piace? o Chi le piace?"
+      },
+      "examples": [
+        {
+          "it": "A Paolo piace leggere. Gli piace anche stare in silenzio.",
+          "en": "Paolo likes reading. He also likes being quiet.",
+          "ru": "Паоло любит читать. Ещё ему нравится тишина.",
+          "es": "A Paolo le gusta leer. También le gusta estar en silencio."
+        },
+        {
+          "it": "A Laura piace stare in compagnia.",
+          "en": "Laura likes being with other people.",
+          "ru": "Лауре нравится быть в компании.",
+          "es": "A Laura le gusta estar con gente."
+        },
+        {
+          "it": "– Che cosa le piace? – Le piacciono i gatti.",
+          "en": "– What does she like? – She likes cats.",
+          "ru": "– Что ей нравится? – Ей нравятся кошки.",
+          "es": "– ¿Qué le gusta? – Le gustan los gatos."
+        },
+        {
+          "it": "Non gli piacciono le persone maleducate.",
+          "en": "He doesn't like rude people.",
+          "ru": "Ему не нравятся невоспитанные люди.",
+          "es": "No le gustan las personas maleducadas."
+        }
+      ]
+    },
+    {
+      "id": "A1-L8-2-R07",
+      "category": {
+        "en": "Pronunciation",
+        "ru": "Произношение",
+        "es": "Pronunciación"
+      },
+      "rule": {
+        "en": "Word stress",
+        "ru": "Ударение в словах",
+        "es": "El acento de las palabras"
+      },
+      "description": {
+        "en": "Some words of this lesson are often stressed wrongly. The stress falls on the marked vowel: sémbra, tìmido, simpàtico, antipàtico, caràttere, automòbile, personalità. Words ending in an accented vowel, like personalità, are always stressed on the last syllable, and the accent is written.",
+        "ru": "В некоторых словах этого урока часто ошибаются с ударением. Ударный гласный отмечен: sémbra, tìmido, simpàtico, antipàtico, caràttere, automòbile, personalità. Слова, которые оканчиваются на гласный с графическим ударением, как personalità, всегда произносятся с ударением на последний слог, и этот знак пишется.",
+        "es": "Algunas palabras de esta lección se acentúan mal a menudo. El acento cae en la vocal marcada: sémbra, tìmido, simpàtico, antipàtico, caràttere, automòbile, personalità. Las palabras que terminan en vocal con tilde, como personalità, siempre llevan el acento en la última sílaba, y la tilde se escribe."
+      },
+      "examples": [
+        {
+          "it": "Sembra una persona timida.",
+          "en": "He / She seems a shy person.",
+          "ru": "Он / она кажется застенчивым человеком.",
+          "es": "Parece una persona tímida."
+        },
+        {
+          "it": "Ha un carattere simpatico.",
+          "en": "He / She has a nice character.",
+          "ru": "У него / неё приятный характер.",
+          "es": "Tiene un carácter simpático."
+        },
+        {
+          "it": "La sua automobile è nuova.",
+          "en": "His / Her car is new.",
+          "ru": "У него / неё новая машина.",
+          "es": "Su coche es nuevo."
+        },
+        {
+          "it": "Ha una personalità forte.",
+          "en": "He / She has a strong personality.",
+          "ru": "У него / неё сильный характер.",
+          "es": "Tiene una personalidad fuerte."
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L8-2-P01",
+      "it": "Com'è di carattere?",
+      "en": "What's his / her character like?",
+      "ru": "Какой у него / неё характер?",
+      "es": "¿Qué carácter tiene?",
+      "function": {
+        "en": "asking about someone's character",
+        "ru": "спросить о характере человека",
+        "es": "preguntar por el carácter de alguien"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L8-2-P02",
+      "it": "Che tipo è?",
+      "en": "What is he / she like?",
+      "ru": "Что он / она за человек?",
+      "es": "¿Cómo es?",
+      "function": {
+        "en": "asking what someone is like",
+        "ru": "спросить, что за человек",
+        "es": "preguntar cómo es alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L8-2-P03",
+      "it": "Mi sembra simpatico, gentile.",
+      "en": "He seems nice and kind to me.",
+      "ru": "Мне кажется, он приятный и добрый.",
+      "es": "Me parece simpático y amable.",
+      "function": {
+        "en": "giving your impression of someone",
+        "ru": "поделиться впечатлением о человеке",
+        "es": "dar tu impresión sobre alguien"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L8-2-P04",
+      "it": "Mi sembrano simpatici, gentili.",
+      "en": "They seem nice and kind to me.",
+      "ru": "Мне кажется, они приятные и добрые.",
+      "es": "Me parecen simpáticos y amables.",
+      "function": {
+        "en": "giving your impression of several people",
+        "ru": "поделиться впечатлением о нескольких людях",
+        "es": "dar tu impresión sobre varias personas"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L8-2-P05",
+      "it": "Sembra una persona simpatica e tranquilla.",
+      "en": "She seems a nice, calm person.",
+      "ru": "Она кажется приятным и спокойным человеком.",
+      "es": "Parece una persona simpática y tranquila.",
+      "function": {
+        "en": "describing someone from a first impression",
+        "ru": "описать человека по первому впечатлению",
+        "es": "describir a alguien por la primera impresión"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L8-2-P06",
+      "it": "Che cosa gli piace?",
+      "en": "What does he like?",
+      "ru": "Что ему нравится?",
+      "es": "¿Qué le gusta (a él)?",
+      "function": {
+        "en": "asking about someone's likes",
+        "ru": "спросить, что нравится человеку",
+        "es": "preguntar por los gustos de alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L8-2-P07",
+      "it": "Gli piace leggere.",
+      "en": "He likes reading.",
+      "ru": "Ему нравится читать.",
+      "es": "Le gusta leer.",
+      "function": {
+        "en": "saying what someone likes",
+        "ru": "сказать, что нравится другому",
+        "es": "decir qué le gusta a alguien"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L8-2-P08",
+      "it": "Le piace uscire e stare in compagnia.",
+      "en": "She likes going out and being with other people.",
+      "ru": "Ей нравится гулять и быть в компании.",
+      "es": "Le gusta salir y estar con gente.",
+      "function": {
+        "en": "saying what someone likes",
+        "ru": "сказать, что нравится другому",
+        "es": "decir qué le gusta a alguien"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L8-2-P09",
+      "it": "Non gli piacciono le persone troppo vivaci.",
+      "en": "He doesn't like overly lively people.",
+      "ru": "Ему не нравятся слишком бойкие люди.",
+      "es": "No le gustan las personas demasiado movidas.",
+      "function": {
+        "en": "saying what someone dislikes",
+        "ru": "сказать, что не нравится другому",
+        "es": "decir qué no le gusta a alguien"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L8-2-P10",
+      "it": "Sono una persona allegra e solare.",
+      "en": "I'm a cheerful, sunny person.",
+      "ru": "Я весёлый и жизнерадостный человек.",
+      "es": "Soy una persona alegre y risueña.",
+      "function": {
+        "en": "describing yourself positively",
+        "ru": "описать себя с хорошей стороны",
+        "es": "describirte de forma positiva"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L8-2-P11",
+      "it": "No, sono i miei soldi!",
+      "en": "No, it's my money!",
+      "ru": "Нет, это мои деньги!",
+      "es": "¡No, es mi dinero!",
+      "function": {
+        "en": "claiming something is yours",
+        "ru": "заявить, что вещь ваша",
+        "es": "reclamar que algo es tuyo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L8-2-P12",
+      "it": "Cosa ti piace di più del tuo paese?",
+      "en": "What do you like most about your country?",
+      "ru": "Что тебе больше всего нравится в твоей стране?",
+      "es": "¿Qué es lo que más te gusta de tu país?",
+      "function": {
+        "en": "asking about someone's country",
+        "ru": "спросить о стране собеседника",
+        "es": "preguntar por el país de alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L8-2-P13",
+      "it": "Ci abitano i miei genitori.",
+      "en": "My parents live there.",
+      "ru": "Там живут мои родители.",
+      "es": "Allí viven mis padres.",
+      "function": {
+        "en": "saying who lives in a place",
+        "ru": "сказать, кто живёт в каком-то месте",
+        "es": "decir quién vive en un lugar"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L8-2-P14",
+      "it": "Quante ore di volo ci sono?",
+      "en": "How many hours is the flight?",
+      "ru": "Сколько часов лететь?",
+      "es": "¿Cuántas horas de vuelo son?",
+      "function": {
+        "en": "asking about flight time",
+        "ru": "спросить о продолжительности полёта",
+        "es": "preguntar por la duración del vuelo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L8-2-P15",
+      "it": "Ho solo il bagaglio a mano.",
+      "en": "I only have hand luggage.",
+      "ru": "У меня только ручная кладь.",
+      "es": "Solo llevo equipaje de mano.",
+      "function": {
+        "en": "talking about your luggage",
+        "ru": "рассказать о своём багаже",
+        "es": "hablar de tu equipaje"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L8-2-P16",
+      "it": "Ancora l'ultimo sforzo!",
+      "en": "One last effort!",
+      "ru": "Последнее усилие!",
+      "es": "¡Un último esfuerzo!",
+      "function": {
+        "en": "encouraging someone",
+        "ru": "подбодрить кого-то",
+        "es": "animar a alguien"
+      },
+      "register": "informal"
+    }
+  ],
+  "classroom_instructions": [
+    {
+      "it": "Completa.",
+      "en": "Complete.",
+      "ru": "Дополни.",
+      "es": "Completa."
+    },
+    {
+      "it": "Trasforma al plurale.",
+      "en": "Change into the plural.",
+      "ru": "Поставь во множественное число.",
+      "es": "Pasa al plural."
+    },
+    {
+      "it": "Ascoltate e completate.",
+      "en": "Listen and complete.",
+      "ru": "Послушайте и дополните.",
+      "es": "Escuchad y completad."
+    },
+    {
+      "it": "Parlate di un vostro amico / una vostra amica.",
+      "en": "Talk about a friend of yours.",
+      "ru": "Расскажите о своём друге / своей подруге.",
+      "es": "Hablad de un amigo / una amiga vuestro/a."
+    },
+    {
+      "it": "Motiva le tue risposte.",
+      "en": "Give reasons for your answers.",
+      "ru": "Объясни свои ответы.",
+      "es": "Justifica tus respuestas."
+    },
+    {
+      "it": "Lavorate a coppie.",
+      "en": "Work in pairs.",
+      "ru": "Работайте в парах.",
+      "es": "Trabajad en parejas."
+    },
+    {
+      "it": "Scegli una di queste persone e descrivila.",
+      "en": "Choose one of these people and describe him or her.",
+      "ru": "Выбери одного из этих людей и опиши его.",
+      "es": "Elige a una de estas personas y descríbela."
+    },
+    {
+      "it": "Scegli.",
+      "en": "Choose.",
+      "ru": "Выбери.",
+      "es": "Elige."
+    },
+    {
+      "it": "Scrivi le frasi.",
+      "en": "Write the sentences.",
+      "ru": "Напиши предложения.",
+      "es": "Escribe las frases."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "D-A1L8-2-01",
+      "title": "Com'è il tuo coinquilino?",
+      "register": "informal",
+      "context": {
+        "en": "Anna asks her friend Bruno about the people he shares his new flat with.",
+        "ru": "Анна расспрашивает друга Бруно о людях, с которыми он теперь живёт в новой квартире.",
+        "es": "Anna le pregunta a su amigo Bruno por las personas con las que comparte su piso nuevo."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Anna",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Bruno",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Allora, Bruno, come va nella nuova casa?",
+          "en": "So, Bruno, how's it going in the new flat?",
+          "ru": "Ну что, Бруно, как тебе на новой квартире?",
+          "es": "Bueno, Bruno, ¿qué tal en la casa nueva?"
+        },
+        {
+          "speaker": "B",
+          "it": "Bene! I miei coinquilini mi sembrano simpatici.",
+          "en": "Good! My flatmates seem nice.",
+          "ru": "Хорошо! Соседи по квартире, по-моему, приятные.",
+          "es": "¡Bien! Mis compañeros de piso me parecen majos."
+        },
+        {
+          "speaker": "A",
+          "it": "Davvero? Che tipi sono?",
+          "en": "Really? What are they like?",
+          "ru": "Правда? И что они за люди?",
+          "es": "¿De verdad? ¿Cómo son?"
+        },
+        {
+          "speaker": "B",
+          "it": "Stefano è un po' timido, ma è dolce e molto intelligente. Gli piace cucinare.",
+          "en": "Stefano is a bit shy, but he's sweet and very intelligent. He likes cooking.",
+          "ru": "Стефано немного застенчивый, но милый и очень умный. Он любит готовить.",
+          "es": "Stefano es un poco tímido, pero es dulce y muy inteligente. Le gusta cocinar."
+        },
+        {
+          "speaker": "A",
+          "it": "Fantastico! E l'altro?",
+          "en": "Fantastic! And the other one?",
+          "ru": "Здорово! А второй?",
+          "es": "¡Genial! ¿Y el otro?"
+        },
+        {
+          "speaker": "B",
+          "it": "Roberto è il contrario: è vivace, solare e molto socievole. Gli piace fare sport e stare in compagnia.",
+          "en": "Roberto is the opposite: he's lively, sunny and very sociable. He likes doing sport and being with people.",
+          "ru": "Роберто — полная противоположность: живой, жизнерадостный и очень общительный. Он любит спорт и компании.",
+          "es": "Roberto es lo contrario: es vivo, alegre y muy sociable. Le gusta hacer deporte y estar con gente."
+        },
+        {
+          "speaker": "A",
+          "it": "E c'è anche una ragazza, no?",
+          "en": "And there's a girl too, isn't there?",
+          "ru": "А ещё там живёт девушка, да?",
+          "es": "Y también hay una chica, ¿no?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, Laura. Mi sembra gentile, ma è sempre agitata: studia medicina e ha gli esami.",
+          "en": "Yes, Laura. She seems kind, but she's always stressed: she studies medicine and has her exams.",
+          "ru": "Да, Лаура. По-моему, она добрая, но всё время на нервах: учится на медицинском, у неё экзамены.",
+          "es": "Sí, Laura. Me parece amable, pero siempre está agobiada: estudia medicina y tiene exámenes."
+        },
+        {
+          "speaker": "A",
+          "it": "E tu? Sei contento?",
+          "en": "And you? Are you happy?",
+          "ru": "А ты? Ты доволен?",
+          "es": "¿Y tú? ¿Estás contento?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, ma c'è un problema: i miei coinquilini non lavano mai i piatti!",
+          "en": "Yes, but there's a problem: my flatmates never wash the dishes!",
+          "ru": "Да, но есть одна проблема: мои соседи никогда не моют посуду!",
+          "es": "Sí, pero hay un problema: ¡mis compañeros de piso nunca friegan los platos!"
+        },
+        {
+          "speaker": "A",
+          "it": "Mamma mia! E chi lava i piatti?",
+          "en": "Oh my goodness! So who washes the dishes?",
+          "ru": "Ничего себе! А кто же моет посуду?",
+          "es": "¡Madre mía! ¿Y quién friega los platos?"
+        },
+        {
+          "speaker": "B",
+          "it": "Io, naturalmente! Sono troppo gentile.",
+          "en": "Me, of course! I'm too kind.",
+          "ru": "Я, конечно! Я слишком добрый.",
+          "es": "¡Yo, claro! Soy demasiado bueno."
+        },
+        {
+          "speaker": "A",
+          "it": "Sei gentile... o un po' passivo!",
+          "en": "You're kind... or a bit passive!",
+          "ru": "Добрый... или немного пассивный!",
+          "es": "Eres bueno... ¡o un poco pasivo!"
+        },
+        {
+          "speaker": "B",
+          "it": "Hai ragione!",
+          "en": "You're right!",
+          "ru": "Ты права!",
+          "es": "¡Tienes razón!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask Bruno what his flatmates are like.",
+            "ru": "Спросите Бруно, что за люди его соседи по квартире.",
+            "es": "Pregunta a Bruno cómo son sus compañeros de piso."
+          },
+          "expected_it": "Come sono i tuoi coinquilini?",
+          "accepted_it": [
+            "Come sono i tuoi coinquilini?",
+            "Che tipi sono i tuoi coinquilini?",
+            "Che tipi sono?",
+            "Come sono?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that Stefano likes cooking.",
+            "ru": "Скажите, что Стефано любит готовить.",
+            "es": "Di que a Stefano le gusta cocinar."
+          },
+          "expected_it": "A Stefano piace cucinare.",
+          "accepted_it": [
+            "A Stefano piace cucinare.",
+            "Gli piace cucinare.",
+            "Stefano ama cucinare."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that Laura seems kind to you.",
+            "ru": "Скажите, что Лаура кажется вам доброй.",
+            "es": "Di que Laura te parece amable."
+          },
+          "expected_it": "Laura mi sembra gentile.",
+          "accepted_it": [
+            "Laura mi sembra gentile.",
+            "Mi sembra gentile.",
+            "Laura sembra gentile.",
+            "Sembra gentile."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L8-2-02",
+      "title": "Le foto della festa",
+      "register": "informal",
+      "context": {
+        "en": "Carla shows Gianni photos of a party at her friend Davide's place and tells him who the people are.",
+        "ru": "Карла показывает Джанни фотографии с вечеринки у своего друга Давиде и рассказывает, кто есть кто.",
+        "es": "Carla le enseña a Gianni fotos de una fiesta en casa de su amigo Davide y le cuenta quién es cada persona."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Gianni",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Carla",
+          "gender": "female"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Chi è questa ragazza con la giacca rossa?",
+          "en": "Who is this girl in the red jacket?",
+          "ru": "Кто эта девушка в красном пиджаке?",
+          "es": "¿Quién es esta chica de la chaqueta roja?"
+        },
+        {
+          "speaker": "B",
+          "it": "È Marta, una collega di Davide.",
+          "en": "That's Marta, a colleague of Davide's.",
+          "ru": "Это Марта, коллега Давиде.",
+          "es": "Es Marta, una compañera de trabajo de Davide."
+        },
+        {
+          "speaker": "A",
+          "it": "Sembra simpatica. Che tipo è?",
+          "en": "She seems nice. What's she like?",
+          "ru": "Кажется приятной. Что она за человек?",
+          "es": "Parece maja. ¿Cómo es?"
+        },
+        {
+          "speaker": "B",
+          "it": "È molto divertente e attiva: fa sport tutti i giorni. E questo è il suo ragazzo, Tommaso.",
+          "en": "She's great fun and very active: she does sport every day. And this is her boyfriend, Tommaso.",
+          "ru": "Она очень весёлая и активная: каждый день занимается спортом. А это её парень, Томмазо.",
+          "es": "Es muy divertida y activa: hace deporte todos los días. Y este es su novio, Tommaso."
+        },
+        {
+          "speaker": "A",
+          "it": "E i due signori anziani?",
+          "en": "And the elderly couple?",
+          "ru": "А пожилая пара?",
+          "es": "¿Y los dos señores mayores?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sono i signori Neri, i vicini di casa di Davide.",
+          "en": "They're Mr and Mrs Neri, Davide's neighbours.",
+          "ru": "Это синьор и синьора Нери, соседи Давиде.",
+          "es": "Son los señores Neri, los vecinos de Davide."
+        },
+        {
+          "speaker": "A",
+          "it": "Mi sembrano un po' seri.",
+          "en": "They seem a bit serious to me.",
+          "ru": "Мне кажется, они немного серьёзные.",
+          "es": "Me parecen un poco serios."
+        },
+        {
+          "speaker": "B",
+          "it": "No, sono solo timidi. Il loro cane, invece, è molto vivace!",
+          "en": "No, they're just shy. Their dog, on the other hand, is very lively!",
+          "ru": "Нет, они просто стеснительные. А вот их собака очень бойкая!",
+          "es": "No, solo son tímidos. ¡Su perro, en cambio, es muy movido!"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, il loro cane è in tutte le foto! E i ragazzi vicino alla torta?",
+          "en": "Yes, their dog is in every photo! And the young people next to the cake?",
+          "ru": "Да, их собака на всех фотографиях! А ребята возле торта?",
+          "es": "¡Sí, su perro sale en todas las fotos! ¿Y los chicos que están al lado de la tarta?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sono i compagni di classe di Elena, la sorella di Davide.",
+          "en": "They're the classmates of Elena, Davide's sister.",
+          "ru": "Это одноклассники Елены, сестры Давиде.",
+          "es": "Son los compañeros de clase de Elena, la hermana de Davide."
+        },
+        {
+          "speaker": "A",
+          "it": "Mi sembrano allegri.",
+          "en": "They seem cheerful.",
+          "ru": "По-моему, они весёлые.",
+          "es": "Me parecen alegres."
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, sono allegri... e un po' maleducati: guarda, mangiano tutta la torta!",
+          "en": "Yes, they're cheerful... and a bit rude: look, they're eating the whole cake!",
+          "ru": "Да, весёлые... и немного невоспитанные: смотри, съедают весь торт!",
+          "es": "Sí, son alegres... y un poco maleducados: mira, ¡se comen toda la tarta!"
+        },
+        {
+          "speaker": "A",
+          "it": "Ha ha! E la festa è a casa di Davide? Che bella casa!",
+          "en": "Ha ha! And is the party at Davide's? What a lovely house!",
+          "ru": "Ха-ха! А вечеринка у Давиде дома? Какой красивый дом!",
+          "es": "¡Ja, ja! ¿Y la fiesta es en casa de Davide? ¡Qué casa tan bonita!"
+        },
+        {
+          "speaker": "B",
+          "it": "No, è la casa dei suoi genitori. Sono molto generosi!",
+          "en": "No, it's his parents' house. They're very generous!",
+          "ru": "Нет, это дом его родителей. Они очень щедрые!",
+          "es": "No, es la casa de sus padres. ¡Son muy generosos!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Say that Marta seems nice.",
+            "ru": "Скажите, что Марта кажется приятной.",
+            "es": "Di que Marta parece maja."
+          },
+          "expected_it": "Sembra simpatica.",
+          "accepted_it": [
+            "Sembra simpatica.",
+            "Mi sembra simpatica.",
+            "Marta sembra simpatica.",
+            "Marta mi sembra simpatica."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that Mr and Mrs Neri seem a bit serious to you.",
+            "ru": "Скажите, что синьор и синьора Нери кажутся вам немного серьёзными.",
+            "es": "Di que los señores Neri te parecen un poco serios."
+          },
+          "expected_it": "Mi sembrano un po' seri.",
+          "accepted_it": [
+            "Mi sembrano un po' seri.",
+            "Sembrano un po' seri.",
+            "I signori Neri mi sembrano un po' seri."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that the dog belongs to the Neris: it's their dog.",
+            "ru": "Скажите, что собака принадлежит Нери: это их собака.",
+            "es": "Di que el perro es de los Neri: es su perro."
+          },
+          "expected_it": "È il loro cane.",
+          "accepted_it": [
+            "È il loro cane.",
+            "È il cane dei signori Neri.",
+            "Il cane è il loro."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L8-2-01",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completa con l'articolo e il possessivo.",
+        "en": "Complete with the article and the possessive.",
+        "ru": "Дополни артиклем и притяжательным прилагательным.",
+        "es": "Completa con el artículo y el posesivo."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "___ (io) amici sono simpatici.",
+          "answer_it": "I miei",
+          "accepted_it": [
+            "I miei"
+          ]
+        },
+        {
+          "prompt_it": "Marco, com'è ___ (tu) nuova casa?",
+          "answer_it": "la tua",
+          "accepted_it": [
+            "la tua"
+          ]
+        },
+        {
+          "prompt_it": "Giulia parla sempre di ___ (lei) gatto.",
+          "answer_it": "il suo",
+          "accepted_it": [
+            "il suo"
+          ]
+        },
+        {
+          "prompt_it": "___ (noi) vicini di casa sono molto gentili.",
+          "answer_it": "I nostri",
+          "accepted_it": [
+            "I nostri"
+          ]
+        },
+        {
+          "prompt_it": "Ragazzi, dove sono ___ (voi) giacche?",
+          "answer_it": "le vostre",
+          "accepted_it": [
+            "le vostre"
+          ]
+        },
+        {
+          "prompt_it": "Paolo e Lucia amano ___ (loro) cane.",
+          "answer_it": "il loro",
+          "accepted_it": [
+            "il loro"
+          ]
+        },
+        {
+          "prompt_it": "Signora, ecco ___ (Lei) borsa.",
+          "answer_it": "la Sua",
+          "accepted_it": [
+            "la Sua",
+            "la sua"
+          ]
+        },
+        {
+          "prompt_it": "Ecco ___ (io) scarpe nuove!",
+          "answer_it": "le mie",
+          "accepted_it": [
+            "le mie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L8-2-02",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Scegli il possessivo giusto.",
+        "en": "Choose the right possessive.",
+        "ru": "Выбери правильное притяжательное прилагательное.",
+        "es": "Elige el posesivo correcto."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "il gatto di Marco → ___ gatto",
+          "options": [
+            "il suo",
+            "il loro",
+            "la sua"
+          ],
+          "answer_it": "il suo"
+        },
+        {
+          "prompt_it": "il gatto di Giulia → ___ gatto",
+          "options": [
+            "la sua",
+            "il suo",
+            "il loro"
+          ],
+          "answer_it": "il suo"
+        },
+        {
+          "prompt_it": "il gatto di Marco e Giulia → ___ gatto",
+          "options": [
+            "il suo",
+            "i loro",
+            "il loro"
+          ],
+          "answer_it": "il loro"
+        },
+        {
+          "prompt_it": "la macchina di Luca → ___ macchina",
+          "options": [
+            "il suo",
+            "la sua",
+            "la loro"
+          ],
+          "answer_it": "la sua"
+        },
+        {
+          "prompt_it": "le biciclette di Anna → ___ biciclette",
+          "options": [
+            "le sue",
+            "i suoi",
+            "le loro"
+          ],
+          "answer_it": "le sue"
+        },
+        {
+          "prompt_it": "i genitori di Sara e Paolo → ___ genitori",
+          "options": [
+            "i suoi",
+            "i loro",
+            "le loro"
+          ],
+          "answer_it": "i loro"
+        },
+        {
+          "prompt_it": "la casa dei signori Neri → ___ casa",
+          "options": [
+            "la sua",
+            "la loro",
+            "le loro"
+          ],
+          "answer_it": "la loro"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L8-2-03",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completa con sembrare o con l'aggettivo al plurale.",
+        "en": "Complete with sembrare or with the adjective in the plural.",
+        "ru": "Дополни глаголом sembrare или прилагательным во множественном числе.",
+        "es": "Completa con sembrare o con el adjetivo en plural."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Le tue amiche mi sembrano ___ (simpatico).",
+          "answer_it": "simpatiche",
+          "accepted_it": [
+            "simpatiche"
+          ]
+        },
+        {
+          "prompt_it": "Marco e Luca ___ (sembrare) ottimisti.",
+          "answer_it": "sembrano",
+          "accepted_it": [
+            "sembrano"
+          ]
+        },
+        {
+          "prompt_it": "Anna e Sara sembrano ___ (pessimista).",
+          "answer_it": "pessimiste",
+          "accepted_it": [
+            "pessimiste"
+          ]
+        },
+        {
+          "prompt_it": "Paolo e Giulia mi sembrano ___ (triste).",
+          "answer_it": "tristi",
+          "accepted_it": [
+            "tristi"
+          ]
+        },
+        {
+          "prompt_it": "I tuoi colleghi mi ___ (sembrare) educati.",
+          "answer_it": "sembrano",
+          "accepted_it": [
+            "sembrano"
+          ]
+        },
+        {
+          "prompt_it": "Le ragazze sembrano ___ (arrabbiato).",
+          "answer_it": "arrabbiate",
+          "accepted_it": [
+            "arrabbiate"
+          ]
+        },
+        {
+          "prompt_it": "Tu ___ (sembrare) stanco oggi.",
+          "answer_it": "sembri",
+          "accepted_it": [
+            "sembri"
+          ]
+        },
+        {
+          "prompt_it": "Voi ___ (sembrare) contenti!",
+          "answer_it": "sembrate",
+          "accepted_it": [
+            "sembrate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L8-2-04",
+      "type": "match",
+      "instruction": {
+        "it": "Abbina i contrari.",
+        "en": "Match the opposites.",
+        "ru": "Соотнеси антонимы.",
+        "es": "Relaciona los contrarios."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "left": "attivo",
+          "right": "pigro"
+        },
+        {
+          "left": "educato",
+          "right": "maleducato"
+        },
+        {
+          "left": "divertente",
+          "right": "noioso"
+        },
+        {
+          "left": "aperto",
+          "right": "chiuso"
+        },
+        {
+          "left": "calmo",
+          "right": "agitato"
+        },
+        {
+          "left": "simpatico",
+          "right": "antipatico"
+        },
+        {
+          "left": "allegro",
+          "right": "triste"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L8-2-05",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traduci in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведи на итальянский.",
+        "es": "Traduce al italiano."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt": {
+            "en": "Her boyfriend is very nice.",
+            "ru": "Её парень очень приятный.",
+            "es": "Su novio es muy majo."
+          },
+          "answer_it": "Il suo ragazzo è molto simpatico.",
+          "accepted_it": [
+            "Il suo ragazzo è molto simpatico.",
+            "Il suo fidanzato è molto simpatico."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Their dog is lazy.",
+            "ru": "Их собака ленивая.",
+            "es": "Su perro (de ellos) es perezoso."
+          },
+          "answer_it": "Il loro cane è pigro.",
+          "accepted_it": [
+            "Il loro cane è pigro."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Your colleagues seem polite (tu).",
+            "ru": "Твои коллеги кажутся воспитанными.",
+            "es": "Tus compañeros de trabajo parecen educados."
+          },
+          "answer_it": "I tuoi colleghi sembrano educati.",
+          "accepted_it": [
+            "I tuoi colleghi sembrano educati.",
+            "I tuoi colleghi mi sembrano educati."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What does he like? He likes reading.",
+            "ru": "Что ему нравится? Ему нравится читать.",
+            "es": "¿Qué le gusta? Le gusta leer."
+          },
+          "answer_it": "Che cosa gli piace? Gli piace leggere.",
+          "accepted_it": [
+            "Che cosa gli piace? Gli piace leggere.",
+            "Cosa gli piace? Gli piace leggere.",
+            "Che gli piace? Gli piace leggere."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "She doesn't like boring people.",
+            "ru": "Ей не нравятся скучные люди.",
+            "es": "No le gustan las personas aburridas."
+          },
+          "answer_it": "Non le piacciono le persone noiose.",
+          "accepted_it": [
+            "Non le piacciono le persone noiose."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I'm a cheerful, sunny person.",
+            "ru": "Я весёлый и жизнерадостный человек.",
+            "es": "Soy una persona alegre y risueña."
+          },
+          "answer_it": "Sono una persona allegra e solare.",
+          "accepted_it": [
+            "Sono una persona allegra e solare."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L8-2-06",
+      "type": "reorder",
+      "instruction": {
+        "it": "Metti in ordine le parole.",
+        "en": "Put the words in order.",
+        "ru": "Расставь слова по порядку.",
+        "es": "Ordena las palabras."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "words": [
+            "piace",
+            "gli",
+            "non",
+            "uscire"
+          ],
+          "answer_it": "Non gli piace uscire."
+        },
+        {
+          "words": [
+            "sembra",
+            "mi",
+            "simpatico",
+            "molto"
+          ],
+          "answer_it": "Mi sembra molto simpatico."
+        },
+        {
+          "words": [
+            "com'è",
+            "di",
+            "carattere",
+            "Daniele"
+          ],
+          "answer_it": "Com'è di carattere Daniele?"
+        },
+        {
+          "words": [
+            "nostri",
+            "sono",
+            "i",
+            "simpatici",
+            "amici"
+          ],
+          "answer_it": "I nostri amici sono simpatici."
+        },
+        {
+          "words": [
+            "le",
+            "piacciono",
+            "persone",
+            "timide",
+            "non",
+            "le"
+          ],
+          "answer_it": "Non le piacciono le persone timide."
+        },
+        {
+          "words": [
+            "loro",
+            "il",
+            "è",
+            "capo",
+            "serio"
+          ],
+          "answer_it": "Il loro capo è serio."
+        }
+      ]
+    },
+    {
+      "id": "E-A1L8-2-07",
+      "type": "answer_question",
+      "instruction": {
+        "it": "Rispondi alle domande.",
+        "en": "Answer the questions.",
+        "ru": "Ответь на вопросы.",
+        "es": "Responde a las preguntas."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "Com'è di carattere il tuo migliore amico?",
+          "answer_it": "È aperto, allegro e un po' pigro.",
+          "accepted_it": [
+            "È aperto, allegro e un po' pigro.",
+            "È simpatico e generoso.",
+            "È timido ma molto dolce.",
+            "È solare e attivo."
+          ]
+        },
+        {
+          "prompt_it": "Che cosa piace fare alla tua migliore amica?",
+          "answer_it": "Le piace leggere e uscire con gli amici.",
+          "accepted_it": [
+            "Le piace leggere e uscire con gli amici.",
+            "Le piace cucinare.",
+            "Le piace fare sport.",
+            "Le piace stare in compagnia."
+          ]
+        },
+        {
+          "prompt_it": "Cosa ti piace di più del tuo paese?",
+          "answer_it": "Del mio paese mi piacciono le persone.",
+          "accepted_it": [
+            "Del mio paese mi piacciono le persone.",
+            "Mi piace il cibo.",
+            "Mi piacciono le persone e il cibo.",
+            "Mi piace il mare."
+          ]
+        },
+        {
+          "prompt_it": "Sei una persona attiva o pigra?",
+          "answer_it": "Sono una persona attiva.",
+          "accepted_it": [
+            "Sono una persona attiva.",
+            "Sono un po' pigro.",
+            "Sono attiva.",
+            "Sono pigra la domenica!"
+          ]
+        },
+        {
+          "prompt_it": "Come sono i tuoi colleghi?",
+          "answer_it": "I miei colleghi sono simpatici e gentili.",
+          "accepted_it": [
+            "I miei colleghi sono simpatici e gentili.",
+            "Mi sembrano educati.",
+            "Sono simpatici, ma il mio capo è serio.",
+            "Sono un po' noiosi."
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L8-2-01",
+      "title": {
+        "it": "Parlami del tuo amico",
+        "en": "Tell me about your friend",
+        "ru": "Расскажи о своём друге",
+        "es": "Háblame de tu amigo"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A language exchange evening in a bar in Bologna. A new acquaintance wants to know about your best friend, who is coming to Italy next month.",
+        "ru": "Вечер языкового обмена в баре в Болонье. Новый знакомый хочет узнать о вашем лучшем друге (или подруге), который приезжает в Италию в следующем месяце.",
+        "es": "Una tarde de intercambio de idiomas en un bar de Bolonia. Un nuevo conocido quiere saber cosas de tu mejor amigo o amiga, que viene a Italia el mes que viene."
+      },
+      "ai_role": {
+        "name": "Matteo",
+        "gender": "male",
+        "description": {
+          "en": "A friendly, curious Italian student who asks about character, likes and dislikes and gives his own impressions with mi sembra.",
+          "ru": "Дружелюбный и любопытный итальянский студент: спрашивает о характере, о том, что человек любит и не любит, и делится впечатлениями с помощью mi sembra.",
+          "es": "Un estudiante italiano simpático y curioso que pregunta por el carácter, los gustos y lo que no gusta, y da su impresión con mi sembra."
+        }
+      },
+      "learner_role": {
+        "en": "A learner describing his or her best friend.",
+        "ru": "Студент, который описывает своего лучшего друга или подругу.",
+        "es": "Un estudiante que describe a su mejor amigo o amiga."
+      },
+      "goals": [
+        {
+          "en": "Describe your friend's character",
+          "ru": "Описать характер друга",
+          "es": "Describir el carácter de tu amigo"
+        },
+        {
+          "en": "Say what he or she likes and doesn't like with gli / le piace",
+          "ru": "Сказать, что ему / ей нравится и не нравится, с помощью gli / le piace",
+          "es": "Decir qué le gusta y qué no con gli / le piace"
+        },
+        {
+          "en": "Use at least three possessives (il mio, il suo, i suoi...)",
+          "ru": "Употребить хотя бы три притяжательных прилагательных (il mio, il suo, i suoi...)",
+          "es": "Usar al menos tres posesivos (il mio, il suo, i suoi...)"
+        }
+      ],
+      "target_vocabulary": [
+        "carattere",
+        "simpatico",
+        "socievole",
+        "timido",
+        "solare",
+        "pigro",
+        "piacere",
+        "sembrare",
+        "amico"
+      ],
+      "target_structures": [
+        "Com'è di carattere?",
+        "Gli / Le piace + infinito",
+        "Non gli / le piacciono + nome",
+        "il mio / il suo / il loro"
+      ],
+      "opening_it": "Ciao! Allora, il tuo migliore amico viene in Italia? Com'è di carattere?",
+      "hints_it": [
+        "È molto simpatico e...",
+        "Gli piace...",
+        "Non le piacciono...",
+        "Il suo lavoro è..."
+      ]
+    },
+    {
+      "id": "S-A1L8-2-02",
+      "title": {
+        "it": "Mi autocomplimento",
+        "en": "I pay myself a compliment",
+        "ru": "Хвалю себя",
+        "es": "Me hago un cumplido"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A relaxed evening to meet new people in Milan. The host asks everyone to describe themselves only with positive words, and then to describe someone in their life.",
+        "ru": "Непринуждённый вечер знакомств в Милане. Ведущая просит каждого описать себя только хорошими словами, а потом рассказать о ком-нибудь из своего окружения.",
+        "es": "Una velada informal para conocer gente en Milán. La anfitriona pide a cada uno que se describa solo con palabras positivas y luego que describa a alguien de su vida."
+      },
+      "ai_role": {
+        "name": "Valeria",
+        "gender": "female",
+        "description": {
+          "en": "A warm, encouraging host who asks short questions and always reacts positively.",
+          "ru": "Тёплая, ободряющая ведущая: задаёт короткие вопросы и всегда реагирует доброжелательно.",
+          "es": "Una anfitriona cálida y alentadora que hace preguntas cortas y siempre reacciona de forma positiva."
+        }
+      },
+      "learner_role": {
+        "en": "A guest who describes himself or herself and then a colleague, neighbour or flatmate.",
+        "ru": "Гость, который описывает себя, а потом коллегу, соседа или соседа по квартире.",
+        "es": "Un invitado que se describe a sí mismo y luego a un compañero de trabajo, un vecino o un compañero de piso."
+      },
+      "goals": [
+        {
+          "en": "Describe yourself with at least three positive adjectives",
+          "ru": "Описать себя хотя бы тремя положительными прилагательными",
+          "es": "Describirte con al menos tres adjetivos positivos"
+        },
+        {
+          "en": "Describe a person in your life using a possessive (il mio collega...)",
+          "ru": "Описать человека из своего окружения с притяжательным прилагательным (il mio collega...)",
+          "es": "Describir a una persona de tu vida con un posesivo (il mio collega...)"
+        },
+        {
+          "en": "Say what that person likes",
+          "ru": "Сказать, что этому человеку нравится",
+          "es": "Decir qué le gusta a esa persona"
+        }
+      ],
+      "target_vocabulary": [
+        "solare",
+        "attivo",
+        "dolce",
+        "intelligente",
+        "divertente",
+        "collega",
+        "vicino di casa",
+        "coinquilino",
+        "capo"
+      ],
+      "target_structures": [
+        "Sono una persona...",
+        "Il mio / la mia + nome",
+        "Mi sembra...",
+        "Gli / Le piace..."
+      ],
+      "opening_it": "Ciao! Allora, tre parole positive per te: che tipo sei?",
+      "hints_it": [
+        "Sono una persona allegra, attiva e...",
+        "La mia collega è...",
+        "Il mio vicino di casa mi sembra...",
+        "Le piace..."
+      ]
+    }
+  ],
+  "verbs": [
+    "sembrare",
+    "piacere"
+  ]
+}

@@ -3,649 +3,2360 @@
     "id": "A1-L3-3",
     "title": "I vicini di casa",
     "level": "A1",
+    "unit": 3,
+    "session": 3,
+    "unit_title": {
+      "it": "I vicini di casa",
+      "en": "The neighbours",
+      "ru": "Соседи",
+      "es": "Los vecinos"
+    },
     "objectives": {
       "it": [
         "Ripasso: Dove abiti?",
         "Comprensione scritta: Mi presento",
-        "Grammatica: verbi in -ere, -ire",
+        "Grammatica: verbi in -are e -ere",
         "Chiedere e dire l'indirizzo email"
       ],
       "en": [
-        "Review: Where do you live?",
-        "Reading comprehension: Let me introduce myself",
-        "Grammar: verbs in -ere, -ire",
+        "Review: \"Dove abiti?\" (Where do you live?)",
+        "Reading: \"Mi presento\" (Let me introduce myself)",
+        "Grammar: verbs in -are and -ere",
         "Asking for and giving an email address"
       ],
       "ru": [
-        "Повторение: Dove abiti?",
-        "Чтение: Mi presento",
-        "Грамматика: глаголы на -ere, -ire",
-        "Спрашивать и сообщать адрес электронной почты"
+        "Повторение: «Dove abiti?» (Где ты живёшь?)",
+        "Чтение: «Mi presento» (Разрешите представиться)",
+        "Грамматика: глаголы на -are и -ere",
+        "Как спросить и сообщить адрес электронной почты"
       ],
       "es": [
-        "Reseña: ¿Dónde vives?",
-        "Comprensión lectora: Déjame presentarme.",
-        "Gramática: verbos en -ere, -ire",
-        "Solicitar y dar una dirección de correo electrónico"
+        "Repaso: «Dove abiti?» (¿Dónde vives?)",
+        "Comprensión lectora: «Mi presento» (Me presento)",
+        "Gramática: verbos en -are y -ere",
+        "Pedir y dar una dirección de correo electrónico"
       ]
+    },
+    "order": 16,
+    "source": {
+      "deck": "L3-3",
+      "note": null
     }
   },
   "language_rules": [
     {
+      "id": "A1-L3-3-R01",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "Regular verbs in -ere",
-        "ru": "Правильные глаголы на -ere",
-        "es": "Verbos regulares en -ere"
+        "en": "Present tense of regular -are verbs",
+        "ru": "Настоящее время правильных глаголов на -are",
+        "es": "Presente de los verbos regulares en -are"
       },
       "description": {
-        "en": "Many common Italian verbs ending in -ere follow the present-tense pattern -o, -i, -e, -iamo, -ete, -ono.",
-        "ru": "Многие распространённые итальянские глаголы на -ere в настоящем времени имеют окончания -o, -i, -e, -iamo, -ete, -ono.",
-        "es": "Muchos verbos italianos comunes que terminan en -ere siguen el patrón de tiempo presente -o, -i, -e, -iamo, -ete, -ono."
+        "en": "Most Italian verbs end in -are. To form the present tense, drop -are and add -o, -i, -a, -iamo, -ate, -ano (parlare: parlo, parli, parla...). Verbs in -iare keep only one i in the tu and noi forms: mangi, mangiamo, cambi. Because the ending already shows the person, the subject pronoun is usually left out.",
+        "ru": "Большинство итальянских глаголов оканчивается на -are. Чтобы образовать настоящее время, отбросьте -are и добавьте -o, -i, -a, -iamo, -ate, -ano (parlare: parlo, parli, parla...). У глаголов на -iare в формах tu и noi пишется только одна i: mangi, mangiamo, cambi. Окончание уже показывает лицо, поэтому местоимение обычно опускают.",
+        "es": "La mayoría de los verbos italianos terminan en -are. Para formar el presente, se quita -are y se añade -o, -i, -a, -iamo, -ate, -ano (parlare: parlo, parli, parla...). Los verbos en -iare conservan una sola i en las formas de tu y noi: mangi, mangiamo, cambi. Como la terminación ya indica la persona, el pronombre sujeto suele omitirse."
       },
-      "conjugations": {
-        "io": "scrivo",
-        "tu": "scrivi",
-        "lui/lei/Lei": "scrive",
-        "noi": "scriviamo",
-        "voi": "scrivete",
-        "loro": "scrivono"
+      "table": {
+        "headers": [
+          "",
+          "parlare",
+          "lavorare",
+          "mangiare"
+        ],
+        "rows": [
+          [
+            "io",
+            "parlo",
+            "lavoro",
+            "mangio"
+          ],
+          [
+            "tu",
+            "parli",
+            "lavori",
+            "mangi"
+          ],
+          [
+            "lui / lei / Lei",
+            "parla",
+            "lavora",
+            "mangia"
+          ],
+          [
+            "noi",
+            "parliamo",
+            "lavoriamo",
+            "mangiamo"
+          ],
+          [
+            "voi",
+            "parlate",
+            "lavorate",
+            "mangiate"
+          ],
+          [
+            "loro",
+            "parlano",
+            "lavorano",
+            "mangiano"
+          ]
+        ]
       },
       "examples": [
         {
-          "it": "Mario scrive una lettera d'amore.",
-          "en": "Mario writes a love letter.",
-          "ru": "Марио пишет любовное письмо.",
-          "es": "Mario escribe una carta de amor."
+          "it": "Parlo italiano e un po' di inglese.",
+          "en": "I speak Italian and a little English.",
+          "ru": "Я говорю по-итальянски и немного по-английски.",
+          "es": "Hablo italiano y un poco de inglés."
         },
         {
-          "it": "Giorgio vende molti gelati.",
-          "en": "Giorgio sells many ice creams.",
-          "ru": "Джорджо продаёт много мороженого.",
-          "es": "Giorgio vende muchos helados."
+          "it": "Tu mangi sempre in fretta!",
+          "en": "You always eat in a hurry!",
+          "ru": "Ты всегда ешь второпях!",
+          "es": "¡Siempre comes con prisa!"
         },
         {
-          "it": "Noi prendiamo l'autobus delle 7.",
-          "en": "We take the bus at seven.",
-          "ru": "Мы садимся на автобус в семь.",
-          "es": "Tomamos el autobús a las siete."
+          "it": "Marta guarda la televisione la sera.",
+          "en": "Marta watches television in the evening.",
+          "ru": "Марта смотрит телевизор по вечерам.",
+          "es": "Marta ve la televisión por la noche."
+        },
+        {
+          "it": "Noi compriamo il giornale ogni mattina.",
+          "en": "We buy the newspaper every morning.",
+          "ru": "Мы покупаем газету каждое утро.",
+          "es": "Compramos el periódico todas las mañanas."
+        },
+        {
+          "it": "Gli studenti imparano l'italiano.",
+          "en": "The students are learning Italian.",
+          "ru": "Студенты учат итальянский.",
+          "es": "Los estudiantes aprenden italiano."
         }
-      ]
+      ],
+      "conjugations": {
+        "io": "parlo",
+        "tu": "parli",
+        "lui/lei/Lei": "parla",
+        "noi": "parliamo",
+        "voi": "parlate",
+        "loro": "parlano"
+      }
     },
     {
+      "id": "A1-L3-3-R02",
       "category": {
         "en": "Grammar",
         "ru": "Грамматика",
         "es": "Gramática"
       },
       "rule": {
-        "en": "Regular verbs in -ire",
-        "ru": "Правильные глаголы на -ire",
-        "es": "Verbos regulares en -ire"
+        "en": "Present tense of regular -ere verbs",
+        "ru": "Настоящее время правильных глаголов на -ere",
+        "es": "Presente de los verbos regulares en -ere"
       },
       "description": {
-        "en": "Regular verbs in -ire commonly form the present with -o, -i, -e, -iamo, -ite, -ono.",
-        "ru": "Правильные глаголы на -ire обычно образуют настоящее время по модели -o, -i, -e, -iamo, -ite, -ono.",
-        "es": "Los verbos regulares en -ire comúnmente forman el presente con -o, -i, -e, -iamo, -ite, -ono."
+        "en": "Regular -ere verbs drop -ere and add -o, -i, -e, -iamo, -ete, -ono (vedere: vedo, vedi, vede...). Only the lui/lei, voi and loro endings differ from -are verbs. Many common verbs follow this model: leggere, scrivere, prendere, vivere, chiudere, rispondere.",
+        "ru": "Правильные глаголы на -ere отбрасывают -ere и получают окончания -o, -i, -e, -iamo, -ete, -ono (vedere: vedo, vedi, vede...). От глаголов на -are отличаются только окончания lui/lei, voi и loro. По этой модели спрягаются многие частые глаголы: leggere, scrivere, prendere, vivere, chiudere, rispondere.",
+        "es": "Los verbos regulares en -ere quitan -ere y añaden -o, -i, -e, -iamo, -ete, -ono (vedere: vedo, vedi, vede...). Solo las terminaciones de lui/lei, voi y loro son distintas de las de los verbos en -are. Muchos verbos frecuentes siguen este modelo: leggere, scrivere, prendere, vivere, chiudere, rispondere."
       },
+      "table": {
+        "headers": [
+          "",
+          "vedere",
+          "scrivere",
+          "leggere"
+        ],
+        "rows": [
+          [
+            "io",
+            "vedo",
+            "scrivo",
+            "leggo"
+          ],
+          [
+            "tu",
+            "vedi",
+            "scrivi",
+            "leggi"
+          ],
+          [
+            "lui / lei / Lei",
+            "vede",
+            "scrive",
+            "legge"
+          ],
+          [
+            "noi",
+            "vediamo",
+            "scriviamo",
+            "leggiamo"
+          ],
+          [
+            "voi",
+            "vedete",
+            "scrivete",
+            "leggete"
+          ],
+          [
+            "loro",
+            "vedono",
+            "scrivono",
+            "leggono"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Leggo il giornale ogni mattina.",
+          "en": "I read the newspaper every morning.",
+          "ru": "Я читаю газету каждое утро.",
+          "es": "Leo el periódico todas las mañanas."
+        },
+        {
+          "it": "Scrivi molte e-mail?",
+          "en": "Do you write a lot of emails?",
+          "ru": "Ты пишешь много писем по электронной почте?",
+          "es": "¿Escribes muchos correos electrónicos?"
+        },
+        {
+          "it": "Perdo sempre le chiavi!",
+          "en": "I'm always losing my keys!",
+          "ru": "Я вечно теряю ключи!",
+          "es": "¡Siempre pierdo las llaves!"
+        },
+        {
+          "it": "Viviamo a Napoli.",
+          "en": "We live in Naples.",
+          "ru": "Мы живём в Неаполе.",
+          "es": "Vivimos en Nápoles."
+        },
+        {
+          "it": "Gli studenti rispondono in italiano.",
+          "en": "The students answer in Italian.",
+          "ru": "Студенты отвечают по-итальянски.",
+          "es": "Los estudiantes responden en italiano."
+        }
+      ],
       "conjugations": {
-        "io": "parto",
-        "tu": "parti",
-        "lui/lei/Lei": "parte",
-        "noi": "partiamo",
-        "voi": "partite",
-        "loro": "partono"
+        "io": "vedo",
+        "tu": "vedi",
+        "lui/lei/Lei": "vede",
+        "noi": "vediamo",
+        "voi": "vedete",
+        "loro": "vedono"
+      }
+    },
+    {
+      "id": "A1-L3-3-R03",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Possessives: il mio, il tuo, il suo, il Suo",
+        "ru": "Притяжательные: il mio, il tuo, il suo, il Suo",
+        "es": "Posesivos: il mio, il tuo, il suo, il Suo"
+      },
+      "description": {
+        "en": "To give personal details we use the possessive with the article: il mio numero, la mia e-mail. The possessive agrees with the thing owned, not with the owner. Suo means both 'his' and 'her'; written with a capital S (il Suo, la Sua) it is the formal 'your' used with Lei.",
+        "ru": "Чтобы сообщить личные данные, используют притяжательное местоимение с артиклем: il mio numero, la mia e-mail. Оно согласуется с предметом, а не с владельцем. Suo значит и «его», и «её»; с заглавной буквы (il Suo, la Sua) это вежливое «ваш» при обращении на Lei.",
+        "es": "Para dar datos personales se usa el posesivo con artículo: il mio numero, la mia e-mail. El posesivo concuerda con la cosa poseída, no con el poseedor. Suo significa «su» de él y de ella; con S mayúscula (il Suo, la Sua) es el «su» de cortesía que se usa con Lei."
+      },
+      "table": {
+        "headers": [
+          "",
+          "maschile",
+          "femminile"
+        ],
+        "rows": [
+          [
+            "io",
+            "il mio indirizzo",
+            "la mia e-mail"
+          ],
+          [
+            "tu",
+            "il tuo indirizzo",
+            "la tua e-mail"
+          ],
+          [
+            "lui / lei",
+            "il suo indirizzo",
+            "la sua e-mail"
+          ],
+          [
+            "Lei (formale)",
+            "il Suo indirizzo",
+            "la Sua e-mail"
+          ]
+        ]
       },
       "examples": [
         {
-          "it": "Luca presenta gli amici all'insegnante.",
-          "en": "Luca introduces the friends to the teacher.",
-          "ru": "Лука представляет друзей преподавателю.",
-          "es": "Luca les presenta a los amigos al profesor."
+          "it": "Il mio numero di cellulare è 347 215 6980.",
+          "en": "My mobile number is 347 215 6980.",
+          "ru": "Мой номер мобильного: 347 215 6980.",
+          "es": "Mi número de móvil es el 347 215 6980."
         },
         {
-          "it": "Gli amici di Andrea arrivano alle 10.",
-          "en": "Andrea's friends arrive at ten.",
-          "ru": "Друзья Андреа приходят к десяти.",
-          "es": "Los amigos de Andrea llegan a las diez."
+          "it": "Qual è il tuo nome utente?",
+          "en": "What's your username?",
+          "ru": "Какой у тебя ник (имя пользователя)?",
+          "es": "¿Cuál es tu nombre de usuario?",
+          "context": "informal"
         },
         {
-          "it": "Io compio gli anni in America.",
-          "en": "I celebrate my birthday in America.",
-          "ru": "Я праздную день рождения в Америке.",
-          "es": "Celebro mi cumpleaños en Estados Unidos."
+          "it": "Signora, qual è il Suo indirizzo?",
+          "en": "Madam, what is your address?",
+          "ru": "Синьора, какой у вас адрес?",
+          "es": "Señora, ¿cuál es su dirección?",
+          "context": "formal"
+        },
+        {
+          "it": "Paolo è cuoco e il suo hobby è la musica.",
+          "en": "Paolo is a cook and his hobby is music.",
+          "ru": "Паоло — повар, а его хобби — музыка.",
+          "es": "Paolo es cocinero y su hobby es la música."
+        },
+        {
+          "it": "Anna è architetto e la sua e-mail è anna.ferri@libero.it.",
+          "en": "Anna is an architect and her email is anna.ferri@libero.it.",
+          "ru": "Анна — архитектор, её адрес почты — anna.ferri@libero.it.",
+          "es": "Anna es arquitecta y su correo es anna.ferri@libero.it."
         }
       ]
     },
     {
+      "id": "A1-L3-3-R04",
       "category": {
-        "en": "Pragmatics",
-        "ru": "Прагматика",
-        "es": "Pragmática"
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
       },
       "rule": {
-        "en": "Asking and giving an email address",
-        "ru": "Как спросить и назвать электронный адрес",
-        "es": "Preguntar y dar una dirección de correo electrónico"
+        "en": "Asking for and giving an address (review)",
+        "ru": "Как спросить и назвать адрес (повторение)",
+        "es": "Preguntar y dar la dirección (repaso)"
       },
       "description": {
-        "en": "Italian commonly asks for an email with 'Qual è il tuo indirizzo email?' and states it with 'Il mio indirizzo email è...'.",
-        "ru": "В итальянском адрес электронной почты обычно спрашивают через 'Qual è il tuo indirizzo email?' и сообщают через 'Il mio indirizzo email è...'.",
-        "es": "El italiano suele solicitar un correo electrónico con el mensaje '¿Qual è il tuo indirizzo email?' y lo dice con 'Il mio indirizzo email è...'."
+        "en": "Ask 'Dove abiti?' to a friend and 'Dove abita?' to someone you address as Lei. In the answer use a before the city and in before via, piazza or corso: Abito a Roma, in via Garibaldi, 8. The house number (numero civico) comes after the street name.",
+        "ru": "Другу говорят «Dove abiti?», а человеку, к которому обращаются на Lei, — «Dove abita?». В ответе перед городом ставят a, а перед via, piazza или corso — in: Abito a Roma, in via Garibaldi, 8. Номер дома (numero civico) ставится после названия улицы.",
+        "es": "A un amigo se le pregunta «Dove abiti?» y a alguien a quien se trata de Lei, «Dove abita?». En la respuesta se usa a delante de la ciudad e in delante de via, piazza o corso: Abito a Roma, in via Garibaldi, 8. El número (numero civico) va después del nombre de la calle."
+      },
+      "table": {
+        "headers": [
+          "",
+          "informale (tu)",
+          "formale (Lei)"
+        ],
+        "rows": [
+          [
+            "dove?",
+            "Dove abiti?",
+            "Dove abita?"
+          ],
+          [
+            "indirizzo",
+            "Qual è il tuo indirizzo?",
+            "Qual è il Suo indirizzo?"
+          ],
+          [
+            "risposta",
+            "Abito a Torino, in via Po, 12.",
+            "Abito a Torino, in via Po, 12."
+          ]
+        ]
       },
       "examples": [
         {
-          "context": "informal",
-          "it": "Qual è il tuo indirizzo email?",
-          "en": "What is your email address?",
-          "ru": "Какой у тебя адрес электронной почты?",
-          "es": "¿Cuál es tu dirección de correo electrónico?"
+          "it": "Dove abiti? – Abito a Bologna, in piazza Santo Stefano.",
+          "en": "Where do you live? – I live in Bologna, in Piazza Santo Stefano.",
+          "ru": "Где ты живёшь? – Я живу в Болонье, на площади Санто-Стефано.",
+          "es": "¿Dónde vives? – Vivo en Bolonia, en la plaza Santo Stefano.",
+          "context": "informal"
         },
         {
-          "context": "informal",
-          "it": "Il mio indirizzo email è mario.rossi@gmail.com.",
-          "en": "My email address is mario.rossi@gmail.com.",
-          "ru": "Мой адрес электронной почты: mario.rossi@gmail.com.",
-          "es": "Mi dirección de correo electrónico es mario.rossi@gmail.com."
+          "it": "Qual è il Suo indirizzo? – Corso Italia, 21.",
+          "en": "What is your address? – Corso Italia, 21.",
+          "ru": "Какой у вас адрес? – Корсо Италия, 21.",
+          "es": "¿Cuál es su dirección? – Corso Italia, 21.",
+          "context": "formal"
         },
         {
-          "context": "spelling",
-          "it": "Chiocciola, punto, trattino basso.",
-          "en": "At sign, dot, underscore.",
-          "ru": "Собачка, точка, нижнее подчёркивание.",
-          "es": "Arroba, punto, guión bajo."
+          "it": "Il mio indirizzo è via Garibaldi, 8.",
+          "en": "My address is Via Garibaldi, 8.",
+          "ru": "Мой адрес: виа Гарибальди, 8.",
+          "es": "Mi dirección es via Garibaldi, 8."
+        },
+        {
+          "it": "No, Carlo non abita in via Roma, abita in vicolo Santa Lucia.",
+          "en": "No, Carlo doesn't live in Via Roma, he lives in Vicolo Santa Lucia.",
+          "ru": "Нет, Карло живёт не на виа Рома, он живёт в переулке Санта-Лучия.",
+          "es": "No, Carlo no vive en via Roma, vive en el callejón Santa Lucia."
         }
       ]
     },
     {
+      "id": "A1-L3-3-R05",
       "category": {
-        "en": "Vocabulary",
-        "ru": "Лексика",
-        "es": "Vocabulario"
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
       },
       "rule": {
-        "en": "Symbols used in email addresses",
-        "ru": "Символы в электронном адресе",
-        "es": "Símbolos utilizados en direcciones de correo electrónico."
+        "en": "Spelling an email address",
+        "ru": "Как продиктовать адрес электронной почты",
+        "es": "Deletrear una dirección de correo electrónico"
       },
       "description": {
-        "en": "This lesson teaches the Italian names of the most common symbols needed to spell an email address.",
-        "ru": "В уроке отрабатываются итальянские названия самых частых символов, нужных для диктовки e-mail.",
-        "es": "Esta lección enseña los nombres italianos de los símbolos más comunes necesarios para deletrear una dirección de correo electrónico."
+        "en": "When you dictate an email address, say the letters one by one and name the symbols: @ is chiocciola, the dot is punto, - is trattino and _ is trattino basso. Say maiuscola or minuscola for capital or lowercase letters. If you missed something, ask: Come, scusa? Non ho capito.",
+        "ru": "Диктуя адрес почты, называют буквы по одной и символы: @ — chiocciola, точка — punto, «-» — trattino, «_» — trattino basso. Для заглавной или строчной буквы говорят maiuscola или minuscola. Если вы что-то не расслышали, спросите: Come, scusa? Non ho capito.",
+        "es": "Al dictar una dirección de correo se dicen las letras una a una y se nombran los símbolos: @ es chiocciola, el punto es punto, - es trattino y _ es trattino basso. Para las mayúsculas y minúsculas se dice maiuscola o minuscola. Si no has entendido algo, pregunta: Come, scusa? Non ho capito."
+      },
+      "table": {
+        "headers": [
+          "simbolo",
+          "si dice"
+        ],
+        "rows": [
+          [
+            "@",
+            "chiocciola"
+          ],
+          [
+            ".",
+            "punto"
+          ],
+          [
+            "-",
+            "trattino"
+          ],
+          [
+            "_",
+            "trattino basso"
+          ],
+          [
+            "A",
+            "a maiuscola"
+          ],
+          [
+            "a",
+            "a minuscola"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Il mio indirizzo email è luca.neri@virgilio.it.",
+          "en": "My email address is luca.neri@virgilio.it.",
+          "ru": "Мой адрес электронной почты — luca.neri@virgilio.it.",
+          "es": "Mi dirección de correo electrónico es luca.neri@virgilio.it."
+        },
+        {
+          "it": "Elle, u, ci, a, punto, neri, chiocciola, virgilio, punto, it.",
+          "en": "L, U, C, A, dot, neri, at, virgilio, dot, it.",
+          "ru": "Эль, у, чи, а, точка, neri, собака, virgilio, точка, it.",
+          "es": "Ele, u, ce, a, punto, neri, arroba, virgilio, punto, it."
+        },
+        {
+          "it": "Con la M maiuscola?",
+          "en": "With a capital M?",
+          "ru": "С заглавной M?",
+          "es": "¿Con M mayúscula?"
+        },
+        {
+          "it": "No, è tutto minuscolo.",
+          "en": "No, it's all lowercase.",
+          "ru": "Нет, всё строчными.",
+          "es": "No, va todo en minúscula."
+        },
+        {
+          "it": "Come, scusa? Non ho capito. Ripeti, per favore.",
+          "en": "Sorry? I didn't understand. Say it again, please.",
+          "ru": "Что-что? Я не понял. Повтори, пожалуйста.",
+          "es": "¿Cómo? No he entendido. Repite, por favor.",
+          "context": "informal"
+        }
+      ]
+    },
+    {
+      "id": "A1-L3-3-R06",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Talking about another person",
+        "ru": "Как рассказать о другом человеке",
+        "es": "Hablar de otra persona"
+      },
+      "description": {
+        "en": "To ask about someone else, use the third person: Come si chiama? Di dov'è? Che lavoro fa? È sposato? The same forms are used with Lei to ask a stranger politely. Jobs follow essere without an article: È cuoco, è architetto, è insegnante.",
+        "ru": "Чтобы расспросить о другом человеке, используют третье лицо: Come si chiama? Di dov'è? Che lavoro fa? È sposato? Те же формы служат для вежливого обращения на Lei к незнакомому человеку. Профессия ставится после essere без артикля: È cuoco, è architetto, è insegnante.",
+        "es": "Para preguntar por otra persona se usa la tercera persona: Come si chiama? Di dov'è? Che lavoro fa? È sposato? Las mismas formas sirven para hablar de Lei, con cortesía, a un desconocido. La profesión va después de essere sin artículo: È cuoco, è architetto, è insegnante."
+      },
+      "examples": [
+        {
+          "it": "Come si chiama? – Si chiama Oscar.",
+          "en": "What's his name? – His name is Oscar.",
+          "ru": "Как его зовут? – Его зовут Оскар.",
+          "es": "¿Cómo se llama? – Se llama Oscar."
+        },
+        {
+          "it": "Di dov'è? – È argentino.",
+          "en": "Where is he from? – He's Argentinian.",
+          "ru": "Откуда он? – Он аргентинец.",
+          "es": "¿De dónde es? – Es argentino."
+        },
+        {
+          "it": "Che lavoro fa? – È cuoca.",
+          "en": "What does she do? – She's a cook.",
+          "ru": "Кем она работает? – Она повар.",
+          "es": "¿A qué se dedica? – Es cocinera."
+        },
+        {
+          "it": "È sposata? – Sì, è sposata.",
+          "en": "Is she married? – Yes, she's married.",
+          "ru": "Она замужем? – Да, замужем.",
+          "es": "¿Está casada? – Sí, está casada."
+        },
+        {
+          "it": "Qual è il suo hobby? – Il suo hobby è chattare.",
+          "en": "What's his hobby? – His hobby is chatting online.",
+          "ru": "Какое у него хобби? – Его хобби — переписываться в чатах.",
+          "es": "¿Cuál es su hobby? – Su hobby es chatear."
+        }
+      ]
+    },
+    {
+      "id": "A1-L3-3-R07",
+      "category": {
+        "en": "Pronunciation",
+        "ru": "Произношение",
+        "es": "Pronunciación"
+      },
+      "rule": {
+        "en": "Word stress",
+        "ru": "Ударение в словах",
+        "es": "El acento de las palabras"
+      },
+      "description": {
+        "en": "Italian writes the stress only when it falls on the last vowel (città, è). Many words are stressed on the third-to-last syllable: chiòcciola, maiùscola, minùscola, vìgile, òspite. The loro form of verbs keeps the stress of the io form: pàrlo, pàrlano; àbito, àbitano; lèggo, lèggono.",
+        "ru": "На письме ударение отмечают только на последней гласной (città, è). Во многих словах ударение падает на третий слог от конца: chiòcciola, maiùscola, minùscola, vìgile, òspite. В форме loro ударение стоит там же, где в форме io: pàrlo, pàrlano; àbito, àbitano; lèggo, lèggono.",
+        "es": "En italiano el acento solo se escribe cuando cae en la última vocal (città, è). Muchas palabras llevan el acento en la antepenúltima sílaba: chiòcciola, maiùscola, minùscola, vìgile, òspite. La forma de loro mantiene el acento de la forma de io: pàrlo, pàrlano; àbito, àbitano; lèggo, lèggono."
       },
       "examples": [
         {
           "it": "chiocciola",
-          "en": "at sign",
-          "ru": "собачка, знак @",
-          "es": "arroba"
+          "en": "at sign (stress: chiòcciola)",
+          "ru": "собака, знак @ (ударение: chiòcciola)",
+          "es": "arroba (acento: chiòcciola)"
         },
         {
-          "it": "punto",
-          "en": "dot",
-          "ru": "точка",
-          "es": "punto"
+          "it": "maiuscola",
+          "en": "capital letter (stress: maiùscola)",
+          "ru": "заглавная буква (ударение: maiùscola)",
+          "es": "mayúscula (acento: maiùscola)"
         },
         {
-          "it": "trattino",
-          "en": "hyphen",
-          "ru": "дефис",
-          "es": "guión"
+          "it": "vigile",
+          "en": "traffic warden (stress: vìgile)",
+          "ru": "регулировщик (ударение: vìgile)",
+          "es": "guardia urbano (acento: vìgile)"
         },
         {
-          "it": "trattino basso",
-          "en": "underscore",
-          "ru": "нижнее подчёркивание",
-          "es": "subrayar"
+          "it": "Abitano in via Verdi.",
+          "en": "They live in Via Verdi (stress: àbitano).",
+          "ru": "Они живут на виа Верди (ударение: àbitano).",
+          "es": "Viven en via Verdi (acento: àbitano)."
+        },
+        {
+          "it": "Leggono il giornale.",
+          "en": "They read the newspaper (stress: lèggono).",
+          "ru": "Они читают газету (ударение: lèggono).",
+          "es": "Leen el periódico (acento: lèggono)."
         }
       ]
     },
     {
+      "id": "A1-L3-3-R08",
       "category": {
-        "en": "Pragmatics",
-        "ru": "Прагматика",
-        "es": "Pragmática"
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
       },
       "rule": {
-        "en": "Introducing yourself in a short profile",
-        "ru": "Короткое представление о себе",
-        "es": "Presentarse en un perfil corto"
+        "en": "The 'snail' in your email",
+        "ru": "«Улитка» в адресе почты",
+        "es": "El «caracol» del correo electrónico"
       },
       "description": {
-        "en": "A simple self-introduction at A1 level often combines name, age, nationality, city, job or study, and interests.",
-        "ru": "На уровне A1 самопрезентация обычно объединяет имя, возраст, национальность, город, работу или учёбу и интересы.",
-        "es": "Una simple presentación en el nivel A1 suele combinar nombre, edad, nacionalidad, ciudad, trabajo o estudio e intereses."
+        "en": "Italians call the @ sign chiocciola, the word for a snail with a shell, because of its shape; a spiral staircase is a scala a chiocciola. Besides Gmail, many Italians use Italian providers such as libero.it, virgilio.it or tiscali.it.",
+        "ru": "Знак @ итальянцы называют chiocciola — «улитка», из-за его формы; винтовая лестница — scala a chiocciola. Кроме Gmail, многие итальянцы пользуются итальянскими почтовыми сервисами: libero.it, virgilio.it, tiscali.it.",
+        "es": "Los italianos llaman a la arroba chiocciola, «caracol», por su forma; una escalera de caracol es una scala a chiocciola. Además de Gmail, muchos italianos usan proveedores italianos como libero.it, virgilio.it o tiscali.it."
       },
       "examples": [
         {
-          "it": "Mi chiamo Oscar Bellini, sono argentino e lavoro in un'agenzia immobiliare.",
-          "en": "My name is Oscar Bellini, I am Argentinian and I work in an estate agency.",
-          "ru": "Меня зовут Оскар Беллини, я аргентинец и работаю в агентстве недвижимости.",
-          "es": "Mi nombre es Oscar Bellini, soy argentino y trabajo en una agencia inmobiliaria."
+          "it": "La chiocciola è anche un animale.",
+          "en": "The chiocciola is also an animal (a snail).",
+          "ru": "Chiocciola — это ещё и животное (улитка).",
+          "es": "La chiocciola también es un animal (un caracol)."
         },
         {
-          "it": "Sono Lidia White, sono cuoca e il mio numero di cellulare è 349 5574634.",
-          "en": "I am Lidia White, I am a cook and my mobile number is 349 5574634.",
-          "ru": "Я Лидия Уайт, я повар, и мой номер мобильного телефона 349 5574634.",
-          "es": "Soy Lidia White, soy cocinera y mi número de móvil es 349 5574634."
+          "it": "La lumaca e la chiocciola sono simili.",
+          "en": "The slug and the snail are similar.",
+          "ru": "Слизень и улитка похожи.",
+          "es": "La babosa y el caracol se parecen."
         },
         {
-          "it": "Mi chiamo Li Fang, il mio paese è la Cina e il mio nome utente è Lili08.",
-          "en": "My name is Li Fang, my country is China and my username is Lili08.",
-          "ru": "Меня зовут Ли Фан, моя страна Китай, а мой логин Lili08.",
-          "es": "Mi nombre es Li Fang, mi país es China y mi nombre de usuario es Lili08."
+          "it": "Abito in una casa con una scala a chiocciola.",
+          "en": "I live in a house with a spiral staircase.",
+          "ru": "Я живу в доме с винтовой лестницей.",
+          "es": "Vivo en una casa con una escalera de caracol."
+        },
+        {
+          "it": "Il mio indirizzo è su libero.it.",
+          "en": "My address is on libero.it.",
+          "ru": "Мой адрес на libero.it.",
+          "es": "Mi dirección es de libero.it."
         }
       ]
     }
   ],
   "flashcards": [
     {
-      "term": "scrivere",
-      "en": "to write",
-      "ru": "писать",
+      "id": "w_cuoco",
+      "term": "il cuoco",
+      "en": "cook, chef",
+      "ru": "повар",
+      "es": "cocinero",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "cuoco",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "cuochi",
+      "category": "work_professions",
+      "example": {
+        "it": "Mio padre fa il cuoco in un ristorante.",
+        "en": "My father is a cook in a restaurant.",
+        "ru": "Мой отец работает поваром в ресторане.",
+        "es": "Mi padre es cocinero en un restaurante."
+      },
+      "note": "f: la cuoca."
+    },
+    {
+      "id": "w_indirizzo_e_mail",
+      "term": "l'indirizzo e-mail",
+      "en": "email address",
+      "ru": "адрес электронной почты",
+      "es": "dirección de correo electrónico",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "indirizzo e-mail",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "indirizzi e-mail",
+      "category": "communication",
+      "example": {
+        "it": "Scrivi qui il tuo indirizzo e-mail.",
+        "en": "Write your email address here.",
+        "ru": "Напиши здесь свой адрес электронной почты.",
+        "es": "Escribe aquí tu dirección de correo."
+      }
+    },
+    {
+      "id": "w_indirizzo_di_posta_elettronica",
+      "term": "l'indirizzo di posta elettronica",
+      "en": "email address (formal)",
+      "ru": "адрес электронной почты",
+      "es": "dirección de correo electrónico",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "indirizzo di posta elettronica",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "indirizzi di posta elettronica",
+      "category": "communication",
+      "example": {
+        "it": "Il modulo chiede l'indirizzo di posta elettronica.",
+        "en": "The form asks for the email address.",
+        "ru": "В анкете спрашивают адрес электронной почты.",
+        "es": "El formulario pide la dirección de correo electrónico."
+      },
+      "note": "Formal equivalent of indirizzo e-mail."
+    },
+    {
+      "id": "w_e_mail",
+      "term": "l'e-mail",
+      "en": "email",
+      "ru": "электронное письмо, имейл",
+      "es": "correo electrónico, email",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "e-mail",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "e-mail",
+      "category": "communication",
+      "example": {
+        "it": "Ti mando un'e-mail stasera.",
+        "en": "I'll send you an email tonight.",
+        "ru": "Я отправлю тебе письмо сегодня вечером.",
+        "es": "Te mando un correo esta noche."
+      },
+      "note": "Invariable; also written email."
+    },
+    {
+      "id": "w_nome_utente",
+      "term": "il nome utente",
+      "en": "username",
+      "ru": "имя пользователя, логин",
+      "es": "nombre de usuario",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "nome utente",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "nomi utente",
+      "category": "communication",
+      "example": {
+        "it": "Ho dimenticato il mio nome utente.",
+        "en": "I forgot my username.",
+        "ru": "Я забыл своё имя пользователя.",
+        "es": "Olvidé mi nombre de usuario."
+      }
+    },
+    {
+      "id": "w_hobby",
+      "term": "l'hobby",
+      "en": "hobby",
+      "ru": "хобби",
+      "es": "pasatiempo, hobby",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "hobby",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "m",
+      "plural": "hobby",
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Il mio hobby è la fotografia.",
+        "en": "My hobby is photography.",
+        "ru": "Моё хобби — фотография.",
+        "es": "Mi pasatiempo es la fotografía."
+      },
+      "note": "Invariable."
+    },
+    {
+      "id": "w_chattare",
+      "term": "chattare",
+      "en": "to chat online",
+      "ru": "переписываться в чате, чатиться",
+      "es": "chatear",
       "type": {
         "en": "verb",
         "ru": "глагол",
         "es": "verbo"
       },
-      "es": "escribir"
+      "lemma": "chattare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "La sera chatto con i miei amici.",
+        "en": "In the evening I chat online with my friends.",
+        "ru": "Вечером я переписываюсь с друзьями в чате.",
+        "es": "Por la noche chateo con mis amigos."
+      }
     },
     {
+      "id": "w_conoscere",
+      "term": "conoscere",
+      "en": "to know, to meet",
+      "ru": "знать, знакомиться",
+      "es": "conocer",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "conoscere",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Conosci un buon ristorante qui vicino?",
+        "en": "Do you know a good restaurant near here?",
+        "ru": "Ты знаешь хороший ресторан поблизости?",
+        "es": "¿Conoces un buen restaurante aquí cerca?"
+      },
+      "note": "To know a person or place (vs sapere = to know a fact)."
+    },
+    {
+      "id": "w_lumaca",
+      "term": "la lumaca",
+      "en": "snail",
+      "ru": "улитка",
+      "es": "caracol",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "lumaca",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "lumache",
+      "category": "other",
+      "example": {
+        "it": "In giardino c'è una lumaca.",
+        "en": "There is a snail in the garden.",
+        "ru": "В саду есть улитка.",
+        "es": "En el jardín hay un caracol."
+      },
+      "note": "Context: the @ sign is called chiocciola (snail) in Italian."
+    },
+    {
+      "id": "w_scala_a_chiocciola",
+      "term": "la scala a chiocciola",
+      "en": "spiral staircase",
+      "ru": "винтовая лестница",
+      "es": "escalera de caracol",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "scala a chiocciola",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "scale a chiocciola",
+      "category": "home",
+      "example": {
+        "it": "Nella torre c'è una scala a chiocciola.",
+        "en": "There is a spiral staircase in the tower.",
+        "ru": "В башне есть винтовая лестница.",
+        "es": "En la torre hay una escalera de caracol."
+      },
+      "note": "Context: the @ sign is called chiocciola in Italian."
+    },
+    {
+      "id": "w_punto",
+      "term": "il punto",
+      "en": "dot, full stop, point",
+      "ru": "точка",
+      "es": "punto",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "punto",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "punti",
+      "category": "communication",
+      "example": {
+        "it": "Il mio indirizzo è mario punto rossi.",
+        "en": "My address is mario dot rossi.",
+        "ru": "Мой адрес — mario точка rossi.",
+        "es": "Mi dirección es mario punto rossi."
+      }
+    },
+    {
+      "id": "w_trattino",
+      "term": "il trattino",
+      "en": "hyphen, dash",
+      "ru": "дефис, тире",
+      "es": "guion",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "trattino",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "trattini",
+      "category": "communication",
+      "example": {
+        "it": "Tra nome e cognome c'è un trattino.",
+        "en": "There is a hyphen between first name and surname.",
+        "ru": "Между именем и фамилией стоит дефис.",
+        "es": "Entre el nombre y el apellido hay un guion."
+      }
+    },
+    {
+      "id": "w_trattino_basso",
+      "term": "il trattino basso",
+      "en": "underscore",
+      "ru": "нижнее подчёркивание",
+      "es": "guion bajo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "trattino basso",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "trattini bassi",
+      "category": "communication",
+      "example": {
+        "it": "Il nome utente ha un trattino basso.",
+        "en": "The username has an underscore.",
+        "ru": "В имени пользователя есть нижнее подчёркивание.",
+        "es": "El nombre de usuario tiene un guion bajo."
+      }
+    },
+    {
+      "id": "w_maiuscola",
+      "term": "la maiuscola",
+      "en": "capital letter",
+      "ru": "заглавная буква",
+      "es": "mayúscula",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "maiuscola",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "maiuscole",
+      "category": "school_classroom",
+      "example": {
+        "it": "I nomi di città vogliono la maiuscola.",
+        "en": "City names need a capital letter.",
+        "ru": "Названия городов пишутся с заглавной буквы.",
+        "es": "Los nombres de ciudades llevan mayúscula."
+      }
+    },
+    {
+      "id": "w_minuscola",
+      "term": "la minuscola",
+      "en": "lowercase letter, small letter",
+      "ru": "строчная буква",
+      "es": "minúscula",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "minuscola",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "minuscole",
+      "category": "school_classroom",
+      "example": {
+        "it": "Scrivi tutto in minuscola.",
+        "en": "Write everything in lowercase.",
+        "ru": "Пиши всё строчными буквами.",
+        "es": "Escribe todo en minúscula."
+      }
+    },
+    {
+      "id": "w_come_si_pronuncia",
+      "term": "come si pronuncia?",
+      "en": "how do you pronounce it?",
+      "ru": "как это произносится?",
+      "es": "¿cómo se pronuncia?",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "come si pronuncia?",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "school_classroom",
+      "example": {
+        "it": "Come si pronuncia questa parola?",
+        "en": "How do you pronounce this word?",
+        "ru": "Как произносится это слово?",
+        "es": "¿Cómo se pronuncia esta palabra?"
+      }
+    },
+    {
+      "id": "w_cosa_significa",
+      "term": "cosa significa?",
+      "en": "what does it mean?",
+      "ru": "что это значит?",
+      "es": "¿qué significa?",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "cosa significa?",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "school_classroom",
+      "example": {
+        "it": "Scusi, cosa significa \"lumaca\"?",
+        "en": "Excuse me, what does \"lumaca\" mean?",
+        "ru": "Извините, что значит «lumaca»?",
+        "es": "Perdone, ¿qué significa \"lumaca\"?"
+      }
+    },
+    {
+      "id": "w_non_ho_capito",
+      "term": "non ho capito",
+      "en": "I didn't understand",
+      "ru": "я не понял",
+      "es": "no entendí, no he entendido",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "non ho capito",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "school_classroom",
+      "example": {
+        "it": "Scusi, non ho capito. Può ripetere?",
+        "en": "Sorry, I didn't understand. Can you repeat?",
+        "ru": "Извините, я не понял. Можете повторить?",
+        "es": "Perdone, no entendí. ¿Puede repetir?"
+      }
+    },
+    {
+      "id": "w_quindi",
+      "term": "quindi",
+      "en": "so, therefore",
+      "ru": "поэтому, итак",
+      "es": "así que, por lo tanto",
+      "type": {
+        "en": "conjunction",
+        "ru": "союз",
+        "es": "conjunción"
+      },
+      "lemma": "quindi",
+      "pos": "conjunction",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "grammar_words",
+      "example": {
+        "it": "Piove, quindi resto a casa.",
+        "en": "It's raining, so I'm staying at home.",
+        "ru": "Идёт дождь, поэтому я остаюсь дома.",
+        "es": "Llueve, así que me quedo en casa."
+      }
+    },
+    {
+      "id": "w_regalare",
+      "term": "regalare",
+      "en": "to give as a present",
+      "ru": "дарить",
+      "es": "regalar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "regalare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "celebrations",
+      "example": {
+        "it": "Per il compleanno ti regalo un libro.",
+        "en": "For your birthday I'm giving you a book.",
+        "ru": "На день рождения я подарю тебе книгу.",
+        "es": "Para tu cumpleaños te regalo un libro."
+      }
+    },
+    {
+      "id": "w_indicare",
+      "term": "indicare",
+      "en": "to point out, to show, to indicate",
+      "ru": "указывать, показывать",
+      "es": "indicar, señalar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "indicare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Mi indica la strada per la stazione?",
+        "en": "Can you show me the way to the station?",
+        "ru": "Вы не покажете мне дорогу к вокзалу?",
+        "es": "¿Me indica el camino a la estación?"
+      }
+    },
+    {
+      "id": "w_portare",
+      "term": "portare",
+      "en": "to bring, to carry, to wear",
+      "ru": "приносить, носить",
+      "es": "llevar, traer",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "portare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Porto il vino alla cena.",
+        "en": "I'm bringing the wine to the dinner.",
+        "ru": "Я принесу вино на ужин.",
+        "es": "Llevo el vino a la cena."
+      },
+      "note": "Also: che taglia porta? = what size do you wear?"
+    },
+    {
+      "id": "w_comprare",
+      "term": "comprare",
+      "en": "to buy",
+      "ru": "покупать",
+      "es": "comprar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "comprare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Oggi compro il pane.",
+        "en": "Today I'm buying bread.",
+        "ru": "Сегодня я куплю хлеб.",
+        "es": "Hoy compro el pan."
+      }
+    },
+    {
+      "id": "w_preparare",
+      "term": "preparare",
+      "en": "to prepare, to make",
+      "ru": "готовить",
+      "es": "preparar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "preparare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Stasera preparo la pasta.",
+        "en": "Tonight I'm making pasta.",
+        "ru": "Сегодня вечером я приготовлю пасту.",
+        "es": "Esta noche preparo la pasta."
+      }
+    },
+    {
+      "id": "w_stirare",
+      "term": "stirare",
+      "en": "to iron",
+      "ru": "гладить (утюгом)",
+      "es": "planchar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "stirare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "home",
+      "example": {
+        "it": "Non mi piace stirare le camicie.",
+        "en": "I don't like ironing shirts.",
+        "ru": "Я не люблю гладить рубашки.",
+        "es": "No me gusta planchar las camisas."
+      }
+    },
+    {
+      "id": "w_arrivare",
+      "term": "arrivare",
+      "en": "to arrive",
+      "ru": "приезжать, прибывать",
+      "es": "llegar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "arrivare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Il treno arriva alle otto.",
+        "en": "The train arrives at eight.",
+        "ru": "Поезд прибывает в восемь.",
+        "es": "El tren llega a las ocho."
+      }
+    },
+    {
+      "id": "w_guidare",
+      "term": "guidare",
+      "en": "to drive",
+      "ru": "водить (машину)",
+      "es": "conducir, manejar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "guidare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "city_transport",
+      "example": {
+        "it": "Mio padre guida molto bene.",
+        "en": "My father drives very well.",
+        "ru": "Мой отец очень хорошо водит.",
+        "es": "Mi padre conduce muy bien."
+      }
+    },
+    {
+      "id": "w_imparare",
+      "term": "imparare",
+      "en": "to learn",
+      "ru": "учить, изучать",
+      "es": "aprender",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "imparare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "school_classroom",
+      "example": {
+        "it": "Imparo l'italiano da un anno.",
+        "en": "I have been learning Italian for a year.",
+        "ru": "Я учу итальянский уже год.",
+        "es": "Aprendo italiano desde hace un año."
+      }
+    },
+    {
+      "id": "w_passare",
+      "term": "passare",
+      "en": "to pass, to spend (time), to stop by",
+      "ru": "проводить (время), передавать, заходить",
+      "es": "pasar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "passare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Mi passi il sale, per favore?",
+        "en": "Can you pass me the salt, please?",
+        "ru": "Передай мне соль, пожалуйста.",
+        "es": "¿Me pasas la sal, por favor?"
+      }
+    },
+    {
+      "id": "w_cambiare",
+      "term": "cambiare",
+      "en": "to change",
+      "ru": "менять, изменять",
+      "es": "cambiar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "cambiare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Voglio cambiare casa.",
+        "en": "I want to move house.",
+        "ru": "Я хочу сменить квартиру.",
+        "es": "Quiero cambiar de casa."
+      }
+    },
+    {
+      "id": "w_mangiare",
+      "term": "mangiare",
+      "en": "to eat",
+      "ru": "есть, кушать",
+      "es": "comer",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "mangiare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Mangiamo una pizza stasera?",
+        "en": "Shall we eat a pizza tonight?",
+        "ru": "Съедим пиццу сегодня вечером?",
+        "es": "¿Comemos una pizza esta noche?"
+      }
+    },
+    {
+      "id": "w_vedere",
+      "term": "vedere",
+      "en": "to see",
+      "ru": "видеть",
+      "es": "ver",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "vedere",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Da qui vedo il mare.",
+        "en": "From here I can see the sea.",
+        "ru": "Отсюда я вижу море.",
+        "es": "Desde aquí veo el mar."
+      }
+    },
+    {
+      "id": "w_ricevere",
+      "term": "ricevere",
+      "en": "to receive",
+      "ru": "получать, принимать",
+      "es": "recibir",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "ricevere",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Ricevo tante e-mail ogni giorno.",
+        "en": "I receive lots of emails every day.",
+        "ru": "Я получаю много писем каждый день.",
+        "es": "Recibo muchos correos cada día."
+      },
+      "note": "Also: to receive patients or visitors."
+    },
+    {
+      "id": "w_perdere",
+      "term": "perdere",
+      "en": "to lose, to miss",
+      "ru": "терять, пропускать",
+      "es": "perder",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "perdere",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Ho perso le chiavi di casa.",
+        "en": "I lost my house keys.",
+        "ru": "Я потерял ключи от дома.",
+        "es": "Perdí las llaves de casa."
+      }
+    },
+    {
+      "id": "w_prendere",
+      "term": "prendere",
+      "en": "to take, to have (food or drink)",
+      "ru": "брать, взять",
+      "es": "tomar, coger",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "prendere",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Prendo un caffè, grazie.",
+        "en": "I'll have a coffee, thanks.",
+        "ru": "Я возьму кофе, спасибо.",
+        "es": "Tomo un café, gracias."
+      },
+      "note": "Also: prendere l'autobus = to take the bus."
+    },
+    {
+      "id": "w_mettere",
+      "term": "mettere",
+      "en": "to put, to put on",
+      "ru": "класть, ставить, надевать",
+      "es": "poner, ponerse",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "mettere",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Metto il latte nel frigo.",
+        "en": "I put the milk in the fridge.",
+        "ru": "Я ставлю молоко в холодильник.",
+        "es": "Pongo la leche en la nevera."
+      }
+    },
+    {
+      "id": "w_mettere_in_ordine",
+      "term": "mettere in ordine",
+      "en": "to tidy up",
+      "ru": "наводить порядок, убирать",
+      "es": "ordenar, poner en orden",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "mettere in ordine",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "home",
+      "example": {
+        "it": "Sabato metto in ordine la casa.",
+        "en": "On Saturday I tidy up the house.",
+        "ru": "В субботу я навожу порядок в доме.",
+        "es": "El sábado ordeno la casa."
+      }
+    },
+    {
+      "id": "w_vendere",
       "term": "vendere",
       "en": "to sell",
       "ru": "продавать",
+      "es": "vender",
       "type": {
         "en": "verb",
         "ru": "глагол",
         "es": "verbo"
       },
-      "es": "vender"
+      "lemma": "vendere",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Vendo la mia bicicletta vecchia.",
+        "en": "I'm selling my old bicycle.",
+        "ru": "Я продаю свой старый велосипед.",
+        "es": "Vendo mi bicicleta vieja."
+      }
     },
     {
-      "term": "prendere",
-      "en": "to take",
-      "ru": "брать; садиться на транспорт",
-      "type": {
-        "en": "verb",
-        "ru": "глагол",
-        "es": "verbo"
-      },
-      "es": "tomar"
-    },
-    {
-      "term": "partire",
-      "en": "to leave",
-      "ru": "уезжать, отправляться",
-      "type": {
-        "en": "verb",
-        "ru": "глагол",
-        "es": "verbo"
-      },
-      "es": "dejar"
-    },
-    {
-      "term": "sentire",
-      "en": "to hear, to feel",
-      "ru": "слышать; чувствовать",
-      "type": {
-        "en": "verb",
-        "ru": "глагол",
-        "es": "verbo"
-      },
-      "es": "escuchar, sentir"
-    },
-    {
-      "term": "dormire",
-      "en": "to sleep",
-      "ru": "спать",
-      "type": {
-        "en": "verb",
-        "ru": "глагол",
-        "es": "verbo"
-      },
-      "es": "dormir"
-    },
-    {
-      "term": "preferire",
-      "en": "to prefer",
-      "ru": "предпочитать",
-      "type": {
-        "en": "verb",
-        "ru": "глагол",
-        "es": "verbo"
-      },
-      "es": "preferir"
-    },
-    {
-      "term": "aprire",
-      "en": "to open",
-      "ru": "открывать",
-      "type": {
-        "en": "verb",
-        "ru": "глагол",
-        "es": "verbo"
-      },
-      "es": "abrir"
-    },
-    {
-      "term": "indirizzo email",
-      "en": "email address",
-      "ru": "адрес электронной почты",
-      "type": {
-        "en": "digital vocabulary",
-        "ru": "цифровая лексика",
-        "es": "vocabulario digital"
-      },
-      "es": "dirección de correo electrónico"
-    },
-    {
-      "term": "chiocciola",
-      "en": "at sign",
-      "ru": "знак @, собачка",
-      "type": {
-        "en": "digital vocabulary",
-        "ru": "цифровая лексика",
-        "es": "vocabulario digital"
-      },
-      "es": "arroba"
-    },
-    {
-      "term": "punto",
-      "en": "dot",
-      "ru": "точка",
-      "type": {
-        "en": "digital vocabulary",
-        "ru": "цифровая лексика",
-        "es": "vocabulario digital"
-      },
-      "es": "punto"
-    },
-    {
-      "term": "trattino",
-      "en": "hyphen",
-      "ru": "дефис",
-      "type": {
-        "en": "digital vocabulary",
-        "ru": "цифровая лексика",
-        "es": "vocabulario digital"
-      },
-      "es": "guión"
-    },
-    {
-      "term": "trattino basso",
-      "en": "underscore",
-      "ru": "нижнее подчёркивание",
-      "type": {
-        "en": "digital vocabulary",
-        "ru": "цифровая лексика",
-        "es": "vocabulario digital"
-      },
-      "es": "subrayar"
-    },
-    {
-      "term": "nome utente",
-      "en": "username",
-      "ru": "имя пользователя, логин",
-      "type": {
-        "en": "digital vocabulary",
-        "ru": "цифровая лексика",
-        "es": "vocabulario digital"
-      },
-      "es": "nombre de usuario"
-    },
-    {
-      "term": "cellulare",
-      "en": "mobile phone",
-      "ru": "мобильный телефон",
-      "type": {
-        "en": "technology",
-        "ru": "техника",
-        "es": "tecnología"
-      },
-      "es": "teléfono móvil"
-    },
-    {
-      "term": "agenzia immobiliare",
-      "en": "estate agency",
-      "ru": "агентство недвижимости",
-      "type": {
-        "en": "work",
-        "ru": "работа",
-        "es": "trabajar"
-      },
-      "es": "agencia inmobiliaria"
-    },
-    {
-      "term": "cuoca",
-      "en": "cook",
-      "ru": "повар",
-      "type": {
-        "en": "profession",
-        "ru": "профессия",
-        "es": "profesión"
-      },
-      "es": "cocinar"
-    },
-    {
-      "term": "ingegnere",
-      "en": "engineer",
-      "ru": "инженер",
-      "type": {
-        "en": "profession",
-        "ru": "профессия",
-        "es": "profesión"
-      },
-      "es": "ingeniero"
-    },
-    {
-      "term": "pacco",
-      "en": "package",
-      "ru": "посылка, пакет",
-      "type": {
-        "en": "everyday vocabulary",
-        "ru": "бытовая лексика",
-        "es": "vocabulario cotidiano"
-      },
-      "es": "paquete"
-    },
-    {
-      "term": "giorno",
-      "en": "day",
-      "ru": "день",
-      "type": {
-        "en": "time",
-        "ru": "время",
-        "es": "tiempo"
-      },
-      "es": "día"
-    },
-    {
-      "term": "vivere",
-      "en": "to live",
-      "ru": "жить",
-      "type": {
-        "en": "verb",
-        "ru": "глагол",
-        "es": "verbo"
-      },
-      "es": "vivir"
-    },
-    {
+      "id": "w_chiedere",
       "term": "chiedere",
       "en": "to ask",
-      "ru": "спрашивать",
+      "ru": "спрашивать, просить",
+      "es": "preguntar, pedir",
       "type": {
         "en": "verb",
         "ru": "глагол",
         "es": "verbo"
       },
-      "es": "preguntar"
+      "lemma": "chiedere",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Chiedo informazioni al vigile.",
+        "en": "I ask the traffic officer for information.",
+        "ru": "Я спрашиваю дорогу у регулировщика.",
+        "es": "Pido información al policía de tráfico."
+      }
     },
     {
-      "term": "rispondere",
-      "en": "to answer",
-      "ru": "отвечать",
-      "type": {
-        "en": "verb",
-        "ru": "глагол",
-        "es": "verbo"
-      },
-      "es": "responder"
-    },
-    {
-      "term": "ricevere",
-      "en": "to receive",
-      "ru": "получать",
-      "type": {
-        "en": "verb",
-        "ru": "глагол",
-        "es": "verbo"
-      },
-      "es": "recibir"
-    },
-    {
-      "term": "mettere",
-      "en": "to put",
-      "ru": "класть / ставить",
-      "type": {
-        "en": "verb",
-        "ru": "глагол",
-        "es": "verbo"
-      },
-      "es": "poner"
-    },
-    {
+      "id": "w_correre",
       "term": "correre",
       "en": "to run",
-      "ru": "бежать / бегать",
+      "ru": "бегать, бежать",
+      "es": "correr",
       "type": {
         "en": "verb",
         "ru": "глагол",
         "es": "verbo"
       },
-      "es": "correr"
+      "lemma": "correre",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "La mattina corro al parco.",
+        "en": "In the morning I run in the park.",
+        "ru": "По утрам я бегаю в парке.",
+        "es": "Por la mañana corro en el parque."
+      }
     },
     {
-      "term": "perdere",
-      "en": "to lose",
-      "ru": "терять",
+      "id": "w_chiudere",
+      "term": "chiudere",
+      "en": "to close, to shut",
+      "ru": "закрывать",
+      "es": "cerrar",
       "type": {
         "en": "verb",
         "ru": "глагол",
         "es": "verbo"
       },
-      "es": "perder"
+      "lemma": "chiudere",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Il negozio chiude alle sette.",
+        "en": "The shop closes at seven.",
+        "ru": "Магазин закрывается в семь.",
+        "es": "La tienda cierra a las siete."
+      }
     },
     {
-      "term": "leggere",
-      "en": "to read",
-      "ru": "читать",
+      "id": "w_rispondere",
+      "term": "rispondere",
+      "en": "to answer, to reply",
+      "ru": "отвечать",
+      "es": "responder, contestar",
       "type": {
         "en": "verb",
         "ru": "глагол",
         "es": "verbo"
       },
-      "es": "leer"
+      "lemma": "rispondere",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "communication",
+      "example": {
+        "it": "Rispondo subito alla tua e-mail.",
+        "en": "I'll answer your email right away.",
+        "ru": "Я сразу отвечу на твоё письмо.",
+        "es": "Respondo enseguida a tu correo."
+      }
+    },
+    {
+      "id": "w_vigile",
+      "term": "il vigile",
+      "en": "traffic police officer, municipal police officer",
+      "ru": "регулировщик, муниципальный полицейский",
+      "es": "policía de tráfico, agente municipal",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "vigile",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "vigili",
+      "category": "work_professions",
+      "example": {
+        "it": "Il vigile lavora in piazza.",
+        "en": "The traffic officer works in the square.",
+        "ru": "Регулировщик работает на площади.",
+        "es": "El policía de tráfico trabaja en la plaza."
+      },
+      "note": "Also used for a woman: la vigile."
+    },
+    {
+      "id": "w_turista",
+      "term": "il/la turista",
+      "en": "tourist",
+      "ru": "турист",
+      "es": "turista",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "turista",
+      "pos": "noun",
+      "article": "il/la",
+      "gender": "mf",
+      "plural": "turisti",
+      "category": "travel_holidays",
+      "example": {
+        "it": "D'estate ci sono tanti turisti a Roma.",
+        "en": "In summer there are many tourists in Rome.",
+        "ru": "Летом в Риме много туристов.",
+        "es": "En verano hay muchos turistas en Roma."
+      },
+      "note": "Gender corrected to mf; plural turisti (m), turiste (f)."
+    },
+    {
+      "id": "w_ospite",
+      "term": "l'ospite",
+      "en": "guest",
+      "ru": "гость",
+      "es": "invitado, huésped",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "ospite",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "mf",
+      "plural": "ospiti",
+      "category": "people",
+      "example": {
+        "it": "Stasera abbiamo ospiti a cena.",
+        "en": "Tonight we have guests for dinner.",
+        "ru": "Сегодня вечером у нас гости на ужин.",
+        "es": "Esta noche tenemos invitados a cenar."
+      },
+      "note": "Gender corrected to mf."
+    },
+    {
+      "id": "w_camicia",
+      "term": "la camicia",
+      "en": "shirt",
+      "ru": "рубашка",
+      "es": "camisa",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "camicia",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "camicie",
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Questa camicia blu è nuova.",
+        "en": "This blue shirt is new.",
+        "ru": "Эта синяя рубашка новая.",
+        "es": "Esta camisa azul es nueva."
+      }
+    },
+    {
+      "id": "w_marito",
+      "term": "il marito",
+      "en": "husband",
+      "ru": "муж",
+      "es": "marido, esposo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "marito",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "mariti",
+      "category": "family",
+      "example": {
+        "it": "Mio marito lavora in banca.",
+        "en": "My husband works at a bank.",
+        "ru": "Мой муж работает в банке.",
+        "es": "Mi marido trabaja en un banco."
+      }
+    },
+    {
+      "id": "w_disco",
+      "term": "il disco",
+      "en": "record (music), disc",
+      "ru": "пластинка, диск",
+      "es": "disco",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "disco",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "dischi",
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Ho un vecchio disco dei Beatles.",
+        "en": "I have an old Beatles record.",
+        "ru": "У меня есть старая пластинка «Битлз».",
+        "es": "Tengo un disco viejo de los Beatles."
+      }
+    },
+    {
+      "id": "w_stanza",
+      "term": "la stanza",
+      "en": "room",
+      "ru": "комната",
+      "es": "habitación, cuarto",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "stanza",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "stanze",
+      "category": "home",
+      "example": {
+        "it": "La mia casa ha quattro stanze.",
+        "en": "My house has four rooms.",
+        "ru": "В моём доме четыре комнаты.",
+        "es": "Mi casa tiene cuatro habitaciones."
+      }
+    },
+    {
+      "id": "w_informazione",
+      "term": "l'informazione",
+      "en": "information",
+      "ru": "информация, сведения",
+      "es": "información",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "informazione",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "informazioni",
+      "category": "communication",
+      "example": {
+        "it": "Scusi, posso chiedere un'informazione?",
+        "en": "Excuse me, can I ask for some information?",
+        "ru": "Извините, можно кое-что спросить?",
+        "es": "Perdone, ¿puedo pedir una información?"
+      }
+    },
+    {
+      "id": "w_mattina",
+      "term": "la mattina",
+      "en": "morning",
+      "ru": "утро",
+      "es": "mañana",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "mattina",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "mattine",
+      "category": "time_calendar",
+      "example": {
+        "it": "La mattina bevo un caffè.",
+        "en": "In the morning I drink a coffee.",
+        "ru": "Утром я пью кофе.",
+        "es": "Por la mañana tomo un café."
+      }
+    },
+    {
+      "id": "w_macchina_sportiva",
+      "term": "la macchina sportiva",
+      "en": "sports car",
+      "ru": "спортивная машина",
+      "es": "coche deportivo, auto deportivo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "macchina sportiva",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "macchine sportive",
+      "category": "city_transport",
+      "example": {
+        "it": "Paolo ha una macchina sportiva rossa.",
+        "en": "Paolo has a red sports car.",
+        "ru": "У Паоло красная спортивная машина.",
+        "es": "Paolo tiene un coche deportivo rojo."
+      }
+    },
+    {
+      "id": "w_settimana",
+      "term": "la settimana",
+      "en": "week",
+      "ru": "неделя",
+      "es": "semana",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "settimana",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "settimane",
+      "category": "time_calendar",
+      "example": {
+        "it": "Vado in palestra tre volte a settimana.",
+        "en": "I go to the gym three times a week.",
+        "ru": "Я хожу в спортзал три раза в неделю.",
+        "es": "Voy al gimnasio tres veces por semana."
+      }
+    },
+    {
+      "id": "w_fine_mese",
+      "term": "la fine mese",
+      "en": "end of the month",
+      "ru": "конец месяца",
+      "es": "fin de mes",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "fine mese",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Pago l'affitto a fine mese.",
+        "en": "I pay the rent at the end of the month.",
+        "ru": "Я плачу за квартиру в конце месяца.",
+        "es": "Pago el alquiler a fin de mes."
+      },
+      "note": "Mostly used without article: a fine mese. Gender uncertain in usage (la/il fine mese)."
+    },
+    {
+      "id": "w_parco",
+      "term": "il parco",
+      "en": "park",
+      "ru": "парк",
+      "es": "parque",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "parco",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "parchi",
+      "category": "city_transport",
+      "example": {
+        "it": "Domenica andiamo al parco con i bambini.",
+        "en": "On Sunday we go to the park with the kids.",
+        "ru": "В воскресенье мы идём в парк с детьми.",
+        "es": "El domingo vamos al parque con los niños."
+      }
+    },
+    {
+      "id": "w_negozio",
+      "term": "il negozio",
+      "en": "shop, store",
+      "ru": "магазин",
+      "es": "tienda",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "negozio",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "negozi",
+      "category": "shopping_clothes",
+      "example": {
+        "it": "Il negozio apre alle nove.",
+        "en": "The shop opens at nine.",
+        "ru": "Магазин открывается в девять.",
+        "es": "La tienda abre a las nueve."
+      }
+    },
+    {
+      "id": "w_interessante",
+      "term": "interessante",
+      "en": "interesting",
+      "ru": "интересный",
+      "es": "interesante",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "interessante",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Questo libro è molto interessante.",
+        "en": "This book is very interesting.",
+        "ru": "Эта книга очень интересная.",
+        "es": "Este libro es muy interesante."
+      }
+    },
+    {
+      "id": "w_musica_classica",
+      "term": "la musica classica",
+      "en": "classical music",
+      "ru": "классическая музыка",
+      "es": "música clásica",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "musica classica",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": null,
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Mio padre ascolta spesso musica classica.",
+        "en": "My father often listens to classical music.",
+        "ru": "Мой отец часто слушает классическую музыку.",
+        "es": "Mi padre escucha a menudo música clásica."
+      }
+    },
+    {
+      "id": "w_ogni_giorno",
+      "term": "ogni giorno",
+      "en": "every day",
+      "ru": "каждый день",
+      "es": "todos los días, cada día",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "ogni giorno",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Bevo un caffè ogni giorno.",
+        "en": "I drink a coffee every day.",
+        "ru": "Я пью кофе каждый день.",
+        "es": "Tomo un café todos los días."
+      }
+    },
+    {
+      "id": "w_in_fretta",
+      "term": "in fretta",
+      "en": "in a hurry, quickly",
+      "ru": "в спешке, быстро",
+      "es": "deprisa, con prisa",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "in fretta",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "daily_routine",
+      "example": {
+        "it": "La mattina mangio sempre in fretta.",
+        "en": "In the morning I always eat in a hurry.",
+        "ru": "Утром я всегда ем в спешке.",
+        "es": "Por la mañana siempre como deprisa."
+      }
+    },
+    {
+      "id": "w_al_giorno",
+      "term": "al giorno",
+      "en": "per day, a day",
+      "ru": "в день",
+      "es": "al día",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "al giorno",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Lavoro otto ore al giorno.",
+        "en": "I work eight hours a day.",
+        "ru": "Я работаю восемь часов в день.",
+        "es": "Trabajo ocho horas al día."
+      }
+    },
+    {
+      "id": "w_sempre",
+      "term": "sempre",
+      "en": "always",
+      "ru": "всегда",
+      "es": "siempre",
+      "type": {
+        "en": "adverb",
+        "ru": "наречие",
+        "es": "adverbio"
+      },
+      "lemma": "sempre",
+      "pos": "adverb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "time_calendar",
+      "example": {
+        "it": "Il sabato mi alzo sempre tardi.",
+        "en": "On Saturdays I always get up late.",
+        "ru": "По субботам я всегда встаю поздно.",
+        "es": "Los sábados siempre me levanto tarde."
+      }
     }
   ],
   "classroom_instructions": [
     {
+      "it": "Correggete gli indirizzi.",
+      "en": "Correct the addresses.",
+      "ru": "Исправьте адреса.",
+      "es": "Corregid las direcciones."
+    },
+    {
       "it": "Leggete e rispondete.",
       "en": "Read and answer.",
       "ru": "Прочитайте и ответьте.",
-      "es": "Lee y responde."
+      "es": "Leed y responded."
+    },
+    {
+      "it": "Rispondete.",
+      "en": "Answer.",
+      "ru": "Ответьте.",
+      "es": "Responded."
+    },
+    {
+      "it": "Lavorate in coppia.",
+      "en": "Work in pairs.",
+      "ru": "Работайте в парах.",
+      "es": "Trabajad en parejas."
     },
     {
       "it": "Completate.",
       "en": "Complete.",
       "ru": "Дополните.",
-      "es": "Completo."
+      "es": "Completad."
     },
     {
-      "it": "Comunicate in classe.",
-      "en": "Communicate in class.",
-      "ru": "Поработайте устно в классе.",
-      "es": "Comunicarse en clase."
+      "it": "Continuate.",
+      "en": "Continue.",
+      "ru": "Продолжите.",
+      "es": "Continuad."
     },
     {
-      "it": "Chiedete l'indirizzo e-mail.",
-      "en": "Ask for the email address.",
-      "ru": "Спросите адрес электронной почты.",
-      "es": "Solicite la dirección de correo electrónico."
-    },
-    {
-      "it": "Ascoltate e completate.",
-      "en": "Listen and complete.",
-      "ru": "Послушайте и дополните.",
-      "es": "Escucha y completa."
-    },
-    {
-      "it": "Ripetete.",
-      "en": "Repeat.",
-      "ru": "Повторите.",
-      "es": "Repetir."
+      "it": "Soluzioni.",
+      "en": "Answers.",
+      "ru": "Ответы.",
+      "es": "Soluciones."
     }
   ],
   "dialogues": [
     {
       "id": "D-A1L3-3-01",
-      "title": "Mi presento",
-      "register": "neutral",
+      "title": "Il nuovo vicino",
+      "register": "informal",
       "context": {
-        "en": "Two classmates exchange a short self-introduction.",
-        "ru": "Два однокурсника кратко представляются друг другу.",
-        "es": "Dos compañeros intercambian una breve presentación."
+        "en": "Carla meets her new neighbour Diego in the courtyard of their building in Turin. They introduce themselves and exchange phone numbers.",
+        "ru": "Карла знакомится с новым соседом Диего во дворе их дома в Турине. Они рассказывают о себе и обмениваются номерами телефонов.",
+        "es": "Carla conoce a su nuevo vecino Diego en el patio de su edificio en Turín. Se presentan e intercambian sus números de teléfono."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Carla",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Diego",
+          "gender": "male"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Ciao, mi chiamo Oscar Bellini. Sono argentino e lavoro in un'agenzia immobiliare.",
-          "en": "Hi, my name is Oscar Bellini. I am Argentinian and I work in an estate agency.",
-          "ru": "Привет, меня зовут Оскар Беллини. Я аргентинец и работаю в агентстве недвижимости.",
-          "es": "Hola, mi nombre es Oscar Bellini. Soy argentino y trabajo en una agencia inmobiliaria."
+          "it": "Ciao! Sei il nuovo vicino?",
+          "en": "Hi! Are you the new neighbour?",
+          "ru": "Привет! Ты новый сосед?",
+          "es": "¡Hola! ¿Eres el vecino nuevo?"
         },
         {
           "speaker": "B",
-          "it": "Piacere. Io sono Lidia White, sono cuoca e abito a Londra.",
-          "en": "Nice to meet you. I am Lidia White, I am a cook and I live in London.",
-          "ru": "Очень приятно. Я Лидия Уайт, я повар и живу в Лондоне.",
-          "es": "Encantado de conocerlo. Soy Lidia White, soy cocinera y vivo en Londres."
+          "it": "Sì, ciao! Mi presento: mi chiamo Diego. Abito qui da una settimana.",
+          "en": "Yes, hi! Let me introduce myself: my name is Diego. I've been living here for a week.",
+          "ru": "Да, привет! Разреши представиться: меня зовут Диего. Я живу здесь неделю.",
+          "es": "¡Sí, hola! Me presento: me llamo Diego. Vivo aquí desde hace una semana."
         },
         {
           "speaker": "A",
-          "it": "Qual è il tuo numero di cellulare?",
-          "en": "What is your mobile number?",
-          "ru": "Какой у тебя номер мобильного?",
-          "es": "¿Cuál es tu número de móvil?"
+          "it": "Piacere, io sono Carla. Di dove sei?",
+          "en": "Nice to meet you, I'm Carla. Where are you from?",
+          "ru": "Очень приятно, я Карла. Ты откуда?",
+          "es": "Encantada, yo soy Carla. ¿De dónde eres?"
         },
         {
           "speaker": "B",
-          "it": "Il mio numero è 349 5574634.",
-          "en": "My number is 349 5574634.",
-          "ru": "Мой номер 349 5574634.",
-          "es": "Mi número es 349 5574634."
+          "it": "Sono argentino, di Buenos Aires. E tu?",
+          "en": "I'm Argentinian, from Buenos Aires. And you?",
+          "ru": "Я аргентинец, из Буэнос-Айреса. А ты?",
+          "es": "Soy argentino, de Buenos Aires. ¿Y tú?"
+        },
+        {
+          "speaker": "A",
+          "it": "Io sono di Torino. Che lavoro fai?",
+          "en": "I'm from Turin. What do you do?",
+          "ru": "Я из Турина. Кем ты работаешь?",
+          "es": "Yo soy de Turín. ¿A qué te dedicas?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sono cuoco. Lavoro in un ristorante in piazza Vittorio.",
+          "en": "I'm a cook. I work in a restaurant in Piazza Vittorio.",
+          "ru": "Я повар. Работаю в ресторане на площади Витторио.",
+          "es": "Soy cocinero. Trabajo en un restaurante en la plaza Vittorio."
+        },
+        {
+          "speaker": "A",
+          "it": "Che bello! Io sono insegnante. Insegno inglese.",
+          "en": "How nice! I'm a teacher. I teach English.",
+          "ru": "Как здорово! А я преподаватель. Преподаю английский.",
+          "es": "¡Qué bien! Yo soy profesora. Enseño inglés."
+        },
+        {
+          "speaker": "B",
+          "it": "Allora parli bene l'inglese! Io parlo spagnolo, italiano e un po' di inglese.",
+          "en": "So you speak English well! I speak Spanish, Italian and a little English.",
+          "ru": "Значит, ты хорошо говоришь по-английски! А я говорю по-испански, по-итальянски и немного по-английски.",
+          "es": "¡Entonces hablas bien inglés! Yo hablo español, italiano y un poco de inglés."
+        },
+        {
+          "speaker": "A",
+          "it": "E qual è il tuo hobby?",
+          "en": "And what's your hobby?",
+          "ru": "А какое у тебя хобби?",
+          "es": "¿Y cuál es tu hobby?"
+        },
+        {
+          "speaker": "B",
+          "it": "Il mio hobby è la musica. Ascolto musica classica ogni giorno.",
+          "en": "My hobby is music. I listen to classical music every day.",
+          "ru": "Моё хобби — музыка. Я каждый день слушаю классическую музыку.",
+          "es": "Mi hobby es la música. Escucho música clásica todos los días."
+        },
+        {
+          "speaker": "A",
+          "it": "Anche io! Qual è il tuo numero di cellulare? Così chattiamo.",
+          "en": "Me too! What's your mobile number? That way we can chat.",
+          "ru": "Я тоже! Какой у тебя номер мобильного? Будем переписываться.",
+          "es": "¡Yo también! ¿Cuál es tu número de móvil? Así chateamos."
+        },
+        {
+          "speaker": "B",
+          "it": "Il mio numero è 340 128 7556. E il tuo?",
+          "en": "My number is 340 128 7556. And yours?",
+          "ru": "Мой номер: 340 128 7556. А твой?",
+          "es": "Mi número es el 340 128 7556. ¿Y el tuyo?"
+        },
+        {
+          "speaker": "A",
+          "it": "Il mio è 333 902 4417. A presto, Diego!",
+          "en": "Mine is 333 902 4417. See you soon, Diego!",
+          "ru": "Мой — 333 902 4417. До скорого, Диего!",
+          "es": "El mío es el 333 902 4417. ¡Hasta pronto, Diego!"
+        },
+        {
+          "speaker": "B",
+          "it": "Ciao Carla, a presto!",
+          "en": "Bye Carla, see you soon!",
+          "ru": "Пока, Карла, до скорого!",
+          "es": "¡Adiós, Carla, hasta pronto!"
         }
       ],
       "practice_prompts": [
         {
           "cue": {
-            "en": "Say your name and nationality",
-            "ru": "Сказать своё имя и национальность",
-            "es": "Di tu nombre y nacionalidad"
+            "en": "Introduce yourself: say your name is Diego",
+            "ru": "Представьтесь: скажите, что вас зовут Диего",
+            "es": "Preséntate: di que te llamas Diego"
           },
-          "expected_it": "Mi chiamo ... Sono ..."
+          "expected_it": "Mi presento: mi chiamo Diego.",
+          "accepted_it": [
+            "Mi presento: mi chiamo Diego.",
+            "Mi presento, mi chiamo Diego.",
+            "Mi chiamo Diego.",
+            "Io mi chiamo Diego.",
+            "Sono Diego."
+          ]
         },
         {
           "cue": {
-            "en": "Say your job",
-            "ru": "Сказать, кем вы работаете",
-            "es": "Di tu trabajo"
+            "en": "Ask Diego what his job is",
+            "ru": "Спросите Диего, кем он работает",
+            "es": "Pregúntale a Diego a qué se dedica"
           },
-          "expected_it": "Lavoro in ... / Sono ..."
+          "expected_it": "Che lavoro fai?",
+          "accepted_it": [
+            "Che lavoro fai?",
+            "Tu che lavoro fai?",
+            "Che lavoro fai tu?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say you listen to classical music every day",
+            "ru": "Скажите, что каждый день слушаете классическую музыку",
+            "es": "Di que escuchas música clásica todos los días"
+          },
+          "expected_it": "Ascolto musica classica ogni giorno.",
+          "accepted_it": [
+            "Ascolto musica classica ogni giorno.",
+            "Io ascolto musica classica ogni giorno.",
+            "Ogni giorno ascolto musica classica.",
+            "Ascolto la musica classica ogni giorno."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask Carla for her mobile number",
+            "ru": "Спросите у Карлы номер её мобильного",
+            "es": "Pídele a Carla su número de móvil"
+          },
+          "expected_it": "Qual è il tuo numero di cellulare?",
+          "accepted_it": [
+            "Qual è il tuo numero di cellulare?",
+            "Qual è il tuo numero?",
+            "Qual è il tuo cellulare?",
+            "Qual è il tuo numero di telefono?"
+          ]
         }
       ]
     },
@@ -654,457 +2365,367 @@
       "title": "Qual è il tuo indirizzo email?",
       "register": "informal",
       "context": {
-        "en": "Two people exchange email details.",
-        "ru": "Два человека обмениваются адресами электронной почты.",
-        "es": "Dos personas intercambian datos de correo electrónico."
+        "en": "Gianni is organising a party for the class and asks Alice for her email address and for Massimo's. They spell the addresses letter by letter.",
+        "ru": "Джанни устраивает вечеринку для группы и спрашивает у Алисы её адрес почты и адрес Массимо. Они диктуют адреса по буквам.",
+        "es": "Gianni organiza una fiesta para la clase y le pide a Alice su dirección de correo y la de Massimo. Deletrean las direcciones letra por letra."
       },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Gianni",
+          "gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Alice",
+          "gender": "female"
+        }
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Qual è il tuo indirizzo email?",
-          "en": "What is your email address?",
-          "ru": "Какой у тебя адрес электронной почты?",
-          "es": "¿Cuál es tu dirección de correo electrónico?"
+          "it": "Alice, qual è il tuo indirizzo email? Scrivo a tutti per la festa di sabato.",
+          "en": "Alice, what's your email address? I'm writing to everyone about Saturday's party.",
+          "ru": "Алиса, какой у тебя адрес почты? Я пишу всем насчёт вечеринки в субботу.",
+          "es": "Alice, ¿cuál es tu dirección de correo? Escribo a todos por la fiesta del sábado."
         },
         {
           "speaker": "B",
-          "it": "Il mio indirizzo email è mario.rossi@gmail.com.",
-          "en": "My email address is mario.rossi@gmail.com.",
-          "ru": "Мой адрес электронной почты mario.rossi@gmail.com.",
-          "es": "Mi dirección de correo electrónico es mario.rossi@gmail.com."
+          "it": "Allora: alice punto conti chiocciola libero punto it.",
+          "en": "So: alice dot conti at libero dot it.",
+          "ru": "Значит так: alice точка conti собака libero точка it.",
+          "es": "A ver: alice punto conti arroba libero punto it."
         },
         {
           "speaker": "A",
-          "it": "Come si scrive?",
-          "en": "How is it written?",
-          "ru": "Как это пишется?",
-          "es": "¿Cómo está escrito?"
+          "it": "Come, scusa? Non ho capito. Ripeti, per favore.",
+          "en": "Sorry? I didn't understand. Say it again, please.",
+          "ru": "Что-что? Я не понял. Повтори, пожалуйста.",
+          "es": "¿Cómo? No he entendido. Repite, por favor."
         },
         {
           "speaker": "B",
-          "it": "Mario punto rossi chiocciola gmail punto com.",
-          "en": "Mario dot rossi at gmail dot com.",
-          "ru": "Mario точка rossi собачка gmail точка com.",
-          "es": "Mario punto rossi en gmail punto com."
+          "it": "Certo. A, elle, i, ci, e, punto, ci, o, enne, ti, i, chiocciola, libero, punto, it.",
+          "en": "Sure. A, L, I, C, E, dot, C, O, N, T, I, at, libero, dot, it.",
+          "ru": "Конечно. A, эль, и, чи, е, точка, чи, о, энне, ти, и, собака, libero, точка, it.",
+          "es": "Claro. A, ele, i, ce, e, punto, ce, o, ene, te, i, arroba, libero, punto, it."
+        },
+        {
+          "speaker": "A",
+          "it": "Conti con la C maiuscola?",
+          "en": "Conti with a capital C?",
+          "ru": "Conti с заглавной C?",
+          "es": "¿Conti con C mayúscula?"
+        },
+        {
+          "speaker": "B",
+          "it": "No, no, è tutto minuscolo.",
+          "en": "No, no, it's all lowercase.",
+          "ru": "Нет-нет, всё строчными.",
+          "es": "No, no, va todo en minúscula."
+        },
+        {
+          "speaker": "A",
+          "it": "Perfetto. E qual è la mail di Massimo?",
+          "en": "Perfect. And what's Massimo's email?",
+          "ru": "Отлично. А какой адрес у Массимо?",
+          "es": "Perfecto. ¿Y cuál es el correo de Massimo?"
+        },
+        {
+          "speaker": "B",
+          "it": "È massimo trattino basso ferri chiocciola gmail punto com.",
+          "en": "It's massimo underscore ferri at gmail dot com.",
+          "ru": "massimo нижнее подчёркивание ferri собака gmail точка com.",
+          "es": "Es massimo guion bajo ferri arroba gmail punto com."
+        },
+        {
+          "speaker": "A",
+          "it": "Trattino o trattino basso?",
+          "en": "Hyphen or underscore?",
+          "ru": "Дефис или нижнее подчёркивание?",
+          "es": "¿Guion o guion bajo?"
+        },
+        {
+          "speaker": "B",
+          "it": "Trattino basso. E tu? Qual è il tuo indirizzo?",
+          "en": "Underscore. And you? What's your address?",
+          "ru": "Нижнее подчёркивание. А у тебя? Какой у тебя адрес?",
+          "es": "Guion bajo. ¿Y tú? ¿Cuál es tu dirección?"
+        },
+        {
+          "speaker": "A",
+          "it": "Il mio è gianni punto rossi novanta chiocciola virgilio punto it.",
+          "en": "Mine is gianni dot rossi ninety at virgilio dot it.",
+          "ru": "Мой — gianni точка rossi девяносто собака virgilio точка it.",
+          "es": "La mía es gianni punto rossi noventa arroba virgilio punto it."
+        },
+        {
+          "speaker": "B",
+          "it": "Novanta in numeri?",
+          "en": "Ninety in numbers?",
+          "ru": "Девяносто цифрами?",
+          "es": "¿Noventa en números?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì: nove, zero.",
+          "en": "Yes: nine, zero.",
+          "ru": "Да: девять, ноль.",
+          "es": "Sí: nueve, cero."
+        },
+        {
+          "speaker": "B",
+          "it": "Va bene, grazie! Allora a sabato!",
+          "en": "OK, thanks! See you on Saturday, then!",
+          "ru": "Хорошо, спасибо! Тогда до субботы!",
+          "es": "¡Vale, gracias! ¡Entonces, hasta el sábado!"
         }
       ],
       "practice_prompts": [
         {
           "cue": {
-            "en": "Ask for an email address",
-            "ru": "Спросить адрес электронной почты",
-            "es": "Solicite una dirección de correo electrónico"
+            "en": "Ask Alice for her email address",
+            "ru": "Спросите у Алисы её адрес почты",
+            "es": "Pídele a Alice su dirección de correo"
           },
-          "expected_it": "Qual è il tuo indirizzo email?"
+          "expected_it": "Qual è il tuo indirizzo email?",
+          "accepted_it": [
+            "Qual è il tuo indirizzo email?",
+            "Qual è la tua email?",
+            "Qual è la tua mail?",
+            "Qual è il tuo indirizzo e-mail?"
+          ]
         },
         {
           "cue": {
-            "en": "Spell the at sign",
-            "ru": "Назвать знак @",
-            "es": "Deletrea el signo arroba"
+            "en": "Say you didn't understand and ask her to repeat",
+            "ru": "Скажите, что не поняли, и попросите повторить",
+            "es": "Di que no has entendido y pídele que repita"
           },
-          "expected_it": "chiocciola"
+          "expected_it": "Come, scusa? Non ho capito. Ripeti, per favore.",
+          "accepted_it": [
+            "Come, scusa? Non ho capito. Ripeti, per favore.",
+            "Come scusa? Non ho capito.",
+            "Scusa, non ho capito. Ripeti, per favore.",
+            "Non ho capito, ripeti per favore."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask for Massimo's email",
+            "ru": "Спросите адрес почты Массимо",
+            "es": "Pregunta por el correo de Massimo"
+          },
+          "expected_it": "Qual è la mail di Massimo?",
+          "accepted_it": [
+            "Qual è la mail di Massimo?",
+            "Qual è l'email di Massimo?",
+            "Qual è l'indirizzo email di Massimo?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that the address is all lowercase",
+            "ru": "Скажите, что адрес пишется строчными буквами",
+            "es": "Di que la dirección va toda en minúscula"
+          },
+          "expected_it": "È tutto minuscolo.",
+          "accepted_it": [
+            "È tutto minuscolo.",
+            "Tutto minuscolo.",
+            "È tutto in minuscolo."
+          ]
         }
       ]
     },
     {
       "id": "D-A1L3-3-03",
-      "title": "Email, lettura e compiti",
-      "register": "informal",
+      "title": "In segreteria",
+      "register": "formal",
       "context": {
-        "en": "Two classmates exchange email addresses and plan homework together.",
-        "ru": "Два одноклассника обмениваются адресами электронной почты и планируют домашнее задание.",
-        "es": "Dos compañeros intercambian direcciones de correo electrónico y planifican juntos los deberes."
+        "en": "Paul, a German student, enrols at a language school in Florence. The secretary takes down his details: name, address, phone number and email.",
+        "ru": "Пауль, студент из Германии, записывается в языковую школу во Флоренции. Секретарь записывает его данные: имя, адрес, телефон и электронную почту.",
+        "es": "Paul, un estudiante alemán, se matricula en una escuela de idiomas de Florencia. La secretaria apunta sus datos: nombre, dirección, teléfono y correo electrónico."
       },
-      "turns": [
+      "speakers": [
         {
-          "speaker": "A",
-          "it": "Ciao, Sara. Hai l'indirizzo email della professoressa?",
-          "en": "Hi, Sara. Do you have the professor's email address?",
-          "ru": "Привет, Сара. У тебя есть адрес электронной почты преподавательницы?",
-          "es": "Hola Sara. ¿Tienes la dirección de correo electrónico del profesor?"
+          "id": "A",
+          "name": "Signora Bassi",
+          "gender": "female"
         },
         {
-          "speaker": "B",
-          "it": "Sì, ce l'ho nel quaderno.",
-          "en": "Yes, I have it in my notebook.",
-          "ru": "Да, он у меня в тетради.",
-          "es": "Sí, lo tengo en mi cuaderno."
-        },
-        {
-          "speaker": "A",
-          "it": "Puoi mandarmelo?",
-          "en": "Can you send it to me?",
-          "ru": "Можешь мне его прислать?",
-          "es": "¿Puedes enviármelo?"
-        },
-        {
-          "speaker": "B",
-          "it": "Certo. Qual è il tuo indirizzo email?",
-          "en": "Sure. What's your email address?",
-          "ru": "Конечно. Какой у тебя адрес электронной почты?",
-          "es": "Seguro. ¿Cuál es su dirección de correo electrónico?"
-        },
-        {
-          "speaker": "A",
-          "it": "È marco punto rossi chiocciola email punto it.",
-          "en": "It's marco dot rossi at email dot it.",
-          "ru": "Это марко точка росси собака email точка it.",
-          "es": "Soy marco dot rossi en el correo electrónico dot it."
-        },
-        {
-          "speaker": "B",
-          "it": "Puoi ripetere lentamente?",
-          "en": "Can you repeat slowly?",
-          "ru": "Можешь повторить медленно?",
-          "es": "¿Puedes repetir lentamente?"
-        },
-        {
-          "speaker": "A",
-          "it": "Marco punto rossi chiocciola email punto it.",
-          "en": "Marco dot rossi at email dot it.",
-          "ru": "Марко точка росси собака email точка it.",
-          "es": "Marco dot rossi en el correo electrónico dot it."
-        },
-        {
-          "speaker": "B",
-          "it": "Perfetto. Io sono sara punto bianchi chiocciola email punto it.",
-          "en": "Perfect. I'm sara dot bianchi at email dot it.",
-          "ru": "Отлично. Я — сара точка бьянки собака email точка it.",
-          "es": "Perfecto. Soy sara dot bianchi en email dot it."
-        },
-        {
-          "speaker": "A",
-          "it": "Grazie. Che cosa dobbiamo fare per domani?",
-          "en": "Thanks. What do we have to do for tomorrow?",
-          "ru": "Спасибо. Что нам нужно сделать к завтра?",
-          "es": "Gracias. ¿Qué tenemos que hacer para mañana?"
-        },
-        {
-          "speaker": "B",
-          "it": "Dobbiamo leggere il testo e scrivere cinque frasi.",
-          "en": "We have to read the text and write five sentences.",
-          "ru": "Нам нужно прочитать текст и написать пять предложений.",
-          "es": "Tenemos que leer el texto y escribir cinco frases."
-        },
-        {
-          "speaker": "A",
-          "it": "Io leggo il testo stasera.",
-          "en": "I'll read the text tonight.",
-          "ru": "Я прочитаю текст вечером.",
-          "es": "Leeré el texto esta noche."
-        },
-        {
-          "speaker": "B",
-          "it": "Io scrivo le frasi in biblioteca.",
-          "en": "I'll write the sentences in the library.",
-          "ru": "Я напишу предложения в библиотеке.",
-          "es": "Escribiré las frases en la biblioteca."
-        },
-        {
-          "speaker": "A",
-          "it": "Prendi appunti quando leggi?",
-          "en": "Do you take notes when you read?",
-          "ru": "Ты делаешь заметки, когда читаешь?",
-          "es": "¿Tomas notas cuando lees?"
-        },
-        {
-          "speaker": "B",
-          "it": "Sì, prendo sempre appunti.",
-          "en": "Yes, I always take notes.",
-          "ru": "Да, я всегда делаю заметки.",
-          "es": "Sí, siempre tomo notas."
-        },
-        {
-          "speaker": "A",
-          "it": "Io non prendo molti appunti.",
-          "en": "I don't take many notes.",
-          "ru": "Я не делаю много заметок.",
-          "es": "No tomo muchas notas."
-        },
-        {
-          "speaker": "B",
-          "it": "Allora studiamo insieme.",
-          "en": "Then let's study together.",
-          "ru": "Тогда давай учиться вместе.",
-          "es": "Entonces estudiemos juntos."
-        },
-        {
-          "speaker": "A",
-          "it": "Va bene. A che ora vai in biblioteca?",
-          "en": "Okay. What time do you go to the library?",
-          "ru": "Хорошо. Во сколько ты идёшь в библиотеку?",
-          "es": "Bueno. ¿A qué hora vas a la biblioteca?"
-        },
-        {
-          "speaker": "B",
-          "it": "Alle cinque.",
-          "en": "At five.",
-          "ru": "В пять.",
-          "es": "A las cinco."
-        },
-        {
-          "speaker": "A",
-          "it": "Posso venire con te?",
-          "en": "Can I come with you?",
-          "ru": "Можно мне пойти с тобой?",
-          "es": "¿Puedo ir contigo?"
-        },
-        {
-          "speaker": "B",
-          "it": "Certo. Porti il libro?",
-          "en": "Sure. Will you bring the book?",
-          "ru": "Конечно. Возьмёшь учебник?",
-          "es": "Seguro. ¿Traerás el libro?"
-        },
-        {
-          "speaker": "A",
-          "it": "Sì, porto il libro e il dizionario.",
-          "en": "Yes, I'll bring the book and the dictionary.",
-          "ru": "Да, возьму учебник и словарь.",
-          "es": "Sí, traeré el libro y el diccionario."
-        },
-        {
-          "speaker": "B",
-          "it": "Io porto il quaderno e una penna.",
-          "en": "I'll bring the notebook and a pen.",
-          "ru": "Я возьму тетрадь и ручку.",
-          "es": "Traeré la libreta y un bolígrafo."
-        },
-        {
-          "speaker": "A",
-          "it": "Dopo scriviamo alla professoressa?",
-          "en": "Then shall we write to the professor?",
-          "ru": "Потом напишем преподавательнице?",
-          "es": "¿Entonces le escribimos al profesor?"
-        },
-        {
-          "speaker": "B",
-          "it": "Sì, le mandiamo il compito.",
-          "en": "Yes, we'll send her the homework.",
-          "ru": "Да, отправим ей задание.",
-          "es": "Sí, le enviaremos la tarea."
-        },
-        {
-          "speaker": "A",
-          "it": "Ottimo. Ci vediamo alle cinque.",
-          "en": "Great. See you at five.",
-          "ru": "Отлично. Увидимся в пять.",
-          "es": "Excelente. Nos vemos a las cinco."
-        },
-        {
-          "speaker": "B",
-          "it": "A dopo, Marco.",
-          "en": "See you later, Marco.",
-          "ru": "До встречи, Марко.",
-          "es": "Hasta luego Marco."
+          "id": "B",
+          "name": "Paul",
+          "gender": "male"
         }
-      ]
-    },
-    {
-      "id": "D-A1L3-3-04",
-      "title": "Perché vai in biblioteca?",
-      "register": "informal",
-      "context": {
-        "en": "Two students discuss why they go places and what they do there.",
-        "ru": "Два студента обсуждают, куда они ходят и что там делают.",
-        "es": "Dos estudiantes discuten por qué van a lugares y qué hacen allí."
-      },
+      ],
       "turns": [
         {
           "speaker": "A",
-          "it": "Dove vai adesso?",
-          "en": "Where are you going now?",
-          "ru": "Куда ты сейчас идёшь?",
-          "es": "¿Adónde vas ahora?"
+          "it": "Buongiorno! Come si chiama, per favore?",
+          "en": "Good morning! What's your name, please?",
+          "ru": "Здравствуйте! Как вас зовут, пожалуйста?",
+          "es": "¡Buenos días! ¿Cómo se llama, por favor?"
         },
         {
           "speaker": "B",
-          "it": "Vado in biblioteca.",
-          "en": "I'm going to the library.",
-          "ru": "Иду в библиотеку.",
-          "es": "Voy a la biblioteca."
+          "it": "Buongiorno. Mi chiamo Paul Becker. Sono un nuovo studente di italiano.",
+          "en": "Good morning. My name is Paul Becker. I'm a new student of Italian.",
+          "ru": "Здравствуйте. Меня зовут Пауль Беккер. Я новый студент, изучаю итальянский.",
+          "es": "Buenos días. Me llamo Paul Becker. Soy un nuevo estudiante de italiano."
         },
         {
           "speaker": "A",
-          "it": "Perché vai in biblioteca?",
-          "en": "Why are you going to the library?",
-          "ru": "Почему ты идёшь в библиотеку?",
-          "es": "¿Por qué vas a la biblioteca?"
+          "it": "Benvenuto! Come si scrive il cognome?",
+          "en": "Welcome! How do you spell your surname?",
+          "ru": "Добро пожаловать! Как пишется ваша фамилия?",
+          "es": "¡Bienvenido! ¿Cómo se escribe el apellido?"
         },
         {
           "speaker": "B",
-          "it": "Perché studio italiano.",
-          "en": "Because I'm studying Italian.",
-          "ru": "Потому что учу итальянский.",
-          "es": "Porque estoy estudiando italiano."
+          "it": "Bi, e, ci, cappa, e, erre: Becker.",
+          "en": "B, E, C, K, E, R: Becker.",
+          "ru": "Би, е, чи, каппа, е, эрре: Беккер.",
+          "es": "Be, e, ce, ka, e, erre: Becker."
         },
         {
           "speaker": "A",
-          "it": "Che cosa fai lì?",
-          "en": "What do you do there?",
-          "ru": "Что ты там делаешь?",
-          "es": "¿Qué haces ahí?"
+          "it": "Grazie. Lei è tedesco?",
+          "en": "Thank you. Are you German?",
+          "ru": "Спасибо. Вы немец?",
+          "es": "Gracias. ¿Es usted alemán?"
         },
         {
           "speaker": "B",
-          "it": "Leggo, scrivo e prendo appunti.",
-          "en": "I read, write, and take notes.",
-          "ru": "Читаю, пишу и делаю заметки.",
-          "es": "Leo, escribo y tomo notas."
+          "it": "Sì, sono di Monaco, ma adesso abito a Firenze.",
+          "en": "Yes, I'm from Munich, but now I live in Florence.",
+          "ru": "Да, я из Мюнхена, но сейчас живу во Флоренции.",
+          "es": "Sí, soy de Múnich, pero ahora vivo en Florencia."
         },
         {
           "speaker": "A",
-          "it": "Io vado al bar.",
-          "en": "I'm going to the bar.",
-          "ru": "Я иду в бар.",
-          "es": "Voy al bar."
+          "it": "Qual è il Suo indirizzo a Firenze?",
+          "en": "What is your address in Florence?",
+          "ru": "Какой у вас адрес во Флоренции?",
+          "es": "¿Cuál es su dirección en Florencia?"
         },
         {
           "speaker": "B",
-          "it": "Perché vai al bar?",
-          "en": "Why are you going to the bar?",
-          "ru": "Почему ты идёшь в бар?",
-          "es": "¿Por qué vas al bar?"
+          "it": "Abito in via Ghibellina, 25.",
+          "en": "I live at Via Ghibellina, 25.",
+          "ru": "Я живу на виа Гибеллина, 25.",
+          "es": "Vivo en via Ghibellina, 25."
         },
         {
           "speaker": "A",
-          "it": "Perché prendo un caffè e faccio i compiti.",
-          "en": "Because I get a coffee and do homework.",
-          "ru": "Потому что беру кофе и делаю домашнее задание.",
-          "es": "Porque tomo un café y hago los deberes."
+          "it": "E il Suo numero di cellulare?",
+          "en": "And your mobile number?",
+          "ru": "А ваш номер мобильного?",
+          "es": "¿Y su número de móvil?"
         },
         {
           "speaker": "B",
-          "it": "Il bar è tranquillo?",
-          "en": "Is the bar quiet?",
-          "ru": "В баре тихо?",
-          "es": "¿El bar está tranquilo?"
+          "it": "Il mio numero è 333 459 8172.",
+          "en": "My number is 333 459 8172.",
+          "ru": "Мой номер: 333 459 8172.",
+          "es": "Mi número es el 333 459 8172."
         },
         {
           "speaker": "A",
-          "it": "A volte sì, a volte no.",
-          "en": "Sometimes yes, sometimes no.",
-          "ru": "Иногда да, иногда нет.",
-          "es": "A veces sí, a veces no."
+          "it": "Perfetto. Ha anche un indirizzo email?",
+          "en": "Perfect. Do you also have an email address?",
+          "ru": "Отлично. У вас есть адрес электронной почты?",
+          "es": "Perfecto. ¿Tiene también una dirección de correo electrónico?"
         },
         {
           "speaker": "B",
-          "it": "Allora forse la biblioteca è meglio.",
-          "en": "Then maybe the library is better.",
-          "ru": "Тогда, может, библиотека лучше.",
-          "es": "Entonces tal vez la biblioteca sea mejor."
+          "it": "Sì: paul punto becker chiocciola web punto de.",
+          "en": "Yes: paul dot becker at web dot de.",
+          "ru": "Да: paul точка becker собака web точка de.",
+          "es": "Sí: paul punto becker arroba web punto de."
         },
         {
           "speaker": "A",
-          "it": "Hai ragione.",
-          "en": "You're right.",
-          "ru": "Ты прав.",
-          "es": "Tienes razón."
+          "it": "Web con la doppia vu?",
+          "en": "Web with a W?",
+          "ru": "Web через W (дабл-ю)?",
+          "es": "¿Web con uve doble?"
         },
         {
           "speaker": "B",
-          "it": "Vieni con me?",
-          "en": "Come with me?",
-          "ru": "Пойдёшь со мной?",
-          "es": "¿Venga conmigo?"
+          "it": "Sì, esatto. È tutto minuscolo.",
+          "en": "Yes, exactly. It's all lowercase.",
+          "ru": "Да, именно. Всё строчными буквами.",
+          "es": "Sí, exacto. Va todo en minúscula."
         },
         {
           "speaker": "A",
-          "it": "Sì, ma prima prendo un caffè.",
-          "en": "Yes, but first I'll get a coffee.",
-          "ru": "Да, но сначала возьму кофе.",
-          "es": "Sí, pero primero tomaré un café."
+          "it": "Grazie, signor Becker. Arrivederci e buono studio!",
+          "en": "Thank you, Mr Becker. Goodbye and enjoy your studies!",
+          "ru": "Спасибо, господин Беккер. До свидания и успехов в учёбе!",
+          "es": "Gracias, señor Becker. ¡Adiós y buen estudio!"
         },
         {
           "speaker": "B",
-          "it": "Va bene. Io ti aspetto.",
-          "en": "Okay. I'll wait for you.",
-          "ru": "Хорошо. Я тебя подожду.",
-          "es": "Bueno. Te esperaré."
+          "it": "Grazie a Lei. Arrivederci!",
+          "en": "Thank you. Goodbye!",
+          "ru": "Спасибо вам. До свидания!",
+          "es": "Gracias a usted. ¡Adiós!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask Mr Becker for his address politely",
+            "ru": "Вежливо спросите у господина Беккера его адрес",
+            "es": "Pregúntale al señor Becker su dirección, con cortesía"
+          },
+          "expected_it": "Qual è il Suo indirizzo?",
+          "accepted_it": [
+            "Qual è il Suo indirizzo?",
+            "Dove abita?",
+            "Qual è il Suo indirizzo a Firenze?",
+            "Lei dove abita?"
+          ]
         },
         {
-          "speaker": "A",
-          "it": "Dove mi aspetti?",
-          "en": "Where will you wait for me?",
-          "ru": "Где ты меня подождёшь?",
-          "es": "¿Dónde me esperarás?"
+          "cue": {
+            "en": "Say you live at Via Ghibellina, 25",
+            "ru": "Скажите, что живёте на виа Гибеллина, 25",
+            "es": "Di que vives en via Ghibellina, 25"
+          },
+          "expected_it": "Abito in via Ghibellina, 25.",
+          "accepted_it": [
+            "Abito in via Ghibellina, 25.",
+            "Abito in via Ghibellina 25.",
+            "Io abito in via Ghibellina, 25.",
+            "Il mio indirizzo è via Ghibellina, 25."
+          ]
         },
         {
-          "speaker": "B",
-          "it": "Davanti alla biblioteca.",
-          "en": "In front of the library.",
-          "ru": "Перед библиотекой.",
-          "es": "Frente a la biblioteca."
-        },
-        {
-          "speaker": "A",
-          "it": "A che ora?",
-          "en": "At what time?",
-          "ru": "Во сколько?",
-          "es": "¿A qué hora?"
-        },
-        {
-          "speaker": "B",
-          "it": "Alle quattro.",
-          "en": "At four.",
-          "ru": "В четыре.",
-          "es": "A las cuatro."
-        },
-        {
-          "speaker": "A",
-          "it": "Perfetto. Porto il libro.",
-          "en": "Perfect. I'll bring the book.",
-          "ru": "Отлично. Возьму учебник.",
-          "es": "Perfecto. Traeré el libro."
-        },
-        {
-          "speaker": "B",
-          "it": "Io porto il dizionario.",
-          "en": "I'll bring the dictionary.",
-          "ru": "Я возьму словарь.",
-          "es": "Traeré el diccionario."
-        },
-        {
-          "speaker": "A",
-          "it": "Studiamo i verbi?",
-          "en": "Shall we study the verbs?",
-          "ru": "Будем учить глаголы?",
-          "es": "¿Estudiamos los verbos?"
-        },
-        {
-          "speaker": "B",
-          "it": "Sì, soprattutto andare e fare.",
-          "en": "Yes, especially andare and fare.",
-          "ru": "Да, особенно andare и fare.",
-          "es": "Sí, especialmente andare y fare."
+          "cue": {
+            "en": "Ask politely if he also has an email address",
+            "ru": "Вежливо спросите, есть ли у него электронная почта",
+            "es": "Pregúntale con cortesía si también tiene correo electrónico"
+          },
+          "expected_it": "Ha anche un indirizzo email?",
+          "accepted_it": [
+            "Ha anche un indirizzo email?",
+            "Ha un indirizzo email?",
+            "Qual è il Suo indirizzo email?",
+            "Ha anche un indirizzo e-mail?"
+          ]
         }
       ]
     }
   ],
   "verb_tables": [
     {
-      "infinitive": "essere",
-      "translation": {
-        "en": "to be",
-        "ru": "быть",
-        "es": "ser"
-      },
-      "forms": {
-        "io": "sono",
-        "tu": "sei",
-        "lui/lei/Lei": "è",
-        "noi": "siamo",
-        "voi": "siete",
-        "loro": "sono"
-      }
-    },
-    {
       "infinitive": "abitare",
       "translation": {
-        "en": "to live / to reside",
-        "ru": "жить / проживать",
-        "es": "vivir / residir"
+        "en": "to live, to reside",
+        "ru": "жить, проживать",
+        "es": "vivir, habitar"
       },
       "forms": {
         "io": "abito",
@@ -1113,439 +2734,27 @@
         "noi": "abitiamo",
         "voi": "abitate",
         "loro": "abitano"
-      }
+      },
+      "reflexive": false,
+      "irregular": false
     },
     {
-      "infinitive": "chiamarsi",
+      "infinitive": "parlare",
       "translation": {
-        "en": "to be called",
-        "ru": "называться / зваться",
-        "es": "ser llamado"
+        "en": "to speak, to talk",
+        "ru": "говорить",
+        "es": "hablar"
       },
       "forms": {
-        "io": "mi chiamo",
-        "tu": "ti chiami",
-        "lui/lei/Lei": "si chiama",
-        "noi": "ci chiamiamo",
-        "voi": "vi chiamate",
-        "loro": "si chiamano"
-      }
-    },
-    {
-      "infinitive": "scrivere",
-      "translation": {
-        "en": "to write",
-        "ru": "писать",
-        "es": "escribir"
+        "io": "parlo",
+        "tu": "parli",
+        "lui/lei/Lei": "parla",
+        "noi": "parliamo",
+        "voi": "parlate",
+        "loro": "parlano"
       },
-      "forms": {
-        "io": "scrivo",
-        "tu": "scrivi",
-        "lui/lei/Lei": "scrive",
-        "noi": "scriviamo",
-        "voi": "scrivete",
-        "loro": "scrivono"
-      }
-    },
-    {
-      "infinitive": "leggere",
-      "translation": {
-        "en": "to read",
-        "ru": "читать",
-        "es": "leer"
-      },
-      "forms": {
-        "io": "leggo",
-        "tu": "leggi",
-        "lui/lei/Lei": "legge",
-        "noi": "leggiamo",
-        "voi": "leggete",
-        "loro": "leggono"
-      }
-    },
-    {
-      "infinitive": "prendere",
-      "translation": {
-        "en": "to take",
-        "ru": "брать / заказывать / садиться на транспорт",
-        "es": "tomar"
-      },
-      "forms": {
-        "io": "prendo",
-        "tu": "prendi",
-        "lui/lei/Lei": "prende",
-        "noi": "prendiamo",
-        "voi": "prendete",
-        "loro": "prendono"
-      }
-    },
-    {
-      "infinitive": "partire",
-      "translation": {
-        "en": "to leave / to depart",
-        "ru": "уезжать / отправляться",
-        "es": "salir/partir"
-      },
-      "forms": {
-        "io": "parto",
-        "tu": "parti",
-        "lui/lei/Lei": "parte",
-        "noi": "partiamo",
-        "voi": "partite",
-        "loro": "partono"
-      }
-    },
-    {
-      "infinitive": "sentire",
-      "translation": {
-        "en": "to hear / to feel",
-        "ru": "слышать / чувствовать",
-        "es": "escuchar / sentir"
-      },
-      "forms": {
-        "io": "sento",
-        "tu": "senti",
-        "lui/lei/Lei": "sente",
-        "noi": "sentiamo",
-        "voi": "sentite",
-        "loro": "sentono"
-      }
-    },
-    {
-      "infinitive": "dormire",
-      "translation": {
-        "en": "to sleep",
-        "ru": "спать",
-        "es": "dormir"
-      },
-      "forms": {
-        "io": "dormo",
-        "tu": "dormi",
-        "lui/lei/Lei": "dorme",
-        "noi": "dormiamo",
-        "voi": "dormite",
-        "loro": "dormono"
-      }
-    },
-    {
-      "infinitive": "aprire",
-      "translation": {
-        "en": "to open",
-        "ru": "открывать",
-        "es": "abrir"
-      },
-      "forms": {
-        "io": "apro",
-        "tu": "apri",
-        "lui/lei/Lei": "apre",
-        "noi": "apriamo",
-        "voi": "aprite",
-        "loro": "aprono"
-      }
-    },
-    {
-      "infinitive": "preferire",
-      "translation": {
-        "en": "to prefer",
-        "ru": "предпочитать",
-        "es": "preferir"
-      },
-      "forms": {
-        "io": "preferisco",
-        "tu": "preferisci",
-        "lui/lei/Lei": "preferisce",
-        "noi": "preferiamo",
-        "voi": "preferite",
-        "loro": "preferiscono"
-      }
-    },
-    {
-      "infinitive": "vivere",
-      "translation": {
-        "en": "to live",
-        "ru": "жить",
-        "es": "vivir"
-      },
-      "forms": {
-        "io": "vivo",
-        "tu": "vivi",
-        "lui/lei/Lei": "vive",
-        "noi": "viviamo",
-        "voi": "vivete",
-        "loro": "vivono"
-      }
-    },
-    {
-      "infinitive": "vendere",
-      "translation": {
-        "en": "to sell",
-        "ru": "продавать",
-        "es": "vender"
-      },
-      "forms": {
-        "io": "vendo",
-        "tu": "vendi",
-        "lui/lei/Lei": "vende",
-        "noi": "vendiamo",
-        "voi": "vendete",
-        "loro": "vendono"
-      }
-    },
-    {
-      "infinitive": "mettere",
-      "translation": {
-        "en": "to put",
-        "ru": "класть / ставить",
-        "es": "poner"
-      },
-      "forms": {
-        "io": "metto",
-        "tu": "metti",
-        "lui/lei/Lei": "mette",
-        "noi": "mettiamo",
-        "voi": "mettete",
-        "loro": "mettono"
-      }
-    },
-    {
-      "infinitive": "chiedere",
-      "translation": {
-        "en": "to ask",
-        "ru": "спрашивать",
-        "es": "preguntar"
-      },
-      "forms": {
-        "io": "chiedo",
-        "tu": "chiedi",
-        "lui/lei/Lei": "chiede",
-        "noi": "chiediamo",
-        "voi": "chiedete",
-        "loro": "chiedono"
-      }
-    },
-    {
-      "infinitive": "perdere",
-      "translation": {
-        "en": "to lose",
-        "ru": "терять",
-        "es": "perder"
-      },
-      "forms": {
-        "io": "perdo",
-        "tu": "perdi",
-        "lui/lei/Lei": "perde",
-        "noi": "perdiamo",
-        "voi": "perdete",
-        "loro": "perdono"
-      }
-    },
-    {
-      "infinitive": "ricevere",
-      "translation": {
-        "en": "to receive",
-        "ru": "получать",
-        "es": "recibir"
-      },
-      "forms": {
-        "io": "ricevo",
-        "tu": "ricevi",
-        "lui/lei/Lei": "riceve",
-        "noi": "riceviamo",
-        "voi": "ricevete",
-        "loro": "ricevono"
-      }
-    },
-    {
-      "infinitive": "arrivare",
-      "translation": {
-        "en": "to arrive",
-        "ru": "приходить / приезжать",
-        "es": "llegar"
-      },
-      "forms": {
-        "io": "arrivo",
-        "tu": "arrivi",
-        "lui/lei/Lei": "arriva",
-        "noi": "arriviamo",
-        "voi": "arrivate",
-        "loro": "arrivano"
-      }
-    },
-    {
-      "infinitive": "comprare",
-      "translation": {
-        "en": "to buy",
-        "ru": "покупать",
-        "es": "comprar"
-      },
-      "forms": {
-        "io": "compro",
-        "tu": "compri",
-        "lui/lei/Lei": "compra",
-        "noi": "compriamo",
-        "voi": "comprate",
-        "loro": "comprano"
-      }
-    },
-    {
-      "infinitive": "indicare",
-      "translation": {
-        "en": "to indicate / to show",
-        "ru": "указывать / показывать",
-        "es": "indicar / mostrar"
-      },
-      "forms": {
-        "io": "indico",
-        "tu": "indichi",
-        "lui/lei/Lei": "indica",
-        "noi": "indichiamo",
-        "voi": "indicate",
-        "loro": "indicano"
-      }
-    },
-    {
-      "infinitive": "portare",
-      "translation": {
-        "en": "to bring / to carry",
-        "ru": "приносить / носить",
-        "es": "traer / llevar"
-      },
-      "forms": {
-        "io": "porto",
-        "tu": "porti",
-        "lui/lei/Lei": "porta",
-        "noi": "portiamo",
-        "voi": "portate",
-        "loro": "portano"
-      }
-    },
-    {
-      "infinitive": "preparare",
-      "translation": {
-        "en": "to prepare",
-        "ru": "готовить / подготавливать",
-        "es": "preparar"
-      },
-      "forms": {
-        "io": "preparo",
-        "tu": "prepari",
-        "lui/lei/Lei": "prepara",
-        "noi": "prepariamo",
-        "voi": "preparate",
-        "loro": "preparano"
-      }
-    },
-    {
-      "infinitive": "presentare",
-      "translation": {
-        "en": "to introduce / to present",
-        "ru": "представлять",
-        "es": "presentar / presentar"
-      },
-      "forms": {
-        "io": "presento",
-        "tu": "presenti",
-        "lui/lei/Lei": "presenta",
-        "noi": "presentiamo",
-        "voi": "presentate",
-        "loro": "presentano"
-      }
-    },
-    {
-      "infinitive": "regalare",
-      "translation": {
-        "en": "to give as a gift",
-        "ru": "дарить",
-        "es": "para dar como regalo"
-      },
-      "forms": {
-        "io": "regalo",
-        "tu": "regali",
-        "lui/lei/Lei": "regala",
-        "noi": "regaliamo",
-        "voi": "regalate",
-        "loro": "regalano"
-      }
-    },
-    {
-      "infinitive": "stirare",
-      "translation": {
-        "en": "to iron",
-        "ru": "гладить",
-        "es": "planchar"
-      },
-      "forms": {
-        "io": "stiro",
-        "tu": "stiri",
-        "lui/lei/Lei": "stira",
-        "noi": "stiriamo",
-        "voi": "stirate",
-        "loro": "stirano"
-      }
-    },
-    {
-      "infinitive": "cambiare",
-      "translation": {
-        "en": "to change",
-        "ru": "менять / изменять",
-        "es": "cambiar"
-      },
-      "forms": {
-        "io": "cambio",
-        "tu": "cambi",
-        "lui/lei/Lei": "cambia",
-        "noi": "cambiamo",
-        "voi": "cambiate",
-        "loro": "cambiano"
-      }
-    },
-    {
-      "infinitive": "guardare",
-      "translation": {
-        "en": "to look / to watch",
-        "ru": "смотреть",
-        "es": "mirar / mirar"
-      },
-      "forms": {
-        "io": "guardo",
-        "tu": "guardi",
-        "lui/lei/Lei": "guarda",
-        "noi": "guardiamo",
-        "voi": "guardate",
-        "loro": "guardano"
-      }
-    },
-    {
-      "infinitive": "guidare",
-      "translation": {
-        "en": "to drive",
-        "ru": "водить машину",
-        "es": "conducir"
-      },
-      "forms": {
-        "io": "guido",
-        "tu": "guidi",
-        "lui/lei/Lei": "guida",
-        "noi": "guidiamo",
-        "voi": "guidate",
-        "loro": "guidano"
-      }
-    },
-    {
-      "infinitive": "imparare",
-      "translation": {
-        "en": "to learn",
-        "ru": "учить / осваивать",
-        "es": "aprender"
-      },
-      "forms": {
-        "io": "imparo",
-        "tu": "impari",
-        "lui/lei/Lei": "impara",
-        "noi": "impariamo",
-        "voi": "imparate",
-        "loro": "imparano"
-      }
+      "reflexive": false,
+      "irregular": false
     },
     {
       "infinitive": "lavorare",
@@ -1561,14 +2770,270 @@
         "noi": "lavoriamo",
         "voi": "lavorate",
         "loro": "lavorano"
-      }
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "mangiare",
+      "translation": {
+        "en": "to eat",
+        "ru": "есть",
+        "es": "comer"
+      },
+      "forms": {
+        "io": "mangio",
+        "tu": "mangi",
+        "lui/lei/Lei": "mangia",
+        "noi": "mangiamo",
+        "voi": "mangiate",
+        "loro": "mangiano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "ascoltare",
+      "translation": {
+        "en": "to listen (to)",
+        "ru": "слушать",
+        "es": "escuchar"
+      },
+      "forms": {
+        "io": "ascolto",
+        "tu": "ascolti",
+        "lui/lei/Lei": "ascolta",
+        "noi": "ascoltiamo",
+        "voi": "ascoltate",
+        "loro": "ascoltano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "comprare",
+      "translation": {
+        "en": "to buy",
+        "ru": "покупать",
+        "es": "comprar"
+      },
+      "forms": {
+        "io": "compro",
+        "tu": "compri",
+        "lui/lei/Lei": "compra",
+        "noi": "compriamo",
+        "voi": "comprate",
+        "loro": "comprano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "guardare",
+      "translation": {
+        "en": "to watch, to look at",
+        "ru": "смотреть",
+        "es": "mirar, ver"
+      },
+      "forms": {
+        "io": "guardo",
+        "tu": "guardi",
+        "lui/lei/Lei": "guarda",
+        "noi": "guardiamo",
+        "voi": "guardate",
+        "loro": "guardano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "imparare",
+      "translation": {
+        "en": "to learn",
+        "ru": "учить, изучать",
+        "es": "aprender"
+      },
+      "forms": {
+        "io": "imparo",
+        "tu": "impari",
+        "lui/lei/Lei": "impara",
+        "noi": "impariamo",
+        "voi": "imparate",
+        "loro": "imparano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "cambiare",
+      "translation": {
+        "en": "to change",
+        "ru": "менять, изменять",
+        "es": "cambiar"
+      },
+      "forms": {
+        "io": "cambio",
+        "tu": "cambi",
+        "lui/lei/Lei": "cambia",
+        "noi": "cambiamo",
+        "voi": "cambiate",
+        "loro": "cambiano"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "Avere when transitive (ho cambiato casa); essere when intransitive (il tempo è cambiato)."
+    },
+    {
+      "infinitive": "preparare",
+      "translation": {
+        "en": "to prepare, to make",
+        "ru": "готовить",
+        "es": "preparar"
+      },
+      "forms": {
+        "io": "preparo",
+        "tu": "prepari",
+        "lui/lei/Lei": "prepara",
+        "noi": "prepariamo",
+        "voi": "preparate",
+        "loro": "preparano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "portare",
+      "translation": {
+        "en": "to bring, to carry",
+        "ru": "приносить, носить",
+        "es": "llevar, traer"
+      },
+      "forms": {
+        "io": "porto",
+        "tu": "porti",
+        "lui/lei/Lei": "porta",
+        "noi": "portiamo",
+        "voi": "portate",
+        "loro": "portano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "arrivare",
+      "translation": {
+        "en": "to arrive",
+        "ru": "приезжать, прибывать",
+        "es": "llegar"
+      },
+      "forms": {
+        "io": "arrivo",
+        "tu": "arrivi",
+        "lui/lei/Lei": "arriva",
+        "noi": "arriviamo",
+        "voi": "arrivate",
+        "loro": "arrivano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "presentare",
+      "translation": {
+        "en": "to introduce, to present",
+        "ru": "представлять, знакомить",
+        "es": "presentar"
+      },
+      "forms": {
+        "io": "presento",
+        "tu": "presenti",
+        "lui/lei/Lei": "presenta",
+        "noi": "presentiamo",
+        "voi": "presentate",
+        "loro": "presentano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "regalare",
+      "translation": {
+        "en": "to give (as a gift)",
+        "ru": "дарить",
+        "es": "regalar"
+      },
+      "forms": {
+        "io": "regalo",
+        "tu": "regali",
+        "lui/lei/Lei": "regala",
+        "noi": "regaliamo",
+        "voi": "regalate",
+        "loro": "regalano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "indicare",
+      "translation": {
+        "en": "to point out, to indicate",
+        "ru": "указывать, показывать",
+        "es": "indicar, señalar"
+      },
+      "forms": {
+        "io": "indico",
+        "tu": "indichi",
+        "lui/lei/Lei": "indica",
+        "noi": "indichiamo",
+        "voi": "indicate",
+        "loro": "indicano"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "Spelling: -h- before i (indichi, indichiamo). Stress: ìndico."
+    },
+    {
+      "infinitive": "stirare",
+      "translation": {
+        "en": "to iron",
+        "ru": "гладить",
+        "es": "planchar"
+      },
+      "forms": {
+        "io": "stiro",
+        "tu": "stiri",
+        "lui/lei/Lei": "stira",
+        "noi": "stiriamo",
+        "voi": "stirate",
+        "loro": "stirano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "guidare",
+      "translation": {
+        "en": "to drive",
+        "ru": "водить (машину)",
+        "es": "conducir, manejar"
+      },
+      "forms": {
+        "io": "guido",
+        "tu": "guidi",
+        "lui/lei/Lei": "guida",
+        "noi": "guidiamo",
+        "voi": "guidate",
+        "loro": "guidano"
+      },
+      "reflexive": false,
+      "irregular": false
     },
     {
       "infinitive": "passare",
       "translation": {
-        "en": "to spend / to pass",
-        "ru": "проводить / проходить",
-        "es": "gastar / pasar"
+        "en": "to spend (time), to pass",
+        "ru": "проводить (время), проходить",
+        "es": "pasar"
       },
       "forms": {
         "io": "passo",
@@ -1577,12 +3042,203 @@
         "noi": "passiamo",
         "voi": "passate",
         "loro": "passano"
-      }
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "essere when it means to pass by / go through (sono passato da Marco); avere when transitive (ho passato le vacanze al mare)"
+    },
+    {
+      "infinitive": "vedere",
+      "translation": {
+        "en": "to see",
+        "ru": "видеть",
+        "es": "ver"
+      },
+      "forms": {
+        "io": "vedo",
+        "tu": "vedi",
+        "lui/lei/Lei": "vede",
+        "noi": "vediamo",
+        "voi": "vedete",
+        "loro": "vedono"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "Participle also veduto (less common)."
+    },
+    {
+      "infinitive": "vivere",
+      "translation": {
+        "en": "to live",
+        "ru": "жить",
+        "es": "vivir"
+      },
+      "forms": {
+        "io": "vivo",
+        "tu": "vivi",
+        "lui/lei/Lei": "vive",
+        "noi": "viviamo",
+        "voi": "vivete",
+        "loro": "vivono"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "Also essere when intransitive (sono vissuto/a a Roma); avere is the most common."
+    },
+    {
+      "infinitive": "leggere",
+      "translation": {
+        "en": "to read",
+        "ru": "читать",
+        "es": "leer"
+      },
+      "forms": {
+        "io": "leggo",
+        "tu": "leggi",
+        "lui/lei/Lei": "legge",
+        "noi": "leggiamo",
+        "voi": "leggete",
+        "loro": "leggono"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "Irregular participle: letto."
+    },
+    {
+      "infinitive": "scrivere",
+      "translation": {
+        "en": "to write",
+        "ru": "писать",
+        "es": "escribir"
+      },
+      "forms": {
+        "io": "scrivo",
+        "tu": "scrivi",
+        "lui/lei/Lei": "scrive",
+        "noi": "scriviamo",
+        "voi": "scrivete",
+        "loro": "scrivono"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "prendere",
+      "translation": {
+        "en": "to take, to have (food, drink)",
+        "ru": "брать, принимать",
+        "es": "tomar, coger"
+      },
+      "forms": {
+        "io": "prendo",
+        "tu": "prendi",
+        "lui/lei/Lei": "prende",
+        "noi": "prendiamo",
+        "voi": "prendete",
+        "loro": "prendono"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "irregular participle preso"
+    },
+    {
+      "infinitive": "perdere",
+      "translation": {
+        "en": "to lose, to miss",
+        "ru": "терять, упускать",
+        "es": "perder"
+      },
+      "forms": {
+        "io": "perdo",
+        "tu": "perdi",
+        "lui/lei/Lei": "perde",
+        "noi": "perdiamo",
+        "voi": "perdete",
+        "loro": "perdono"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "irregular participle perso (also perduto)"
+    },
+    {
+      "infinitive": "mettere",
+      "translation": {
+        "en": "to put",
+        "ru": "класть, ставить",
+        "es": "poner, meter"
+      },
+      "forms": {
+        "io": "metto",
+        "tu": "metti",
+        "lui/lei/Lei": "mette",
+        "noi": "mettiamo",
+        "voi": "mettete",
+        "loro": "mettono"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "Irregular participle: messo."
+    },
+    {
+      "infinitive": "vendere",
+      "translation": {
+        "en": "to sell",
+        "ru": "продавать",
+        "es": "vender"
+      },
+      "forms": {
+        "io": "vendo",
+        "tu": "vendi",
+        "lui/lei/Lei": "vende",
+        "noi": "vendiamo",
+        "voi": "vendete",
+        "loro": "vendono"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "chiedere",
+      "translation": {
+        "en": "to ask",
+        "ru": "спрашивать, просить",
+        "es": "preguntar, pedir"
+      },
+      "forms": {
+        "io": "chiedo",
+        "tu": "chiedi",
+        "lui/lei/Lei": "chiede",
+        "noi": "chiediamo",
+        "voi": "chiedete",
+        "loro": "chiedono"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "Irregular past participle: chiesto."
+    },
+    {
+      "infinitive": "correre",
+      "translation": {
+        "en": "to run",
+        "ru": "бегать, бежать",
+        "es": "correr"
+      },
+      "forms": {
+        "io": "corro",
+        "tu": "corri",
+        "lui/lei/Lei": "corre",
+        "noi": "corriamo",
+        "voi": "correte",
+        "loro": "corrono"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "Irregular past participle: corso. Essere when running to a destination (sono corso a casa)."
     },
     {
       "infinitive": "chiudere",
       "translation": {
-        "en": "to close",
+        "en": "to close, to shut",
         "ru": "закрывать",
         "es": "cerrar"
       },
@@ -1593,30 +3249,17 @@
         "noi": "chiudiamo",
         "voi": "chiudete",
         "loro": "chiudono"
-      }
-    },
-    {
-      "infinitive": "correre",
-      "translation": {
-        "en": "to run",
-        "ru": "бежать / бегать",
-        "es": "correr"
       },
-      "forms": {
-        "io": "corro",
-        "tu": "corri",
-        "lui/lei/Lei": "corre",
-        "noi": "corriamo",
-        "voi": "correte",
-        "loro": "corrono"
-      }
+      "reflexive": false,
+      "irregular": false,
+      "note": "Irregular past participle: chiuso."
     },
     {
       "infinitive": "rispondere",
       "translation": {
-        "en": "to answer",
+        "en": "to answer, to reply",
         "ru": "отвечать",
-        "es": "responder"
+        "es": "responder, contestar"
       },
       "forms": {
         "io": "rispondo",
@@ -1625,7 +3268,922 @@
         "noi": "rispondiamo",
         "voi": "rispondete",
         "loro": "rispondono"
-      }
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "irregular participle risposto"
+    },
+    {
+      "infinitive": "ricevere",
+      "translation": {
+        "en": "to receive, to get",
+        "ru": "получать",
+        "es": "recibir"
+      },
+      "forms": {
+        "io": "ricevo",
+        "tu": "ricevi",
+        "lui/lei/Lei": "riceve",
+        "noi": "riceviamo",
+        "voi": "ricevete",
+        "loro": "ricevono"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "presentarsi",
+      "translation": {
+        "en": "to introduce oneself",
+        "ru": "представляться",
+        "es": "presentarse"
+      },
+      "forms": {
+        "io": "mi presento",
+        "tu": "ti presenti",
+        "lui/lei/Lei": "si presenta",
+        "noi": "ci presentiamo",
+        "voi": "vi presentate",
+        "loro": "si presentano"
+      },
+      "reflexive": true,
+      "irregular": false
     }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L3-3-P01",
+      "it": "Dove abiti?",
+      "en": "Where do you live?",
+      "ru": "Где ты живёшь?",
+      "es": "¿Dónde vives?",
+      "function": {
+        "en": "asking where someone lives",
+        "ru": "спросить, где человек живёт",
+        "es": "preguntar dónde vive alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-3-P02",
+      "it": "Dove abita?",
+      "en": "Where do you live?",
+      "ru": "Где вы живёте?",
+      "es": "¿Dónde vive usted?",
+      "function": {
+        "en": "asking where someone lives politely",
+        "ru": "вежливо спросить, где человек живёт",
+        "es": "preguntar con cortesía dónde vive alguien"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L3-3-P03",
+      "it": "Qual è il tuo indirizzo?",
+      "en": "What's your address?",
+      "ru": "Какой у тебя адрес?",
+      "es": "¿Cuál es tu dirección?",
+      "function": {
+        "en": "asking for an address",
+        "ru": "спросить адрес",
+        "es": "pedir la dirección"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-3-P04",
+      "it": "Qual è il Suo indirizzo?",
+      "en": "What is your address?",
+      "ru": "Какой у вас адрес?",
+      "es": "¿Cuál es su dirección?",
+      "function": {
+        "en": "asking for an address politely",
+        "ru": "вежливо спросить адрес",
+        "es": "pedir la dirección con cortesía"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L3-3-P05",
+      "it": "Il mio indirizzo è via Garibaldi, 8.",
+      "en": "My address is Via Garibaldi, 8.",
+      "ru": "Мой адрес: виа Гарибальди, 8.",
+      "es": "Mi dirección es via Garibaldi, 8.",
+      "function": {
+        "en": "giving your address",
+        "ru": "назвать свой адрес",
+        "es": "dar tu dirección"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-3-P06",
+      "it": "Mi presento: mi chiamo Diego.",
+      "en": "Let me introduce myself: my name is Diego.",
+      "ru": "Разрешите представиться: меня зовут Диего.",
+      "es": "Me presento: me llamo Diego.",
+      "function": {
+        "en": "introducing yourself",
+        "ru": "представиться",
+        "es": "presentarse"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-3-P07",
+      "it": "Il mio numero di cellulare è...",
+      "en": "My mobile number is...",
+      "ru": "Мой номер мобильного...",
+      "es": "Mi número de móvil es...",
+      "function": {
+        "en": "giving your phone number",
+        "ru": "назвать номер телефона",
+        "es": "dar tu número de teléfono"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-3-P08",
+      "it": "Il mio nome utente è...",
+      "en": "My username is...",
+      "ru": "Моё имя пользователя (ник)...",
+      "es": "Mi nombre de usuario es...",
+      "function": {
+        "en": "giving your username",
+        "ru": "назвать свой ник",
+        "es": "dar tu nombre de usuario"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-3-P09",
+      "it": "Mi piace conoscere persone nuove.",
+      "en": "I like meeting new people.",
+      "ru": "Мне нравится знакомиться с новыми людьми.",
+      "es": "Me gusta conocer gente nueva.",
+      "function": {
+        "en": "saying what you like",
+        "ru": "сказать, что вам нравится",
+        "es": "decir lo que te gusta"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-3-P10",
+      "it": "Che lavoro fa? – È architetto.",
+      "en": "What does he/she do? – He's/She's an architect.",
+      "ru": "Кем он/она работает? – Архитектором.",
+      "es": "¿A qué se dedica? – Es arquitecto.",
+      "function": {
+        "en": "asking about and saying someone's job",
+        "ru": "спросить и сказать о профессии",
+        "es": "preguntar y decir la profesión de alguien"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-3-P11",
+      "it": "Qual è il suo hobby? – Il suo hobby è la musica.",
+      "en": "What's his/her hobby? – His/Her hobby is music.",
+      "ru": "Какое у него/неё хобби? – Музыка.",
+      "es": "¿Cuál es su hobby? – Su hobby es la música.",
+      "function": {
+        "en": "asking about and saying someone's hobby",
+        "ru": "спросить и сказать о хобби",
+        "es": "preguntar y decir el hobby de alguien"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-3-P12",
+      "it": "Qual è il tuo indirizzo email?",
+      "en": "What's your email address?",
+      "ru": "Какой у тебя адрес электронной почты?",
+      "es": "¿Cuál es tu dirección de correo electrónico?",
+      "function": {
+        "en": "asking for an email address",
+        "ru": "спросить адрес электронной почты",
+        "es": "pedir una dirección de correo electrónico"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-3-P13",
+      "it": "Qual è il Suo indirizzo email?",
+      "en": "What is your email address?",
+      "ru": "Какой у вас адрес электронной почты?",
+      "es": "¿Cuál es su dirección de correo electrónico?",
+      "function": {
+        "en": "asking for an email address politely",
+        "ru": "вежливо спросить адрес почты",
+        "es": "pedir con cortesía una dirección de correo"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L3-3-P14",
+      "it": "Il mio indirizzo email è...",
+      "en": "My email address is...",
+      "ru": "Мой адрес электронной почты...",
+      "es": "Mi dirección de correo electrónico es...",
+      "function": {
+        "en": "giving your email address",
+        "ru": "назвать адрес своей почты",
+        "es": "dar tu dirección de correo electrónico"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-3-P15",
+      "it": "Qual è la mail di Mario?",
+      "en": "What's Mario's email?",
+      "ru": "Какой адрес почты у Марио?",
+      "es": "¿Cuál es el correo de Mario?",
+      "function": {
+        "en": "asking for someone else's email",
+        "ru": "спросить почту другого человека",
+        "es": "pedir el correo de otra persona"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-3-P16",
+      "it": "Come, scusa? Non ho capito.",
+      "en": "Sorry? I didn't understand.",
+      "ru": "Что-что? Я не понял(а).",
+      "es": "¿Cómo? No he entendido.",
+      "function": {
+        "en": "asking someone to repeat",
+        "ru": "попросить повторить",
+        "es": "pedir que repitan"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-3-P17",
+      "it": "Come si pronuncia?",
+      "en": "How do you pronounce it?",
+      "ru": "Как это произносится?",
+      "es": "¿Cómo se pronuncia?",
+      "function": {
+        "en": "asking how to pronounce a word",
+        "ru": "спросить, как произносится слово",
+        "es": "preguntar cómo se pronuncia una palabra"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-3-P18",
+      "it": "Cosa significa?",
+      "en": "What does it mean?",
+      "ru": "Что это значит?",
+      "es": "¿Qué significa?",
+      "function": {
+        "en": "asking what a word means",
+        "ru": "спросить значение слова",
+        "es": "preguntar qué significa una palabra"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L3-3-P19",
+      "it": "Con chi parli? – Parlo con Maria.",
+      "en": "Who are you talking to? – I'm talking to Maria.",
+      "ru": "С кем ты разговариваешь? – С Марией.",
+      "es": "¿Con quién hablas? – Hablo con María.",
+      "function": {
+        "en": "asking and saying who you are talking to",
+        "ru": "спросить и сказать, с кем вы говорите",
+        "es": "preguntar y decir con quién hablas"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L3-3-P20",
+      "it": "Come stai? – Benissimo! / Così così. / Tutto a posto.",
+      "en": "How are you? – Great! / So-so. / All good.",
+      "ru": "Как дела? – Отлично! / Так себе. / Всё в порядке.",
+      "es": "¿Cómo estás? – ¡Muy bien! / Así así. / Todo bien.",
+      "function": {
+        "en": "asking and saying how you are",
+        "ru": "спросить и сказать, как дела",
+        "es": "preguntar y decir cómo estás"
+      },
+      "register": "informal"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L3-3-01",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con il presente del verbo.",
+        "en": "Complete with the present tense of the verb.",
+        "ru": "Вставьте глагол в настоящем времени.",
+        "es": "Completad con el presente del verbo."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Io ___ (abitare) in piazza Garibaldi.",
+          "answer_it": "abito",
+          "accepted_it": [
+            "abito"
+          ]
+        },
+        {
+          "prompt_it": "Tu ___ (parlare) molto bene!",
+          "answer_it": "parli",
+          "accepted_it": [
+            "parli"
+          ]
+        },
+        {
+          "prompt_it": "Lucia ___ (lavorare) in un ristorante.",
+          "answer_it": "lavora",
+          "accepted_it": [
+            "lavora"
+          ]
+        },
+        {
+          "prompt_it": "Noi ___ (comprare) il giornale ogni mattina.",
+          "answer_it": "compriamo",
+          "accepted_it": [
+            "compriamo"
+          ]
+        },
+        {
+          "prompt_it": "Voi ___ (guardare) troppo la televisione!",
+          "answer_it": "guardate",
+          "accepted_it": [
+            "guardate"
+          ]
+        },
+        {
+          "prompt_it": "Marco e Sara ___ (imparare) l'italiano.",
+          "answer_it": "imparano",
+          "accepted_it": [
+            "imparano"
+          ]
+        },
+        {
+          "prompt_it": "Tu ___ (mangiare) sempre in fretta.",
+          "answer_it": "mangi",
+          "accepted_it": [
+            "mangi"
+          ]
+        },
+        {
+          "prompt_it": "Il cuoco ___ (preparare) la cena.",
+          "answer_it": "prepara",
+          "accepted_it": [
+            "prepara"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-3-02",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con il presente del verbo.",
+        "en": "Complete with the present tense of the verb.",
+        "ru": "Вставьте глагол в настоящем времени.",
+        "es": "Completad con el presente del verbo."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Io ___ (leggere) un libro interessante.",
+          "answer_it": "leggo",
+          "accepted_it": [
+            "leggo"
+          ]
+        },
+        {
+          "prompt_it": "Tu ___ (scrivere) molte e-mail?",
+          "answer_it": "scrivi",
+          "accepted_it": [
+            "scrivi"
+          ]
+        },
+        {
+          "prompt_it": "Anna ___ (perdere) sempre le chiavi.",
+          "answer_it": "perde",
+          "accepted_it": [
+            "perde"
+          ]
+        },
+        {
+          "prompt_it": "Noi ___ (vivere) a Napoli.",
+          "answer_it": "viviamo",
+          "accepted_it": [
+            "viviamo"
+          ]
+        },
+        {
+          "prompt_it": "Voi ___ (prendere) l'autobus?",
+          "answer_it": "prendete",
+          "accepted_it": [
+            "prendete"
+          ]
+        },
+        {
+          "prompt_it": "I ragazzi ___ (correre) ogni mattina.",
+          "answer_it": "corrono",
+          "accepted_it": [
+            "corrono"
+          ]
+        },
+        {
+          "prompt_it": "Il negozio ___ (chiudere) tardi.",
+          "answer_it": "chiude",
+          "accepted_it": [
+            "chiude"
+          ]
+        },
+        {
+          "prompt_it": "Gli studenti ___ (rispondere) in italiano.",
+          "answer_it": "rispondono",
+          "accepted_it": [
+            "rispondono"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-3-03",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Scegliete il possessivo giusto.",
+        "en": "Choose the right possessive.",
+        "ru": "Выберите правильное притяжательное местоимение.",
+        "es": "Elegid el posesivo correcto."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Signora, qual è ___ indirizzo?",
+          "options": [
+            "il tuo",
+            "il Suo",
+            "la Sua"
+          ],
+          "answer_it": "il Suo"
+        },
+        {
+          "prompt_it": "Marco, qual è ___ numero di cellulare?",
+          "options": [
+            "il tuo",
+            "il Suo",
+            "la tua"
+          ],
+          "answer_it": "il tuo"
+        },
+        {
+          "prompt_it": "Questa è Lucia. ___ hobby è la musica.",
+          "options": [
+            "Il suo",
+            "La sua",
+            "Il Suo"
+          ],
+          "answer_it": "Il suo"
+        },
+        {
+          "prompt_it": "Questo è Pietro. ___ e-mail è pietro.galli@libero.it.",
+          "options": [
+            "Il suo",
+            "La sua",
+            "La Sua"
+          ],
+          "answer_it": "La sua"
+        },
+        {
+          "prompt_it": "Ciao, sono Luca. ___ nome utente è luca_88.",
+          "options": [
+            "Il mio",
+            "La mia",
+            "Il tuo"
+          ],
+          "answer_it": "Il mio"
+        },
+        {
+          "prompt_it": "Paola, qual è ___ e-mail?",
+          "options": [
+            "la tua",
+            "il tuo",
+            "la Sua"
+          ],
+          "answer_it": "la tua"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-3-04",
+      "type": "match",
+      "instruction": {
+        "it": "Abbinate il simbolo al nome.",
+        "en": "Match each symbol to its name.",
+        "ru": "Соотнесите символ и его название.",
+        "es": "Relacionad cada símbolo con su nombre."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "left": "@",
+          "right": "chiocciola"
+        },
+        {
+          "left": ".",
+          "right": "punto"
+        },
+        {
+          "left": "-",
+          "right": "trattino"
+        },
+        {
+          "left": "_",
+          "right": "trattino basso"
+        },
+        {
+          "left": "M",
+          "right": "emme maiuscola"
+        },
+        {
+          "left": "m",
+          "right": "emme minuscola"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-3-05",
+      "type": "translate_to_it",
+      "instruction": {
+        "it": "Traducete in italiano.",
+        "en": "Translate into Italian.",
+        "ru": "Переведите на итальянский.",
+        "es": "Traducid al italiano."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt": {
+            "en": "What's your email address? (to a friend)",
+            "ru": "Какой у тебя адрес электронной почты?",
+            "es": "¿Cuál es tu dirección de correo electrónico?"
+          },
+          "answer_it": "Qual è il tuo indirizzo email?",
+          "accepted_it": [
+            "Qual è il tuo indirizzo email?",
+            "Qual è la tua email?",
+            "Qual è la tua mail?",
+            "Qual è il tuo indirizzo e-mail?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where do you live? (formal)",
+            "ru": "Где вы живёте? (вежливо)",
+            "es": "¿Dónde vive usted?"
+          },
+          "answer_it": "Dove abita?",
+          "accepted_it": [
+            "Dove abita?",
+            "Lei dove abita?",
+            "Dove abita Lei?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "My address is Via Verdi, 10.",
+            "ru": "Мой адрес: виа Верди, 10.",
+            "es": "Mi dirección es via Verdi, 10."
+          },
+          "answer_it": "Il mio indirizzo è via Verdi, 10.",
+          "accepted_it": [
+            "Il mio indirizzo è via Verdi, 10.",
+            "Il mio indirizzo è via Verdi 10."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Sorry? I didn't understand.",
+            "ru": "Что-что? Я не понял(а).",
+            "es": "¿Cómo? No he entendido."
+          },
+          "answer_it": "Come, scusa? Non ho capito.",
+          "accepted_it": [
+            "Come, scusa? Non ho capito.",
+            "Come scusa? Non ho capito.",
+            "Scusa, non ho capito."
+          ]
+        },
+        {
+          "prompt": {
+            "en": "How do you pronounce it?",
+            "ru": "Как это произносится?",
+            "es": "¿Cómo se pronuncia?"
+          },
+          "answer_it": "Come si pronuncia?",
+          "accepted_it": [
+            "Come si pronuncia?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What does it mean?",
+            "ru": "Что это значит?",
+            "es": "¿Qué significa?"
+          },
+          "answer_it": "Cosa significa?",
+          "accepted_it": [
+            "Cosa significa?",
+            "Che cosa significa?",
+            "Che significa?"
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I like meeting new people.",
+            "ru": "Мне нравится знакомиться с новыми людьми.",
+            "es": "Me gusta conocer gente nueva."
+          },
+          "answer_it": "Mi piace conoscere persone nuove.",
+          "accepted_it": [
+            "Mi piace conoscere persone nuove.",
+            "Mi piace conoscere nuove persone."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L3-3-06",
+      "type": "answer_question",
+      "instruction": {
+        "it": "Rispondete alle domande su di voi.",
+        "en": "Answer the questions about yourself.",
+        "ru": "Ответьте на вопросы о себе.",
+        "es": "Responded a las preguntas sobre vosotros."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "Dove abiti?",
+          "answer_it": "Abito a Roma, in via Garibaldi, 8.",
+          "accepted_it": [
+            "Abito a Roma, in via Garibaldi, 8.",
+            "Abito a Milano.",
+            "Abito in via Roma, 5."
+          ]
+        },
+        {
+          "prompt_it": "Che lavoro fai?",
+          "answer_it": "Sono insegnante.",
+          "accepted_it": [
+            "Sono insegnante.",
+            "Sono architetto.",
+            "Lavoro in un ristorante.",
+            "Sono studente."
+          ]
+        },
+        {
+          "prompt_it": "Qual è il tuo hobby?",
+          "answer_it": "Il mio hobby è la musica.",
+          "accepted_it": [
+            "Il mio hobby è la musica.",
+            "Il mio hobby è leggere.",
+            "Il mio hobby è chattare."
+          ]
+        },
+        {
+          "prompt_it": "Che cosa leggi la mattina?",
+          "answer_it": "La mattina leggo il giornale.",
+          "accepted_it": [
+            "La mattina leggo il giornale.",
+            "Leggo il giornale.",
+            "Leggo un libro."
+          ]
+        },
+        {
+          "prompt_it": "Con chi parli italiano?",
+          "answer_it": "Parlo italiano con l'insegnante.",
+          "accepted_it": [
+            "Parlo italiano con l'insegnante.",
+            "Parlo con Maria.",
+            "Parlo italiano con gli amici."
+          ]
+        },
+        {
+          "prompt_it": "Qual è il tuo indirizzo email?",
+          "answer_it": "Il mio indirizzo email è anna.rossi@libero.it.",
+          "accepted_it": [
+            "Il mio indirizzo email è anna.rossi@libero.it.",
+            "È mario.bianchi@gmail.com."
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L3-3-01",
+      "title": {
+        "it": "La nuova vicina di casa",
+        "en": "Meeting a neighbour",
+        "ru": "Знакомство с соседкой",
+        "es": "Conocer a una vecina"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "The stairs of an apartment building in Bologna. You moved in a few days ago and meet the neighbour from the flat next door for the first time.",
+        "ru": "Лестница жилого дома в Болонье. Вы переехали несколько дней назад и впервые встречаете соседку из квартиры напротив.",
+        "es": "La escalera de un edificio de viviendas en Bolonia. Te mudaste hace unos días y te encuentras por primera vez con la vecina de al lado."
+      },
+      "ai_role": {
+        "name": "Chiara",
+        "gender": "female",
+        "description": {
+          "en": "A friendly young neighbour, an architect, who loves music and wants to get to know you. She speaks slowly and asks simple questions.",
+          "ru": "Дружелюбная молодая соседка, архитектор, любит музыку и хочет с вами познакомиться. Говорит медленно и задаёт простые вопросы.",
+          "es": "Una vecina joven y simpática, arquitecta, a la que le encanta la música y quiere conocerte. Habla despacio y hace preguntas sencillas."
+        }
+      },
+      "learner_role": {
+        "en": "A new tenant who introduces themselves to the neighbour.",
+        "ru": "Новый жилец, который знакомится с соседкой.",
+        "es": "Un nuevo inquilino que se presenta a la vecina."
+      },
+      "goals": [
+        {
+          "en": "Say your name, where you are from and what job you do",
+          "ru": "Назвать имя, откуда вы и кем работаете",
+          "es": "Decir tu nombre, de dónde eres y a qué te dedicas"
+        },
+        {
+          "en": "Say where you live in the city and give your address",
+          "ru": "Сказать, где вы живёте, и назвать адрес",
+          "es": "Decir dónde vives y dar tu dirección"
+        },
+        {
+          "en": "Ask about her job and her hobby",
+          "ru": "Спросить о её работе и хобби",
+          "es": "Preguntarle por su trabajo y su hobby"
+        },
+        {
+          "en": "Exchange phone numbers or email addresses",
+          "ru": "Обменяться номерами телефонов или адресами почты",
+          "es": "Intercambiar números de teléfono o direcciones de correo"
+        }
+      ],
+      "target_vocabulary": [
+        "vicino",
+        "indirizzo",
+        "via",
+        "numero di cellulare",
+        "indirizzo e-mail",
+        "hobby",
+        "lavoro",
+        "abitare",
+        "lavorare",
+        "conoscere"
+      ],
+      "target_structures": [
+        "Mi presento: mi chiamo...",
+        "Abito in via...",
+        "Che lavoro fai?",
+        "Qual è il tuo hobby?",
+        "Qual è il tuo numero di cellulare?"
+      ],
+      "opening_it": "Ciao! Abiti qui da poco? Io mi chiamo Chiara.",
+      "hints_it": [
+        "Mi presento: mi chiamo...",
+        "Sono di...",
+        "Abito qui da...",
+        "Sono... / Lavoro in...",
+        "Il mio hobby è...",
+        "Il mio numero è..."
+      ]
+    },
+    {
+      "id": "S-A1L3-3-02",
+      "title": {
+        "it": "Iscrizione alla scuola di lingue",
+        "en": "Enrolling at the language school",
+        "ru": "Запись в языковую школу",
+        "es": "Matricularse en la escuela de idiomas"
+      },
+      "register": "formal",
+      "setting": {
+        "en": "The front desk of an Italian language school in Rome. You want to enrol in a course and the secretary needs your contact details.",
+        "ru": "Стойка администратора в школе итальянского языка в Риме. Вы хотите записаться на курс, и секретарю нужны ваши контактные данные.",
+        "es": "La recepción de una escuela de italiano en Roma. Quieres matricularte en un curso y el secretario necesita tus datos de contacto."
+      },
+      "ai_role": {
+        "name": "Signor Rinaldi",
+        "gender": "male",
+        "description": {
+          "en": "A polite, patient secretary who uses Lei, asks you to spell your name and email and checks every symbol.",
+          "ru": "Вежливый и терпеливый секретарь: обращается на Lei, просит продиктовать по буквам имя и адрес почты и уточняет каждый символ.",
+          "es": "Un secretario educado y paciente que trata de Lei, te pide que deletrees tu nombre y tu correo y comprueba cada símbolo."
+        }
+      },
+      "learner_role": {
+        "en": "A new student giving their personal details.",
+        "ru": "Новый студент, который сообщает свои данные.",
+        "es": "Un nuevo estudiante que da sus datos personales."
+      },
+      "goals": [
+        {
+          "en": "Spell your name and surname",
+          "ru": "Продиктовать по буквам имя и фамилию",
+          "es": "Deletrear tu nombre y apellido"
+        },
+        {
+          "en": "Give your address in the city",
+          "ru": "Назвать адрес в городе",
+          "es": "Dar tu dirección en la ciudad"
+        },
+        {
+          "en": "Dictate your email address with chiocciola, punto and other symbols",
+          "ru": "Продиктовать адрес почты с chiocciola, punto и другими символами",
+          "es": "Dictar tu correo con chiocciola, punto y otros símbolos"
+        },
+        {
+          "en": "Ask him to repeat if you don't understand",
+          "ru": "Попросить повторить, если вы не поняли",
+          "es": "Pedirle que repita si no entiendes"
+        }
+      ],
+      "target_vocabulary": [
+        "indirizzo",
+        "numero civico",
+        "indirizzo e-mail",
+        "chiocciola",
+        "punto",
+        "trattino",
+        "trattino basso",
+        "maiuscola",
+        "minuscola"
+      ],
+      "target_structures": [
+        "Il mio indirizzo è...",
+        "Il mio indirizzo email è...",
+        "Qual è il Suo...?",
+        "Come, scusi? Non ho capito.",
+        "È tutto minuscolo."
+      ],
+      "opening_it": "Buongiorno! Come si chiama, per favore?",
+      "hints_it": [
+        "Mi chiamo...",
+        "Abito in via..., numero...",
+        "Il mio numero di cellulare è...",
+        "... chiocciola ... punto it",
+        "Come, scusi? Non ho capito."
+      ]
+    }
+  ],
+  "review_vocabulary": [
+    "w_piazza",
+    "w_amore",
+    "w_lettera",
+    "w_insegnante",
+    "w_parlare",
+    "w_leggere",
+    "w_ascoltare",
+    "w_scrivere",
+    "w_guardare",
+    "w_presentare",
+    "w_presentarsi",
+    "w_ora_noun",
+    "w_chiocciola",
+    "w_amico",
+    "w_argentino",
+    "w_libro",
+    "w_giornale",
+    "w_fiore",
+    "w_chiave",
+    "w_direttrice",
+    "w_strada",
+    "w_televisione",
+    "w_architetto",
+    "w_lavoro",
+    "w_nuovo",
+    "w_telefono",
+    "w_paese",
+    "w_cina_prop",
+    "w_inglese_adje",
+    "w_via",
+    "w_troppo",
+    "w_sposato",
+    "w_montagna",
+    "w_abitare",
+    "w_vivere",
+    "w_indirizzo",
+    "w_corso",
+    "w_vicolo",
+    "w_numero_civico",
+    "w_regalo",
+    "w_lavorare",
+    "w_numero_di_cellulare"
   ]
 }

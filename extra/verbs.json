@@ -2,9 +2,9 @@
   {
     "infinitive": "abitare",
     "translation": {
-      "en": "to live / to reside",
-      "ru": "жить / проживать",
-      "es": "vivir / residir"
+      "en": "to live, to reside",
+      "ru": "жить, проживать",
+      "es": "vivir, habitar"
     },
     "forms": {
       "io": "abito",
@@ -13,6 +13,20 @@
       "noi": "abitiamo",
       "voi": "abitate",
       "loro": "abitano"
+    },
+    "reflexive": false,
+    "irregular": false,
+    "passato_prossimo": {
+      "auxiliary": "avere",
+      "participle": "abitato",
+      "forms": {
+        "io": "ho abitato",
+        "tu": "hai abitato",
+        "lui/lei/Lei": "ha abitato",
+        "noi": "abbiamo abitato",
+        "voi": "avete abitato",
+        "loro": "hanno abitato"
+      }
     }
   },
   {
@@ -29,6 +43,20 @@
       "noi": "balliamo",
       "voi": "ballate",
       "loro": "ballano"
+    },
+    "reflexive": false,
+    "irregular": false,
+    "passato_prossimo": {
+      "auxiliary": "avere",
+      "participle": "ballato",
+      "forms": {
+        "io": "ho ballato",
+        "tu": "hai ballato",
+        "lui/lei/Lei": "ha ballato",
+        "noi": "abbiamo ballato",
+        "voi": "avete ballato",
+        "loro": "hanno ballato"
+      }
     }
   },
   {
@@ -45,6 +73,20 @@
       "noi": "cantiamo",
       "voi": "cantate",
       "loro": "cantano"
+    },
+    "reflexive": false,
+    "irregular": false,
+    "passato_prossimo": {
+      "auxiliary": "avere",
+      "participle": "cantato",
+      "forms": {
+        "io": "ho cantato",
+        "tu": "hai cantato",
+        "lui/lei/Lei": "ha cantato",
+        "noi": "abbiamo cantato",
+        "voi": "avete cantato",
+        "loro": "hanno cantato"
+      }
     }
   },
   {
@@ -61,6 +103,20 @@
       "noi": "dormiamo",
       "voi": "dormite",
       "loro": "dormono"
+    },
+    "reflexive": false,
+    "irregular": false,
+    "passato_prossimo": {
+      "auxiliary": "avere",
+      "participle": "dormito",
+      "forms": {
+        "io": "ho dormito",
+        "tu": "hai dormito",
+        "lui/lei/Lei": "ha dormito",
+        "noi": "abbiamo dormito",
+        "voi": "avete dormito",
+        "loro": "hanno dormito"
+      }
     }
   },
   {
@@ -77,6 +133,20 @@
       "noi": "scriviamo",
       "voi": "scrivete",
       "loro": "scrivono"
+    },
+    "reflexive": false,
+    "irregular": false,
+    "passato_prossimo": {
+      "auxiliary": "avere",
+      "participle": "scritto",
+      "forms": {
+        "io": "ho scritto",
+        "tu": "hai scritto",
+        "lui/lei/Lei": "ha scritto",
+        "noi": "abbiamo scritto",
+        "voi": "avete scritto",
+        "loro": "hanno scritto"
+      }
     }
   },
   {
@@ -93,6 +163,21 @@
       "noi": "vediamo",
       "voi": "vedete",
       "loro": "vedono"
-    }
+    },
+    "reflexive": false,
+    "irregular": false,
+    "passato_prossimo": {
+      "auxiliary": "avere",
+      "participle": "visto",
+      "forms": {
+        "io": "ho visto",
+        "tu": "hai visto",
+        "lui/lei/Lei": "ha visto",
+        "noi": "abbiamo visto",
+        "voi": "avete visto",
+        "loro": "hanno visto"
+      }
+    },
+    "note": "Participle also veduto (less common)."
   }
 ]

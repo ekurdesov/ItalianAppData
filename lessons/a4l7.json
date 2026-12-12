@@ -1,0 +1,3254 @@
+{
+  "lesson_info": {
+    "id": "A1-L4-7",
+    "title": "Un incontro",
+    "level": "A1",
+    "unit": 4,
+    "session": 7,
+    "unit_title": {
+      "it": "Un incontro",
+      "en": "A meeting",
+      "ru": "Встреча",
+      "es": "Un encuentro"
+    },
+    "objectives": {
+      "it": [
+        "Ripasso: il verbo piacere (Ti piace? Le piace?)",
+        "Comprensione orale: «Bevande»",
+        "Grammatica: accordo dell'aggettivo; con o senza?",
+        "Attività comunicativa: Vuoi assaggiare?"
+      ],
+      "en": [
+        "Review: the verb piacere (Ti piace? Le piace?)",
+        "Listening: «Bevande»",
+        "Grammar: adjective agreement; con o senza? (with or without?)",
+        "Speaking activity: Vuoi assaggiare? (Do you want a taste?)"
+      ],
+      "ru": [
+        "Повторение: глагол piacere (Ti piace? Le piace?)",
+        "Аудирование: «Bevande»",
+        "Грамматика: согласование прилагательных; con o senza? (с или без?)",
+        "Коммуникативное задание: «Vuoi assaggiare?» («Хочешь попробовать?»)"
+      ],
+      "es": [
+        "Repaso: el verbo piacere (Ti piace? Le piace?)",
+        "Comprensión auditiva: «Bevande»",
+        "Gramática: concordancia del adjetivo; con o senza? (¿con o sin?)",
+        "Actividad comunicativa: «Vuoi assaggiare?» («¿Quieres probar?»)"
+      ]
+    },
+    "order": 30,
+    "source": {
+      "deck": "L4-7",
+      "note": null
+    }
+  },
+  "language_rules": [
+    {
+      "id": "A1-L4-7-R01",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Adjective agreement",
+        "ru": "Согласование прилагательных",
+        "es": "Concordancia del adjetivo"
+      },
+      "description": {
+        "en": "Adjectives agree with the noun in gender and number. Adjectives in -o have four forms: caldo, calda, caldi, calde. Adjectives in -e have only two, one for the singular and one for the plural: grande, grandi; naturale, naturali. In Italian the adjective usually comes after the noun: un tè freddo, delle patatine fritte.",
+        "ru": "Прилагательные согласуются с существительным в роде и числе. У прилагательных на -o четыре формы: caldo, calda, caldi, calde. У прилагательных на -e только две — для единственного и для множественного числа: grande, grandi; naturale, naturali. В итальянском прилагательное обычно стоит после существительного: un tè freddo, delle patatine fritte.",
+        "es": "Los adjetivos concuerdan con el sustantivo en género y número. Los adjetivos en -o tienen cuatro formas: caldo, calda, caldi, calde. Los adjetivos en -e tienen solo dos, una para el singular y otra para el plural: grande, grandi; naturale, naturali. En italiano el adjetivo suele ir después del sustantivo: un tè freddo, delle patatine fritte."
+      },
+      "table": {
+        "headers": [
+          "",
+          "maschile singolare",
+          "femminile singolare",
+          "maschile plurale",
+          "femminile plurale"
+        ],
+        "rows": [
+          [
+            "-o",
+            "caldo",
+            "calda",
+            "caldi",
+            "calde"
+          ],
+          [
+            "-o",
+            "fritto",
+            "fritta",
+            "fritti",
+            "fritte"
+          ],
+          [
+            "-e",
+            "grande",
+            "grande",
+            "grandi",
+            "grandi"
+          ],
+          [
+            "-e",
+            "frizzante",
+            "frizzante",
+            "frizzanti",
+            "frizzanti"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Vorrei una birra piccola!",
+          "en": "I'd like a small beer!",
+          "ru": "Я бы хотел(а) маленькое пиво!",
+          "es": "¡Quisiera una cerveza pequeña!"
+        },
+        {
+          "it": "Per noi delle patatine fritte!",
+          "en": "Some chips for us!",
+          "ru": "Нам картошку фри!",
+          "es": "¡Para nosotros unas patatas fritas!"
+        },
+        {
+          "it": "Due pizzette calde, per favore.",
+          "en": "Two hot small pizzas, please.",
+          "ru": "Две горячие пиццетты, пожалуйста.",
+          "es": "Dos pizzetas calientes, por favor."
+        },
+        {
+          "it": "Per me un'acqua naturale.",
+          "en": "Still water for me.",
+          "ru": "Мне негазированную воду.",
+          "es": "Para mí un agua sin gas."
+        },
+        {
+          "it": "I panini sono grandi, le insalate sono piccole.",
+          "en": "The sandwiches are big, the salads are small.",
+          "ru": "Бутерброды большие, салаты маленькие.",
+          "es": "Los bocadillos son grandes, las ensaladas son pequeñas."
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-7-R02",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "Opposite adjectives for food and drink",
+        "ru": "Прилагательные-антонимы для еды и напитков",
+        "es": "Adjetivos opuestos para comidas y bebidas"
+      },
+      "description": {
+        "en": "Learn these adjectives in pairs of opposites to describe food and drink. Naturale and frizzante are used for water (still / sparkling), lungo and corto for coffee, alcolico and analcolico for drinks with or without alcohol. A macchiato can be caldo or freddo, depending on whether the drop of milk is hot or cold.",
+        "ru": "Запоминайте эти прилагательные парами противоположностей — ими описывают еду и напитки. Naturale и frizzante говорят о воде (негазированная / газированная), lungo и corto — о кофе, alcolico и analcolico — о напитках с алкоголем и без. Macchiato бывает caldo или freddo — в зависимости от того, горячее или холодное в нём молоко.",
+        "es": "Aprende estos adjetivos en parejas de opuestos para describir comidas y bebidas. Naturale y frizzante se usan para el agua (sin gas / con gas), lungo y corto para el café, alcolico y analcolico para bebidas con o sin alcohol. Un macchiato puede ser caldo o freddo, según la leche sea caliente o fría."
+      },
+      "table": {
+        "headers": [
+          "",
+          "contrario"
+        ],
+        "rows": [
+          [
+            "caldo",
+            "freddo"
+          ],
+          [
+            "dolce",
+            "amaro"
+          ],
+          [
+            "naturale",
+            "frizzante"
+          ],
+          [
+            "buono",
+            "cattivo"
+          ],
+          [
+            "lungo",
+            "corto"
+          ],
+          [
+            "grande",
+            "piccolo"
+          ],
+          [
+            "alcolico",
+            "analcolico"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Il caffè normale o decaffeinato?",
+          "en": "Regular or decaf coffee?",
+          "ru": "Обычный кофе или без кофеина?",
+          "es": "¿Café normal o descafeinado?"
+        },
+        {
+          "it": "La piadina calda o fredda?",
+          "en": "The piadina hot or cold?",
+          "ru": "Пьядину горячую или холодную?",
+          "es": "¿La piadina caliente o fría?"
+        },
+        {
+          "it": "Un'acqua frizzante, per favore.",
+          "en": "A sparkling water, please.",
+          "ru": "Газированную воду, пожалуйста.",
+          "es": "Un agua con gas, por favor."
+        },
+        {
+          "it": "Questo caffè è troppo amaro!",
+          "en": "This coffee is too bitter!",
+          "ru": "Этот кофе слишком горький!",
+          "es": "¡Este café está demasiado amargo!"
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-7-R03",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Con o senza? (With or without?)",
+        "ru": "Con o senza? (С или без?)",
+        "es": "Con o senza? (¿Con o sin?)"
+      },
+      "description": {
+        "en": "Con (with) and senza (without) are used to ask and say whether you want something added, such as ice, sugar, lemon, milk or whipped cream. In the answer, con is often followed by the article (con il ghiaccio, con lo zucchero), while senza usually takes the noun alone (senza limone).",
+        "ru": "Con («с») и senza («без») используются, чтобы спросить и сказать, нужно ли что-то добавить: лёд, сахар, лимон, молоко или взбитые сливки. В ответе после con часто стоит артикль (con il ghiaccio, con lo zucchero), а после senza обычно просто существительное (senza limone).",
+        "es": "Con y senza se usan para preguntar y decir si quieres que te añadan algo: hielo, azúcar, limón, leche o nata. En la respuesta, después de con suele ir el artículo (con il ghiaccio, con lo zucchero), mientras que senza suele ir con el sustantivo solo (senza limone)."
+      },
+      "examples": [
+        {
+          "it": "Con o senza ghiaccio? – Con il ghiaccio, grazie.",
+          "en": "With or without ice? – With ice, thanks.",
+          "ru": "Со льдом или без? – Со льдом, спасибо.",
+          "es": "¿Con o sin hielo? – Con hielo, gracias."
+        },
+        {
+          "it": "Senza limone, perché mi piace scuro.",
+          "en": "Without lemon, because I like it strong.",
+          "ru": "Без лимона, потому что я люблю крепкий.",
+          "es": "Sin limón, porque me gusta cargado."
+        },
+        {
+          "it": "Prendi un'aranciata con o senza ghiaccio?",
+          "en": "Are you having an orange soda with or without ice?",
+          "ru": "Будешь апельсиновую газировку со льдом или без?",
+          "es": "¿Tomas una naranjada con o sin hielo?",
+          "context": "informal"
+        },
+        {
+          "it": "Il caffè con lo zucchero, per favore.",
+          "en": "Coffee with sugar, please.",
+          "ru": "Кофе с сахаром, пожалуйста.",
+          "es": "El café con azúcar, por favor."
+        },
+        {
+          "it": "Un gelato con o senza panna?",
+          "en": "An ice cream with or without whipped cream?",
+          "ru": "Мороженое со сливками или без?",
+          "es": "¿Un helado con o sin nata?"
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-7-R04",
+      "category": {
+        "en": "Grammar",
+        "ru": "Грамматика",
+        "es": "Gramática"
+      },
+      "rule": {
+        "en": "Piacere: Ti piace? / Le piace?",
+        "ru": "Piacere: Ti piace? / Le piace?",
+        "es": "Piacere: Ti piace? / Le piace?"
+      },
+      "description": {
+        "en": "Review: use piace with a singular noun and piacciono with a plural noun, and put non before the pronoun in the negative. To ask a friend, say Ti piace / Ti piacciono...?; to ask someone formally, say Le piace / Le piacciono...? (Le with a capital L means 'to you', formal).",
+        "ru": "Повторение: piace — с существительным в единственном числе, piacciono — во множественном; в отрицании non ставится перед местоимением. Друга спрашивают Ti piace / Ti piacciono...?, а при вежливом обращении — Le piace / Le piacciono...? (Le с заглавной буквы значит «вам»).",
+        "es": "Repaso: piace con un sustantivo singular y piacciono con uno plural; en negativo, non va delante del pronombre. A un amigo se le pregunta Ti piace / Ti piacciono...?; de manera formal, Le piace / Le piacciono...? (Le con mayúscula significa «le, a usted»)."
+      },
+      "table": {
+        "headers": [
+          "",
+          "+ singolare",
+          "+ plurale"
+        ],
+        "rows": [
+          [
+            "informale",
+            "Ti piace il caffè?",
+            "Ti piacciono le patatine fritte?"
+          ],
+          [
+            "formale",
+            "Le piace il caffè?",
+            "Le piacciono le patatine fritte?"
+          ],
+          [
+            "risposta",
+            "Sì, mi piace. / No, non mi piace.",
+            "Sì, mi piacciono. / No, non mi piacciono."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "it": "Ti piacciono gli gnocchi?",
+          "en": "Do you like gnocchi?",
+          "ru": "Тебе нравятся ньокки?",
+          "es": "¿Te gustan los ñoquis?",
+          "context": "informal"
+        },
+        {
+          "it": "Signora, Le piace il tiramisù?",
+          "en": "Do you like tiramisu, madam?",
+          "ru": "Синьора, вам нравится тирамису?",
+          "es": "Señora, ¿le gusta el tiramisú?",
+          "context": "formal"
+        },
+        {
+          "it": "Signor Ferri, Le piacciono gli spaghetti al dente?",
+          "en": "Mr Ferri, do you like spaghetti al dente?",
+          "ru": "Синьор Ферри, вам нравятся спагетти аль денте?",
+          "es": "Señor Ferri, ¿le gustan los espaguetis al dente?",
+          "context": "formal"
+        },
+        {
+          "it": "No, non mi piace il pesce crudo.",
+          "en": "No, I don't like raw fish.",
+          "ru": "Нет, я не люблю сырую рыбу.",
+          "es": "No, no me gusta el pescado crudo."
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-7-R05",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Offering a taste and reacting",
+        "ru": "Предложить попробовать и отреагировать",
+        "es": "Ofrecer probar algo y reaccionar"
+      },
+      "description": {
+        "en": "To find out what something is, ask Senti, ma che cos'è questo...?. Explain the main ingredients with a base di: È un aperitivo a base di prosecco. Offer a taste with Vuoi assaggiare? or Vuoi provare?, then ask Allora? Ti piace?. React with Sì, è buono!, Non è male (it's not bad), or Non molto, è troppo forte.",
+        "ru": "Чтобы узнать, что это такое, спросите Senti, ma che cos'è questo...?. Основные ингредиенты объясняют с помощью a base di: È un aperitivo a base di prosecco («аперитив на основе просекко»). Предложить попробовать — Vuoi assaggiare? или Vuoi provare?, а потом спросить Allora? Ti piace?. Ответить можно Sì, è buono!, Non è male («неплохо») или Non molto, è troppo forte («не очень, слишком крепко»).",
+        "es": "Para saber qué es algo, pregunta Senti, ma che cos'è questo...?. Los ingredientes principales se explican con a base di: È un aperitivo a base di prosecco. Para ofrecer, di Vuoi assaggiare? o Vuoi provare?, y luego pregunta Allora? Ti piace?. Se reacciona con Sì, è buono!, Non è male (no está mal) o Non molto, è troppo forte (no mucho, está demasiado fuerte)."
+      },
+      "examples": [
+        {
+          "it": "Senti, ma che cos'è questo cocktail?",
+          "en": "Listen, what's this cocktail?",
+          "ru": "Слушай, а что это за коктейль?",
+          "es": "Oye, ¿y este cóctel qué es?",
+          "context": "informal"
+        },
+        {
+          "it": "È un aperitivo a base di prosecco e succo di pesca.",
+          "en": "It's an aperitif made with prosecco and peach juice.",
+          "ru": "Это аперитив на основе просекко и персикового сока.",
+          "es": "Es un aperitivo a base de prosecco y zumo de melocotón."
+        },
+        {
+          "it": "Vuoi assaggiare? – Sì, grazie.",
+          "en": "Do you want a taste? – Yes, thanks.",
+          "ru": "Хочешь попробовать? – Да, спасибо.",
+          "es": "¿Quieres probar? – Sí, gracias.",
+          "context": "informal"
+        },
+        {
+          "it": "Allora? Ti piace? – Non è male.",
+          "en": "So? Do you like it? – It's not bad.",
+          "ru": "Ну как? Нравится? – Неплохо.",
+          "es": "¿Y bien? ¿Te gusta? – No está mal.",
+          "context": "informal"
+        },
+        {
+          "it": "È un po' alcolico per me.",
+          "en": "It's a bit too alcoholic for me.",
+          "ru": "Для меня он крепковат.",
+          "es": "Tiene demasiado alcohol para mí."
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-7-R06",
+      "category": {
+        "en": "Communication",
+        "ru": "Общение",
+        "es": "Comunicación"
+      },
+      "rule": {
+        "en": "Comparing preferences: uguali o diversi?",
+        "ru": "Сравниваем предпочтения: похожи или разные?",
+        "es": "Comparar preferencias: ¿iguales o diferentes?"
+      },
+      "description": {
+        "en": "Ask Preferisci... o...? to compare tastes, then sum up: Siete uguali o diversi? (Are you alike or different?). Agree with Anch'io (me too) or Sono d'accordo con te (I agree with you), and use né... né... with non for 'neither... nor...'. To report back: Io e Marco abbiamo tre cose in comune.",
+        "ru": "Чтобы сравнить вкусы, спросите Preferisci... o...?, а потом подведите итог: Siete uguali o diversi? («Вы похожи или разные?»). Согласие — Anch'io («я тоже») или Sono d'accordo con te («я с тобой согласен»), а né... né... вместе с non значит «ни... ни...». Чтобы рассказать о результате: Io e Marco abbiamo tre cose in comune («У нас с Марко три общие черты»).",
+        "es": "Pregunta Preferisci... o...? para comparar gustos y luego resume: Siete uguali o diversi? (¿Sois iguales o diferentes?). Para coincidir, di Anch'io (yo también) o Sono d'accordo con te (estoy de acuerdo contigo), y usa né... né... con non para «ni... ni...». Para contarlo: Io e Marco abbiamo tre cose in comune (Marco y yo tenemos tres cosas en común)."
+      },
+      "examples": [
+        {
+          "it": "Preferisci viaggiare in auto o in aereo? E tu?",
+          "en": "Do you prefer travelling by car or by plane? And you?",
+          "ru": "Ты предпочитаешь путешествовать на машине или на самолёте? А ты?",
+          "es": "¿Prefieres viajar en coche o en avión? ¿Y tú?",
+          "context": "informal"
+        },
+        {
+          "it": "Non gioco né a bowling né a ping pong.",
+          "en": "I play neither bowling nor table tennis.",
+          "ru": "Я не играю ни в боулинг, ни в настольный теннис.",
+          "es": "No juego ni a los bolos ni al pimpón."
+        },
+        {
+          "it": "Sono d'accordo con te!",
+          "en": "I agree with you!",
+          "ru": "Я с тобой согласен!",
+          "es": "¡Estoy de acuerdo contigo!",
+          "context": "informal"
+        },
+        {
+          "it": "Io e Laura abbiamo tre cose in comune.",
+          "en": "Laura and I have three things in common.",
+          "ru": "У нас с Лаурой три общие черты.",
+          "es": "Laura y yo tenemos tres cosas en común."
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-7-R07",
+      "category": {
+        "en": "Vocabulary",
+        "ru": "Лексика",
+        "es": "Vocabulario"
+      },
+      "rule": {
+        "en": "Describing food and drink: può essere...",
+        "ru": "Описываем еду и напитки: può essere...",
+        "es": "Describir comidas y bebidas: può essere..."
+      },
+      "description": {
+        "en": "To say what a food or drink can be like, use ... può essere + adjective: Il caffè può essere lungo o corto. To classify drinks, say ... è una bevanda calda (hot) or ... è una bevanda fresca (cool, refreshing). Remember: the adjective agrees with the noun it describes.",
+        "ru": "Чтобы сказать, каким бывает блюдо или напиток, используйте ... può essere + прилагательное: Il caffè può essere lungo o corto («Кофе бывает лунго или корто»). Чтобы классифицировать напитки, скажите ... è una bevanda calda (горячий напиток) или ... è una bevanda fresca (прохладный, освежающий напиток). Помните: прилагательное согласуется с существительным.",
+        "es": "Para decir cómo puede ser una comida o bebida, usa ... può essere + adjetivo: Il caffè può essere lungo o corto. Para clasificar bebidas, di ... è una bevanda calda (caliente) o ... è una bevanda fresca (fresca). Recuerda: el adjetivo concuerda con el sustantivo."
+      },
+      "examples": [
+        {
+          "it": "Il tè può essere caldo o freddo.",
+          "en": "Tea can be hot or cold.",
+          "ru": "Чай бывает горячим или холодным.",
+          "es": "El té puede ser caliente o frío."
+        },
+        {
+          "it": "L'acqua può essere naturale o frizzante.",
+          "en": "Water can be still or sparkling.",
+          "ru": "Вода бывает негазированной или газированной.",
+          "es": "El agua puede ser sin gas o con gas."
+        },
+        {
+          "it": "La cioccolata è una bevanda calda.",
+          "en": "Hot chocolate is a hot drink.",
+          "ru": "Горячий шоколад — горячий напиток.",
+          "es": "El chocolate es una bebida caliente."
+        },
+        {
+          "it": "La spremuta è una bevanda fresca.",
+          "en": "Fresh juice is a refreshing drink.",
+          "ru": "Свежевыжатый сок — прохладный напиток.",
+          "es": "El zumo natural es una bebida fresca."
+        }
+      ]
+    },
+    {
+      "id": "A1-L4-7-R08",
+      "category": {
+        "en": "Culture",
+        "ru": "Культура",
+        "es": "Cultura"
+      },
+      "rule": {
+        "en": "Italian aperitif cocktails",
+        "ru": "Итальянские коктейли-аперитивы",
+        "es": "Cócteles de aperitivo italianos"
+      },
+      "description": {
+        "en": "Classic Italian aperitif cocktails include the Spritz (prosecco and Aperol), the Hugo, the Bellini (prosecco and peach), the Rossini (prosecco and strawberry), the Negroni (Campari, red vermouth and gin), the Negroni Sbagliato ('wrong Negroni', with sparkling wine instead of gin) and the Americano. Many bars also offer analcolici, alcohol-free aperitifs.",
+        "ru": "Классические итальянские коктейли-аперитивы — это «Спритц» (просекко и апероль), «Хьюго», «Беллини» (просекко и персик), «Россини» (просекко и клубника), «Негрони» (кампари, красный вермут и джин), «Негрони сбальято» («неправильный негрони»: вместо джина игристое вино) и «Американо». Во многих барах есть и analcolici — безалкогольные аперитивы.",
+        "es": "Entre los cócteles de aperitivo italianos clásicos están el Spritz (prosecco y Aperol), el Hugo, el Bellini (prosecco y melocotón), el Rossini (prosecco y fresa), el Negroni (Campari, vermut rojo y ginebra), el Negroni Sbagliato («Negroni equivocado», con vino espumoso en vez de ginebra) y el Americano. Muchos bares ofrecen también analcolici, aperitivos sin alcohol."
+      },
+      "examples": [
+        {
+          "it": "Per me uno spritz, per favore.",
+          "en": "A spritz for me, please.",
+          "ru": "Мне спритц, пожалуйста.",
+          "es": "Para mí un spritz, por favor."
+        },
+        {
+          "it": "Il Rossini è a base di prosecco e fragole.",
+          "en": "The Rossini is made with prosecco and strawberries.",
+          "ru": "«Россини» готовят из просекко и клубники.",
+          "es": "El Rossini se hace a base de prosecco y fresas."
+        },
+        {
+          "it": "Il Negroni è troppo forte per me.",
+          "en": "The Negroni is too strong for me.",
+          "ru": "«Негрони» для меня слишком крепкий.",
+          "es": "El Negroni es demasiado fuerte para mí."
+        },
+        {
+          "it": "Avete aperitivi analcolici?",
+          "en": "Do you have alcohol-free aperitifs?",
+          "ru": "У вас есть безалкогольные аперитивы?",
+          "es": "¿Tienen aperitivos sin alcohol?"
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "w_viaggiare_in_auto",
+      "term": "viaggiare in auto",
+      "en": "to travel by car",
+      "ru": "путешествовать на машине",
+      "es": "viajar en coche, viajar en auto",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "viaggiare in auto",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "travel_holidays",
+      "example": {
+        "it": "Preferisco viaggiare in auto.",
+        "en": "I prefer travelling by car.",
+        "ru": "Я предпочитаю путешествовать на машине.",
+        "es": "Prefiero viajar en coche."
+      }
+    },
+    {
+      "id": "w_passeggiare_nel_parco",
+      "term": "passeggiare nel parco",
+      "en": "to walk in the park",
+      "ru": "гулять в парке",
+      "es": "pasear por el parque",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "passeggiare nel parco",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "La domenica passeggio nel parco con il cane.",
+        "en": "On Sundays I walk in the park with the dog.",
+        "ru": "По воскресеньям я гуляю в парке с собакой.",
+        "es": "Los domingos paseo por el parque con el perro."
+      }
+    },
+    {
+      "id": "w_giocare_a_bowling",
+      "term": "giocare a bowling",
+      "en": "to go bowling",
+      "ru": "играть в боулинг",
+      "es": "jugar a los bolos",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "giocare a bowling",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Il venerdì giochiamo a bowling.",
+        "en": "On Fridays we go bowling.",
+        "ru": "По пятницам мы играем в боулинг.",
+        "es": "Los viernes jugamos a los bolos."
+      }
+    },
+    {
+      "id": "w_giocare_a_ping_pong",
+      "term": "giocare a ping pong",
+      "en": "to play table tennis, to play ping pong",
+      "ru": "играть в настольный теннис",
+      "es": "jugar al ping-pong",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "giocare a ping pong",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Gioco a ping pong con mio figlio.",
+        "en": "I play ping pong with my son.",
+        "ru": "Я играю в пинг-понг с сыном.",
+        "es": "Juego al ping-pong con mi hijo."
+      }
+    },
+    {
+      "id": "w_andare_al_cinema",
+      "term": "andare al cinema",
+      "en": "to go to the cinema, to go to the movies",
+      "ru": "ходить в кино",
+      "es": "ir al cine",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "andare al cinema",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Stasera andiamo al cinema?",
+        "en": "Shall we go to the cinema tonight?",
+        "ru": "Пойдём сегодня в кино?",
+        "es": "¿Vamos al cine esta noche?"
+      }
+    },
+    {
+      "id": "w_guardare_video_su_youtube",
+      "term": "guardare video su YouTube",
+      "en": "to watch videos on YouTube",
+      "ru": "смотреть видео на YouTube",
+      "es": "ver vídeos en YouTube",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "guardare video su YouTube",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "Mio figlio guarda video su YouTube.",
+        "en": "My son watches videos on YouTube.",
+        "ru": "Мой сын смотрит видео на YouTube.",
+        "es": "Mi hijo ve vídeos en YouTube."
+      }
+    },
+    {
+      "id": "w_giocare_alla_playstation",
+      "term": "giocare alla PlayStation",
+      "en": "to play on the PlayStation",
+      "ru": "играть в PlayStation",
+      "es": "jugar a la PlayStation",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "giocare alla PlayStation",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "hobbies_free_time",
+      "example": {
+        "it": "I ragazzi giocano alla PlayStation tutto il pomeriggio.",
+        "en": "The boys play on the PlayStation all afternoon.",
+        "ru": "Мальчики весь день играют в PlayStation.",
+        "es": "Los chicos juegan a la PlayStation toda la tarde."
+      },
+      "note": "brand spelling corrected to 'PlayStation'"
+    },
+    {
+      "id": "w_diverso",
+      "term": "diverso",
+      "en": "different",
+      "ru": "разный, другой",
+      "es": "diferente, distinto",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "diverso",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Io e mia sorella siamo molto diverse.",
+        "en": "My sister and I are very different.",
+        "ru": "Мы с сестрой очень разные.",
+        "es": "Mi hermana y yo somos muy diferentes."
+      }
+    },
+    {
+      "id": "w_giorno_libero",
+      "term": "il giorno libero",
+      "en": "day off",
+      "ru": "выходной (день)",
+      "es": "día libre",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "giorno libero",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "giorni liberi",
+      "category": "work_professions",
+      "example": {
+        "it": "Il lunedì è il mio giorno libero.",
+        "en": "Monday is my day off.",
+        "ru": "Понедельник — мой выходной.",
+        "es": "El lunes es mi día libre."
+      }
+    },
+    {
+      "id": "w_spaghetti_al_dente",
+      "term": "gli spaghetti al dente",
+      "en": "spaghetti al dente (cooked firm)",
+      "ru": "спагетти аль денте (слегка недоваренные)",
+      "es": "espaguetis al dente",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "spaghetti al dente",
+      "pos": "noun",
+      "article": "gli",
+      "gender": "m",
+      "plural": "spaghetti al dente",
+      "category": "food",
+      "example": {
+        "it": "In Italia mangiamo gli spaghetti al dente.",
+        "en": "In Italy we eat spaghetti al dente.",
+        "ru": "В Италии мы едим спагетти аль денте.",
+        "es": "En Italia comemos espaguetis al dente."
+      }
+    },
+    {
+      "id": "w_zucchero",
+      "term": "lo zucchero",
+      "en": "sugar",
+      "ru": "сахар",
+      "es": "azúcar",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "zucchero",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Metti lo zucchero nel caffè?",
+        "en": "Do you put sugar in your coffee?",
+        "ru": "Ты кладёшь сахар в кофе?",
+        "es": "¿Le pones azúcar al café?"
+      }
+    },
+    {
+      "id": "w_latte_freddo",
+      "term": "il latte freddo",
+      "en": "cold milk",
+      "ru": "холодное молоко",
+      "es": "leche fría",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "latte freddo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "drinks_bar",
+      "example": {
+        "it": "D'estate bevo il latte freddo.",
+        "en": "In summer I drink cold milk.",
+        "ru": "Летом я пью холодное молоко.",
+        "es": "En verano bebo leche fría."
+      }
+    },
+    {
+      "id": "w_te_al_latte",
+      "term": "il tè al latte",
+      "en": "tea with milk",
+      "ru": "чай с молоком",
+      "es": "té con leche",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "tè al latte",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "tè al latte",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Gli inglesi bevono il tè al latte.",
+        "en": "The English drink tea with milk.",
+        "ru": "Англичане пьют чай с молоком.",
+        "es": "Los ingleses toman té con leche."
+      }
+    },
+    {
+      "id": "w_cucina_cinese",
+      "term": "la cucina cinese",
+      "en": "Chinese cuisine, Chinese food",
+      "ru": "китайская кухня",
+      "es": "cocina china, comida china",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "cucina cinese",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Ti piace la cucina cinese?",
+        "en": "Do you like Chinese food?",
+        "ru": "Тебе нравится китайская кухня?",
+        "es": "¿Te gusta la comida china?"
+      }
+    },
+    {
+      "id": "w_parmigiano",
+      "term": "il parmigiano",
+      "en": "Parmesan (cheese)",
+      "ru": "пармезан",
+      "es": "parmesano, queso parmesano",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "parmigiano",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Metto il parmigiano sulla pasta.",
+        "en": "I put Parmesan on the pasta.",
+        "ru": "Я посыпаю пасту пармезаном.",
+        "es": "Le pongo parmesano a la pasta."
+      }
+    },
+    {
+      "id": "w_patatine_fritte",
+      "term": "le patatine fritte",
+      "en": "French fries, chips",
+      "ru": "картофель фри",
+      "es": "patatas fritas, papas fritas",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "patatine fritte",
+      "pos": "noun",
+      "article": "le",
+      "gender": "f",
+      "plural": "patatine fritte",
+      "category": "food",
+      "example": {
+        "it": "I bambini vogliono le patatine fritte.",
+        "en": "The children want French fries.",
+        "ru": "Дети хотят картофель фри.",
+        "es": "Los niños quieren patatas fritas."
+      }
+    },
+    {
+      "id": "w_pesce_crudo",
+      "term": "il pesce crudo",
+      "en": "raw fish",
+      "ru": "сырая рыба",
+      "es": "pescado crudo",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "pesce crudo",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Non mangio il pesce crudo.",
+        "en": "I don't eat raw fish.",
+        "ru": "Я не ем сырую рыбу.",
+        "es": "No como pescado crudo."
+      }
+    },
+    {
+      "id": "w_assaggiare",
+      "term": "assaggiare",
+      "en": "to taste, to try (food or drink)",
+      "ru": "пробовать (на вкус)",
+      "es": "probar",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "assaggiare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Vuoi assaggiare il mio gelato?",
+        "en": "Do you want to taste my ice cream?",
+        "ru": "Хочешь попробовать моё мороженое?",
+        "es": "¿Quieres probar mi helado?"
+      }
+    },
+    {
+      "id": "w_provare",
+      "term": "provare",
+      "en": "to try, to try on",
+      "ru": "пробовать, примерять",
+      "es": "probar, probarse",
+      "type": {
+        "en": "verb",
+        "ru": "глагол",
+        "es": "verbo"
+      },
+      "lemma": "provare",
+      "pos": "verb",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "verbs_general",
+      "example": {
+        "it": "Posso provare questa giacca?",
+        "en": "Can I try on this jacket?",
+        "ru": "Можно примерить эту куртку?",
+        "es": "¿Puedo probarme esta chaqueta?"
+      }
+    },
+    {
+      "id": "w_prosecco",
+      "term": "il prosecco",
+      "en": "prosecco (Italian sparkling wine)",
+      "ru": "просекко (итальянское игристое вино)",
+      "es": "prosecco (vino espumoso italiano)",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "prosecco",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "drinks_bar",
+      "example": {
+        "it": "Brindiamo con un bicchiere di prosecco!",
+        "en": "Let's toast with a glass of prosecco!",
+        "ru": "Давайте выпьем по бокалу просекко!",
+        "es": "¡Brindemos con una copa de prosecco!"
+      }
+    },
+    {
+      "id": "w_succo_di_pesca",
+      "term": "il succo di pesca",
+      "en": "peach juice",
+      "ru": "персиковый сок",
+      "es": "zumo de melocotón, jugo de durazno",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "succo di pesca",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "succhi di pesca",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Mia figlia beve solo succo di pesca.",
+        "en": "My daughter only drinks peach juice.",
+        "ru": "Моя дочь пьёт только персиковый сок.",
+        "es": "Mi hija solo bebe zumo de melocotón."
+      }
+    },
+    {
+      "id": "w_forte",
+      "term": "forte",
+      "en": "strong",
+      "ru": "крепкий, сильный",
+      "es": "fuerte",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "forte",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Il caffè italiano è molto forte.",
+        "en": "Italian coffee is very strong.",
+        "ru": "Итальянский кофе очень крепкий.",
+        "es": "El café italiano es muy fuerte."
+      }
+    },
+    {
+      "id": "w_succo_darancia",
+      "term": "il succo d'arancia",
+      "en": "orange juice",
+      "ru": "апельсиновый сок",
+      "es": "zumo de naranja, jugo de naranja",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "succo d'arancia",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "succhi d'arancia",
+      "category": "drinks_bar",
+      "example": {
+        "it": "A colazione bevo un succo d'arancia.",
+        "en": "At breakfast I drink an orange juice.",
+        "ru": "На завтрак я пью апельсиновый сок.",
+        "es": "En el desayuno bebo un zumo de naranja."
+      }
+    },
+    {
+      "id": "w_succo_di_pomodoro",
+      "term": "il succo di pomodoro",
+      "en": "tomato juice",
+      "ru": "томатный сок",
+      "es": "zumo de tomate, jugo de tomate",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "succo di pomodoro",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "succhi di pomodoro",
+      "category": "drinks_bar",
+      "example": {
+        "it": "In aereo prendo sempre un succo di pomodoro.",
+        "en": "On the plane I always have a tomato juice.",
+        "ru": "В самолёте я всегда беру томатный сок.",
+        "es": "En el avión siempre tomo zumo de tomate."
+      }
+    },
+    {
+      "id": "w_sale",
+      "term": "il sale",
+      "en": "salt",
+      "ru": "соль",
+      "es": "sal",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "sale",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Mi passi il sale, per favore?",
+        "en": "Can you pass me the salt, please?",
+        "ru": "Передай мне соль, пожалуйста.",
+        "es": "¿Me pasas la sal, por favor?"
+      }
+    },
+    {
+      "id": "w_pepe",
+      "term": "il pepe",
+      "en": "pepper (spice)",
+      "ru": "перец (чёрный)",
+      "es": "pimienta",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "pepe",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Un po' di sale e pepe sulla carne.",
+        "en": "A little salt and pepper on the meat.",
+        "ru": "Немного соли и перца на мясо.",
+        "es": "Un poco de sal y pimienta en la carne."
+      }
+    },
+    {
+      "id": "w_vino_bianco_secco",
+      "term": "il vino bianco secco",
+      "en": "dry white wine",
+      "ru": "сухое белое вино",
+      "es": "vino blanco seco",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "vino bianco secco",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "vini bianchi secchi",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Con il pesce bevo un vino bianco secco.",
+        "en": "With fish I drink a dry white wine.",
+        "ru": "С рыбой я пью сухое белое вино.",
+        "es": "Con el pescado bebo un vino blanco seco."
+      }
+    },
+    {
+      "id": "w_succo_di_limone",
+      "term": "il succo di limone",
+      "en": "lemon juice",
+      "ru": "лимонный сок",
+      "es": "zumo de limón, jugo de limón",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "succo di limone",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Metto un po' di succo di limone sul pesce.",
+        "en": "I put a bit of lemon juice on the fish.",
+        "ru": "Я поливаю рыбу лимонным соком.",
+        "es": "Pongo un poco de zumo de limón en el pescado."
+      }
+    },
+    {
+      "id": "w_sciroppo",
+      "term": "lo sciroppo",
+      "en": "syrup",
+      "ru": "сироп",
+      "es": "sirope, jarabe",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "sciroppo",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": "sciroppi",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Il bambino beve acqua con lo sciroppo.",
+        "en": "The child drinks water with syrup.",
+        "ru": "Ребёнок пьёт воду с сиропом.",
+        "es": "El niño bebe agua con sirope."
+      }
+    },
+    {
+      "id": "w_liquore",
+      "term": "il liquore",
+      "en": "liqueur, spirit",
+      "ru": "ликёр, крепкий напиток",
+      "es": "licor",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "liquore",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "liquori",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Il limoncello è un liquore al limone.",
+        "en": "Limoncello is a lemon liqueur.",
+        "ru": "Лимончелло — лимонный ликёр.",
+        "es": "El limoncello es un licor de limón."
+      }
+    },
+    {
+      "id": "w_albicocca",
+      "term": "l'albicocca",
+      "en": "apricot",
+      "ru": "абрикос",
+      "es": "albaricoque, damasco",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "albicocca",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "albicocche",
+      "category": "food",
+      "example": {
+        "it": "Mi piace la marmellata di albicocche.",
+        "en": "I like apricot jam.",
+        "ru": "Я люблю абрикосовое варенье.",
+        "es": "Me gusta la mermelada de albaricoque."
+      }
+    },
+    {
+      "id": "w_mela",
+      "term": "la mela",
+      "en": "apple",
+      "ru": "яблоко",
+      "es": "manzana",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "mela",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "mele",
+      "category": "food",
+      "example": {
+        "it": "Ogni giorno mangio una mela.",
+        "en": "Every day I eat an apple.",
+        "ru": "Каждый день я ем яблоко.",
+        "es": "Todos los días como una manzana."
+      }
+    },
+    {
+      "id": "w_pesca",
+      "term": "la pesca",
+      "en": "peach",
+      "ru": "персик",
+      "es": "melocotón, durazno",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "pesca",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": "pesche",
+      "category": "food",
+      "example": {
+        "it": "Questa pesca è molto dolce.",
+        "en": "This peach is very sweet.",
+        "ru": "Этот персик очень сладкий.",
+        "es": "Este melocotón es muy dulce."
+      }
+    },
+    {
+      "id": "w_spritz",
+      "term": "lo spritz",
+      "en": "spritz (aperitif cocktail)",
+      "ru": "шприц (коктейль-аперитив)",
+      "es": "spritz (cóctel aperitivo)",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "spritz",
+      "pos": "noun",
+      "article": "lo",
+      "gender": "m",
+      "plural": "spritz",
+      "category": "drinks_bar",
+      "example": {
+        "it": "Il sabato facciamo l'aperitivo con uno spritz.",
+        "en": "On Saturdays we have a spritz as an aperitif.",
+        "ru": "По субботам мы пьём шприц как аперитив.",
+        "es": "Los sábados tomamos un spritz de aperitivo."
+      }
+    },
+    {
+      "id": "w_dolce_adje",
+      "term": "dolce",
+      "en": "sweet, gentle",
+      "ru": "сладкий, нежный",
+      "es": "dulce",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "dolce",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Questa torta è troppo dolce.",
+        "en": "This cake is too sweet.",
+        "ru": "Этот торт слишком сладкий.",
+        "es": "Esta tarta es demasiado dulce."
+      }
+    },
+    {
+      "id": "w_amaro_adje",
+      "term": "amaro",
+      "en": "bitter",
+      "ru": "горький",
+      "es": "amargo",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "amaro",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Bevo il caffè amaro, senza zucchero.",
+        "en": "I drink my coffee bitter, without sugar.",
+        "ru": "Я пью кофе горьким, без сахара.",
+        "es": "Tomo el café amargo, sin azúcar."
+      }
+    },
+    {
+      "id": "w_naturale",
+      "term": "naturale",
+      "en": "natural, still (water)",
+      "ru": "натуральный, без газа (о воде)",
+      "es": "natural, sin gas (agua)",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "naturale",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Vorrei una bottiglia d'acqua naturale.",
+        "en": "I'd like a bottle of still water.",
+        "ru": "Мне бутылку воды без газа.",
+        "es": "Quisiera una botella de agua sin gas."
+      }
+    },
+    {
+      "id": "w_frizzante",
+      "term": "frizzante",
+      "en": "sparkling, fizzy",
+      "ru": "газированный, игристый",
+      "es": "con gas, espumoso",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "frizzante",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "drinks_bar",
+      "example": {
+        "it": "Preferisco l'acqua frizzante.",
+        "en": "I prefer sparkling water.",
+        "ru": "Я предпочитаю газированную воду.",
+        "es": "Prefiero el agua con gas."
+      }
+    },
+    {
+      "id": "w_cattivo",
+      "term": "cattivo",
+      "en": "bad, nasty, naughty",
+      "ru": "плохой, злой, невкусный",
+      "es": "malo",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "cattivo",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "adjectives_general",
+      "example": {
+        "it": "Questo caffè è cattivo!",
+        "en": "This coffee is horrible!",
+        "ru": "Этот кофе невкусный!",
+        "es": "¡Este café está malo!"
+      }
+    },
+    {
+      "id": "w_decaffeinato",
+      "term": "decaffeinato",
+      "en": "decaffeinated",
+      "ru": "без кофеина",
+      "es": "descafeinado",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "decaffeinato",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "drinks_bar",
+      "example": {
+        "it": "Questo tè è decaffeinato?",
+        "en": "Is this tea decaffeinated?",
+        "ru": "Этот чай без кофеина?",
+        "es": "¿Este té es descafeinado?"
+      }
+    },
+    {
+      "id": "w_fritto",
+      "term": "fritto",
+      "en": "fried",
+      "ru": "жареный (во фритюре)",
+      "es": "frito",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "fritto",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Il pesce fritto è buonissimo.",
+        "en": "The fried fish is delicious.",
+        "ru": "Жареная рыба очень вкусная.",
+        "es": "El pescado frito está buenísimo."
+      }
+    },
+    {
+      "id": "w_caffe_decaffeinato",
+      "term": "il caffè decaffeinato",
+      "en": "decaf coffee",
+      "ru": "кофе без кофеина",
+      "es": "café descafeinado",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "caffè decaffeinato",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "caffè decaffeinati",
+      "category": "drinks_bar",
+      "example": {
+        "it": "La sera bevo solo caffè decaffeinato.",
+        "en": "In the evening I only drink decaf coffee.",
+        "ru": "Вечером я пью только кофе без кофеина.",
+        "es": "Por la noche solo tomo café descafeinado."
+      }
+    },
+    {
+      "id": "w_insalata",
+      "term": "l'insalata",
+      "en": "salad, lettuce",
+      "ru": "салат",
+      "es": "ensalada, lechuga",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "insalata",
+      "pos": "noun",
+      "article": "l'",
+      "gender": "f",
+      "plural": "insalate",
+      "category": "food",
+      "example": {
+        "it": "Per pranzo mangio solo un'insalata.",
+        "en": "For lunch I only eat a salad.",
+        "ru": "На обед я ем только салат.",
+        "es": "Para almorzar solo como una ensalada."
+      }
+    },
+    {
+      "id": "w_cucchiaino",
+      "term": "il cucchiaino",
+      "en": "teaspoon",
+      "ru": "чайная ложка",
+      "es": "cucharilla, cucharita",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "cucchiaino",
+      "pos": "noun",
+      "article": "il",
+      "gender": "m",
+      "plural": "cucchiaini",
+      "category": "home",
+      "example": {
+        "it": "Mi dai un cucchiaino per lo zucchero?",
+        "en": "Can you give me a teaspoon for the sugar?",
+        "ru": "Дашь мне ложечку для сахара?",
+        "es": "¿Me das una cucharilla para el azúcar?"
+      }
+    },
+    {
+      "id": "w_scuro",
+      "term": "scuro",
+      "en": "dark",
+      "ru": "тёмный",
+      "es": "oscuro",
+      "type": {
+        "en": "adjective",
+        "ru": "прилагательное",
+        "es": "adjetivo"
+      },
+      "lemma": "scuro",
+      "pos": "adjective",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "colors",
+      "example": {
+        "it": "Marco ha i capelli scuri.",
+        "en": "Marco has dark hair.",
+        "ru": "У Марко тёмные волосы.",
+        "es": "Marco tiene el pelo oscuro."
+      }
+    },
+    {
+      "id": "w_panna",
+      "term": "la panna",
+      "en": "cream, whipped cream",
+      "ru": "сливки, взбитые сливки",
+      "es": "nata, crema",
+      "type": {
+        "en": "noun",
+        "ru": "существительное",
+        "es": "sustantivo"
+      },
+      "lemma": "panna",
+      "pos": "noun",
+      "article": "la",
+      "gender": "f",
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Vuoi la panna sul gelato?",
+        "en": "Do you want cream on your ice cream?",
+        "ru": "Хочешь сливки на мороженое?",
+        "es": "¿Quieres nata en el helado?"
+      }
+    },
+    {
+      "id": "w_essere_a_dieta",
+      "term": "essere a dieta",
+      "en": "to be on a diet",
+      "ru": "быть на диете",
+      "es": "estar a dieta",
+      "type": {
+        "en": "phrase",
+        "ru": "выражение",
+        "es": "expresión"
+      },
+      "lemma": "essere a dieta",
+      "pos": "expression",
+      "article": null,
+      "gender": null,
+      "plural": null,
+      "category": "food",
+      "example": {
+        "it": "Niente dolce per me, sono a dieta.",
+        "en": "No dessert for me, I'm on a diet.",
+        "ru": "Мне без десерта, я на диете.",
+        "es": "Nada de postre para mí, estoy a dieta."
+      }
+    }
+  ],
+  "classroom_instructions": [
+    {
+      "it": "Seguite il modello.",
+      "en": "Follow the model.",
+      "ru": "Следуйте образцу.",
+      "es": "Seguid el modelo."
+    },
+    {
+      "it": "Abbinate.",
+      "en": "Match.",
+      "ru": "Соотнесите.",
+      "es": "Relacionad."
+    },
+    {
+      "it": "Osservate gli esempi.",
+      "en": "Look at the examples.",
+      "ru": "Рассмотрите примеры.",
+      "es": "Observad los ejemplos."
+    },
+    {
+      "it": "Accordate.",
+      "en": "Make the words agree.",
+      "ru": "Согласуйте слова.",
+      "es": "Haced la concordancia."
+    },
+    {
+      "it": "Formate coppie e abbinate.",
+      "en": "Make pairs and match.",
+      "ru": "Составьте пары и соотнесите.",
+      "es": "Formad parejas y relacionad."
+    },
+    {
+      "it": "Osservate e rispondete.",
+      "en": "Look and answer.",
+      "ru": "Посмотрите и ответьте.",
+      "es": "Observad y responded."
+    },
+    {
+      "it": "Ascoltate e segnate.",
+      "en": "Listen and tick.",
+      "ru": "Послушайте и отметьте.",
+      "es": "Escuchad y marcad."
+    },
+    {
+      "it": "Completate.",
+      "en": "Complete.",
+      "ru": "Дополните.",
+      "es": "Completad."
+    },
+    {
+      "it": "Cerca qualcuno a cui piace / piacciono queste cose.",
+      "en": "Find someone who likes these things.",
+      "ru": "Найди того, кому нравится / нравятся эти вещи.",
+      "es": "Busca a alguien a quien le guste / le gusten estas cosas."
+    },
+    {
+      "it": "Rispondi alle domande.",
+      "en": "Answer the questions.",
+      "ru": "Ответь на вопросы.",
+      "es": "Responde a las preguntas."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "D-A1L4-7-01",
+      "title": "Vuoi assaggiare?",
+      "register": "informal",
+      "context": {
+        "en": "Alice and Bruno are having an aperitif in a bar in Venice. They taste each other's cocktails and order something to eat.",
+        "ru": "Алиса и Бруно пьют аперитив в баре в Венеции. Они пробуют коктейли друг друга и заказывают что-нибудь поесть.",
+        "es": "Alice y Bruno toman un aperitivo en un bar de Venecia. Prueban el cóctel del otro y piden algo de comer."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Alice",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Bruno",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Bruno, senti, ma che cos'è questo?",
+          "en": "Bruno, listen, what's this?",
+          "ru": "Бруно, слушай, а что это?",
+          "es": "Bruno, oye, ¿y esto qué es?"
+        },
+        {
+          "speaker": "B",
+          "it": "È uno spritz, un aperitivo a base di prosecco e Aperol.",
+          "en": "It's a spritz, an aperitif made with prosecco and Aperol.",
+          "ru": "Это спритц, аперитив на основе просекко и апероля.",
+          "es": "Es un spritz, un aperitivo a base de prosecco y Aperol."
+        },
+        {
+          "speaker": "A",
+          "it": "È dolce o amaro?",
+          "en": "Is it sweet or bitter?",
+          "ru": "Он сладкий или горький?",
+          "es": "¿Es dulce o amargo?"
+        },
+        {
+          "speaker": "B",
+          "it": "Un po' amaro. Vuoi assaggiare?",
+          "en": "A bit bitter. Do you want a taste?",
+          "ru": "Немного горький. Хочешь попробовать?",
+          "es": "Un poco amargo. ¿Quieres probar?"
+        },
+        {
+          "speaker": "A",
+          "it": "Sì, grazie.",
+          "en": "Yes, thanks.",
+          "ru": "Да, спасибо.",
+          "es": "Sí, gracias."
+        },
+        {
+          "speaker": "B",
+          "it": "Allora? Ti piace?",
+          "en": "So? Do you like it?",
+          "ru": "Ну как? Нравится?",
+          "es": "¿Y bien? ¿Te gusta?"
+        },
+        {
+          "speaker": "A",
+          "it": "Mmm... non è male, ma è un po' alcolico per me.",
+          "en": "Hmm... it's not bad, but it's a bit too alcoholic for me.",
+          "ru": "М-м... неплохо, но для меня крепковато.",
+          "es": "Mmm... no está mal, pero tiene demasiado alcohol para mí."
+        },
+        {
+          "speaker": "B",
+          "it": "E il tuo cocktail che cos'è?",
+          "en": "And what's your cocktail?",
+          "ru": "А твой коктейль — что это?",
+          "es": "¿Y tu cóctel qué es?"
+        },
+        {
+          "speaker": "A",
+          "it": "È un Bellini, a base di prosecco e succo di pesca. È dolce e fresco. Vuoi provare?",
+          "en": "It's a Bellini, made with prosecco and peach juice. It's sweet and refreshing. Do you want to try it?",
+          "ru": "Это «Беллини», на основе просекко и персикового сока. Он сладкий и освежающий. Хочешь попробовать?",
+          "es": "Es un Bellini, a base de prosecco y zumo de melocotón. Es dulce y fresco. ¿Quieres probarlo?"
+        },
+        {
+          "speaker": "B",
+          "it": "No, grazie, non mi piacciono i cocktail dolci.",
+          "en": "No, thanks, I don't like sweet cocktails.",
+          "ru": "Нет, спасибо, я не люблю сладкие коктейли.",
+          "es": "No, gracias, no me gustan los cócteles dulces."
+        },
+        {
+          "speaker": "A",
+          "it": "Allora prendiamo qualcosa da mangiare? Delle patatine fritte?",
+          "en": "So shall we get something to eat? Some chips?",
+          "ru": "Тогда возьмём что-нибудь поесть? Картошку фри?",
+          "es": "Entonces, ¿pedimos algo de comer? ¿Unas patatas fritas?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì! E anche due pizzette calde.",
+          "en": "Yes! And two hot small pizzas too.",
+          "ru": "Да! И ещё две горячие пиццетты.",
+          "es": "¡Sí! Y también dos pizzetas calientes."
+        },
+        {
+          "speaker": "A",
+          "it": "Scusi! Delle patatine fritte e due pizzette calde, per favore!",
+          "en": "Excuse me! Some chips and two hot small pizzas, please!",
+          "ru": "Простите! Картошку фри и две горячие пиццетты, пожалуйста!",
+          "es": "¡Perdone! Unas patatas fritas y dos pizzetas calientes, por favor."
+        },
+        {
+          "speaker": "B",
+          "it": "E un'acqua frizzante con il ghiaccio!",
+          "en": "And a sparkling water with ice!",
+          "ru": "И газированную воду со льдом!",
+          "es": "¡Y un agua con gas con hielo!"
+        },
+        {
+          "speaker": "A",
+          "it": "Con il ghiaccio? Ma stasera fa freddo!",
+          "en": "With ice? But it's cold tonight!",
+          "ru": "Со льдом? Но сегодня вечером холодно!",
+          "es": "¿Con hielo? ¡Pero esta noche hace frío!"
+        },
+        {
+          "speaker": "B",
+          "it": "Io bevo sempre l'acqua con il ghiaccio!",
+          "en": "I always drink water with ice!",
+          "ru": "Я всегда пью воду со льдом!",
+          "es": "¡Yo siempre bebo el agua con hielo!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask your friend what this drink is",
+            "ru": "Спросите друга, что это за напиток",
+            "es": "Pregunta a tu amigo qué es esta bebida"
+          },
+          "expected_it": "Senti, ma che cos'è questo?",
+          "accepted_it": [
+            "Senti, ma che cos'è questo?",
+            "Che cos'è questo?",
+            "Cos'è questo?",
+            "Ma che cos'è questo?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Offer your friend a taste",
+            "ru": "Предложите другу попробовать",
+            "es": "Ofrece a tu amigo que pruebe"
+          },
+          "expected_it": "Vuoi assaggiare?",
+          "accepted_it": [
+            "Vuoi assaggiare?",
+            "Vuoi provare?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say it's not bad, but a bit too alcoholic for you",
+            "ru": "Скажите, что неплохо, но для вас крепковато",
+            "es": "Di que no está mal, pero tiene demasiado alcohol para ti"
+          },
+          "expected_it": "Non è male, ma è un po' alcolico per me.",
+          "accepted_it": [
+            "Non è male, ma è un po' alcolico per me.",
+            "Non è male, ma per me è un po' alcolico."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that you don't like sweet cocktails",
+            "ru": "Скажите, что не любите сладкие коктейли",
+            "es": "Di que no te gustan los cócteles dulces"
+          },
+          "expected_it": "Non mi piacciono i cocktail dolci.",
+          "accepted_it": [
+            "Non mi piacciono i cocktail dolci.",
+            "I cocktail dolci non mi piacciono."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L4-7-02",
+      "title": "Con o senza?",
+      "register": "formal",
+      "context": {
+        "en": "Chiara and Luigi order breakfast at a bar counter. The barista asks a lot of questions about how they want their drinks.",
+        "ru": "Кьяра и Луиджи заказывают завтрак у стойки бара. Бариста задаёт много вопросов о том, какими они хотят напитки.",
+        "es": "Chiara y Luigi piden el desayuno en la barra de un bar. El camarero les hace muchas preguntas sobre cómo quieren las bebidas."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Chiara",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Luigi",
+          "gender": "male"
+        },
+        {
+          "id": "C",
+          "name": "Tommaso",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "C",
+          "it": "Buongiorno! Che cosa prendete?",
+          "en": "Good morning! What are you having?",
+          "ru": "Доброе утро! Что будете?",
+          "es": "¡Buenos días! ¿Qué vais a tomar?"
+        },
+        {
+          "speaker": "A",
+          "it": "Per me un macchiato, per favore.",
+          "en": "A macchiato for me, please.",
+          "ru": "Мне маккиато, пожалуйста.",
+          "es": "Para mí un cortado, por favor."
+        },
+        {
+          "speaker": "C",
+          "it": "Caldo o freddo?",
+          "en": "With hot or cold milk?",
+          "ru": "С горячим или холодным молоком?",
+          "es": "¿Con leche caliente o fría?"
+        },
+        {
+          "speaker": "A",
+          "it": "Freddo, grazie. E decaffeinato, per favore.",
+          "en": "Cold, thanks. And decaf, please.",
+          "ru": "С холодным, спасибо. И без кофеина, пожалуйста.",
+          "es": "Fría, gracias. Y descafeinado, por favor."
+        },
+        {
+          "speaker": "C",
+          "it": "Va bene. Con o senza zucchero?",
+          "en": "All right. With or without sugar?",
+          "ru": "Хорошо. С сахаром или без?",
+          "es": "Muy bien. ¿Con o sin azúcar?"
+        },
+        {
+          "speaker": "A",
+          "it": "Senza zucchero: sono a dieta!",
+          "en": "Without sugar: I'm on a diet!",
+          "ru": "Без сахара: я на диете!",
+          "es": "Sin azúcar: ¡estoy a dieta!"
+        },
+        {
+          "speaker": "B",
+          "it": "Io invece vorrei un tè caldo.",
+          "en": "I'd like a hot tea, though.",
+          "ru": "А я бы хотел горячий чай.",
+          "es": "Yo, en cambio, quisiera un té caliente."
+        },
+        {
+          "speaker": "C",
+          "it": "Con il latte o con il limone?",
+          "en": "With milk or with lemon?",
+          "ru": "С молоком или с лимоном?",
+          "es": "¿Con leche o con limón?"
+        },
+        {
+          "speaker": "B",
+          "it": "Senza latte e senza limone, perché mi piace scuro.",
+          "en": "Without milk and without lemon, because I like it strong.",
+          "ru": "Без молока и без лимона, потому что я люблю крепкий.",
+          "es": "Sin leche y sin limón, porque me gusta cargado."
+        },
+        {
+          "speaker": "C",
+          "it": "Benissimo. Desiderate anche qualcosa da mangiare?",
+          "en": "Very good. Would you like something to eat as well?",
+          "ru": "Прекрасно. Желаете ещё что-нибудь поесть?",
+          "es": "Muy bien. ¿Queréis también algo de comer?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, un cornetto alla crema, grande!",
+          "en": "Yes, a custard croissant, a big one!",
+          "ru": "Да, круассан с кремом, большой!",
+          "es": "Sí, un cruasán de crema, ¡grande!"
+        },
+        {
+          "speaker": "A",
+          "it": "E per me un bicchiere di acqua naturale.",
+          "en": "And a glass of still water for me.",
+          "ru": "А мне стакан негазированной воды.",
+          "es": "Y para mí un vaso de agua sin gas."
+        },
+        {
+          "speaker": "C",
+          "it": "Ecco il macchiato freddo, il tè caldo, il cornetto e l'acqua naturale.",
+          "en": "Here's the macchiato with cold milk, the hot tea, the croissant and the still water.",
+          "ru": "Вот маккиато с холодным молоком, горячий чай, круассан и негазированная вода.",
+          "es": "Aquí tenéis el cortado con leche fría, el té caliente, el cruasán y el agua sin gas."
+        },
+        {
+          "speaker": "B",
+          "it": "Grazie! Quant'è?",
+          "en": "Thanks! How much is it?",
+          "ru": "Спасибо! Сколько с нас?",
+          "es": "¡Gracias! ¿Cuánto es?"
+        },
+        {
+          "speaker": "C",
+          "it": "Sono sei euro e venti.",
+          "en": "That's six euros twenty.",
+          "ru": "С вас шесть евро двадцать.",
+          "es": "Son seis euros con veinte."
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Order a macchiato with cold milk",
+            "ru": "Закажите маккиато с холодным молоком",
+            "es": "Pide un cortado con leche fría"
+          },
+          "expected_it": "Un macchiato freddo, per favore.",
+          "accepted_it": [
+            "Un macchiato freddo, per favore.",
+            "Per me un macchiato freddo, per favore.",
+            "Vorrei un macchiato freddo.",
+            "Un macchiato freddo, per favore!"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Ask for no sugar because you're on a diet",
+            "ru": "Попросите без сахара, потому что вы на диете",
+            "es": "Pide sin azúcar porque estás a dieta"
+          },
+          "expected_it": "Senza zucchero: sono a dieta!",
+          "accepted_it": [
+            "Senza zucchero: sono a dieta!",
+            "Senza zucchero, per favore, sono a dieta.",
+            "Senza zucchero, sono a dieta."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Order a hot tea without lemon",
+            "ru": "Закажите горячий чай без лимона",
+            "es": "Pide un té caliente sin limón"
+          },
+          "expected_it": "Un tè caldo senza limone, per favore.",
+          "accepted_it": [
+            "Un tè caldo senza limone, per favore.",
+            "Vorrei un tè caldo senza limone.",
+            "Per me un tè caldo senza limone.",
+            "Un tè caldo senza limone."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D-A1L4-7-03",
+      "title": "Le piace la cucina italiana?",
+      "register": "formal",
+      "context": {
+        "en": "Giorgia is doing a short street survey about food. She stops Mr Ferri, a man in Milan for work, and asks him formal questions.",
+        "ru": "Джорджия проводит на улице короткий опрос о еде. Она останавливает синьора Ферри, который приехал в Милан по работе, и вежливо задаёт ему вопросы.",
+        "es": "Giorgia hace una breve encuesta en la calle sobre comida. Para al señor Ferri, que está en Milán por trabajo, y le hace preguntas de usted."
+      },
+      "speakers": [
+        {
+          "id": "A",
+          "name": "Giorgia",
+          "gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Signor Ferri",
+          "gender": "male"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "A",
+          "it": "Buongiorno! Sono Giorgia, faccio un'intervista sul cibo. Ha un minuto?",
+          "en": "Good morning! I'm Giorgia, I'm doing a survey about food. Do you have a minute?",
+          "ru": "Добрый день! Меня зовут Джорджия, я провожу опрос о еде. У вас есть минутка?",
+          "es": "¡Buenos días! Soy Giorgia, estoy haciendo una encuesta sobre comida. ¿Tiene un minuto?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, certo. Oggi ho un giorno libero.",
+          "en": "Yes, of course. Today I have a day off.",
+          "ru": "Да, конечно. Сегодня у меня выходной.",
+          "es": "Sí, claro. Hoy tengo el día libre."
+        },
+        {
+          "speaker": "A",
+          "it": "È qui in vacanza?",
+          "en": "Are you here on holiday?",
+          "ru": "Вы здесь в отпуске?",
+          "es": "¿Está aquí de vacaciones?"
+        },
+        {
+          "speaker": "B",
+          "it": "No, sono qui per lavoro. Sono in albergo in centro.",
+          "en": "No, I'm here for work. I'm staying at a hotel in the centre.",
+          "ru": "Нет, я здесь по работе. Живу в гостинице в центре.",
+          "es": "No, estoy aquí por trabajo. Estoy en un hotel del centro."
+        },
+        {
+          "speaker": "A",
+          "it": "Allora, signor Ferri, Le piace la cucina italiana?",
+          "en": "So, Mr Ferri, do you like Italian cuisine?",
+          "ru": "Итак, синьор Ферри, вам нравится итальянская кухня?",
+          "es": "Bueno, señor Ferri, ¿le gusta la cocina italiana?"
+        },
+        {
+          "speaker": "B",
+          "it": "Sì, mi piace molto! Soprattutto gli spaghetti al dente.",
+          "en": "Yes, I like it a lot! Especially spaghetti al dente.",
+          "ru": "Да, очень нравится! Особенно спагетти аль денте.",
+          "es": "¡Sí, me gusta mucho! Sobre todo los espaguetis al dente."
+        },
+        {
+          "speaker": "A",
+          "it": "E Le piace la cucina cinese?",
+          "en": "And do you like Chinese cuisine?",
+          "ru": "А китайская кухня вам нравится?",
+          "es": "¿Y le gusta la cocina china?"
+        },
+        {
+          "speaker": "B",
+          "it": "Mah, così così. Non mi piace molto.",
+          "en": "Well, so-so. I don't like it much.",
+          "ru": "Ну, так себе. Не очень нравится.",
+          "es": "Bueno, así así. No me gusta mucho."
+        },
+        {
+          "speaker": "A",
+          "it": "Le piace il pesce crudo?",
+          "en": "Do you like raw fish?",
+          "ru": "Вам нравится сырая рыба?",
+          "es": "¿Le gusta el pescado crudo?"
+        },
+        {
+          "speaker": "B",
+          "it": "No, il pesce crudo non mi piace.",
+          "en": "No, I don't like raw fish.",
+          "ru": "Нет, сырую рыбу я не люблю.",
+          "es": "No, el pescado crudo no me gusta."
+        },
+        {
+          "speaker": "A",
+          "it": "E il caffè: con o senza zucchero?",
+          "en": "And coffee: with or without sugar?",
+          "ru": "А кофе — с сахаром или без?",
+          "es": "¿Y el café, con o sin azúcar?"
+        },
+        {
+          "speaker": "B",
+          "it": "Senza zucchero e senza latte. Mi piace amaro.",
+          "en": "Without sugar and without milk. I like it bitter.",
+          "ru": "Без сахара и без молока. Я люблю горький.",
+          "es": "Sin azúcar y sin leche. Me gusta amargo."
+        },
+        {
+          "speaker": "A",
+          "it": "Anch'io! Ultima domanda: preferisce il tè o la cioccolata?",
+          "en": "Me too! Last question: do you prefer tea or hot chocolate?",
+          "ru": "Я тоже! Последний вопрос: вы предпочитаете чай или горячий шоколад?",
+          "es": "¡Yo también! Última pregunta: ¿prefiere el té o el chocolate caliente?"
+        },
+        {
+          "speaker": "B",
+          "it": "A dire la verità, preferisco la cioccolata calda con la panna!",
+          "en": "To tell the truth, I prefer hot chocolate with whipped cream!",
+          "ru": "По правде говоря, я предпочитаю горячий шоколад со сливками!",
+          "es": "A decir verdad, ¡prefiero el chocolate caliente con nata!"
+        },
+        {
+          "speaker": "A",
+          "it": "Grazie mille, signor Ferri!",
+          "en": "Thank you very much, Mr Ferri!",
+          "ru": "Большое спасибо, синьор Ферри!",
+          "es": "¡Muchas gracias, señor Ferri!"
+        },
+        {
+          "speaker": "B",
+          "it": "Prego, arrivederci!",
+          "en": "You're welcome, goodbye!",
+          "ru": "Не за что, до свидания!",
+          "es": "¡De nada, adiós!"
+        }
+      ],
+      "practice_prompts": [
+        {
+          "cue": {
+            "en": "Ask Mr Ferri formally if he likes Italian cuisine",
+            "ru": "Вежливо спросите синьора Ферри, нравится ли ему итальянская кухня",
+            "es": "Pregunta formalmente al señor Ferri si le gusta la cocina italiana"
+          },
+          "expected_it": "Le piace la cucina italiana?",
+          "accepted_it": [
+            "Le piace la cucina italiana?",
+            "Signor Ferri, Le piace la cucina italiana?",
+            "Le piace la cucina italiana, signor Ferri?"
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that you are here for work",
+            "ru": "Скажите, что вы здесь по работе",
+            "es": "Di que estás aquí por trabajo"
+          },
+          "expected_it": "Sono qui per lavoro.",
+          "accepted_it": [
+            "Sono qui per lavoro.",
+            "No, sono qui per lavoro.",
+            "Sono qui per lavoro, non in vacanza."
+          ]
+        },
+        {
+          "cue": {
+            "en": "Say that you like coffee without sugar",
+            "ru": "Скажите, что любите кофе без сахара",
+            "es": "Di que te gusta el café sin azúcar"
+          },
+          "expected_it": "Mi piace il caffè senza zucchero.",
+          "accepted_it": [
+            "Mi piace il caffè senza zucchero.",
+            "Il caffè mi piace senza zucchero."
+          ]
+        }
+      ]
+    }
+  ],
+  "verb_tables": [
+    {
+      "infinitive": "piacere",
+      "translation": {
+        "en": "to like, to be pleasing",
+        "ru": "нравиться",
+        "es": "gustar"
+      },
+      "forms": {
+        "io": "piaccio",
+        "tu": "piaci",
+        "lui/lei/Lei": "piace",
+        "noi": "piacciamo",
+        "voi": "piacete",
+        "loro": "piacciono"
+      },
+      "reflexive": false,
+      "irregular": true,
+      "note": "A1 uses mostly piace/piacciono with indirect pronouns (mi piace, ti piacciono)"
+    },
+    {
+      "infinitive": "preferire",
+      "translation": {
+        "en": "to prefer",
+        "ru": "предпочитать",
+        "es": "preferir"
+      },
+      "forms": {
+        "io": "preferisco",
+        "tu": "preferisci",
+        "lui/lei/Lei": "preferisce",
+        "noi": "preferiamo",
+        "voi": "preferite",
+        "loro": "preferiscono"
+      },
+      "reflexive": false,
+      "irregular": false,
+      "note": "-isc- verb (preferisco)"
+    },
+    {
+      "infinitive": "assaggiare",
+      "translation": {
+        "en": "to taste, to try",
+        "ru": "пробовать",
+        "es": "probar"
+      },
+      "forms": {
+        "io": "assaggio",
+        "tu": "assaggi",
+        "lui/lei/Lei": "assaggia",
+        "noi": "assaggiamo",
+        "voi": "assaggiate",
+        "loro": "assaggiano"
+      },
+      "reflexive": false,
+      "irregular": false
+    },
+    {
+      "infinitive": "provare",
+      "translation": {
+        "en": "to try, to try on",
+        "ru": "пробовать, примерять",
+        "es": "probar, intentar"
+      },
+      "forms": {
+        "io": "provo",
+        "tu": "provi",
+        "lui/lei/Lei": "prova",
+        "noi": "proviamo",
+        "voi": "provate",
+        "loro": "provano"
+      },
+      "reflexive": false,
+      "irregular": false
+    }
+  ],
+  "phrases": [
+    {
+      "id": "A1-L4-7-P01",
+      "it": "Preferisci il cinema o i video su YouTube? E tu?",
+      "en": "Do you prefer the cinema or videos on YouTube? And you?",
+      "ru": "Ты предпочитаешь кино или видео на YouTube? А ты?",
+      "es": "¿Prefieres el cine o los vídeos de YouTube? ¿Y tú?",
+      "function": {
+        "en": "asking about preferences",
+        "ru": "спросить о предпочтениях",
+        "es": "preguntar por las preferencias"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-7-P02",
+      "it": "Siete uguali o diversi?",
+      "en": "Are you alike or different?",
+      "ru": "Вы похожи или разные?",
+      "es": "¿Sois iguales o diferentes?",
+      "function": {
+        "en": "comparing tastes",
+        "ru": "сравнить вкусы",
+        "es": "comparar gustos"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-7-P03",
+      "it": "Anch'io.",
+      "en": "Me too.",
+      "ru": "Я тоже.",
+      "es": "Yo también.",
+      "function": {
+        "en": "agreeing",
+        "ru": "выразить согласие",
+        "es": "coincidir con alguien"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-7-P04",
+      "it": "Io e Marco abbiamo tre cose in comune.",
+      "en": "Marco and I have three things in common.",
+      "ru": "У нас с Марко три общие черты.",
+      "es": "Marco y yo tenemos tres cosas en común.",
+      "function": {
+        "en": "saying what you have in common",
+        "ru": "сказать, что у вас общего",
+        "es": "decir qué tenéis en común"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-7-P05",
+      "it": "Sono d'accordo con te.",
+      "en": "I agree with you.",
+      "ru": "Я с тобой согласен.",
+      "es": "Estoy de acuerdo contigo.",
+      "function": {
+        "en": "agreeing with someone",
+        "ru": "согласиться с кем-то",
+        "es": "estar de acuerdo con alguien"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-7-P06",
+      "it": "Signora, Le piace il pesce crudo?",
+      "en": "Do you like raw fish, madam?",
+      "ru": "Синьора, вам нравится сырая рыба?",
+      "es": "Señora, ¿le gusta el pescado crudo?",
+      "function": {
+        "en": "asking formally if someone likes something",
+        "ru": "вежливо спросить, нравится ли что-то",
+        "es": "preguntar formalmente si algo le gusta"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L4-7-P07",
+      "it": "No, non mi piacciono.",
+      "en": "No, I don't like them.",
+      "ru": "Нет, они мне не нравятся.",
+      "es": "No, no me gustan.",
+      "function": {
+        "en": "saying you don't like something (plural)",
+        "ru": "сказать, что не нравится (мн. ч.)",
+        "es": "decir que algo no te gusta (plural)"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-7-P08",
+      "it": "Senti, ma che cos'è questo?",
+      "en": "Listen, what's this?",
+      "ru": "Слушай, а что это?",
+      "es": "Oye, ¿y esto qué es?",
+      "function": {
+        "en": "asking what something is",
+        "ru": "спросить, что это",
+        "es": "preguntar qué es algo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-7-P09",
+      "it": "È un aperitivo a base di prosecco.",
+      "en": "It's an aperitif made with prosecco.",
+      "ru": "Это аперитив на основе просекко.",
+      "es": "Es un aperitivo a base de prosecco.",
+      "function": {
+        "en": "saying what a drink is made of",
+        "ru": "сказать, из чего сделан напиток",
+        "es": "decir de qué está hecha una bebida"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-7-P10",
+      "it": "Vuoi assaggiare? / Vuoi provare?",
+      "en": "Do you want a taste? / Do you want to try?",
+      "ru": "Хочешь попробовать?",
+      "es": "¿Quieres probar?",
+      "function": {
+        "en": "offering a taste",
+        "ru": "предложить попробовать",
+        "es": "ofrecer probar algo"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-7-P11",
+      "it": "Allora? Ti piace?",
+      "en": "So? Do you like it?",
+      "ru": "Ну как? Нравится?",
+      "es": "¿Y bien? ¿Te gusta?",
+      "function": {
+        "en": "asking for an opinion after tasting",
+        "ru": "спросить мнение после дегустации",
+        "es": "pedir opinión después de probar"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-7-P12",
+      "it": "Sì, è buono.",
+      "en": "Yes, it's good.",
+      "ru": "Да, вкусно.",
+      "es": "Sí, está bueno.",
+      "function": {
+        "en": "saying it tastes good",
+        "ru": "сказать, что вкусно",
+        "es": "decir que está rico"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-7-P13",
+      "it": "Non è male.",
+      "en": "It's not bad.",
+      "ru": "Неплохо.",
+      "es": "No está mal.",
+      "function": {
+        "en": "mild approval",
+        "ru": "сдержанное одобрение",
+        "es": "aprobar con moderación"
+      },
+      "register": "informal"
+    },
+    {
+      "id": "A1-L4-7-P14",
+      "it": "È un po' alcolico per me.",
+      "en": "It's a bit too alcoholic for me.",
+      "ru": "Для меня он крепковат.",
+      "es": "Tiene demasiado alcohol para mí.",
+      "function": {
+        "en": "saying a drink is too alcoholic for you",
+        "ru": "сказать, что напиток для вас слишком крепкий",
+        "es": "decir que una bebida tiene demasiado alcohol para ti"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-7-P15",
+      "it": "Non molto, è troppo forte.",
+      "en": "Not much, it's too strong.",
+      "ru": "Не очень, слишком крепко.",
+      "es": "No mucho, está demasiado fuerte.",
+      "function": {
+        "en": "saying you don't like it much because it is too strong",
+        "ru": "сказать, что не очень нравится, потому что слишком крепко",
+        "es": "decir que no te gusta mucho porque está demasiado fuerte"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-7-P16",
+      "it": "Con o senza ghiaccio?",
+      "en": "With or without ice?",
+      "ru": "Со льдом или без?",
+      "es": "¿Con o sin hielo?",
+      "function": {
+        "en": "asking whether someone wants ice",
+        "ru": "спросить, нужен ли лёд",
+        "es": "preguntar si alguien quiere hielo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-7-P17",
+      "it": "Con il ghiaccio, grazie.",
+      "en": "With ice, thanks.",
+      "ru": "Со льдом, спасибо.",
+      "es": "Con hielo, gracias.",
+      "function": {
+        "en": "asking for ice",
+        "ru": "попросить лёд",
+        "es": "pedir hielo"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-7-P18",
+      "it": "Senza limone, perché mi piace scuro.",
+      "en": "Without lemon, because I like it strong.",
+      "ru": "Без лимона, потому что я люблю крепкий.",
+      "es": "Sin limón, porque me gusta cargado.",
+      "function": {
+        "en": "refusing an addition and saying why",
+        "ru": "отказаться от добавки и объяснить почему",
+        "es": "rechazar un añadido y explicar por qué"
+      },
+      "register": "neutral"
+    },
+    {
+      "id": "A1-L4-7-P19",
+      "it": "È qui per lavoro o in vacanza?",
+      "en": "Are you here for work or on holiday?",
+      "ru": "Вы здесь по работе или в отпуске?",
+      "es": "¿Está aquí por trabajo o de vacaciones?",
+      "function": {
+        "en": "asking why someone is here (formal)",
+        "ru": "вежливо спросить, зачем человек приехал",
+        "es": "preguntar por qué alguien está aquí (formal)"
+      },
+      "register": "formal"
+    },
+    {
+      "id": "A1-L4-7-P20",
+      "it": "Oggi ho un giorno libero.",
+      "en": "Today I have a day off.",
+      "ru": "Сегодня у меня выходной.",
+      "es": "Hoy tengo un día libre.",
+      "function": {
+        "en": "saying you have a day off",
+        "ru": "сказать, что у вас выходной",
+        "es": "decir que tienes el día libre"
+      },
+      "register": "neutral"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E-A1L4-7-01",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Accordate l'aggettivo.",
+        "en": "Make the adjective agree.",
+        "ru": "Согласуйте прилагательное.",
+        "es": "Haced concordar el adjetivo."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Vorrei una pizzetta ___ (caldo).",
+          "answer_it": "calda",
+          "accepted_it": [
+            "calda"
+          ]
+        },
+        {
+          "prompt_it": "Per noi due birre ___ (grande).",
+          "answer_it": "grandi",
+          "accepted_it": [
+            "grandi"
+          ]
+        },
+        {
+          "prompt_it": "Prendo un'acqua ___ (frizzante).",
+          "answer_it": "frizzante",
+          "accepted_it": [
+            "frizzante"
+          ]
+        },
+        {
+          "prompt_it": "Due tè ___ (freddo), per favore.",
+          "answer_it": "freddi",
+          "accepted_it": [
+            "freddi"
+          ]
+        },
+        {
+          "prompt_it": "Le patatine ___ (fritto) mi piacciono molto.",
+          "answer_it": "fritte",
+          "accepted_it": [
+            "fritte"
+          ]
+        },
+        {
+          "prompt_it": "Un caffè ___ (lungo) e un cornetto, per favore.",
+          "answer_it": "lungo",
+          "accepted_it": [
+            "lungo"
+          ]
+        },
+        {
+          "prompt_it": "Per me due spremute ___ (fresco)!",
+          "answer_it": "fresche",
+          "accepted_it": [
+            "fresche"
+          ]
+        },
+        {
+          "prompt_it": "Le insalate ___ (verde) sono per noi.",
+          "answer_it": "verdi",
+          "accepted_it": [
+            "verdi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-7-02",
+      "type": "match",
+      "instruction": {
+        "it": "Abbinate gli aggettivi contrari.",
+        "en": "Match the opposite adjectives.",
+        "ru": "Соотнесите прилагательные-антонимы.",
+        "es": "Relacionad los adjetivos opuestos."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "left": "caldo",
+          "right": "freddo"
+        },
+        {
+          "left": "dolce",
+          "right": "amaro"
+        },
+        {
+          "left": "naturale",
+          "right": "frizzante"
+        },
+        {
+          "left": "buono",
+          "right": "cattivo"
+        },
+        {
+          "left": "lungo",
+          "right": "corto"
+        },
+        {
+          "left": "grande",
+          "right": "piccolo"
+        },
+        {
+          "left": "alcolico",
+          "right": "analcolico"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-7-03",
+      "type": "fill_blank",
+      "instruction": {
+        "it": "Completate con con o senza.",
+        "en": "Complete with con or senza.",
+        "ru": "Дополните словом con или senza.",
+        "es": "Completad con con o senza."
+      },
+      "skill": "vocabulary",
+      "items": [
+        {
+          "prompt_it": "Prendi il tè con o ___ limone?",
+          "answer_it": "senza",
+          "accepted_it": [
+            "senza"
+          ]
+        },
+        {
+          "prompt_it": "Un caffè ___ zucchero, per favore: sono a dieta.",
+          "answer_it": "senza",
+          "accepted_it": [
+            "senza"
+          ]
+        },
+        {
+          "prompt_it": "Mi piace la cioccolata ___ la panna!",
+          "answer_it": "con",
+          "accepted_it": [
+            "con"
+          ]
+        },
+        {
+          "prompt_it": "Fa molto caldo: vorrei un'aranciata ___ il ghiaccio.",
+          "answer_it": "con",
+          "accepted_it": [
+            "con"
+          ]
+        },
+        {
+          "prompt_it": "Bevo il tè ___ latte, perché mi piace scuro.",
+          "answer_it": "senza",
+          "accepted_it": [
+            "senza"
+          ]
+        },
+        {
+          "prompt_it": "Un gelato ___ panna? – No, senza, grazie.",
+          "answer_it": "con",
+          "accepted_it": [
+            "con"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-7-04",
+      "type": "multiple_choice",
+      "instruction": {
+        "it": "Scegliete la forma giusta.",
+        "en": "Choose the right form.",
+        "ru": "Выберите правильную форму.",
+        "es": "Elegid la forma correcta."
+      },
+      "skill": "grammar",
+      "items": [
+        {
+          "prompt_it": "Signora, ___ il tiramisù?",
+          "options": [
+            "Le piace",
+            "ti piace",
+            "Le piacciono"
+          ],
+          "answer_it": "Le piace"
+        },
+        {
+          "prompt_it": "Signor Ferri, ___ gli spaghetti al dente?",
+          "options": [
+            "Le piacciono",
+            "Le piace",
+            "ti piacciono"
+          ],
+          "answer_it": "Le piacciono"
+        },
+        {
+          "prompt_it": "Marta, ___ le patatine fritte?",
+          "options": [
+            "ti piacciono",
+            "ti piace",
+            "Le piace"
+          ],
+          "answer_it": "ti piacciono"
+        },
+        {
+          "prompt_it": "No, ___ il pesce crudo.",
+          "options": [
+            "non mi piace",
+            "mi non piace",
+            "non mi piacciono"
+          ],
+          "answer_it": "non mi piace"
+        },
+        {
+          "prompt_it": "Preferisci il mare o la montagna? – ___ il mare.",
+          "options": [
+            "Preferisco",
+            "Preferisce",
+            "Preferiamo"
+          ],
+          "answer_it": "Preferisco"
+        },
+        {
+          "prompt_it": "Io e Luca abbiamo molte cose in ___.",
+          "options": [
+            "comune",
+            "uguale",
+            "diverso"
+          ],
+          "answer_it": "comune"
+        },
+        {
+          "prompt_it": "Sono d'___ con te!",
+          "options": [
+            "accordo",
+            "uguale",
+            "comune"
+          ],
+          "answer_it": "accordo"
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-7-05",
+      "type": "reorder",
+      "instruction": {
+        "it": "Mettete in ordine le parole.",
+        "en": "Put the words in order.",
+        "ru": "Расставьте слова по порядку.",
+        "es": "Ordenad las palabras."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "words": [
+            "base",
+            "è",
+            "aperitivo",
+            "a",
+            "un",
+            "di",
+            "prosecco"
+          ],
+          "answer_it": "È un aperitivo a base di prosecco."
+        },
+        {
+          "words": [
+            "piace",
+            "allora",
+            "ti"
+          ],
+          "answer_it": "Allora? Ti piace?"
+        },
+        {
+          "words": [
+            "forte",
+            "è",
+            "per",
+            "troppo",
+            "me"
+          ],
+          "answer_it": "È troppo forte per me."
+        },
+        {
+          "words": [
+            "ghiaccio",
+            "il",
+            "grazie",
+            "con"
+          ],
+          "answer_it": "Con il ghiaccio, grazie."
+        },
+        {
+          "words": [
+            "che",
+            "questo",
+            "senti",
+            "cos'è",
+            "ma"
+          ],
+          "answer_it": "Senti, ma che cos'è questo?"
+        },
+        {
+          "words": [
+            "mi",
+            "il",
+            "senza",
+            "caffè",
+            "zucchero",
+            "piace"
+          ],
+          "answer_it": "Il caffè mi piace senza zucchero."
+        }
+      ]
+    },
+    {
+      "id": "E-A1L4-7-06",
+      "type": "answer_question",
+      "instruction": {
+        "it": "Rispondi alle domande.",
+        "en": "Answer the questions.",
+        "ru": "Ответь на вопросы.",
+        "es": "Responde a las preguntas."
+      },
+      "skill": "communication",
+      "items": [
+        {
+          "prompt_it": "Preferisci viaggiare in auto o in aereo?",
+          "answer_it": "Preferisco viaggiare in aereo.",
+          "accepted_it": [
+            "Preferisco viaggiare in aereo.",
+            "Preferisco viaggiare in auto.",
+            "Preferisco l'aereo."
+          ]
+        },
+        {
+          "prompt_it": "Ti piacciono gli spaghetti al dente?",
+          "answer_it": "Sì, mi piacciono molto.",
+          "accepted_it": [
+            "Sì, mi piacciono molto.",
+            "Sì, mi piacciono.",
+            "No, non mi piacciono."
+          ]
+        },
+        {
+          "prompt_it": "Prendi il tè con o senza zucchero?",
+          "answer_it": "Senza zucchero, grazie.",
+          "accepted_it": [
+            "Senza zucchero, grazie.",
+            "Con lo zucchero, grazie.",
+            "Con un po' di zucchero."
+          ]
+        },
+        {
+          "prompt_it": "Il caffè ti piace lungo o corto?",
+          "answer_it": "Il caffè mi piace corto.",
+          "accepted_it": [
+            "Il caffè mi piace corto.",
+            "Mi piace lungo.",
+            "Mi piace corto."
+          ]
+        },
+        {
+          "prompt_it": "Che cos'è il Bellini?",
+          "answer_it": "È un aperitivo a base di prosecco e succo di pesca.",
+          "accepted_it": [
+            "È un aperitivo a base di prosecco e succo di pesca.",
+            "È un cocktail a base di prosecco e pesca."
+          ]
+        },
+        {
+          "prompt_it": "Ti piace il pesce crudo?",
+          "answer_it": "No, non mi piace.",
+          "accepted_it": [
+            "No, non mi piace.",
+            "Sì, mi piace molto.",
+            "Sì, mi piace."
+          ]
+        }
+      ]
+    }
+  ],
+  "conversation_scenarios": [
+    {
+      "id": "S-A1L4-7-01",
+      "title": {
+        "it": "Vuoi assaggiare?",
+        "en": "Do you want a taste?",
+        "ru": "Хочешь попробовать?",
+        "es": "¿Quieres probar?"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "Aperitif time in a bar in Venice. On the table there is a list of Italian cocktails: Spritz, Hugo, Bellini, Rossini, Negroni, Americano.",
+        "ru": "Время аперитива в баре в Венеции. На столе меню итальянских коктейлей: «Спритц», «Хьюго», «Беллини», «Россини», «Негрони», «Американо».",
+        "es": "Hora del aperitivo en un bar de Venecia. En la mesa hay una carta de cócteles italianos: Spritz, Hugo, Bellini, Rossini, Negroni, Americano."
+      },
+      "ai_role": {
+        "name": "Federica",
+        "gender": "female",
+        "description": {
+          "en": "A friend from Venice who knows all the cocktails, explains what they are made of and offers you a taste of hers.",
+          "ru": "Подруга из Венеции, которая знает все коктейли, объясняет, из чего они сделаны, и предлагает попробовать свой.",
+          "es": "Una amiga veneciana que conoce todos los cócteles, explica de qué están hechos y te ofrece probar el suyo."
+        }
+      },
+      "learner_role": {
+        "en": "A visitor who wants to choose an aperitif and doesn't know the Italian cocktails.",
+        "ru": "Гость, который хочет выбрать аперитив и не знает итальянских коктейлей.",
+        "es": "Un visitante que quiere elegir un aperitivo y no conoce los cócteles italianos."
+      },
+      "goals": [
+        {
+          "en": "Ask what two cocktails are with Che cos'è...?",
+          "ru": "Спросить, что такое два коктейля, с помощью Che cos'è...?",
+          "es": "Preguntar qué son dos cócteles con Che cos'è...?"
+        },
+        {
+          "en": "Accept a taste and react (È buono / Non è male / È troppo forte)",
+          "ru": "Принять предложение попробовать и отреагировать (È buono / Non è male / È troppo forte)",
+          "es": "Aceptar probar y reaccionar (È buono / Non è male / È troppo forte)"
+        },
+        {
+          "en": "Say what you like and don't like (dolce, amaro, alcolico...)",
+          "ru": "Сказать, что вам нравится и что нет (dolce, amaro, alcolico...)",
+          "es": "Decir lo que te gusta y lo que no (dolce, amaro, alcolico...)"
+        },
+        {
+          "en": "Order a drink with or without ice",
+          "ru": "Заказать напиток со льдом или без",
+          "es": "Pedir una bebida con o sin hielo"
+        }
+      ],
+      "target_vocabulary": [
+        "assaggiare",
+        "provare",
+        "prosecco",
+        "succo di pesca",
+        "dolce",
+        "amaro",
+        "forte",
+        "alcolico",
+        "analcolico",
+        "ghiaccio"
+      ],
+      "target_structures": [
+        "Che cos'è...?",
+        "È un aperitivo a base di...",
+        "Vuoi assaggiare?",
+        "Allora? Ti piace?",
+        "Con o senza ghiaccio?"
+      ],
+      "opening_it": "Allora, che cosa prendi? Io prendo un Bellini. Vuoi assaggiare?",
+      "hints_it": [
+        "Sì, grazie!",
+        "Senti, ma che cos'è lo spritz?",
+        "Non è male!",
+        "È un po' alcolico per me.",
+        "Per me un analcolico con il ghiaccio."
+      ]
+    },
+    {
+      "id": "S-A1L4-7-02",
+      "title": {
+        "it": "Con o senza?",
+        "en": "With or without?",
+        "ru": "С или без?",
+        "es": "¿Con o sin?"
+      },
+      "register": "formal",
+      "setting": {
+        "en": "A busy bar near the station in Florence, at breakfast time. The barista wants every order exactly right.",
+        "ru": "Оживлённый бар у вокзала во Флоренции, время завтрака. Бариста хочет, чтобы каждый заказ был точно таким, как нужно.",
+        "es": "Un bar concurrido cerca de la estación de Florencia, a la hora del desayuno. El camarero quiere que cada pedido salga perfecto."
+      },
+      "ai_role": {
+        "name": "Tommaso",
+        "gender": "male",
+        "description": {
+          "en": "A precise barista who asks detail questions: hot or cold, big or small, still or sparkling, with or without sugar.",
+          "ru": "Дотошный бариста, который задаёт уточняющие вопросы: горячий или холодный, большой или маленький, без газа или с газом, с сахаром или без.",
+          "es": "Un camarero muy preciso que hace preguntas de detalle: caliente o frío, grande o pequeño, sin gas o con gas, con o sin azúcar."
+        }
+      },
+      "learner_role": {
+        "en": "A customer ordering breakfast who answers every question about the order.",
+        "ru": "Посетитель, который заказывает завтрак и отвечает на все уточняющие вопросы.",
+        "es": "Un cliente que pide el desayuno y responde a todas las preguntas sobre el pedido."
+      },
+      "goals": [
+        {
+          "en": "Order a coffee and say if you want it lungo or corto, normale or decaffeinato",
+          "ru": "Заказать кофе и сказать, лунго или корто, обычный или без кофеина",
+          "es": "Pedir un café y decir si lo quieres lungo o corto, normale o decaffeinato"
+        },
+        {
+          "en": "Order a drink and say if you want it with or without sugar, lemon or ice",
+          "ru": "Заказать напиток и сказать, с сахаром, лимоном или льдом либо без них",
+          "es": "Pedir una bebida y decir si la quieres con o sin azúcar, limón o hielo"
+        },
+        {
+          "en": "Order something to eat with an adjective that agrees (una pizzetta calda)",
+          "ru": "Заказать еду с правильно согласованным прилагательным (una pizzetta calda)",
+          "es": "Pedir algo de comer con un adjetivo que concuerde (una pizzetta calda)"
+        },
+        {
+          "en": "Ask the price",
+          "ru": "Спросить цену",
+          "es": "Preguntar el precio"
+        }
+      ],
+      "target_vocabulary": [
+        "macchiato",
+        "decaffeinato",
+        "zucchero",
+        "limone",
+        "ghiaccio",
+        "panna",
+        "caldo",
+        "freddo",
+        "naturale",
+        "frizzante"
+      ],
+      "target_structures": [
+        "Con o senza...?",
+        "Con il ghiaccio, grazie.",
+        "Senza zucchero.",
+        "nome + aggettivo (un tè caldo, una pizzetta calda)",
+        "Quant'è?"
+      ],
+      "opening_it": "Buongiorno! Prego, che cosa prende?",
+      "hints_it": [
+        "Un caffè decaffeinato, per favore.",
+        "Corto, grazie.",
+        "Senza zucchero.",
+        "Un'acqua frizzante con il ghiaccio.",
+        "Quant'è?"
+      ]
+    },
+    {
+      "id": "S-A1L4-7-03",
+      "title": {
+        "it": "Siete uguali o diversi?",
+        "en": "Are you alike or different?",
+        "ru": "Вы похожи или разные?",
+        "es": "¿Sois iguales o diferentes?"
+      },
+      "register": "informal",
+      "setting": {
+        "en": "A language exchange evening. You talk with a new friend about free time and food to find out how much you have in common.",
+        "ru": "Вечер языкового обмена. Вы разговариваете с новым знакомым о свободном времени и еде, чтобы понять, много ли у вас общего.",
+        "es": "Una tarde de intercambio de idiomas. Hablas con un nuevo amigo sobre el tiempo libre y la comida para ver cuánto tenéis en común."
+      },
+      "ai_role": {
+        "name": "Davide",
+        "gender": "male",
+        "description": {
+          "en": "A friendly student who loves the cinema, ping pong and spaghetti al dente, and hates raw fish.",
+          "ru": "Дружелюбный студент, который обожает кино, пинг-понг и спагетти аль денте и терпеть не может сырую рыбу.",
+          "es": "Un estudiante simpático al que le encantan el cine, el pimpón y los espaguetis al dente, y que odia el pescado crudo."
+        }
+      },
+      "learner_role": {
+        "en": "A new friend comparing preferences with Davide.",
+        "ru": "Новый знакомый, который сравнивает свои предпочтения с Давиде.",
+        "es": "Un nuevo amigo que compara sus preferencias con Davide."
+      },
+      "goals": [
+        {
+          "en": "Ask two questions with Preferisci... o...?",
+          "ru": "Задать два вопроса с Preferisci... o...?",
+          "es": "Hacer dos preguntas con Preferisci... o...?"
+        },
+        {
+          "en": "Ask two questions with Ti piace / Ti piacciono...?",
+          "ru": "Задать два вопроса с Ti piace / Ti piacciono...?",
+          "es": "Hacer dos preguntas con Ti piace / Ti piacciono...?"
+        },
+        {
+          "en": "Agree (Anch'io, Sono d'accordo) or disagree (Io invece...)",
+          "ru": "Согласиться (Anch'io, Sono d'accordo) или возразить (Io invece...)",
+          "es": "Coincidir (Anch'io, Sono d'accordo) o discrepar (Io invece...)"
+        },
+        {
+          "en": "Say how many things you have in common",
+          "ru": "Сказать, сколько у вас общего",
+          "es": "Decir cuántas cosas tenéis en común"
+        }
+      ],
+      "target_vocabulary": [
+        "preferire",
+        "piacere",
+        "uguale",
+        "diverso",
+        "andare al cinema",
+        "giocare a ping pong",
+        "passeggiare nel parco",
+        "spaghetti al dente",
+        "pesce crudo"
+      ],
+      "target_structures": [
+        "Preferisci... o...?",
+        "Ti piace / Ti piacciono...?",
+        "Anch'io. / Io invece...",
+        "né... né...",
+        "Abbiamo... cose in comune."
+      ],
+      "opening_it": "Ciao! Allora, tu preferisci andare al cinema o guardare video su YouTube?",
+      "hints_it": [
+        "Preferisco andare al cinema.",
+        "Anch'io!",
+        "Ti piace giocare a ping pong?",
+        "Io invece non gioco né a bowling né a ping pong.",
+        "Abbiamo tre cose in comune!"
+      ]
+    }
+  ],
+  "review_vocabulary": [
+    "w_gelato",
+    "w_albergo",
+    "w_colazione",
+    "w_uguale",
+    "w_piccolo",
+    "w_fresco",
+    "w_buono",
+    "w_caldo_adje",
+    "w_freddo_adje",
+    "w_grande",
+    "w_limone",
+    "w_panino",
+    "w_aranciata",
+    "w_viaggiare_in_aereo",
+    "w_lungo",
+    "w_corto",
+    "w_verde",
+    "w_leggere_un_libro",
+    "w_aperitivo",
+    "w_bevanda",
+    "w_piadina",
+    "w_latte",
+    "w_cioccolata",
+    "w_alcolico",
+    "w_analcolico_adje",
+    "w_preferire",
+    "w_ghiaccio",
+    "w_fa_molto_caldo",
+    "w_macchiato",
+    "w_insalata_mista",
+    "w_con",
+    "w_senza",
+    "w_normale",
+    "w_pizzetta",
+    "w_cocktail"
+  ]
+}
